@@ -151,10 +151,10 @@
         "en": "What is the difference between an ordklass and a satsdel?"
       },
       "choices": [
-        { "ru": "Ordklass — постоянный ярлык слова, satsdel — его роль в конкретном предложении", "en": "Ordklass is a fixed label for a word, satsdel is its role in one particular sentence" },
-        { "ru": "Это два названия одного и того же", "en": "They are two names for the same thing" },
-        { "ru": "Ordklass касается только глаголов", "en": "Ordklass only applies to verbs" },
-        { "ru": "Satsdel не связан со словами вообще", "en": "Satsdel has nothing to do with words" }
+        { "ru": "Ordklass — ярлык слова, satsdel — его роль в предложении", "en": "Ordklass labels a word, satsdel is its role in a sentence" },
+        { "ru": "Ordklass — роль в предложении, satsdel — ярлык слова", "en": "Ordklass is the role in a sentence, satsdel labels a word" },
+        { "ru": "Ordklass — для письменных слов, satsdel — для устных", "en": "Ordklass is for written words, satsdel for spoken ones" },
+        { "ru": "Это два названия одного и того же ярлыка", "en": "They are two names for the same grammatical label" }
       ],
       "answer": 0
     }

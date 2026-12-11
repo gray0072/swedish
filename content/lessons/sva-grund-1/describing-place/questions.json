@@ -59,7 +59,7 @@
         "ru": "Какое из этих слов точно означает зелёную зону рядом с домом?",
         "en": "Which of these words specifically means a green area near a home?"
       },
-      "choices": ["grönområde", "garage", "källare", "balkong"],
+      "choices": ["grönområde", "garageplats", "tvättstuga", "källarförråd"],
       "answer": 0
     },
     {
@@ -70,7 +70,7 @@
         "ru": "Anna vill inte pendla långt till jobbet. Vad är viktigt för henne när hon väljer lägenhet?",
         "en": "Anna doesn't want a long commute to work. What matters most when she chooses a flat?"
       },
-      "choices": ["kort avstånd till jobbet", "hög hyra", "mycket trafik", "dålig utsikt"],
+      "choices": ["kort avstånd till jobbet", "dyr hyra varje månad", "mycket trafik utanför", "dålig utsikt från balkongen"],
       "answer": 0
     }
   ]

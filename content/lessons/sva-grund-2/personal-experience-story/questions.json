@@ -97,7 +97,7 @@
         "ru": "Какая фраза лучше всего подходит, чтобы начать рассказ о значимом событии?",
         "en": "Which phrase best opens a story about a significant event?"
       },
-      "choices": ["Det som hände var att...", "Till exempel...", "Enligt mig...", "Å ena sidan..."],
+      "choices": ["Det som hände var att...", "Ett bra exempel på detta är...", "Å ena sidan finns det...", "Enligt min uppfattning är..."],
       "answer": 0
     },
     {
@@ -131,10 +131,10 @@
         "en": "What does \"bli rörd\" mean?"
       },
       "choices": [
-        { "ru": "растрогаться", "en": "to be moved emotionally" },
-        { "ru": "рассердиться", "en": "to get angry" },
-        { "ru": "устать", "en": "to get tired" },
-        { "ru": "забыть", "en": "to forget" }
+        { "ru": "сильно растрогаться", "en": "to be deeply touched" },
+        { "ru": "сильно рассердиться", "en": "to become very angry" },
+        { "ru": "сильно устать", "en": "to grow quite tired" },
+        { "ru": "что-то забыть", "en": "to forget something" }
       ],
       "answer": 0
     }

@@ -79,7 +79,7 @@
         "ru": "Läraren säger att ditt barn behöver träna mer på läsning. Vad kan du fråga för att hjälpa hemma?",
         "en": "The teacher says your child needs more practice reading. What could you ask to help at home?"
       },
-      "choices": ["Vad kan vi göra hemma för att hjälpa henne?", "Vad heter läraren?", "Var ligger skolan?", "Hur mycket kostar skolan?"],
+      "choices": ["Vad kan vi göra hemma för att hjälpa henne?", "När slutar skolan på fredagar?", "Vad kostar fritids för en månad?", "Vilken klass går hennes kusin i?"],
       "answer": 0
     },
     {
@@ -90,7 +90,7 @@
         "ru": "Ты не понял слово, которое использовал учитель во время беседы. Что вежливо сказать?",
         "en": "You didn't understand a word the teacher used during the talk. What's a polite thing to say?"
       },
-      "choices": ["Kan du förklara vad det ordet betyder?", "Det spelar ingen roll", "Jag pratar inte svenska", "Vi ses imorgon"],
+      "choices": ["Kan du förklara vad det ordet betyder?", "Det är inte viktigt, fortsätt bara.", "Jag förstår allt, tack så mycket.", "Vi ses imorgon, då pratar vi mer."],
       "answer": 0
     },
     {
@@ -101,7 +101,7 @@
         "ru": "Что записывает учитель в индивидуальном плане развития (IUP)?",
         "en": "What does the teacher write in the individual development plan (IUP)?"
       },
-      "choices": ["Mål och uppföljning för eleven", "Skolans matsedel", "Lärarens semester", "Föräldrarnas jobb"],
+      "choices": ["Mål och uppföljning för eleven", "Skolans matsedel för veckan", "Lärarens egna semesterdagar", "Föräldrarnas jobb och arbetstider"],
       "answer": 0
     },
     {

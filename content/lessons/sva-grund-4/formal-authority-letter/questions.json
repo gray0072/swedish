@@ -125,7 +125,7 @@
         "ru": "Какая фраза лучше всего подходит для начала письма в госорган?",
         "en": "Which phrase best opens a letter to a public authority?"
       },
-      "choices": ["Jag vänder mig härmed till [myndighet] angående...", "Hej, jag undrar bara lite...", "Tja, det gäller...", "Hallå där, kan ni hjälpa mig?"],
+      "choices": ["Jag vänder mig härmed till [myndighet] angående...", "Hej där, jag skulle bara vilja fråga lite om...", "Tjena, jag skriver till er för att fråga om...", "Hallå där, kan ni snälla hjälpa mig med en sak?"],
       "answer": 0
     },
     {
@@ -147,7 +147,7 @@
         "ru": "Какой официальной фразой принято завершать письмо в госорган?",
         "en": "Which formal phrase is typically used to close a letter to an authority?"
       },
-      "choices": ["Högaktningsfullt", "Hej då!", "Vi ses!", "Kramar"],
+      "choices": ["Högaktningsfullt", "Ha det så bra!", "Puss och kram!", "Vi hörs snart!"],
       "answer": 0
     }
   ]

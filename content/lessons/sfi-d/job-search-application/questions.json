@@ -14,8 +14,8 @@
       "choices": [
         { "ru": "Желательно, но не обязательно", "en": "Desirable but not required" },
         { "ru": "Строго обязательно", "en": "Strictly required" },
-        { "ru": "Запрещено", "en": "Forbidden" },
-        { "ru": "Название должности", "en": "The job title" }
+        { "ru": "Только для внутренних кандидатов", "en": "Only open to internal applicants" },
+        { "ru": "Премия сверх зарплаты", "en": "A bonus on top of the salary" }
       ],
       "answer": 0
     },
@@ -24,7 +24,7 @@
       "type": "mc",
       "difficulty": 2,
       "prompt": { "ru": "Что обычно прикладывают к ansökan, чтобы объяснить свой опыт?", "en": "What do you usually attach to an ansökan to explain your experience?" },
-      "choices": ["Ett personligt brev", "En jobbannons", "Ett sjukintyg", "En faktura"],
+      "choices": ["Ett personligt brev", "En skattedeklaration", "Ett hyreskontrakt", "Ett sjukintyg"],
       "answer": 0
     },
     {

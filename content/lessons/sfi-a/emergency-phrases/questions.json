@@ -28,9 +28,9 @@
       },
       "choices": [
         { "ru": "Позвонить 1177 за медицинским советом", "en": "Call 1177 for medical advice" },
-        { "ru": "Позвонить 112", "en": "Call 112" },
-        { "ru": "Позвонить в полицию", "en": "Call the police" },
-        { "ru": "Ничего не делать", "en": "Do nothing" }
+        { "ru": "Позвонить 112 и вызвать скорую", "en": "Call 112 and ask for an ambulance" },
+        { "ru": "Позвонить в полицию и сообщить", "en": "Call the police and report it" },
+        { "ru": "Ждать дома и ничего не делать", "en": "Wait at home and do nothing" }
       ],
       "answer": 0,
       "explanation": {

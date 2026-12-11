@@ -75,9 +75,9 @@
       "type": "mc",
       "prompt": { "ru": "Какой из трёх приёмов самопроверки помогает поймать нарушение V2?", "en": "Which of the three self-editing techniques helps catch a V2 violation?" },
       "choices": [
-        { "ru": "Пройтись по каждому huvudsats и проверить, что личный глагол на втором месте", "en": "Go through every huvudsats and check the finite verb is in second position" },
-        { "ru": "Проверить орфографию заимствованных слов", "en": "Check the spelling of loanwords" },
-        { "ru": "Посчитать количество абзацев", "en": "Count the number of paragraphs" }
+        { "ru": "Проверить, что в каждой главной части личный глагол стоит на втором месте", "en": "Check that the finite verb is second in each main clause" },
+        { "ru": "Проверить, что каждое заимствованное слово написано правильно", "en": "Check that every loanword is spelled correctly" },
+        { "ru": "Проверить, что у каждого абзаца есть ясное вводное предложение", "en": "Check that each paragraph has a clear topic sentence" }
       ],
       "answer": 0
     },

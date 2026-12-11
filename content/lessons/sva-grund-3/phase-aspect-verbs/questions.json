@@ -9,7 +9,7 @@
       "type": "mc",
       "difficulty": 2,
       "prompt": { "ru": "Какая конструкция выражает, что действие происходит прямо сейчас?", "en": "Which construction expresses that an action is happening right now?" },
-      "choices": ["hålla på att + инфинитив", "bruka + инфинитив", "börja + инфинитив", "få gjort"],
+      "choices": ["hålla på att + инфинитив", "försöka + инфинитив", "bruka + инфинитив", "börja + инфинитив"],
       "answer": 0
     },
     {
@@ -26,9 +26,9 @@
       "difficulty": 2,
       "prompt": { "ru": "Что значит «få gjort»?", "en": "What does \"få gjort\" mean?" },
       "choices": [
-        { "ru": "Добиться, чтобы что-то было сделано, довести до результата", "en": "To get something done, to achieve a result" },
-        { "ru": "Начать что-то делать", "en": "To start doing something" },
-        { "ru": "Делать что-то регулярно", "en": "To do something regularly" }
+        { "ru": "Суметь довести что-то до конца", "en": "To manage to get something done" },
+        { "ru": "Приступить к какой-то работе", "en": "To begin working on something" },
+        { "ru": "Делать что-то снова и снова", "en": "To do something over and over" }
       ],
       "answer": 0
     },

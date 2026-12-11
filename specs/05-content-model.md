@@ -177,7 +177,21 @@ theory (the default) or both languages.
 Optional vocabulary field **`synonyms`** — `"synonyms": ["ursäkta"]` — lists other items of the
 lesson (by `id` or by `sv`) that mean the same thing. They are never offered together as options of
 one generated question (§5.7), and the link works from either side. Authors never need it for plain
-duplicates: items whose translation shares a base gloss are detected automatically.
+duplicates: items whose translation shares a base gloss are detected automatically. A link
+written on one item holds course-wide: a second item spelled the same in another lesson is linked too.
+
+Optional vocabulary field **`quizGloss`** — `"quizGloss": { "en": "half past eight (8:30)", "ru": "половина девятого (8:30)" }`
+(either language may be left out) — the short translation a **quiz** shows in prompts and options.
+A `translations` entry may explain itself for the vocabulary table ("half past eight = 8:30
+(literally "half nine" — halv always means half way TO the next hour)"); in a quiz that would give the
+answer away. Generators therefore show `quizGloss`, and when there is none the translation with its
+explanatory notes cut away (brackets that explain, quote Swedish or repeat the item's own word, and
+anything after `=` / "e.g." / "напр."; `src/content/gloss.ts`). Brackets that tell two words apart
+("my (before an en-word)") stay. `npm run validate` **fails the build** when a translation repeats
+the item's own Swedish (its `sv`, a word of it, or any of its `forms`) inside brackets or after `=` /
+"e.g." and has no `quizGloss` in that language, and when a `quizGloss` itself repeats it. The full
+translation is unchanged in the vocabulary table. For letters, a `quizGloss` is the sound hint
+("sounds like 'o' in 'more'"), which keeps the alphabet's options short.
 
 ## 5.5 Questions — `questions.json`
 
@@ -244,6 +258,33 @@ The pool is **handwritten items + auto-generated items**. A 25-word vocab list e
 }
 ```
 
+**Generator options.**
+
+| Option | Meaning |
+|---|---|
+| `count` | `"all"` (default) or a number: at most that many questions of the generator, a seeded pick that is the same on every build. How a grammar lesson keeps plain-vocabulary questions (`sv-to-native-mc`, `native-to-sv-mc`, `type-answer`, `listen-mc`) a minority of its pool |
+| `filter.pos` | only vocabulary of that part of speech |
+| `filter.exclude` | vocabulary ids the generator skips (the alphabet's letters are not "typed in") |
+| `targets` | `verb-form`: `present` `past` `supine` `passive` `imperative` (`passive` reads the optional `forms.passive`, e.g. `stängs`); `adjective-form`: `neuter` `plural` `comparative` `superlative` |
+
+A grammar lesson declares its topic by what its `generators` list holds: a preterite lesson lists
+`verb-form` with `"targets": ["past"]` and a handful of plain-vocabulary questions
+(`"count": 4`); an adjective-agreement lesson lists `adjective-form`. Questions about the topic then
+make up most of the pool instead of "what does *arbeta* mean?".
+
+**Lesson scope.** Whatever a lesson lists, `verb-form` asks only what its level has met
+(`src/content/lessonScope.ts`; the lesson's `tags` say whether its own topic is a tense):
+
+| Level | Vocabulary / other lessons | Tense lessons (tag `tense`, `tenses`, `present-tense`, `past-tense`, `preterite`, `verb-groups`) |
+|---|---|---|
+| `sfi-a` | none | present |
+| `sfi-b` | present | present, past |
+| `sfi-c` | present, past | present, past, supine |
+| `sfi-d`, `sva-grund-*` | present, past, supine | present, past, supine |
+
+`passive` is added for lessons tagged `passive` / `passive-voice`, `imperative` for lessons tagged
+`imperative`. "*äta* in the past tense" therefore never turns up in the alphabet lesson.
+
 **Ids.** A lesson id is always `<level>/<slug>` and matches the folder. A handwritten
 question's `id` is local to its lesson — `<type>-<n>` (`mc-1`, `gap-3`, `tf-2`); the loader
 namespaces it as `<level>/<slug>/<local>` (`sfi-a/greetings/mc-1`), and generated questions
@@ -263,7 +304,8 @@ save file see, so two lessons can never share a question id.
 | `listen` | TTS plays Swedish, learner picks/types | Skipped gracefully if no `sv-SE` voice |
 | `article` | Choose `en` / `ett` | Generated from nouns |
 | `plural` | Type or pick the plural form | Generated from nouns |
-| `verb-form` | Produce present/past/supine | Generated from verbs |
+| `verb-form` | Produce the present / past / supine / passive / imperative | Generated from verbs, by lesson scope (§5.5) |
+| `adjective-form` | Produce the neuter / plural / comparative / superlative | Generated from adjectives |
 | `true-false` | Statement validity | Cheap to author |
 
 Every type implements one interface so the runner stays generic:
@@ -285,11 +327,19 @@ the correct answer's translation.
 The rule as implemented (`pickDistractors`, §6.6): the same part of speech, then the same broad
 class (noun, verb, modifier, function word, numeral, phrase), and a word of another kind only as a
 last resort; similar length measured on the text shown; no homograph and no synonym of the answer
-or of another option (a shared base gloss in a language, or the vocab `synonyms` field above);
+or of another option (a shared base gloss in a language, or the vocab `synonyms` field above), and
+never one that reads the same in a quiz (`quizGloss` / the stripped translation, case-folded);
 seeded jitter so the same neighbours do not repeat. Generated questions carry a `lemma` (the
 Swedish word they are about), and a handwritten question may set one: a run asks at most two
 questions about a lemma and never two in a row (§6.1).
 
 Handwritten `mc` questions are held to one more rule that shuffling cannot enforce: the right option
 should not be the longest by a wide margin. `npm run validate` warns, without failing, about every
-`mc` whose right option is more than 40% longer than the longest wrong one.
+`mc` whose right option is more than 40% longer than the longest wrong one (265 before the
+distractor rewrite of 2026-12-11, none after). Those distractors are written to be plausible rules or
+near-miss forms of a similar length to the right option.
+
+`npm run validate` also **fails** when a question offers a wrong option that a learner would call
+right (`src/content/optionChecks.ts`): its text equals the right option's, or it stands for a word
+with a shared base gloss (generated questions) or an author `synonyms` link (any question).
+`tests/option-checks.test.ts` runs the same check over every lesson.

@@ -9,9 +9,9 @@
       "type": "mc",
       "prompt": { "ru": "Чем «motiv» отличается от «tema»?", "en": "How is \"motiv\" different from \"tema\"?" },
       "choices": [
-        { "ru": "мотив — конкретная повторяющаяся деталь, тема — о чём текст в целом", "en": "a motif is a specific recurring detail, a theme is what the text is about overall" },
-        { "ru": "это синонимы", "en": "they are synonyms" },
-        { "ru": "мотив относится только к музыке", "en": "a motif applies only to music" }
+        { "ru": "мотив — повторяющаяся деталь, тема — главная мысль текста", "en": "a motif is a recurring detail, a theme is the text's main idea" },
+        { "ru": "мотив — главная мысль, тема — деталь сюжета", "en": "a motif is the main idea, a theme is a plot detail" },
+        { "ru": "мотив — стиль автора, тема — жанр произведения", "en": "a motif is the author's style, a theme is the work's genre" }
       ],
       "answer": 0
     },
@@ -91,7 +91,7 @@
       "id": "mc-5",
       "type": "mc",
       "prompt": { "ru": "Что значит «väcka eftertanke»?", "en": "What does \"väcka eftertanke\" mean?" },
-      "choices": ["заставлять задуматься", "рассмешить", "вызвать скуку"],
+      "choices": ["заставлять задуматься", "оставлять равнодушным", "приводить в ярость"],
       "answer": 0
     }
   ]

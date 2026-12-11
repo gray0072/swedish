@@ -6,7 +6,7 @@
       "translations": { "ru": "закрывать", "en": "to close" },
       "pos": "verb",
       "verbGroup": 2,
-      "forms": { "infinitive": "stänga", "present": "stänger", "past": "stängde", "supine": "stängt" },
+      "forms": { "infinitive": "stänga", "present": "stänger", "past": "stängde", "supine": "stängt", "passive": "stängs" },
       "example": { "sv": "Affären stängs klockan arton.", "ru": "Магазин закрывается в 18:00.", "en": "The shop closes at 18:00." }
     },
     {
@@ -15,7 +15,7 @@
       "translations": { "ru": "открывать", "en": "to open" },
       "pos": "verb",
       "verbGroup": 1,
-      "forms": { "infinitive": "öppna", "present": "öppnar", "past": "öppnade", "supine": "öppnat" },
+      "forms": { "infinitive": "öppna", "present": "öppnar", "past": "öppnade", "supine": "öppnat", "passive": "öppnas" },
       "example": { "sv": "Dörren öppnas automatiskt.", "ru": "Дверь открывается автоматически.", "en": "The door opens automatically." }
     },
     {
@@ -24,7 +24,7 @@
       "translations": { "ru": "писать", "en": "to write" },
       "pos": "verb",
       "verbGroup": 4,
-      "forms": { "infinitive": "skriva", "present": "skriver", "past": "skrev", "supine": "skrivit" },
+      "forms": { "infinitive": "skriva", "present": "skriver", "past": "skrev", "supine": "skrivit", "passive": "skrivs" },
       "example": { "sv": "Boken skrevs av en känd författare.", "ru": "Книгу написал известный автор.", "en": "The book was written by a well-known author." }
     },
     {
@@ -33,7 +33,7 @@
       "translations": { "ru": "продавать", "en": "to sell" },
       "pos": "verb",
       "verbGroup": 4,
-      "forms": { "infinitive": "sälja", "present": "säljer", "past": "sålde", "supine": "sålt" },
+      "forms": { "infinitive": "sälja", "present": "säljer", "past": "sålde", "supine": "sålt", "passive": "säljs" },
       "example": { "sv": "Huset säljs av en mäklare.", "ru": "Дом продаётся через агента.", "en": "The house is being sold by an agent." }
     },
     {
@@ -42,7 +42,7 @@
       "translations": { "ru": "строить", "en": "to build" },
       "pos": "verb",
       "verbGroup": 2,
-      "forms": { "infinitive": "bygga", "present": "bygger", "past": "byggde", "supine": "byggt" },
+      "forms": { "infinitive": "bygga", "present": "bygger", "past": "byggde", "supine": "byggt", "passive": "byggs" },
       "example": { "sv": "Huset byggdes för hundra år sedan.", "ru": "Дом был построен сто лет назад.", "en": "The house was built a hundred years ago." }
     },
     {

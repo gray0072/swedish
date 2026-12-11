@@ -10,8 +10,8 @@
       "prompt": { "ru": "Что означает «styrmedel»?", "en": "What does \"styrmedel\" mean?" },
       "choices": [
         { "ru": "инструмент политики (налог, субсидия, закон)", "en": "a policy tool (tax, subsidy, law)" },
-        { "ru": "климатическая цель", "en": "a climate target" },
-        { "ru": "выброс CO2", "en": "a CO2 emission" }
+        { "ru": "климатическая цель, заданная на определённый год", "en": "a climate goal set for a given year" },
+        { "ru": "единица измерения выбросов CO2", "en": "a unit for measuring CO2 emissions" }
       ],
       "answer": 0
     },
@@ -19,7 +19,7 @@
       "id": "mc-2",
       "type": "mc",
       "prompt": { "ru": "Какая фраза используется, чтобы признать компромисс между интересами?", "en": "Which phrase is used to acknowledge a trade-off between interests?" },
-      "choices": ["en avvägning mellan...", "på kort sikt", "ett klimatmål"],
+      "choices": ["en avvägning mellan...", "på kort och lång sikt", "ett steg mot målet"],
       "answer": 0
     },
     {
@@ -91,7 +91,7 @@
       "id": "mc-5",
       "type": "mc",
       "prompt": { "ru": "Что значит «syfta till att...»?", "en": "What does \"syfta till att...\" mean?" },
-      "choices": ["быть направленным на то, чтобы...", "запрещать", "финансировать"],
+      "choices": ["быть направленным на то, чтобы...", "быть следствием того, что...", "ссылаться на то, что..."],
       "answer": 0
     }
   ]

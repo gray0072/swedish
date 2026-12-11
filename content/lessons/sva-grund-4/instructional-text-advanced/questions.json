@@ -8,14 +8,14 @@
       "id": "mc-1",
       "type": "mc",
       "prompt": { "ru": "Какая фраза означает «столкнуться с проблемой»?", "en": "Which phrase means \"to encounter a problem\"?" },
-      "choices": ["stöta på (ett problem)", "se till att", "fylla i"],
+      "choices": ["stöta på (ett problem)", "ta bort (ett problem)", "komma ihåg (ett problem)"],
       "answer": 0
     },
     {
       "id": "mc-2",
       "type": "mc",
       "prompt": { "ru": "Что значит «se till att»?", "en": "What does \"se till att\" mean?" },
-      "choices": ["проследить за тем, чтобы / to make sure that", "заполнить / to fill in", "войти в систему / to log in"],
+      "choices": ["проследить за тем, чтобы / to make sure that", "выключить устройство / to switch off the device", "сохранить изменения / to save the changes"],
       "answer": 0
     },
     {
@@ -24,7 +24,8 @@
       "prompt": { "ru": "Чем обычно завершается инструктивный текст?", "en": "How does an instructional text usually end?" },
       "choices": [
         { "ru": "Проверкой перед тем, как продолжить или закрыть процесс", "en": "A check before continuing or closing the process" },
-        { "ru": "Новым, не связанным с темой вопросом", "en": "An unrelated question" }
+        { "ru": "Короткой историей из жизни автора", "en": "A short personal story from the author's life" },
+        { "ru": "Списком источников и благодарностями читателям", "en": "A list of sources and thanks to the readers" }
       ],
       "answer": 0
     },

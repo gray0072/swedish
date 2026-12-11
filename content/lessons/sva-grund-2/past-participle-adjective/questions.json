@@ -51,8 +51,9 @@
       "type": "mc",
       "prompt": { "ru": "Чем супин отличается от перфектного причастия?", "en": "How does the supine differ from the past participle?" },
       "choices": [
-        { "ru": "Супин используется в перфекте («har skrivit»), причастие — как прилагательное и меняется", "en": "The supine is used in the perfect (\"har skrivit\"), the participle is used as an adjective and agrees" },
-        { "ru": "Это просто два названия одной и той же формы", "en": "They're just two names for the same form" }
+        { "ru": "Супин стоит после «har»; причастие — прилагательное и согласуется", "en": "Supine follows \"har\"; the participle is an adjective and agrees" },
+        { "ru": "Супин согласуется с существительным; причастие не меняется", "en": "The supine agrees with the noun; the participle never changes" },
+        { "ru": "Это одна и та же форма, но в разных временах", "en": "They are the same form, used in different tenses" }
       ],
       "answer": 0
     },

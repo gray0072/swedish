@@ -140,10 +140,10 @@
       "type": "mc",
       "difficulty": 1,
       "prompt": {
-        "ru": "Как называется высшая судебная инстанция Швеции?",
-        "en": "What is Sweden's highest court called?"
+        "ru": "Какой суд — высшая инстанция Швеции по уголовным и гражданским делам (например, кража или спор по договору)?",
+        "en": "Which court is Sweden's highest instance for criminal and civil cases (e.g. theft or a contract dispute)?"
       },
-      "choices": ["Högsta domstolen", "tingsrätten", "hovrätten", "riksdagen"],
+      "choices": ["Högsta domstolen", "Högsta förvaltningsdomstolen", "Hovrätten", "Tingsrätten"],
       "answer": 0
     }
   ]

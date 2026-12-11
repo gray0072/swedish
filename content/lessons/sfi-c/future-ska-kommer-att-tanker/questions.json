@@ -34,7 +34,7 @@
       "type": "mc",
       "difficulty": 2,
       "prompt": { "ru": "Какое время используется для расписания («Bussen går klockan åtta»)?", "en": "Which tense is used for a schedule (\"Bussen går klockan åtta\")?" },
-      "choices": ["preterite", "present tense", "perfect", "supine"],
+      "choices": ["preterite tense", "present tense", "perfect tense", "imperative form"],
       "answer": 1
     },
     {

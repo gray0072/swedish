@@ -20,7 +20,10 @@ import {
   tracksFileSchema,
   vocabFileSchema,
 } from '../src/content/schema';
-import { expandGenerators } from '../src/content/generators';
+import { buildSynonymIndex } from '../src/content/generators';
+import { buildLessonPool, levelVocabOf } from '../src/content/pool';
+import { glossProblems } from '../src/content/gloss';
+import { ambiguousOptionPairs } from '../src/content/optionChecks';
 import { exampleBlockProblems } from '../src/content/exampleLine';
 import { longestOptionGiveaways } from '../src/content/mcBias';
 import { hasTagLabel } from '../src/content/tags';
@@ -48,6 +51,15 @@ const errors: string[] = [];
 const warnings: string[] = [];
 // Handwritten multiple-choice questions whose right option is the longest by far (warning only).
 const longestGiveaways: Record<string, string[]> = {};
+// Everything the second pass needs once the whole course is read: a lesson's pool is built with
+// the synonym index and the neighbouring lessons' words, exactly as the app's loader does.
+type VocabItemT = import('../src/content/schema').VocabItem;
+const lessonData: Array<{
+  meta: ReturnType<typeof lessonMetaSchema.parse>;
+  vocab: VocabItemT[];
+  questionsFile: import('../src/content/schema').QuestionsFile;
+}> = [];
+const vocabByKey = new Map<string, VocabItemT[]>();
 
 function readJson(path: string): unknown {
   return JSON.parse(readFileSync(path, 'utf-8'));
@@ -149,51 +161,73 @@ if (existsSync(lessonsRoot)) {
         for (const problem of exampleBlockProblems(theoryRu)) errors.push(`${meta.id}/theory_ru.md ${problem}`);
       }
 
-      const generated = expandGenerators(questionsFile.generators, vocab, meta.id);
-      // Same namespacing as the loader: every question id is `<level>/<slug>/<local>`.
-      const authored = (questionsFile.items as import('../src/content/schema').Question[]).map((q) => ({
-        ...q,
-        id: `${meta.id}/${q.id}`,
-      }));
-      const pool = [...authored, ...generated];
-      if (pool.length < meta.quiz.questionsPerRun) {
-        errors.push(
-          `${meta.id}: pool has only ${pool.length} questions, needs >= ${meta.quiz.questionsPerRun}`,
-        );
-      }
-      const giveaways = longestOptionGiveaways(authored as import('../src/content/schema').Question[]);
-      if (giveaways.length) longestGiveaways[meta.id] = giveaways;
-      const seenIds = new Set<string>();
-      for (const q of pool) {
-        if (seenIds.has(q.id)) errors.push(`${meta.id}: duplicate question id "${q.id}"`);
-        seenIds.add(q.id);
-        if ((q.type === 'mc' || q.type === 'listen') && (q.answer < 0 || q.answer >= q.choices.length)) {
-          errors.push(`${q.id}: answer index ${q.answer} out of range`);
-        }
-        // Two options that look — or, for listening, sound — the same make a question
-        // unanswerable. Homographs in one vocab list are the usual cause.
-        if (q.type === 'mc' || q.type === 'listen') {
-          const labels = q.choices.map((c) =>
-            typeof c === 'string' ? (q.type === 'listen' ? withoutNotes(c).toLowerCase() : c) : JSON.stringify(c),
-          );
-          if (new Set(labels).size !== labels.length) {
-            errors.push(`${q.id}: two choices look or sound the same: ${labels.join(' | ')}`);
-          }
-        }
-        // A typed answer must accept the way the lesson itself writes it.
-        if (q.type === 'type-answer') {
-          for (const spelling of q.answer.flatMap(acceptedSpellings)) {
-            const typed = spelling.split(PLACEHOLDER).join('Anna');
-            if (!grade(q, { kind: 'type-answer', text: typed }).correct) {
-              errors.push(`${q.id}: typing "${typed}" is graded wrong`);
-            }
-          }
-        }
+      lessonData.push({ meta, vocab, questionsFile: questionsFile as never });
+      vocabByKey.set(meta.id, vocab);
+
+      // A translation that repeats the item's own Swedish in a note ("= 8:30 … halv always means …")
+      // would hand the learner the answer in a quiz. Such an item needs a short `quizGloss`.
+      for (const item of vocab) {
+        for (const problem of glossProblems(item)) errors.push(`${meta.id}/${item.id}: ${problem}`);
       }
     }
   }
 }
 
+// -- second pass: pools -------------------------------------------------------
+// Built after every lesson is read, because a lesson's options borrow words from its neighbours
+// and typed answers accept any word the course gives the same translation.
+{
+  const allVocab = [...vocabByKey.values()].flat();
+  const synonymIndex = buildSynonymIndex(allVocab);
+  for (const { meta, vocab, questionsFile } of lessonData) {
+    const { authored, pool } = buildLessonPool(
+      meta,
+      questionsFile,
+      vocab,
+      synonymIndex,
+      levelVocabOf(vocabByKey, meta.id),
+    );
+    if (pool.length < meta.quiz.questionsPerRun) {
+      errors.push(
+        `${meta.id}: pool has only ${pool.length} questions, needs >= ${meta.quiz.questionsPerRun}`,
+      );
+    }
+    const giveaways = longestOptionGiveaways(authored);
+    if (giveaways.length) longestGiveaways[meta.id] = giveaways;
+    const seenIds = new Set<string>();
+    for (const q of pool) {
+      if (seenIds.has(q.id)) errors.push(`${meta.id}: duplicate question id "${q.id}"`);
+      seenIds.add(q.id);
+      if ((q.type === 'mc' || q.type === 'listen') && (q.answer < 0 || q.answer >= q.choices.length)) {
+        errors.push(`${q.id}: answer index ${q.answer} out of range`);
+      }
+      // Two options that look — or, for listening, sound — the same make a question
+      // unanswerable. Homographs in one vocab list are the usual cause.
+      if (q.type === 'mc' || q.type === 'listen') {
+        const labels = q.choices.map((c) =>
+          typeof c === 'string' ? (q.type === 'listen' ? withoutNotes(c).toLowerCase() : c) : JSON.stringify(c),
+        );
+        if (new Set(labels).size !== labels.length) {
+          errors.push(`${q.id}: two choices look or sound the same: ${labels.join(' | ')}`);
+        }
+      }
+      // A typed answer must accept the way the lesson itself writes it.
+      if (q.type === 'type-answer') {
+        for (const spelling of q.answer.flatMap(acceptedSpellings)) {
+          const typed = spelling.split(PLACEHOLDER).join('Anna');
+          if (!grade(q, { kind: 'type-answer', text: typed }).correct) {
+            errors.push(`${q.id}: typing "${typed}" is graded wrong`);
+          }
+        }
+      }
+    }
+
+    // Two options that are both right ("Vad är klockan?" / "Hur mycket är klockan?", förlåt / ursäkta).
+    for (const pair of ambiguousOptionPairs(pool, vocab, levelVocabOf(vocabByKey, meta.id))) {
+      errors.push(`${pair.questionId}: options "${pair.a}" and "${pair.b}" are both right (${pair.reason}); give them different translations or a \`synonyms\` link`);
+    }
+  }
+}
 // Prerequisites are resolved only after every lesson id is known, so a lesson may
 // point at one that is defined later in the walk.
 for (const [id, prereqs] of prerequisites) {

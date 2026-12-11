@@ -26,7 +26,7 @@
       "difficulty": 3,
       "prompt": { "ru": "«Ingen vet vad som hände.» — зачем здесь «som»?", "en": "\"Ingen vet vad som hände.\" — why is \"som\" there?" },
       "choices": [
-        { "ru": "Вопросительное слово «vad» само является подлежащим встроенного предложения", "en": "The question word \"vad\" is itself the subject of the embedded clause" },
+        { "ru": "Само «vad» является подлежащим придаточного", "en": "\"vad\" itself is the subject of the clause" },
         { "ru": "«Som» здесь необязательно и не имеет функции", "en": "\"Som\" is optional here and has no function" },
         { "ru": "«Som» вводит новое главное предложение", "en": "\"Som\" introduces a new main clause" }
       ],

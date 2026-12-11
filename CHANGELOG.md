@@ -1152,3 +1152,74 @@ SFI kurs A → B → C → D  →  SVA grund delkurs 1 → 2 → 3 → 4  →  S
 - **Long right answers are reported.** `npm run validate` warns (never fails) about handwritten
   `mc` questions whose right option is more than 40% longer than every other: 265 of 1,081, in 171
   lessons; `VALIDATE_VERBOSE=1` lists them. Content is not edited yet.
+
+## 2026-12-11 — Content QA: quiz glosses, synonym options, word bank, lesson scope, topic questions
+
+- **Answers no longer leak through glosses.** New optional vocab field `quizGloss` (`{ ru?, en? }`):
+  the short translation a quiz shows. Without it, generators show the translation with its
+  explanatory notes cut away (brackets that explain or repeat the item's own Swedish, anything after
+  `=` / "e.g." / "напр."; `src/content/gloss.ts`), so "half past eight = 8:30 (literally "half nine" —
+  halv always means …)" is now "half past eight" in every prompt and option, including the typed-answer
+  prompt. `npm run validate` fails when a translation repeats the item's own Swedish (`sv`, a word of
+  it, any form) in brackets or after `=` / "e.g." without a `quizGloss` in that language: it found
+  21 items (36 language entries) in 12 lessons from `sfi-a` to `sva-grund-4` — all of `sfi-a/clock`
+  (10), `sfi-a/alphabet`, `sfi-a/present-tense-basics`, `sfi-c/health`,
+  `sfi-c/prepositions-place-direction`, `sfi-d/conditional-om-sa`, `sfi-d/digital-services`,
+  `sva-grund-1/main-clause-word-order`, `sva-grund-3/comparative-constructions`,
+  `sva-grund-3/extended-conditionals`, `sva-grund-4/conditional-periods-full`,
+  `sva-grund-4/sva1-requirements` — and all now carry a `quizGloss` (28 written; the nine letters of
+  the alphabet get a sound hint, so "What does "Å" mean?" offers "sounds like 'o' in 'more'" next to
+  other short hints). The tables still show the full explanation. `tests/gloss.test.ts`.
+- **Synonym options.** The quiz-facing glosses feed the synonym detection; options that read the same
+  are never offered together; `synonyms` links now hold course-wide and both ways. Links added:
+  "Vad är klockan?" / "Hur mycket är klockan?", förlåt / ursäkta / ursäkta mig, tack / varsågod, the
+  letters C / Q / Z. `npm run validate` fails — and `tests/option-checks.test.ts` fails over every
+  lesson — when a question has a wrong option equal to the right one's text, or a synonym of it
+  (generated: a shared base gloss or a link; handwritten: a link). None found in the course after the
+  links.
+- **`alfabete` → `alfabet`** (`ett alfabet / alfabetet / alfabet / alfabeten`, id `alfabet`).
+- **Word bank verbs.** Verbs are grouped by infinitive: headwords are normalised (lower case, no
+  punctuation), imperatives and finite forms are traced to their infinitive through the course's
+  `forms`, forms of all entries are merged, and an entry that cannot be traced is dropped (18 of 986
+  — bare passives, modals without an infinitive). 489 rows with "Lyssna!", "DRA", "bor", "kommer" … became 446, one per verb.
+  `src/content/wordBank.ts`, `tests/word-bank.test.ts`.
+- **Lesson scope.** `verb-form` is capped by level and by whether the lesson's own topic is a tense
+  (SPEC §5.5, `src/content/lessonScope.ts`): course A asks none (present in the present-tense
+  lesson), course B only the present (past in tense lessons), course C no supine outside tense
+  lessons. The verb-form generator was dropped from `sfi-a/alphabet`, `clock` and `personal-info`;
+  generated verb-form questions: `sfi-b` 299 → 113, `sfi-c` 62 → 50.
+- **Questions that match the topic.** Generators gained `count` (a seeded cap — it was in the schema
+  but ignored), `filter.exclude`, a new `adjective-form` generator, and the verb-form targets
+  `passive` (new optional `forms.passive`, filled for `sva-grund-2/passive-voice`) and `imperative`.
+  Configured, with plain-vocabulary questions cut to 3–4 per generator: `sfi-a/present-tense-basics`,
+  `sfi-b/present-tense` (present), `sfi-b/preterite-frequent-verbs`, `sfi-c/preterite-four-groups`,
+  `sfi-c/modal-verbs-preterite` (past), `sfi-c/supine-strong-verbs`, `sfi-c/perfect-har-supinum`
+  (supine), `sfi-b/adjective-agreement`, `sva-grund-1/adjective-declension` (neuter, plural),
+  `sfi-c/adjective-comparison`, `sva-grund-1/adjective-comparison` (comparative, superlative),
+  `sva-grund-2/passive-voice` (passive), `sfi-d/imperative-four-groups` (imperative),
+  `sva-grund-1/verb-groups`, `sva-grund-1/tense-overview`, `sfi-a/en-ett-basics` (articles),
+  `sfi-a/plural-recognition` (plurals). `present-tense` was added to the tags of two lessons. Gaps
+  are listed in `TODO.md`.
+- **Handwritten multiple choice.** The "right option is much longer" warning went from 265 questions
+  in 171 lessons to 0: every flagged `mc` (all of `sva-grund-1` to `4`, `sfi-d`, and the 25 in
+  `sfi-a`–`sfi-c`) had its wrong options rewritten as plausible rules or near-miss forms of a similar
+  length, and wordy right options shortened. The generated options of `sfi-d/relative-clauses` (and
+  every lesson) already take same-part-of-speech neighbours; its handwritten pool still wants more
+  questions (`TODO.md`).
+- **Plumbing.** One `buildLessonPool` (`src/content/pool.ts`) builds a lesson's pool for the loader and
+  for `npm run validate`, which now validates the pool a learner gets (course-wide synonym index and
+  neighbouring words), and makes content loading about 0.1 s slower, not more.
+- **Saves keep their progress across the rename.** `pruneUnknownIds` maps the old question ids of a
+  renamed vocabulary item to the new ones (`RENAMED_VOCAB_IDS` in `src/store/pruneSave.ts`:
+  `sfi-a/alphabet`, `alfabete` → `alfabet`) for items and last-run lists, and keeps the more recently
+  seen entry when a cloud copy and a local save hold both ids. Add a line there whenever a vocabulary
+  `id` of a released lesson changes.
+- **Borrowed options take the case of their question.** A sign written in capitals ("TRYCK") that a
+  generated listen or sv → native-to-Swedish question borrows from a neighbouring lesson is lower-cased
+  next to ordinary words, and the other way round in a sign lesson.
+- **Review pass.** Ambiguous or leaking handwritten questions found and fixed: `law-courts-basics`
+  mc-3 (one court per prompt), four `sva-grund-4` questions that had two options (now three or four),
+  a second right answer in `quotation-formatting` and `cohesion-reference`, a prompt that held its own
+  answer in `verb-collocations-extended`, English-only options in `compound-words` and a gloss on only
+  the right option in `insurance-home-travel`; "klocka" and "larmklocka" are linked as `synonyms`.
+  Content load time measured in Chrome: about 0.6 s at the previous commit, 0.7 s now.

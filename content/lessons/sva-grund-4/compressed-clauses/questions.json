@@ -17,8 +17,8 @@
       "id": "mc-2",
       "type": "mc",
       "difficulty": 2,
-      "prompt": { "ru": "«Hon sprang för att hon skulle hinna med tåget» — почему здесь нельзя просто убрать «hon skulle» и оставить инфинитив?", "en": "\"Hon sprang för att hon skulle hinna med tåget\" — why can't you just drop \"hon skulle\" and keep the infinitive here?" },
-      "choices": ["Можно — если подлежащее придаточного совпадает с подлежащим главного (оба «hon»), инфинитивный оборот образуется свободно: Hon sprang för att hinna med tåget.", "Нельзя никогда, инфинитивный оборот с för att не существует", "Нельзя, потому что там уже причастие", "Можно только в официальном стиле"],
+      "prompt": { "ru": "«Hon sprang för att hon skulle hinna med tåget» — можно ли здесь просто убрать «hon skulle» и оставить инфинитив?", "en": "\"Hon sprang för att hon skulle hinna med tåget\" — can you just drop \"hon skulle\" and keep the infinitive here?" },
+      "choices": ["Можно, если подлежащие совпадают: Hon sprang för att hinna med tåget.", "Нельзя: с «för att» всегда нужна личная форма глагола", "Нельзя: подлежащие совпадают, значит «hon» нужно повторить", "Можно только в официальном стиле, в разговорной речи нет"],
       "answer": 0
     },
     {
@@ -42,7 +42,7 @@
       "type": "mc",
       "difficulty": 3,
       "prompt": { "ru": "В цепочке «Hon log medan hon sprang, för att hon skulle hinna med tåget» → «Leende sprang hon för att hinna med tåget» — что произошло?", "en": "In the chain \"Hon log medan hon sprang, för att hon skulle hinna med tåget\" → \"Leende sprang hon för att hinna med tåget\" — what happened?" },
-      "choices": ["Ничего не изменилось, это то же самое предложение", "Придаточное времени сжалось в причастный оборот, а придаточное цели — в инфинитивный оборот", "Придаточное цели исчезло полностью", "Причастный оборот заменил инфинитивный"],
+      "choices": ["Ничего не изменилось, предложение лишь стало короче", "Придаточное времени стало причастным оборотом, цели — инфинитивным", "Придаточное времени исчезло, придаточное цели сохранилось", "Причастный оборот заменил придаточное цели, а инфинитивный — времени"],
       "answer": 1
     },
     {

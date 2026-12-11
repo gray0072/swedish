@@ -9,7 +9,7 @@
       "id": "mc-1",
       "type": "mc",
       "prompt": { "ru": "Что означает «migration»?", "en": "What does \"migration\" mean?" },
-      "choices": ["переезд людей из одной страны в другую", "получение гражданства", "изучение шведского языка"],
+      "choices": ["переезд людей в другую страну", "получение вида на жительство", "изучение шведского языка"],
       "answer": 0
     },
     {
@@ -18,8 +18,8 @@
       "prompt": { "ru": "Что даёт курс «samhällsorientering»?", "en": "What does a \"samhällsorientering\" course provide?" },
       "choices": [
         { "ru": "базовые знания о шведском обществе", "en": "basic knowledge about Swedish society" },
-        { "ru": "вид на жительство", "en": "a residence permit" },
-        { "ru": "гражданство", "en": "citizenship" }
+        { "ru": "помощь в поиске работы по специальности", "en": "help finding a job in your profession" },
+        { "ru": "бесплатное место на курсе шведского языка", "en": "a free place in a Swedish language class" }
       ],
       "answer": 0
     },
@@ -27,7 +27,7 @@
       "id": "mc-3",
       "type": "mc",
       "prompt": { "ru": "Что означает «etablering på arbetsmarknaden»?", "en": "What does \"etablering på arbetsmarknaden\" mean?" },
-      "choices": ["закрепление на рынке труда", "убежище", "многокультурность"],
+      "choices": ["закрепление на рынке труда", "получение гражданства", "изучение местных обычаев"],
       "answer": 0
     },
     {

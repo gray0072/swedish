@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { getAllLessons, getBuildings, getDialogues, getHistoryCards } from '@/content/registry';
+import { getAllLessons, getAllQuestionIds, getBuildings, getDialogues, getHistoryCards } from '@/content/registry';
 import { freshSave, type ItemProgress, type LessonProgress } from '@/store/persist';
 import { pruneUnknownIds } from '@/store/pruneSave';
 
@@ -49,5 +49,26 @@ describe('pruneUnknownIds', () => {
     expect(Object.keys(pruned.city.buildings)).toEqual([building]);
     expect(pruned.historyRead).toEqual([history]);
     expect(pruned.dialoguesRead).toEqual([dialogue]);
+  });
+
+  it('carries the progress of a renamed vocabulary item (alfabete → alfabet) over to its new question id', () => {
+    const renamed = [...getAllQuestionIds()].find((id) => id.startsWith('sfi-a/alphabet/gen-') && id.endsWith('-alfabet'))!;
+    expect(renamed).toBeDefined();
+    const old = renamed.replace(/alfabet$/, 'alfabete');
+    const pruned = pruneUnknownIds({
+      ...freshSave(),
+      lessons: { 'sfi-a/alphabet': lessonProgress([old]) },
+      items: { [old]: item },
+    });
+    expect(Object.keys(pruned.items)).toEqual([renamed]);
+    expect(pruned.lessons['sfi-a/alphabet'].lastRunQuestionIds).toEqual([renamed]);
+  });
+
+  it('keeps the more recently seen of an old and a new id of one question', () => {
+    const renamed = [...getAllQuestionIds()].find((id) => id.startsWith('sfi-a/alphabet/gen-') && id.endsWith('-alfabet'))!;
+    const old = renamed.replace(/alfabet$/, 'alfabete');
+    const newer = { ...item, seen: 9, lastSeenAt: '2026-02-01T10:00:00.000Z' };
+    const pruned = pruneUnknownIds({ ...freshSave(), items: { [old]: item, [renamed]: newer } });
+    expect(pruned.items[renamed]).toEqual(newer);
   });
 });

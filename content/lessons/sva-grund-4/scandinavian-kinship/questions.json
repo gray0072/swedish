@@ -23,9 +23,9 @@
       "type": "mc",
       "prompt": { "ru": "Что означает шведское слово «rolig»?", "en": "What does the Swedish word \"rolig\" mean?" },
       "choices": [
-        { "ru": "весёлый, забавный", "en": "funny, fun" },
-        { "ru": "спокойный", "en": "calm" },
-        { "ru": "грустный", "en": "sad" }
+        { "ru": "весёлый, забавный", "en": "funny, amusing" },
+        { "ru": "скучный, унылый", "en": "boring, dull" },
+        { "ru": "серьёзный, строгий", "en": "serious, strict" }
       ],
       "answer": 0
     },
@@ -92,9 +92,9 @@
       "type": "mc",
       "prompt": { "ru": "Что такое «grannspråksförståelse»?", "en": "What is \"grannspråksförståelse\"?" },
       "choices": [
-        { "ru": "понимание близкородственных языков соседних стран", "en": "comprehension of closely related neighbouring-country languages" },
-        { "ru": "перевод официальных документов", "en": "translating official documents" },
-        { "ru": "изучение иностранного алфавита", "en": "learning a foreign alphabet" }
+        { "ru": "понимание близкородственных соседних языков", "en": "understanding closely related neighbouring languages" },
+        { "ru": "официальный перевод законов соседних стран", "en": "the official translation of neighbouring countries' laws" },
+        { "ru": "изучение истории соседней страны", "en": "the study of a neighbouring country's history" }
       ],
       "answer": 0
     }

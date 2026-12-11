@@ -60,9 +60,9 @@
       "type": "mc",
       "prompt": { "ru": "Почему второе предложение в связном тексте обычно начинается с уже упомянутого слова?", "en": "Why does the second sentence in a coherent text usually start with an already-mentioned word?" },
       "choices": [
-        { "ru": "Это помогает связности текста: тема подхватывает рему предыдущего предложения", "en": "It supports text cohesion: the theme picks up the rheme of the previous sentence" },
+        { "ru": "Это создаёт связность: тема продолжает предыдущую рему", "en": "It builds cohesion: the theme picks up the previous rheme" },
         { "ru": "Это грамматически обязательно и не может быть иначе", "en": "It is grammatically obligatory and cannot be otherwise" },
-        { "ru": "Это правило пунктуации", "en": "It is a punctuation rule" }
+        { "ru": "Это лишь делает текст длиннее и формальнее", "en": "It only makes the text longer and more formal" }
       ],
       "answer": 0
     },

@@ -10,7 +10,7 @@
       "type": "mc",
       "difficulty": 1,
       "prompt": { "ru": "Какое слово вводит причину в модели «jag tycker att … eftersom …»?", "en": "Which word introduces the reason in the pattern \"jag tycker att … eftersom …\"?" },
-      "choices": ["eftersom", "och", "men", "om"],
+      "choices": ["eftersom", "dessutom", "fastän", "medan"],
       "answer": 0
     },
     {

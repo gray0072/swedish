@@ -33,8 +33,10 @@
       "type": "mc",
       "prompt": { "ru": "Что такое slutprojektet в этом уроке?", "en": "What is the slutprojektet in this lesson?" },
       "choices": [
-        { "ru": "Итоговая письменная работа, которую нужно защитить устно", "en": "A final piece of writing that must be defended orally" },
-        { "ru": "Ежедневное домашнее задание по грамматике", "en": "A daily grammar homework exercise" }
+        { "ru": "Итоговая письменная работа с устной защитой", "en": "A final written work that must be defended orally" },
+        { "ru": "Короткий словарный тест, который проводят каждую неделю", "en": "A short vocabulary test given every week in class" },
+        { "ru": "Список литературы, которую нужно прочитать к экзамену", "en": "A reading list to get through before the exam" },
+        { "ru": "Устный пересказ чужого текста без письменной части", "en": "An oral retelling of someone else's text with no written part" }
       ],
       "answer": 0
     },

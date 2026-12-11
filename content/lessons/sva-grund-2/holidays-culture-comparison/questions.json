@@ -8,7 +8,7 @@
       "id": "mc-1",
       "type": "mc",
       "prompt": { "ru": "Какая фраза вводит различие?", "en": "Which phrase introduces a difference?" },
-      "choices": ["en intressant skillnad är att", "på liknande sätt", "generellt sett"],
+      "choices": ["en intressant skillnad är att", "det som är gemensamt är att", "på ett liknande sätt som"],
       "answer": 0
     },
     {
@@ -63,7 +63,8 @@
       "prompt": { "ru": "«Julen firas med släkten, medan jag är van vid att fira med hela byn» — что здесь противопоставлено?", "en": "\"Julen firas med släkten, medan jag är van vid att fira med hela byn\" — what is being contrasted here?" },
       "choices": [
         { "ru": "Празднование с родственниками vs. со всей деревней", "en": "Celebrating with relatives vs. with the whole village" },
-        { "ru": "Два разных праздника", "en": "Two different holidays" }
+        { "ru": "Празднование дома vs. в ресторане", "en": "Celebrating at home vs. in a restaurant" },
+        { "ru": "Празднование зимой vs. летом", "en": "Celebrating in winter vs. in summer" }
       ],
       "answer": 0
     },

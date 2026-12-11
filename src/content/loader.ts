@@ -22,7 +22,8 @@ import {
   type Track,
   type VocabItem,
 } from './schema';
-import { buildSynonymIndex, expandGenerators } from './generators';
+import { buildSynonymIndex } from './generators';
+import { buildLessonPool, levelVocabOf } from './pool';
 import { registerLexicon } from '../quiz/lexicon';
 import { BUILDING_PRICES, ERA_UNLOCK_XP } from '@/city/economy';
 
@@ -180,9 +181,6 @@ function buildRegistry(): ContentRegistry {
   const synonyms = buildSynonymIndex([...vocabByKey.values()].flat());
   // The grader tells a typo from another word by this list (quiz/lexicon.ts).
   registerLexicon([...vocabByKey.values()].flat());
-  // Words of the other lessons of the same level — where an option set borrows when a lesson is short of one kind.
-  const levelVocab = (key: string) =>
-    [...vocabByKey].filter(([k]) => k !== key && k.split('/')[0] === key.split('/')[0]).flatMap(([, v]) => v);
 
   for (const [path, mod] of Object.entries(lessonMetaFiles)) {
     const key = folderKey(path);
@@ -202,9 +200,7 @@ function buildRegistry(): ContentRegistry {
     const theoryEn = theoryEnByKey.get(key) ?? null;
     const theoryRu = theoryRuByKey.get(key) ?? null;
 
-    const generated = expandGenerators(questions.generators, vocab, meta.id, synonyms, levelVocab(key));
-    const authored = questions.items.map((q) => ({ ...q, id: `${meta.id}/${q.id}` }));
-    const pool = [...authored, ...generated];
+    const { pool } = buildLessonPool(meta, questions, vocab, synonyms, levelVocabOf(vocabByKey, key));
 
     if (pool.length < meta.quiz.questionsPerRun) {
       errors.push(

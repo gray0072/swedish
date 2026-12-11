@@ -34,9 +34,9 @@
       "difficulty": 1,
       "prompt": { "ru": "Что определяет plagiat?", "en": "What defines plagiat?" },
       "choices": [
-        { "ru": "Использование чужих слов/мыслей без указания источника", "en": "Using someone else's words/ideas without naming the source" },
-        { "ru": "Слишком длинная цитата", "en": "A quotation that is too long" },
-        { "ru": "Пересказ текста на другом языке", "en": "Retelling a text in another language" }
+        { "ru": "Использование чужих слов без указания источника", "en": "Using someone else's words without naming the source" },
+        { "ru": "Цитирование источника в неправильном стиле оформления", "en": "Quoting a source in the wrong citation style" },
+        { "ru": "Пересказ текста своими словами со ссылкой на источник", "en": "Retelling a text in your own words with a reference" }
       ],
       "answer": 0
     },

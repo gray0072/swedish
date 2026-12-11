@@ -9,8 +9,9 @@
       "type": "mc",
       "prompt": { "ru": "Что отличает рецензию от простого рассказа о фильме?", "en": "What distinguishes a review from simply talking about a film?" },
       "choices": [
-        { "ru": "Рецензия всегда даёт ясную рекомендацию", "en": "A review always gives a clear recommendation" },
-        { "ru": "Рецензия обязательно длиннее", "en": "A review is always longer" }
+        { "ru": "Она даёт ясную рекомендацию", "en": "It gives a clear recommendation" },
+        { "ru": "Она всегда пересказывает весь сюжет", "en": "It always retells the whole plot" },
+        { "ru": "Она всегда занимает минимум страницу", "en": "It is always at least a page long" }
       ],
       "answer": 0
     },
@@ -66,8 +67,9 @@
       "type": "mc",
       "prompt": { "ru": "Какой последний пункт в схеме рецензии?", "en": "What is the last point in the review's shape?" },
       "choices": [
-        { "ru": "Рекомендация — кому стоит, кому не стоит", "en": "A recommendation — who should, who shouldn't" },
-        { "ru": "Краткое содержание", "en": "A brief summary" }
+        { "ru": "Рекомендация читателю", "en": "A recommendation to the reader" },
+        { "ru": "Пересказ всего сюжета", "en": "A retelling of the whole plot" },
+        { "ru": "Список актёров и создателей", "en": "A list of the cast and crew" }
       ],
       "answer": 0
     },

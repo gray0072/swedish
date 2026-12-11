@@ -10,12 +10,12 @@
       "example": { "sv": "Mitt namn har sju bokstäver.", "ru": "В моём имени семь букв.", "en": "My name has seven letters." }
     },
     {
-      "id": "alfabete",
-      "sv": "alfabete",
+      "id": "alfabet",
+      "sv": "alfabet",
       "translations": { "ru": "алфавит", "en": "alphabet" },
       "pos": "noun",
       "gender": "ett",
-      "forms": { "indefSg": "ett alfabete", "defSg": "alfabetet", "indefPl": "alfabeten", "defPl": "alfabetena" },
+      "forms": { "indefSg": "ett alfabet", "defSg": "alfabetet", "indefPl": "alfabet", "defPl": "alfabeten" },
       "example": { "sv": "Det svenska alfabetet har 29 bokstäver.", "ru": "В шведском алфавите 29 букв.", "en": "The Swedish alphabet has 29 letters." }
     },
     {
@@ -52,6 +52,7 @@
         "ru": "буква О с кольцом (три особые буквы в конце алфавита; звучит как «о» в слове «дом»)",
         "en": "the letter Å (one of three extra letters at the end of the alphabet; sounds like 'o' in 'more')"
       },
+      "quizGloss": { "ru": "звучит как «о»", "en": "sounds like 'o' in 'more'" },
       "pos": "phrase"
     },
     {
@@ -61,6 +62,7 @@
         "ru": "буква А с двумя точками (звучит как «э» в слове «эти»)",
         "en": "the letter Ä (sounds like 'e' in 'bed')"
       },
+      "quizGloss": { "ru": "звучит как «э»", "en": "sounds like 'e' in 'bed'" },
       "pos": "phrase"
     },
     {
@@ -70,12 +72,14 @@
         "ru": "буква О с двумя точками (похожа на немецкое ö, нет аналога в русском)",
         "en": "the letter Ö (similar to German ö, no exact English equivalent)"
       },
+      "quizGloss": { "ru": "похоже на «ё» в слове «лёд»", "en": "sounds like 'ur' in 'fur'" },
       "pos": "phrase"
     },
     {
       "id": "letter-j",
       "sv": "J",
       "translations": { "ru": "буква Йот (произносится как «й»)", "en": "the letter J (sounds like 'y' in 'yes')" },
+      "quizGloss": { "ru": "звучит как «й»", "en": "sounds like 'y' in 'yes'" },
       "pos": "phrase"
     },
     {
@@ -85,24 +89,28 @@
         "ru": "буква дубль-ве (редкая, встречается в именах и заимствованиях)",
         "en": "the letter W (rare, mostly in names and loanwords)"
       },
+      "quizGloss": { "ru": "звучит как «в» (редкая)", "en": "sounds like 'v' (rare, in names)" },
       "pos": "phrase"
     },
     {
       "id": "letter-q",
       "sv": "Q",
       "translations": { "ru": "буква Ку (редкая, встречается в именах)", "en": "the letter Q (rare, mostly in names)" },
+      "quizGloss": { "ru": "звучит как «к» (редкая)", "en": "sounds like 'k' (rare, in names)" },
       "pos": "phrase"
     },
     {
       "id": "letter-x",
       "sv": "X",
       "translations": { "ru": "буква Икс (произносится как «кс»)", "en": "the letter X (sounds like 'ks')" },
+      "quizGloss": { "ru": "звучит как «кс»", "en": "sounds like 'ks'" },
       "pos": "phrase"
     },
     {
       "id": "letter-z",
       "sv": "Z",
       "translations": { "ru": "буква Сета (произносится как «с»)", "en": "the letter Z (sounds like 's')" },
+      "quizGloss": { "ru": "звучит как «с»", "en": "sounds like 's'" },
       "pos": "phrase"
     },
     {
@@ -112,6 +120,8 @@
         "ru": "буква Се (звучит как «с» перед e/i/y, иначе как «к»)",
         "en": "the letter C (sounds like 's' before e/i/y, otherwise like 'k')"
       },
+      "quizGloss": { "ru": "звучит как «с» или «к»", "en": "sounds like 's' or 'k'" },
+      "synonyms": ["letter-q", "letter-z"],
       "pos": "phrase"
     },
     {

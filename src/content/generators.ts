@@ -1,6 +1,16 @@
-import type { GeneratorConfig, Question, VocabItem } from './schema';
+import {
+  ADJECTIVE_FORM_TARGETS,
+  VERB_FORM_TARGETS,
+  type AdjectiveFormTarget,
+  type GeneratorConfig,
+  type Question,
+  type VerbFormTarget,
+  type VocabItem,
+} from './schema';
+import { allowedVerbTargets, type LessonScope } from './lessonScope';
 import { hashSeed, mulberry32 } from '../quiz/prng';
 import { withoutNotes } from './swedishText';
+import { quizGloss } from './gloss';
 
 /**
  * Expands a small vocabulary list (15-25 words) into a large question pool (100+).
@@ -17,35 +27,65 @@ export function expandGenerators(
    * words of the right part of speech run out, so a noun is not offered next to a verb.
    */
   extraVocab: VocabItem[] = [],
+  /** The level and topic of the lesson. Without it nothing is held back (see `lessonScope.ts`). */
+  scope?: LessonScope,
 ): Question[] {
   const out: Question[] = [];
   for (const gen of generators) {
-    const pool = gen.filter?.pos ? vocab.filter((v) => v.pos === gen.filter!.pos) : vocab;
+    const exclude = gen.filter?.exclude;
+    const pool = vocab.filter((v) => (!gen.filter?.pos || v.pos === gen.filter.pos) && !exclude?.includes(v.id));
+    let made: Question[] = [];
     switch (gen.type) {
       case 'sv-to-native-mc':
-        out.push(...genSvToNativeMc(pool, lessonId, extraVocab));
+        made = genSvToNativeMc(pool, lessonId, extraVocab);
         break;
       case 'native-to-sv-mc':
-        out.push(...genNativeToSvMc(pool, lessonId, extraVocab));
+        made = genNativeToSvMc(pool, lessonId, extraVocab);
         break;
       case 'type-answer':
-        out.push(...genTypeAnswer(pool, lessonId, synonyms));
+        made = genTypeAnswer(pool, lessonId, synonyms);
         break;
       case 'listen-mc':
-        out.push(...genListenMc(pool, lessonId, extraVocab));
+        made = genListenMc(pool, lessonId, extraVocab);
         break;
       case 'article':
-        out.push(...genArticle(pool, lessonId));
+        made = genArticle(pool, lessonId);
         break;
       case 'plural':
-        out.push(...genPlural(pool, lessonId));
+        made = genPlural(pool, lessonId);
         break;
-      case 'verb-form':
-        out.push(...genVerbForm(pool, lessonId, gen.targets ?? ['present', 'past', 'supine']));
+      case 'verb-form': {
+        const declared = (gen.targets ?? ['present', 'past', 'supine']).filter((t): t is VerbFormTarget =>
+          (VERB_FORM_TARGETS as readonly string[]).includes(t),
+        );
+        const allowed = scope ? allowedVerbTargets(scope) : [...VERB_FORM_TARGETS];
+        made = genVerbForm(pool, lessonId, declared.filter((t) => allowed.includes(t)));
         break;
+      }
+      case 'adjective-form': {
+        const targets = (gen.targets ?? ['neuter', 'plural']).filter((t): t is AdjectiveFormTarget =>
+          (ADJECTIVE_FORM_TARGETS as readonly string[]).includes(t),
+        );
+        made = genAdjectiveForm(pool, lessonId, targets);
+        break;
+      }
     }
+    out.push(...(typeof gen.count === 'number' ? seededSample(made, gen.count, `${lessonId}:${gen.type}`) : made));
   }
   return out;
+}
+
+/** At most `count` of the items, picked by a seeded shuffle, kept in their original order. */
+function seededSample<T>(items: T[], count: number, seed: string): T[] {
+  if (items.length <= count) return items;
+  const rng = mulberry32(hashSeed(seed));
+  const order = items.map((_, i) => i);
+  for (let i = order.length - 1; i > 0; i -= 1) {
+    const j = Math.floor(rng() * (i + 1));
+    [order[i], order[j]] = [order[j], order[i]];
+  }
+  const keep = new Set(order.slice(0, count));
+  return items.filter((_, i) => keep.has(i));
 }
 
 /** How a word sounds — two items that sound alike can't both be offered as choices. */
@@ -130,17 +170,43 @@ function profileOf(v: VocabItem): SynonymProfile {
       names: [v.id, v.sv, withoutNotes(v.sv)].map((n) => n.toLowerCase()),
       listed: (v.synonyms ?? []).map((n) => n.trim().toLowerCase()),
       notes: { en: notesOf(v.translations.en), ru: notesOf(v.translations.ru) },
-      glosses: { en: glossesOf(v.translations.en), ru: glossesOf(v.translations.ru) },
+      glosses: { en: glossesOf(quizGloss(v, 'en')), ru: glossesOf(quizGloss(v, 'ru')) },
     };
     profiles.set(v, p);
   }
   return p;
 }
 
-export function areSynonyms(a: VocabItem, b: VocabItem): boolean {
+/**
+ * `synonyms` links by name (id or spelling), both ways, over the whole course — a link written on
+ * "tack" also holds for another lesson's "varsågod" and for a second item spelled "tack".
+ * Filled by `buildSynonymIndex`, which the loader and the validator call once with every word.
+ */
+const links = new Map<string, Set<string>>();
+function registerLinks(vocab: VocabItem[]): void {
+  links.clear();
+  const link = (x: string, y: string) => {
+    if (!links.has(x)) links.set(x, new Set());
+    links.get(x)!.add(y);
+  };
+  for (const item of vocab) {
+    const { names, listed } = profileOf(item);
+    for (const target of listed) for (const name of names) (link(name, target), link(target, name));
+  }
+}
+
+/** An author said so: either item (or a word spelled like it) lists the other in `synonyms`. */
+export function areLinked(a: VocabItem, b: VocabItem): boolean {
   const pa = profileOf(a);
   const pb = profileOf(b);
   if (pa.listed.some((n) => pb.names.includes(n)) || pb.listed.some((n) => pa.names.includes(n))) return true;
+  return pa.names.some((n) => pb.names.some((m) => links.get(n)?.has(m)));
+}
+
+export function areSynonyms(a: VocabItem, b: VocabItem): boolean {
+  if (areLinked(a, b)) return true;
+  const pa = profileOf(a);
+  const pb = profileOf(b);
   for (const lang of ['en', 'ru'] as const) {
     const noteA = pa.notes[lang];
     const noteB = pb.notes[lang];
@@ -148,6 +214,12 @@ export function areSynonyms(a: VocabItem, b: VocabItem): boolean {
     if (pb.glosses[lang].some((g) => pa.glosses[lang].includes(g))) return true;
   }
   return false;
+}
+
+/** The two read alike in a quiz in some study language — their quiz-facing translations are equal. */
+export function readsTheSame(a: VocabItem, b: VocabItem): boolean {
+  const lower = (item: VocabItem, lang: 'en' | 'ru') => quizGloss(item, lang).toLowerCase();
+  return lower(a, 'en') === lower(b, 'en') || lower(a, 'ru') === lower(b, 'ru');
 }
 
 /** How many candidates of one tier are looked at, nearest in length first. */
@@ -175,7 +247,9 @@ function pickDistractors(
   const key = spokenKey(current);
   const rng = mulberry32(hashSeed(`${seed}:${current.id}`));
   // Checked as candidates are visited, not up front: the neighbouring lessons hold hundreds of words.
-  const fits = (v: VocabItem) => spokenKey(v) !== key && !areSynonyms(current, v);
+  // Two options that read the same in a quiz can't both be offered either: "small (en-word)" and
+  // "small (ett-word)" differ in the table, not in a quiz that shows the short gloss.
+  const fits = (v: VocabItem) => spokenKey(v) !== key && !areSynonyms(current, v) && !readsTheSame(current, v);
   const own = vocab.filter((v) => v.id !== current.id);
   const outside = () => extra;
   const target = measure(current);
@@ -215,7 +289,7 @@ function pickDistractors(
     if (chosen.length >= count) break;
     for (const v of byCloseness(tier())) {
       if (chosen.length >= count) break;
-      if (!fits(v) || seen.has(spokenKey(v)) || chosen.some((c) => areSynonyms(c, v))) continue;
+      if (!fits(v) || seen.has(spokenKey(v)) || chosen.some((c) => areSynonyms(c, v) || readsTheSame(c, v))) continue;
       seen.add(spokenKey(v));
       chosen.push(v);
     }
@@ -227,7 +301,7 @@ function genSvToNativeMc(vocab: VocabItem[], lessonId: string, extra: VocabItem[
   const out: Question[] = [];
   for (const item of vocab) {
     // The options are translations, so their length is what has to match.
-    const distractors = pickDistractors(vocab, extra, item, 3, `${lessonId}:sv2n`, (v) => v.translations.en.length);
+    const distractors = pickDistractors(vocab, extra, item, 3, `${lessonId}:sv2n`, (v) => quizGloss(v, 'en').length);
     if (distractors.length < 3) continue;
     out.push({
       id: `${lessonId}/gen-sv2n-${item.id}`,
@@ -238,8 +312,8 @@ function genSvToNativeMc(vocab: VocabItem[], lessonId: string, extra: VocabItem[
       lemma: lemmaOf(item),
       prompt: { ru: `Как переводится «${item.sv}»?`, en: `What does "${item.sv}" mean?` },
       choices: [
-        { ru: item.translations.ru, en: item.translations.en },
-        ...distractors.map((d) => ({ ru: d.translations.ru, en: d.translations.en })),
+        { ru: quizGloss(item, 'ru'), en: quizGloss(item, 'en') },
+        ...distractors.map((d) => ({ ru: quizGloss(d, 'ru'), en: quizGloss(d, 'en') })),
       ],
       answer: 0,
       explanation: item.example
@@ -263,10 +337,10 @@ function genNativeToSvMc(vocab: VocabItem[], lessonId: string, extra: VocabItem[
       generated: true,
       lemma: lemmaOf(item),
       prompt: {
-        ru: `Как будет по-шведски «${item.translations.ru}»?`,
-        en: `How do you say "${item.translations.en}" in Swedish?`,
+        ru: `Как будет по-шведски «${quizGloss(item, 'ru')}»?`,
+        en: `How do you say "${quizGloss(item, 'en')}" in Swedish?`,
       },
-      choices: [item.sv, ...distractors.map((d) => d.sv)],
+      choices: [item.sv, ...distractors.map((d) => optionLike(item, d))],
       answer: 0,
     });
   }
@@ -277,11 +351,16 @@ function genNativeToSvMc(vocab: VocabItem[], lessonId: string, extra: VocabItem[
 export type SynonymIndex = Map<string, string[]>;
 
 const translationKeys = (item: VocabItem) => [
-  `ru:${item.translations.ru.trim().toLowerCase()}`,
-  `en:${item.translations.en.trim().toLowerCase()}`,
+  ...new Set([
+    `ru:${item.translations.ru.trim().toLowerCase()}`,
+    `en:${item.translations.en.trim().toLowerCase()}`,
+    `ru:${quizGloss(item, 'ru').toLowerCase()}`,
+    `en:${quizGloss(item, 'en').toLowerCase()}`,
+  ]),
 ];
 
 export function buildSynonymIndex(vocab: VocabItem[]): SynonymIndex {
+  registerLinks(vocab);
   const index: SynonymIndex = new Map();
   for (const item of vocab) {
     for (const key of translationKeys(item)) {
@@ -302,14 +381,26 @@ function genTypeAnswer(vocab: VocabItem[], lessonId: string, synonyms: SynonymIn
     generated: true,
     lemma: lemmaOf(item),
     prompt: {
-      ru: `Напиши по-шведски: «${item.translations.ru}»`,
-      en: `Type in Swedish: "${item.translations.en}"`,
+      ru: `Напиши по-шведски: «${quizGloss(item, 'ru')}»`,
+      en: `Type in Swedish: "${quizGloss(item, 'en')}"`,
     },
     // "работать" is both arbeta and jobba: any word another lesson gives the same
     // translation is a right answer too. The lesson's own word stays first — it is the one shown.
     answer: [...new Set([item.sv, ...translationKeys(item).flatMap((k) => synonyms.get(k) ?? [])])],
     hint: item.example ? { ru: item.example.ru, en: item.example.en } : undefined,
   }));
+}
+
+/**
+ * A borrowed word as an option of a question about `item`: a sign's "TRYCK" is written in capitals
+ * only where the sign is, so next to "hej" it is "tryck", and next to another sign it stays "TRYCK" —
+ * the options of one question share a case, and the capitals do not give the answer away.
+ */
+const isShouting = (text: string) => /\p{Lu}{2}/u.test(text) && text === text.toUpperCase();
+function optionLike(item: VocabItem, other: VocabItem): string {
+  const shouting = isShouting(item.sv);
+  if (shouting === isShouting(other.sv)) return other.sv;
+  return shouting ? other.sv.toUpperCase() : other.sv.toLowerCase();
 }
 
 function genListenMc(vocab: VocabItem[], lessonId: string, extra: VocabItem[]): Question[] {
@@ -326,7 +417,7 @@ function genListenMc(vocab: VocabItem[], lessonId: string, extra: VocabItem[]): 
       lemma: lemmaOf(item),
       audioText: item.sv,
       prompt: { ru: 'Что ты услышал(а)?', en: 'What did you hear?' },
-      choices: [item.sv, ...distractors.map((d) => d.sv)],
+      choices: [item.sv, ...distractors.map((d) => optionLike(item, d))],
       answer: 0,
     });
   }
@@ -373,21 +464,20 @@ function genPlural(vocab: VocabItem[], lessonId: string): Question[] {
     });
 }
 
-function genVerbForm(
-  vocab: VocabItem[],
-  lessonId: string,
-  targets: Array<'present' | 'past' | 'supine'>,
-): Question[] {
+const VERB_FORM_LABELS: Record<VerbFormTarget, { ru: string; en: string }> = {
+  present: { ru: 'настоящее время', en: 'present tense' },
+  past: { ru: 'прошедшее время', en: 'past tense' },
+  supine: { ru: 'супин', en: 'supine' },
+  passive: { ru: 'пассив (настоящее время)', en: 'present passive' },
+  imperative: { ru: 'повелительное наклонение', en: 'imperative' },
+};
+
+function genVerbForm(vocab: VocabItem[], lessonId: string, targets: VerbFormTarget[]): Question[] {
   const out: Question[] = [];
-  const labels: Record<string, { ru: string; en: string }> = {
-    present: { ru: 'настоящее время', en: 'present tense' },
-    past: { ru: 'прошедшее время', en: 'past tense' },
-    supine: { ru: 'супин', en: 'supine' },
-  };
   for (const item of vocab) {
     if (item.pos !== 'verb' || !item.forms || !('infinitive' in item.forms)) continue;
+    const forms = item.forms as Record<string, string | undefined>;
     for (const target of targets) {
-      const forms = item.forms as Record<string, string>;
       const value = forms[target];
       if (!value) continue;
       out.push({
@@ -398,8 +488,42 @@ function genVerbForm(
         generated: true,
         lemma: lemmaOf(item),
         prompt: {
-          ru: `«${item.sv}» (${item.forms && 'infinitive' in item.forms ? forms.infinitive : item.sv}) в форме «${labels[target].ru}»?`,
-          en: `"${item.sv}" in the ${labels[target].en}?`,
+          ru: `«${item.sv}» (${forms.infinitive ?? item.sv}) в форме «${VERB_FORM_LABELS[target].ru}»?`,
+          en: `"${item.sv}" in the ${VERB_FORM_LABELS[target].en}?`,
+        },
+        answer: [value],
+      });
+    }
+  }
+  return out;
+}
+
+const ADJECTIVE_FORM_LABELS: Record<AdjectiveFormTarget, { ru: string; en: string }> = {
+  neuter: { ru: 'форма с ett-словом', en: 'form with an ett-word' },
+  plural: { ru: 'форма множественного числа', en: 'plural form' },
+  comparative: { ru: 'сравнительная степень', en: 'comparative' },
+  superlative: { ru: 'превосходная степень', en: 'superlative' },
+};
+
+/** "stor" → neuter "stort": the agreement forms an adjective lesson is about. */
+function genAdjectiveForm(vocab: VocabItem[], lessonId: string, targets: AdjectiveFormTarget[]): Question[] {
+  const out: Question[] = [];
+  for (const item of vocab) {
+    if (item.pos !== 'adj' || !item.forms || !('positive' in item.forms)) continue;
+    const forms = item.forms as Record<string, string | undefined>;
+    for (const target of targets) {
+      const value = forms[target];
+      if (!value) continue;
+      out.push({
+        id: `${lessonId}/gen-adj-${target}-${item.id}`,
+        type: 'type-answer',
+        difficulty: 3,
+        tags: ['generated', 'adjective-form', target],
+        generated: true,
+        lemma: lemmaOf(item),
+        prompt: {
+          ru: `«${item.sv}» — ${ADJECTIVE_FORM_LABELS[target].ru}?`,
+          en: `"${item.sv}" — the ${ADJECTIVE_FORM_LABELS[target].en}?`,
         },
         answer: [value],
       });

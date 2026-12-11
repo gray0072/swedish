@@ -10,7 +10,8 @@
       "prompt": { "ru": "Зачем читать текст вслух перед сдачей?", "en": "Why read a text aloud before handing it in?" },
       "choices": [
         { "ru": "Чтобы услышать, звучат ли предложения естественно", "en": "To hear whether the sentences sound natural" },
-        { "ru": "Чтобы быстрее закончить работу", "en": "To finish the work faster" }
+        { "ru": "Чтобы проверить оформление и нумерацию страниц", "en": "To check the layout and the page numbers" },
+        { "ru": "Чтобы заменить проверку орфографии в программе", "en": "To replace running the spell checker" }
       ],
       "answer": 0
     },
@@ -25,14 +26,14 @@
       "id": "mc-3",
       "type": "mc",
       "prompt": { "ru": "Какое слово значит «пунктуация»?", "en": "Which word means \"punctuation\"?" },
-      "choices": ["interpunktion", "stavfel", "verbform"],
+      "choices": ["interpunktion", "meningsbyggnad", "stavningsregel"],
       "answer": 0
     },
     {
       "id": "mc-4",
       "type": "mc",
       "prompt": { "ru": "Что значит «lägga åt sidan»?", "en": "What does \"lägga åt sidan\" mean?" },
-      "choices": ["отложить в сторону / to set aside", "проверять / to check", "отмечать / to mark"],
+      "choices": ["отложить в сторону / to set aside", "положить на место / to put back", "убрать со стола / to clear away"],
       "answer": 0
     },
     {

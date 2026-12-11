@@ -25,10 +25,10 @@
       "difficulty": 2,
       "prompt": { "ru": "У тебя протекла труба и залило ванную. Куда обратиться?", "en": "A pipe burst and flooded your bathroom. What should you do?" },
       "choices": [
-        { "ru": "Anmäla en skada till försäkringsbolaget", "en": "Anmäla en skada (report a claim) to the insurance company" },
-        { "ru": "Deklarera hos Skatteverket", "en": "File a tax declaration" },
-        { "ru": "Ansöka om medborgarskap", "en": "Apply for citizenship" },
-        { "ru": "Boka tid hos vårdcentralen", "en": "Book an appointment at the health centre" }
+        { "ru": "Anmäla en skada (заявить о страховом случае)", "en": "Anmäla en skada (report a claim)" },
+        { "ru": "Deklarera hos Skatteverket (подать налоговую декларацию)", "en": "Deklarera hos Skatteverket (file a tax return)" },
+        { "ru": "Ansöka om bostadsbidrag (подать заявление на жилищное пособие)", "en": "Ansöka om bostadsbidrag (apply for a housing allowance)" },
+        { "ru": "Boka tid hos vårdcentralen (записаться в поликлинику)", "en": "Boka tid hos vårdcentralen (book a health centre appointment)" }
       ],
       "answer": 0
     },

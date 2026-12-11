@@ -22,9 +22,9 @@
       "difficulty": 2,
       "prompt": { "ru": "«Visserligen är hyran hög i city, men det är nära till jobbet» — что делает visserligen?", "en": "\"Visserligen är hyran hög i city, men det är nära till jobbet\" — what does visserligen do?" },
       "choices": [
-        { "ru": "Признаёт довод оппонента перед тем, как men его перевесит", "en": "Concedes the opponent's point before men outweighs it" },
-        { "ru": "Полностью отрицает довод оппонента", "en": "Fully denies the opponent's point" },
-        { "ru": "Ничего не добавляет к смыслу", "en": "Adds nothing to the meaning" }
+        { "ru": "Признаёт довод до того, как men его перевесит", "en": "Concedes a point before men outweighs it" },
+        { "ru": "Полностью отвергает довод оппонента", "en": "Rejects the opponent's point completely" },
+        { "ru": "Усиливает довод оппонента", "en": "Makes the opponent's point stronger" }
       ],
       "answer": 0
     },

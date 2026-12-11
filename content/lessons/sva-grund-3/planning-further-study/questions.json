@@ -15,7 +15,7 @@
       "id": "mc-2",
       "type": "mc",
       "prompt": { "ru": "Кто помогает выбрать образовательную программу?", "en": "Who helps you choose a study programme?" },
-      "choices": ["en studievägledare", "en sökande", "en antagning"],
+      "choices": ["en studievägledare", "en tentamensvakt", "en biblioteksvärd"],
       "answer": 0
     },
     {
@@ -24,7 +24,8 @@
       "prompt": { "ru": "Что идёт после SVA grund для дальнейшей учёбы?", "en": "What comes after SVA grund for further study?" },
       "choices": [
         { "ru": "Svenska som andraspråk 1", "en": "Svenska som andraspråk 1" },
-        { "ru": "SFI kurs A", "en": "SFI kurs A" }
+        { "ru": "SFI kurs D, en lägre nivå", "en": "SFI kurs D, en lägre nivå" },
+        { "ru": "SFI kurs B, en lägre nivå", "en": "SFI kurs B, en lägre nivå" }
       ],
       "answer": 0
     },
@@ -85,7 +86,7 @@
       "id": "mc-4",
       "type": "mc",
       "prompt": { "ru": "Что значит «behörig»?", "en": "What does \"behörig\" mean?" },
-      "choices": ["имеющий право поступить / eligible", "опоздавший / late", "безработный / unemployed"],
+      "choices": ["имеющий право / eligible", "поступивший / admitted", "безработный / unemployed"],
       "answer": 0
     }
   ]

@@ -1,8 +1,8 @@
 {
   "generators": [
-    { "type": "sv-to-native-mc", "from": "vocab", "count": "all" },
-    { "type": "native-to-sv-mc", "from": "vocab", "count": "all" },
-    { "type": "listen-mc", "from": "vocab", "count": "all" }
+    { "type": "sv-to-native-mc", "from": "vocab", "count": 4 },
+    { "type": "native-to-sv-mc", "from": "vocab", "count": 3 },
+    { "type": "verb-form", "from": "vocab", "count": "all", "filter": { "pos": "verb" }, "targets": ["supine"] }
   ],
   "items": [
     {
@@ -19,10 +19,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Что выражает перфект (har + supinum)?", "en": "What does the perfect (har + supinum) express?" },
       "choices": [
-        "a specific point in the past",
-        "a past action relevant now, with no specific time given",
-        "a scheduled future event",
-        "a present habit"
+        "a past action at a stated time",
+        "a past action with relevance now",
+        "a future event with a fixed time",
+        "a repeated action in the present"
       ],
       "answer": 1
     },

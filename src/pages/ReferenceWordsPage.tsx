@@ -13,6 +13,7 @@ const SECTIONS: WordBankSectionKey[] = ['verbs', 'nouns', 'adjectives', 'other']
 
 function matchesQuery(row: WordBankRow, query: string): boolean {
   return (
+    row.head.toLowerCase().includes(query) ||
     row.vocab.sv.toLowerCase().includes(query) ||
     row.vocab.translations.ru.toLowerCase().includes(query) ||
     row.vocab.translations.en.toLowerCase().includes(query)
@@ -99,8 +100,8 @@ function LessonLink({ row, lang }: { row: WordBankRow; lang: StudyLanguage }) {
 function SvHead({ row }: { row: WordBankRow }) {
   return (
     <span className="flex items-center gap-1.5">
-      <AudioButton text={row.vocab.sv} />
-      <span className="sv-word"><SwedishText text={row.vocab.sv} /></span>
+      <AudioButton text={row.head} />
+      <span className="sv-word"><SwedishText text={row.head} /></span>
     </span>
   );
 }
@@ -174,7 +175,7 @@ function WordTable({
         </thead>
         <tbody className="divide-y divide-granite/10 dark:divide-white/10">
           {rows.map((row) => (
-            <Row key={`${row.vocab.pos}:${row.vocab.sv}`} section={section} row={row} lang={lang} />
+            <Row key={`${row.vocab.pos}:${row.head}`} section={section} row={row} lang={lang} />
           ))}
         </tbody>
       </table>

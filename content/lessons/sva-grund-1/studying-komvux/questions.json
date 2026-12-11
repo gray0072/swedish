@@ -56,7 +56,7 @@
         "ru": "Ты хочешь узнать, когда нужно сдать задание. Что ты спросишь?",
         "en": "You want to find out when the assignment is due. What do you ask?"
       },
-      "choices": ["Vad är sista inlämningsdag?", "Vad heter du?", "Var bor du?", "Hur mår du?"],
+      "choices": ["Vad är sista inlämningsdag?", "Vad står det på schemat idag?", "Hur många poäng ger kursen?", "Var hittar jag studievägledaren?"],
       "answer": 0
     },
     {
@@ -67,7 +67,7 @@
         "ru": "Учитель комментирует, что получилось хорошо, а что можно улучшить в твоём задании. Как это называется?",
         "en": "The teacher comments on what went well and what could be better in your assignment. What is this called?"
       },
-      "choices": ["återkoppling", "frånvaro", "schema", "betyg"],
+      "choices": ["återkoppling", "frånvaroanmälan", "studieplan", "kursavgift"],
       "answer": 0
     }
   ]

@@ -93,7 +93,7 @@
         "ru": "Какая фраза больше подходит для формального вопроса вместо «Kan du...»?",
         "en": "Which phrase better fits a formal request instead of \"Kan du...\"?"
       },
-      "choices": ["Jag skulle vilja fråga om...", "Kram", "Hej då!", "Puss och kram"],
+      "choices": ["Jag skulle vilja fråga om...", "Tja, säg bara till om...", "Hallå där, jag undrar om...", "Snälla, svara på en gång!"],
       "answer": 0
     },
     {
@@ -104,7 +104,7 @@
         "ru": "Что означает «en bilaga» в формальном письме?",
         "en": "What does \"en bilaga\" mean in a formal letter?"
       },
-      "choices": ["приложение к письму", "прощание", "личное мнение", "получатель"],
+      "choices": ["приложение к письму", "прощание в конце письма", "личное мнение автора", "получатель письма"],
       "answer": 0
     },
     {
@@ -115,7 +115,7 @@
         "ru": "Что нужно сделать в конце формального письма, кроме «Med vänlig hälsning»?",
         "en": "What should you do at the end of a formal letter, besides writing \"Med vänlig hälsning\"?"
       },
-      "choices": ["Underteckna med fullständigt namn", "Skriva Kram", "Rita en bild", "Avsluta med iaf"],
+      "choices": ["Underteckna med fullständigt namn", "Avsluta med en smiley och kram", "Underteckna bara med smeknamnet", "Lägga till en rolig bild på sig själv"],
       "answer": 0
     }
   ]

@@ -63,8 +63,8 @@
       "prompt": { "ru": "Что гарантирует vårdgaranti?", "en": "What does the vårdgaranti guarantee?" },
       "choices": [
         { "ru": "Максимальные сроки ожидания приёма", "en": "Maximum waiting times for an appointment" },
-        { "ru": "Бесплатное лечение для всех", "en": "Free treatment for everyone" },
-        { "ru": "Отсутствие пациентского сбора", "en": "No patient fee at all" }
+        { "ru": "Бесплатное лечение для каждого пациента", "en": "Free treatment for every patient" },
+        { "ru": "Низкий фиксированный сбор за каждый визит", "en": "A fixed low fee for every visit" }
       ],
       "answer": 0
     },

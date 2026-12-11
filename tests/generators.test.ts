@@ -198,5 +198,29 @@ describe('distractors', () => {
     const [q] = gen(nouns, 'sv-to-native-mc');
     expect(q.lemma).toBe(q.id.split('gen-sv2n-')[1]);
   });
-});
 
+  it('writes a borrowed sign in the case of the question it is offered in', () => {
+    const base = [
+      { id: 'dra', sv: 'DRA', translations: { ru: 'тянуть', en: 'pull' }, pos: 'verb', forms: null },
+      { id: 'tryck', sv: 'TRYCK', translations: { ru: 'толкать', en: 'push' }, pos: 'verb', forms: null },
+      { id: 'ata', sv: 'äta', translations: { ru: 'есть', en: 'eat' }, pos: 'verb', forms: null },
+      { id: 'sova', sv: 'sova', translations: { ru: 'спать', en: 'sleep' }, pos: 'verb', forms: null },
+      { id: 'lasa', sv: 'läsa', translations: { ru: 'читать', en: 'read' }, pos: 'verb', forms: null },
+      { id: 'bo', sv: 'bo', translations: { ru: 'жить', en: 'live' }, pos: 'verb', forms: null },
+    ] as VocabItem[];
+    const own = base.slice(2);
+    const signs = base.slice(0, 2);
+    const listen = (words: VocabItem[], extra: VocabItem[]) =>
+      expandGenerators([{ type: 'listen-mc', from: 'vocab', count: 'all' }], words, 'test', new Map(), extra);
+    expect(listen(own, signs).length).toBeGreaterThan(0);
+    expect(listen(signs, own).length).toBeGreaterThan(0);
+    for (const q of listen(own, signs)) {
+      if (q.type !== 'listen') throw new Error('listen expected');
+      for (const choice of q.choices.map(String)) expect(choice).toBe(choice.toLowerCase());
+    }
+    for (const q of listen(signs, own)) {
+      if (q.type !== 'listen') throw new Error('listen expected');
+      for (const choice of q.choices.map(String)) expect(choice).toBe(choice.toUpperCase());
+    }
+  });
+});

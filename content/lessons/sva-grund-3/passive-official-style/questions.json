@@ -19,8 +19,8 @@
       "difficulty": 2,
       "prompt": { "ru": "Почему «Dörrarna stängs automatiskt» звучит более официально, чем «Vi stänger dörrarna»?", "en": "Why does \"Dörrarna stängs automatiskt\" sound more official than \"Vi stänger dörrarna\"?" },
       "choices": [
-        { "ru": "Потому что -s-пассив убирает конкретного деятеля и звучит как безличное правило", "en": "Because the -s-passive removes the specific agent and sounds like an impersonal rule" },
-        { "ru": "Потому что оно короче", "en": "Because it's shorter" },
+        { "ru": "Потому что -s-пассив скрывает деятеля и звучит как безличное правило", "en": "Because the -s-passive hides who acts, like an impersonal rule" },
+        { "ru": "Потому что в нём гораздо более формальная лексика", "en": "Because it uses much more formal vocabulary" },
         { "ru": "Разницы в стиле нет, оба одинаково официальны", "en": "There's no stylistic difference, both are equally official" }
       ],
       "answer": 0

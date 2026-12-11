@@ -25,7 +25,7 @@
       "type": "mc",
       "difficulty": 3,
       "prompt": { "ru": "Как «igår» обычно передаётся в косвенной речи, если сообщение произносится позже?", "en": "How is \"igår\" usually rendered in reported speech, once the report is made later?" },
-      "choices": ["dagen innan", "imorgon", "nu", "då"],
+      "choices": ["dagen innan", "dagen efter", "samma dag", "veckan innan"],
       "answer": 0
     },
     {

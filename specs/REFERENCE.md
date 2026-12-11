@@ -201,7 +201,13 @@ One table per part of speech — the same item, seen wide:
 | Everything else | word · part of speech · translation · example · lesson |
 
 Rows are deduplicated by the Swedish word; a word taught in several lessons keeps one row and
-links to all of them. Every row carries the speaker button, like every other Swedish string in
+links to the first of them. **Verbs are deduplicated by infinitive** (`src/content/wordBank.ts`):
+`komma`, `kommer` and `kom` entered as headwords are one row under `komma`, with the forms of every
+entry merged in. A headword is normalised first (lower case, no `!` `?` `.`, no `[notes]`), an
+imperative or finite form (`Läs!`, `bor`, `är`) is traced to its infinitive through the `forms` of
+the course's verbs, and an entry that cannot be traced (a bare passive such as `stängs`, a modal
+without an infinitive) is **left out** rather than shown under a wrong heading. The infinitive
+column therefore never holds an imperative or a capitalised word. `tests/word-bank.test.ts`. Every row carries the speaker button, like every other Swedish string in
 the app.
 
 ### 5.3 Schema work — done, with one deliberate change from the original plan

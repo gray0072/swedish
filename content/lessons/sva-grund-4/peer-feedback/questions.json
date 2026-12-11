@@ -18,7 +18,7 @@
       "id": "mc-2",
       "type": "mc",
       "prompt": { "ru": "Какая фраза формулирует критику как предложение?", "en": "Which phrase frames criticism as a suggestion?" },
-      "choices": ["ett förslag skulle kunna vara att", "vad menade du här?", "lyckas med"],
+      "choices": ["ett förslag skulle kunna vara att", "det här stycket är helt fel", "vad menade du egentligen här?", "jag förstår inte vad du menar"],
       "answer": 0
     },
     {
@@ -33,8 +33,9 @@
       "type": "mc",
       "prompt": { "ru": "Зачем задавать уточняющий вопрос вместо прямой критики?", "en": "Why ask a clarifying question instead of direct criticism?" },
       "choices": [
-        { "ru": "Он показывает, где текст непонятен читателю, не осуждая автора", "en": "It shows where the text is unclear to a reader, without judging the author" },
-        { "ru": "Он всегда быстрее, чем похвала", "en": "It is always faster than praise" }
+        { "ru": "Он показывает, где текст непонятен, не осуждая автора", "en": "It shows where the text is unclear, without judging the author" },
+        { "ru": "Он доказывает, что читатель разбирается лучше автора", "en": "It proves the reader knows better than the author" },
+        { "ru": "Он позволяет не читать остальной текст до конца", "en": "It lets the reader skip the rest of the text" }
       ],
       "answer": 0
     },

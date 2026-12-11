@@ -21,7 +21,7 @@
       "type": "mc",
       "difficulty": 2,
       "prompt": { "ru": "Какая форма звучит наиболее книжно/научно в родовом высказывании?", "en": "Which form sounds the most formal/scientific in a generic statement?" },
-      "choices": ["Hundar är trogna.", "Hunden är ett troget djur.", "En hund är trogen."],
+      "choices": ["Hundar är ofta trogna djur.", "Hunden är ett troget djur.", "En hund är alltid trogen."],
       "answer": 1
     },
     {

@@ -66,8 +66,9 @@
       "type": "mc",
       "prompt": { "ru": "«Du vet väl vad klockan är?» — какой оттенок добавляет «väl»?", "en": "\"Du vet väl vad klockan är?\" — what shade does \"väl\" add?" },
       "choices": [
-        { "ru": "Ищет подтверждения / что-то вроде «ведь, да?»", "en": "Seeks confirmation / something like \"right?\"" },
-        { "ru": "Выражает сильное сомнение", "en": "Expresses strong doubt" }
+        { "ru": "Ищет подтверждения, как «ведь, да?»", "en": "Seeks confirmation, like \"right?\"" },
+        { "ru": "Выражает сильное сомнение в этом", "en": "Expresses strong doubt about it" },
+        { "ru": "Делает предложение вежливее и формальнее", "en": "Makes the sentence more polite and formal" }
       ],
       "answer": 0
     },

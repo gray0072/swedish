@@ -88,9 +88,9 @@
       "difficulty": 3,
       "prompt": {
         "ru": "Каким глаголом называют вязание свитера спицами и пряжей?",
-        "en": "Which verb describes making a sweater with needles and yarn?"
+        "en": "Which verb describes making a sweater with two long needles and yarn?"
       },
-      "choices": ["sy", "sticka", "väva", "måla"],
+      "choices": ["sy", "sticka", "brodera", "virka"],
       "answer": 1,
       "explanation": {
         "ru": "«Sy» — шить (иглой и ниткой через ткань), «sticka» — вязать спицами.",

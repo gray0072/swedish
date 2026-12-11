@@ -8,7 +8,7 @@
       "id": "mc-1",
       "type": "mc",
       "prompt": { "ru": "Какая фраза даёт полную ссылку на источник в начале referat?", "en": "Which phrase gives a full source reference at the start of a referat?" },
-      "choices": ["i en artikel publicerad i [tidning] den [datum] skriver [författare] att", "det framgår av texten att", "jag tycker att"],
+      "choices": ["i en artikel i [tidning] skriver [författare] att", "det framgår tydligt av hela texten att", "enligt vissa uppgifter har det hänt att"],
       "answer": 0
     },
     {

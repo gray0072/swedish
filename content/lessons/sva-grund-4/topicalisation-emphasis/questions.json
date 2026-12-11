@@ -19,9 +19,9 @@
       "difficulty": 1,
       "prompt": { "ru": "Зачем используют топикализацию?", "en": "Why do speakers use topicalisation?" },
       "choices": [
-        { "ru": "Чтобы избежать V2-порядка", "en": "To avoid the V2 order" },
-        { "ru": "Чтобы выделить, противопоставить какой-то элемент предложения", "en": "To highlight or contrast a particular sentence element" },
-        { "ru": "Только в вопросах", "en": "Only in questions" }
+        { "ru": "Чтобы превратить утверждение в вежливый вопрос", "en": "To turn a statement into a polite question" },
+        { "ru": "Чтобы выделить или противопоставить один элемент предложения", "en": "To highlight or contrast one sentence element" },
+        { "ru": "Чтобы сделать предложение короче и официальнее", "en": "To make the sentence shorter and more formal" }
       ],
       "answer": 1
     },
@@ -30,7 +30,7 @@
       "type": "mc",
       "difficulty": 2,
       "prompt": { "ru": "Что обязательно происходит с подлежащим и глаголом при топикализации не-подлежащего?", "en": "What must happen to the subject and verb when a non-subject is topicalised?" },
-      "choices": ["Ничего не меняется", "Инверсия: глагол перед подлежащим (V2)", "Подлежащее исчезает"],
+      "choices": ["Глагол уходит в конец, как в придаточном", "Инверсия: глагол перед подлежащим (V2)", "Перед глаголом обязательно ставится «så»"],
       "answer": 1
     },
     {

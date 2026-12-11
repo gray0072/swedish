@@ -51,8 +51,9 @@
       "type": "mc",
       "prompt": { "ru": "«Skilja sig från» может означать...", "en": "\"Skilja sig från\" can mean..." },
       "choices": [
-        { "ru": "отличаться от кого-то/чего-то, или разводиться с супругом", "en": "to differ from someone/something, or to divorce a spouse" },
-        { "ru": "только «привыкать к»", "en": "only \"to get used to\"" }
+        { "ru": "отличаться от чего-то или разводиться", "en": "to differ from something, or to divorce" },
+        { "ru": "привыкать к чему-то или кому-то", "en": "to get used to something or someone" },
+        { "ru": "гордиться чем-то или кем-то", "en": "to be proud of something or someone" }
       ],
       "answer": 0
     },

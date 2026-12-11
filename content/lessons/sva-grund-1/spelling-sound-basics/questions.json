@@ -52,7 +52,7 @@
       "difficulty": 2,
       "prompt": { "ru": "Сравни «mat» (еда) и «matt» (матовый) — в чём разница?", "en": "Compare \"mat\" (food) and \"matt\" (matte) — what's the difference?" },
       "choices": [
-        { "ru": "«mat» — долгий гласный/одна согласная, «matt» — краткий гласный/двойная согласная", "en": "\"mat\" — long vowel/single consonant, \"matt\" — short vowel/doubled consonant" },
+        { "ru": "У «mat» долгий гласный, у «matt» краткий", "en": "mat has a long vowel, matt a short one" },
         { "ru": "Оба произносятся одинаково", "en": "Both are pronounced the same way" },
         { "ru": "Разница только в роде существительного", "en": "The only difference is the noun's gender" }
       ],

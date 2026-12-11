@@ -8,9 +8,9 @@
       "type": "mc",
       "prompt": { "ru": "Что означает «ha en skruv lös»?", "en": "What does \"ha en skruv lös\" mean?" },
       "choices": [
-        { "ru": "Вести себя немного странно, быть с приветом", "en": "To act a bit strange, to be a little crazy" },
-        { "ru": "Быть очень аккуратным", "en": "To be very tidy" },
-        { "ru": "Чинить мебель", "en": "To fix furniture" }
+        { "ru": "Вести себя странно, быть с приветом", "en": "To act a bit strange or crazy" },
+        { "ru": "Быть необычно спокойным и расслабленным", "en": "To be unusually calm and relaxed" },
+        { "ru": "Быть неловким и вечно всё терять", "en": "To be clumsy and always lose things" }
       ],
       "answer": 0
     },
@@ -19,9 +19,9 @@
       "type": "mc",
       "prompt": { "ru": "Что означает «kasta pärlor för svin»?", "en": "What does \"kasta pärlor för svin\" mean?" },
       "choices": [
-        { "ru": "Метать бисер перед свиньями — тратить ценное на тех, кто не оценит", "en": "To cast pearls before swine — waste something valuable on those who won't appreciate it" },
-        { "ru": "Кормить домашних животных", "en": "To feed pets" },
-        { "ru": "Устраивать вечеринку", "en": "To throw a party" }
+        { "ru": "Тратить что-то ценное на тех, кто этого не оценит", "en": "To waste something good on people who won't value it" },
+        { "ru": "Продать что-то драгоценное за слишком малые деньги", "en": "To sell something precious for far too little money" },
+        { "ru": "Баловать кого-то чрезмерно дорогими подарками", "en": "To spoil someone with unnecessarily costly gifts" }
       ],
       "answer": 0
     },
@@ -31,8 +31,8 @@
       "prompt": { "ru": "«Det är ingen ko på isen» означает...", "en": "\"Det är ingen ko på isen\" means..." },
       "choices": [
         { "ru": "Спешить некуда, не о чем беспокоиться", "en": "There's no rush, nothing to worry about" },
-        { "ru": "На улице очень холодно", "en": "It's very cold outside" },
-        { "ru": "Кто-то потерялся", "en": "Someone got lost" }
+        { "ru": "Лёд слишком тонкий, чтобы по нему ходить", "en": "The ice is too thin to walk on" },
+        { "ru": "Кто-то сейчас в серьёзной беде", "en": "Someone is in serious trouble right now" }
       ],
       "answer": 0
     },
@@ -42,8 +42,8 @@
       "prompt": { "ru": "«Han gled in på en räkmacka» означает, что он...", "en": "\"Han gled in på en räkmacka\" means that he..." },
       "choices": [
         { "ru": "Получил что-то легко, без усилий", "en": "Got something easily, without effort" },
-        { "ru": "Много работал ради успеха", "en": "Worked hard to succeed" },
-        { "ru": "Приготовил обед", "en": "Made lunch" }
+        { "ru": "Много трудился, чтобы заслужить своё место", "en": "Worked hard to earn his position" },
+        { "ru": "Пообедал в дорогом ресторане", "en": "Had a fancy lunch at a restaurant" }
       ],
       "answer": 0
     },
@@ -52,9 +52,9 @@
       "type": "mc",
       "prompt": { "ru": "«Jag anar ugglor i mossen» означает...", "en": "\"Jag anar ugglor i mossen\" means..." },
       "choices": [
-        { "ru": "Я чую неладное, подозреваю подвох", "en": "I sense something's wrong, I smell a rat" },
-        { "ru": "Я вижу птиц в лесу", "en": "I see birds in the forest" },
-        { "ru": "Я устал и хочу спать", "en": "I'm tired and want to sleep" }
+        { "ru": "Я подозреваю, что тут что-то нечисто", "en": "I suspect something fishy is going on" },
+        { "ru": "Я замечаю птиц, гнездящихся во мху", "en": "I notice birds nesting in the moss" },
+        { "ru": "Мне страшно одному в лесу", "en": "I'm afraid of being alone in the woods" }
       ],
       "answer": 0
     },

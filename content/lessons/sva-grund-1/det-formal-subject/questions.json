@@ -18,9 +18,9 @@
       "difficulty": 2,
       "prompt": { "ru": "В «Det regnar mycket idag.» — что означает «det»?", "en": "In \"Det regnar mycket idag.\" — what does \"det\" refer to?" },
       "choices": [
-        { "ru": "Ничего конкретного, это формальное подлежащее", "en": "Nothing specific, it's a formal subject" },
-        { "ru": "Небо", "en": "The sky" },
-        { "ru": "Что-то, упомянутое ранее", "en": "Something mentioned earlier" }
+        { "ru": "Ни на что, это формальное подлежащее", "en": "Nothing, it's a formal subject" },
+        { "ru": "На небо или саму погоду", "en": "The sky or the weather itself" },
+        { "ru": "На что-то упомянутое ранее", "en": "Something mentioned earlier" }
       ],
       "answer": 0
     },

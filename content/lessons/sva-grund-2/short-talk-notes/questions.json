@@ -9,8 +9,9 @@
       "type": "mc",
       "prompt": { "ru": "Что такое stödord?", "en": "What are stödord?" },
       "choices": [
-        { "ru": "Опорные ключевые слова для выступления, а не готовый текст", "en": "Keywords for a talk, not a ready-made script" },
-        { "ru": "Полный текст выступления", "en": "The full text of the talk" }
+        { "ru": "Ключевые слова, а не готовый текст", "en": "Key words, not a ready-made script" },
+        { "ru": "Полный письменный текст выступления", "en": "A complete written script of the talk" },
+        { "ru": "Список вопросов от слушателей", "en": "A list of questions from the audience" }
       ],
       "answer": 0
     },
@@ -72,8 +73,9 @@
       "type": "mc",
       "prompt": { "ru": "Почему говорить по stödord лучше, чем читать полный текст?", "en": "Why is speaking from stödord better than reading a full text?" },
       "choices": [
-        { "ru": "Речь звучит естественнее, есть контакт со слушателями", "en": "The talk sounds more natural and keeps contact with the audience" },
-        { "ru": "Так короче по времени всегда", "en": "It's always shorter in time" }
+        { "ru": "Речь звучит естественно, есть контакт со слушателями", "en": "It sounds natural and keeps contact with listeners" },
+        { "ru": "Выступление всегда получается короче по времени", "en": "It always makes the talk shorter in time" },
+        { "ru": "Тему вообще не нужно готовить заранее", "en": "It means you needn't prepare the topic at all" }
       ],
       "answer": 0
     }

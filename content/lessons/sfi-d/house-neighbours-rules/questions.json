@@ -25,7 +25,7 @@
       "type": "mc",
       "difficulty": 2,
       "prompt": { "ru": "Кто обычно устанавливает ordningsregler для дома?", "en": "Who usually sets the ordningsregler for a building?" },
-      "choices": ["Bostadsrättsföreningen eller hyresvärden", "Grannen mittemot", "Skatteverket", "Systembolaget"],
+      "choices": ["Föreningen eller hyresvärden", "Grannen med längst boendetid", "Kommunens miljöförvaltning", "Polisen i närområdet"],
       "answer": 0
     },
     {

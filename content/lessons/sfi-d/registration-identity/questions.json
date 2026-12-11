@@ -13,10 +13,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Что такое personnummer?", "en": "What is a personnummer?" },
       "choices": [
-        { "ru": "Личный номер из десяти цифр", "en": "A ten-digit personal identity number" },
+        { "ru": "Десятизначный личный идентификационный номер", "en": "A ten-digit personal ID number" },
         { "ru": "Номер банковского счёта", "en": "A bank account number" },
-        { "ru": "Номер телефона", "en": "A phone number" },
-        { "ru": "Регистрационный номер автомобиля", "en": "A car registration number" }
+        { "ru": "Регистрационный номер автомобиля", "en": "A car registration number" },
+        { "ru": "Номер читательского билета в библиотеке", "en": "A library card number" }
       ],
       "answer": 0
     },
@@ -27,8 +27,8 @@
       "prompt": { "ru": "Ты только что переехал(а) в новую квартиру. Что нужно сделать в течение недели?", "en": "You've just moved to a new flat. What should you do within a week?" },
       "choices": [
         { "ru": "Anmäla flytt (заявить о переезде)", "en": "Anmäla flytt (report the move)" },
-        { "ru": "Ansöka om medborgarskap", "en": "Apply for citizenship" },
-        { "ru": "Skanna en QR-kod", "en": "Scan a QR code" },
+        { "ru": "Ansöka om körkort", "en": "Apply for a driving licence" },
+        { "ru": "Byta bank och telefonabonnemang", "en": "Switch your bank and phone plan" },
         { "ru": "Beställa ett nytt pass", "en": "Order a new passport" }
       ],
       "answer": 0

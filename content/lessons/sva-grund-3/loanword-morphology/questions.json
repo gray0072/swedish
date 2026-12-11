@@ -73,9 +73,9 @@
       "type": "mc",
       "prompt": { "ru": "«Ett center → center» — какой это узор множественного числа?", "en": "\"Ett center → center\" — which plural pattern is this?" },
       "choices": [
-        { "ru": "Нулевое окончание, как у hus/fönster", "en": "Zero ending, like hus/fönster" },
-        { "ru": "Окончание -or", "en": "The -or ending" },
-        { "ru": "Окончание -ar", "en": "The -ar ending" }
+        { "ru": "Нулевое окончание, как hus → hus", "en": "Zero ending, like hus → hus" },
+        { "ru": "Окончание -ar, как bil → bilar", "en": "The -ar ending, like bil → bilar" },
+        { "ru": "Окончание -or, как flicka → flickor", "en": "The -or ending, like flicka → flickor" }
       ],
       "answer": 0
     },
@@ -97,7 +97,7 @@
       "id": "mc-5",
       "type": "mc",
       "prompt": { "ru": "Определённая форма множественного числа «faktum»...", "en": "The definite plural form of \"faktum\" is..." },
-      "choices": ["fakta (совпадает с неопределённой)", "faktumen", "faktumerna"],
+      "choices": ["fakta (форма не меняется)", "faktumen (с окончанием -en)", "faktumerna (с окончанием -erna)"],
       "answer": 0
     }
   ]

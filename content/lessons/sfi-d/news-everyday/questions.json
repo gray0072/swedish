@@ -13,10 +13,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Что показывает слово «enligt» в новости?", "en": "What does the word \"enligt\" show in a news item?" },
       "choices": [
-        { "ru": "Чей это источник информации", "en": "Whose source the information comes from" },
-        { "ru": "Дату публикации", "en": "The publication date" },
-        { "ru": "Заголовок статьи", "en": "The article's headline" },
-        { "ru": "Имя журналиста", "en": "The journalist's name" }
+        { "ru": "От кого эта информация", "en": "Who the information comes from" },
+        { "ru": "Дату публикации новости", "en": "The date the news was published" },
+        { "ru": "Главную тему новости", "en": "The main topic of the news item" },
+        { "ru": "Собственное мнение журналиста", "en": "The journalist's own opinion" }
       ],
       "answer": 0
     },

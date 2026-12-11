@@ -92,9 +92,9 @@
       },
       "choices": [
         "Man skulle kunna invända att...",
-        "Enligt mig...",
-        "Till exempel...",
-        "Jag håller med."
+        "Jag instämmer helt med dig.",
+        "Som ett exempel kan man nämna...",
+        "Sammanfattningsvis kan man säga..."
       ],
       "answer": 0
     },
@@ -106,7 +106,7 @@
         "ru": "Какое слово обозначает пункт приёма вторсырья?",
         "en": "Which word means a recycling station?"
       },
-      "choices": ["återvinningsstation", "kompost", "avfall", "utsläpp"],
+      "choices": ["återvinningsstation", "sopsortering", "växthuseffekt", "miljöförstöring"],
       "answer": 0
     },
     {

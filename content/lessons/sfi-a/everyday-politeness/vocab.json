@@ -4,6 +4,7 @@
       "id": "tack",
       "sv": "tack",
       "translations": { "ru": "спасибо", "en": "thanks" },
+      "synonyms": ["varsågod"],
       "pos": "interjection",
       "example": { "sv": "Tack för hjälpen!", "ru": "Спасибо за помощь!", "en": "Thanks for the help!" }
     },
@@ -25,6 +26,7 @@
       "id": "forlat",
       "sv": "förlåt",
       "translations": { "ru": "извини(те), прости(те)", "en": "sorry (asking forgiveness)" },
+      "synonyms": ["ursäkta", "ursäkta mig"],
       "pos": "interjection",
       "example": { "sv": "Förlåt, jag är sen.", "ru": "Извини, я опоздал.", "en": "Sorry, I'm late." }
     },
@@ -32,6 +34,7 @@
       "id": "ursakta",
       "sv": "ursäkta",
       "translations": { "ru": "извини(те) (чтобы обратиться или пройти)", "en": "excuse me" },
+      "synonyms": ["ursäkta mig"],
       "pos": "interjection",
       "example": { "sv": "Ursäkta, var är toaletten?", "ru": "Извините, где туалет?", "en": "Excuse me, where is the toilet?" }
     },

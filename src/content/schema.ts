@@ -123,6 +123,8 @@ export const verbFormsSchema = z.object({
   past: z.string(),
   supine: z.string(),
   imperative: z.string().optional(),
+  // The present passive ("stängs"). Optional: only passive lessons fill it, for the `passive` target.
+  passive: z.string().optional(),
 });
 
 // Positive form split by gender/number, then the two degrees of comparison — the word-bank
@@ -157,6 +159,10 @@ export const vocabItemSchema = z.object({
   // never offered together as options of one question ("förlåt" next to "ursäkta"). Optional:
   // the generators already catch items whose translations match.
   synonyms: z.array(z.string()).optional(),
+  // A short translation for quiz prompts and options, when the table translation carries notes
+  // ("half past eight = 8:30 (literally …)"). Optional: without it a quiz shows the translation with
+  // its explanatory notes cut away (src/content/gloss.ts). Never repeat the item's own Swedish here.
+  quizGloss: z.object({ ru: z.string(), en: z.string() }).partial().optional(),
 });
 export type VocabItem = z.infer<typeof vocabItemSchema>;
 
@@ -257,6 +263,11 @@ export const questionSchema = z.discriminatedUnion('type', [
 export type Question = z.infer<typeof questionSchema>;
 export type QuestionType = Question['type'];
 
+export const VERB_FORM_TARGETS = ['present', 'past', 'supine', 'passive', 'imperative'] as const;
+export const ADJECTIVE_FORM_TARGETS = ['neuter', 'plural', 'comparative', 'superlative'] as const;
+export type VerbFormTarget = (typeof VERB_FORM_TARGETS)[number];
+export type AdjectiveFormTarget = (typeof ADJECTIVE_FORM_TARGETS)[number];
+
 export const generatorConfigSchema = z.object({
   type: z.enum([
     'sv-to-native-mc',
@@ -266,12 +277,17 @@ export const generatorConfigSchema = z.object({
     'article',
     'plural',
     'verb-form',
+    'adjective-form',
   ]),
   from: z.literal('vocab'),
-  count: z.union([z.literal('all'), z.number()]).default('all'),
+  // 'all', or at most this many questions of the generator (a seeded pick, the same every build) —
+  // how a grammar lesson keeps plain-vocabulary questions to a minority of its pool.
+  count: z.union([z.literal('all'), z.number().int().positive()]).default('all'),
   direction: z.enum(['native-to-sv', 'sv-to-native']).optional(),
-  filter: z.object({ pos: partOfSpeechSchema.optional() }).optional(),
-  targets: z.array(z.enum(['present', 'past', 'supine'])).optional(),
+  // `exclude`: vocabulary ids the generator skips (the letters of the alphabet are not "typed in").
+  filter: z.object({ pos: partOfSpeechSchema.optional(), exclude: z.array(z.string()).optional() }).optional(),
+  // verb-form: present | past | supine | passive | imperative. adjective-form: neuter | plural | comparative | superlative.
+  targets: z.array(z.enum([...VERB_FORM_TARGETS, ...ADJECTIVE_FORM_TARGETS])).optional(),
 });
 export type GeneratorConfig = z.infer<typeof generatorConfigSchema>;
 

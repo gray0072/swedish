@@ -43,7 +43,7 @@
       "type": "mc",
       "difficulty": 2,
       "prompt": { "ru": "«Imorgon» стоит в начале предложения. Что идёт сразу за ним?", "en": "\"Imorgon\" opens the sentence. What comes right after it?" },
-      "choices": ["слово действия (например, är, jobbar)", "jag", "ничего, сразу точка", "ещё одно слово времени"],
+      "choices": ["слово действия (например, är, jobbar)", "подлежащее (например, jag, vi)", "вопросительное слово (например, vad)", "ещё одно слово времени (idag, nu)"],
       "answer": 0
     },
     {

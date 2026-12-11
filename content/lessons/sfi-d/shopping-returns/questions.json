@@ -12,10 +12,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Что означает «öppet köp»?", "en": "What does \"öppet köp\" mean?" },
       "choices": [
-        { "ru": "Право вернуть товар без причины в течение срока", "en": "The right to return an item, no reason needed, within a period" },
-        { "ru": "Магазин работает круглосуточно", "en": "The shop is open 24 hours" },
-        { "ru": "Товар нельзя вернуть", "en": "The item cannot be returned" },
-        { "ru": "Скидка на первую покупку", "en": "A discount on your first purchase" }
+        { "ru": "Право вернуть товар в течение установленного срока", "en": "The right to return goods within a set time" },
+        { "ru": "Магазин открыт каждый день и круглые сутки", "en": "The shop is open all day, every day" },
+        { "ru": "Бесплатный ремонт, если товар сломается", "en": "A free repair if the item breaks" },
+        { "ru": "Скидка на весь ассортимент магазина", "en": "A discount on everything in the shop" }
       ],
       "answer": 0
     },

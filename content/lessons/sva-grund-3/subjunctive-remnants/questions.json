@@ -9,7 +9,7 @@
       "type": "mc",
       "difficulty": 2,
       "prompt": { "ru": "«Det vore bra om du kunde komma» — что заменяет vore в обычной речи?", "en": "\"Det vore bra om du kunde komma\" — what does vore replace in ordinary speech?" },
-      "choices": ["är", "skulle vara", "blev"],
+      "choices": ["har varit", "skulle vara", "kommer att vara"],
       "answer": 1
     },
     {
@@ -31,7 +31,7 @@
       "prompt": { "ru": "Можно ли свободно спрягать må по лицам и временам, как обычный глагол?", "en": "Can må be freely conjugated by person and tense like an ordinary verb?" },
       "choices": [
         { "ru": "Да, это обычный продуктивный глагол", "en": "Yes, it's an ordinary productive verb" },
-        { "ru": "Нет, он сохранился только в нескольких застывших выражениях", "en": "No, it survives only in a handful of fixed expressions" }
+        { "ru": "Нет, он сохранился только в застывших выражениях", "en": "No, it survives only in fixed expressions" }
       ],
       "answer": 1
     },

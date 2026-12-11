@@ -8,14 +8,14 @@
       "id": "mc-1",
       "type": "mc",
       "prompt": { "ru": "Какая фраза вводит точку зрения оппонента?", "en": "Which phrase introduces the opponent's view?" },
-      "choices": ["motståndare till detta hävdar att", "sammanfattningsvis", "för det första"],
+      "choices": ["motståndare till detta hävdar att", "mina egna erfarenheter visar att", "för det första vill jag påpeka"],
       "answer": 0
     },
     {
       "id": "mc-2",
       "type": "mc",
       "prompt": { "ru": "Какая фраза лучше всего опровергает возражение?", "en": "Which phrase best refutes an objection?" },
-      "choices": ["men det stämmer inte eftersom", "jag anser att", "för det andra"],
+      "choices": ["men det stämmer inte eftersom", "jag vill också tillägga att", "ett annat exempel på detta är"],
       "answer": 0
     },
     {

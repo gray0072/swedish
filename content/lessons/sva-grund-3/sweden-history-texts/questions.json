@@ -10,9 +10,9 @@
       "type": "mc",
       "prompt": { "ru": "Что называют «historisk källa»?", "en": "What is a \"historisk källa\"?" },
       "choices": [
-        { "ru": "исторический источник (письмо, документ и т. д.)", "en": "a historical source (a letter, document, etc.)" },
-        { "ru": "памятник", "en": "a monument" },
-        { "ru": "эпоху", "en": "an era" }
+        { "ru": "источник, например письмо или документ", "en": "a source such as a letter or document" },
+        { "ru": "памятник, возведённый в честь события", "en": "a monument built to commemorate an event" },
+        { "ru": "период, например эпоха викингов", "en": "a period such as the Viking Age" }
       ],
       "answer": 0
     },
@@ -85,7 +85,7 @@
       "id": "mc-4",
       "type": "mc",
       "prompt": { "ru": "Что значит «skildra»?", "en": "What does \"skildra\" mean?" },
-      "choices": ["изображать, описывать / to depict, to portray", "публиковать / to publish", "запоминать / to remember"],
+      "choices": ["описывать / to depict", "публиковать / to publish", "запоминать / to remember"],
       "answer": 0
     }
   ]

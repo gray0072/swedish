@@ -19,7 +19,10 @@
       "type": "mc",
       "difficulty": 1,
       "prompt": { "ru": "Какая часть слова «bilnyckel» задаёт его род (en)?", "en": "Which part of \"bilnyckel\" sets its gender (en)?" },
-      "choices": ["nyckel", "bil"],
+      "choices": [
+        { "ru": "nyckel — последнее слово", "en": "nyckel — the last word" },
+        { "ru": "bil — первое слово", "en": "bil — the first word" }
+      ],
       "answer": 0
     },
     {
@@ -39,8 +42,8 @@
       "difficulty": 3,
       "prompt": { "ru": "Что значит «en röd vinflaska»?", "en": "What does \"en röd vinflaska\" mean?" },
       "choices": [
-        { "ru": "красная бутылка для вина (цвет самой бутылки)", "en": "a red bottle meant for wine (the color of the bottle itself)" },
-        { "ru": "бутылка красного вина", "en": "a bottle of red wine" }
+        { "ru": "красная бутылка для вина (сама бутылка красная)", "en": "a red bottle for wine (the bottle itself is red)" },
+        { "ru": "бутылка с красным вином (красное — вино)", "en": "a bottle containing red wine (the wine is red)" }
       ],
       "answer": 0
     },

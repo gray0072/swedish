@@ -2,11 +2,10 @@
   "generators": [
     { "type": "sv-to-native-mc", "from": "vocab", "count": "all" },
     { "type": "native-to-sv-mc", "from": "vocab", "count": "all" },
-    { "type": "type-answer", "from": "vocab", "count": "all" },
+    { "type": "type-answer", "from": "vocab", "count": "all", "filter": { "exclude": ["letter-ao", "letter-ae", "letter-oe", "letter-j", "letter-w", "letter-q", "letter-x", "letter-z", "letter-c"] } },
     { "type": "listen-mc", "from": "vocab", "count": "all" },
     { "type": "article", "from": "vocab", "filter": { "pos": "noun" } },
-    { "type": "plural", "from": "vocab", "filter": { "pos": "noun" } },
-    { "type": "verb-form", "from": "vocab", "filter": { "pos": "verb" }, "targets": ["present", "past", "supine"] }
+    { "type": "plural", "from": "vocab", "filter": { "pos": "noun" } }
   ],
   "items": [
     {

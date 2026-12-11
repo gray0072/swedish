@@ -34,8 +34,9 @@
       "difficulty": 2,
       "prompt": { "ru": "В каком стиле типичны причастные обороты вроде «Visslande gick han längs gatan»?", "en": "In which style are participial phrases like \"Visslande gick han längs gatan\" typical?" },
       "choices": [
-        { "ru": "В художественном/повествовательном письменном стиле", "en": "In literary/narrative written style" },
-        { "ru": "В непринуждённой устной речи", "en": "In casual spoken speech" }
+        { "ru": "В художественной или повествовательной прозе", "en": "In literary or narrative writing" },
+        { "ru": "В повседневном разговоре", "en": "In everyday spoken conversation" },
+        { "ru": "В сообщениях между друзьями", "en": "In text messages between friends" }
       ],
       "answer": 0
     },
@@ -45,7 +46,7 @@
       "difficulty": 2,
       "prompt": { "ru": "Действие причастия в обороте вроде «Skrattande lämnade barnen skolan» происходит...", "en": "The participle's action in a phrase like \"Skrattande lämnade barnen skolan\" happens..." },
       "choices": [
-        { "ru": "одновременно с действием главного глагола", "en": "at the same time as the main verb's action" },
+        { "ru": "одновременно с главным глаголом", "en": "at the same time as the main verb" },
         { "ru": "до действия главного глагола", "en": "before the main verb's action" },
         { "ru": "после действия главного глагола", "en": "after the main verb's action" }
       ],

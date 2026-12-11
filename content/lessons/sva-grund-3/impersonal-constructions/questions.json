@@ -31,9 +31,9 @@
       "difficulty": 3,
       "prompt": { "ru": "Почему в «Det röks mycket på den klubben» нужно det перед -s-пассивом?", "en": "Why does \"Det röks mycket på den klubben\" need det before the -s-passive?" },
       "choices": [
-        { "ru": "Потому что röka — непереходный глагол и у -s-пассива нет собственного подлежащего", "en": "Because röka is intransitive and the -s-passive has no subject of its own" },
+        { "ru": "Потому что у непереходного röka нет дополнения, которое стало бы подлежащим", "en": "Because intransitive röka has no object to become subject" },
         { "ru": "Потому что это ошибка, det здесь не нужно", "en": "Because it's a mistake, det isn't needed there" },
-        { "ru": "Потому что речь идёт о погоде", "en": "Because it's about the weather" }
+        { "ru": "Потому что det указывает на упомянутый ранее клуб", "en": "Because det refers to the club mentioned earlier" }
       ],
       "answer": 0
     },

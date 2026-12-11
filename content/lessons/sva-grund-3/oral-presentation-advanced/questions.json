@@ -24,8 +24,8 @@
       "prompt": { "ru": "Что значит «diagram»?", "en": "What does \"diagram\" mean?" },
       "choices": [
         { "ru": "диаграмма, график", "en": "a diagram, chart" },
-        { "ru": "публика", "en": "an audience" },
-        { "ru": "вопрос", "en": "a question" }
+        { "ru": "вступление", "en": "an introduction" },
+        { "ru": "микрофон", "en": "a microphone" }
       ],
       "answer": 0
     },
@@ -80,7 +80,7 @@
       "id": "mc-4",
       "type": "mc",
       "prompt": { "ru": "Что уместно сказать, если не уверен(а) в ответе?", "en": "What's appropriate to say when unsure of an answer?" },
-      "choices": ["jag är inte helt säker, men...", "det stämmer aldrig", "det spelar ingen roll"],
+      "choices": ["jag är inte helt säker, men...", "jag vägrar svara på det", "det är precis så det är"],
       "answer": 0
     }
   ]

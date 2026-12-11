@@ -11,9 +11,9 @@
       "difficulty": 1,
       "prompt": { "ru": "Что такое «historiskt presens»?", "en": "What is \"historiskt presens\"?" },
       "choices": [
-        { "ru": "Рассказ о прошлом в форме презенса, для живости", "en": "Narrating the past using the present tense, for vividness" },
-        { "ru": "Отдельное время для будущего", "en": "A separate tense for the future" },
-        { "ru": "Ошибка начинающих учащихся", "en": "A mistake made by beginner learners" }
+        { "ru": "Рассказ о прошлом в презенсе для живости", "en": "Narrating the past in the present tense for vividness" },
+        { "ru": "Отдельное время для повторяющихся событий", "en": "A separate tense for events that happen every day" },
+        { "ru": "Время, которое используется только в официальных документах", "en": "A tense used only in legal and official documents" }
       ],
       "answer": 0
     },
@@ -23,9 +23,9 @@
       "difficulty": 2,
       "prompt": { "ru": "«Det är år 1863. Kungen reser till huvudstaden.» — как читатель понимает, что речь о прошлом?", "en": "\"Det är år 1863. Kungen reser till huvudstaden.\" — how does the reader know this is about the past?" },
       "choices": [
-        { "ru": "По контексту (дата, обстановка), а не по грамматическому времени", "en": "From context (the date, setting), not from the grammatical tense" },
-        { "ru": "По форме глагола reser", "en": "From the verb form reser" },
-        { "ru": "Это невозможно понять", "en": "It's impossible to tell" }
+        { "ru": "По контексту (дата), а не по грамматическому времени", "en": "From context (the date), not from the grammatical tense" },
+        { "ru": "По окончанию -er, которое показывает претерит", "en": "From the -er ending, which marks the preterite" },
+        { "ru": "По порядку слов, типичному для прошлого", "en": "From the word order, which is typical of the past" }
       ],
       "answer": 0
     },
@@ -35,9 +35,9 @@
       "difficulty": 2,
       "prompt": { "ru": "Зачем автор может переключаться с претерита на историческое настоящее в кульминационный момент?", "en": "Why might a writer switch from the preterite to the historical present at the climactic moment?" },
       "choices": [
-        { "ru": "Чтобы подчеркнуть внезапность, «как будто на глазах читателя»", "en": "To emphasise suddenness, \"as if before the reader's eyes\"" },
-        { "ru": "Потому что претерит неправильный", "en": "Because the preterite is incorrect there" },
-        { "ru": "Это случайная описка", "en": "It's an accidental typo" }
+        { "ru": "Чтобы передать внезапность и сиюминутность момента", "en": "To convey the suddenness and immediacy of the moment" },
+        { "ru": "Потому что претерит нельзя использовать в сценах с диалогом", "en": "Because the preterite is not allowed in dialogue scenes" },
+        { "ru": "Чтобы показать, что действие переместилось в другую страну", "en": "To show that the story has moved to another country" }
       ],
       "answer": 0
     },
@@ -116,8 +116,8 @@
       "prompt": { "ru": "Историческое настоящее чаще встречается в...", "en": "The historical present is more often found in..." },
       "choices": [
         { "ru": "художественном тексте и живом рассказе", "en": "literary text and lively storytelling" },
-        { "ru": "юридических договорах", "en": "legal contracts" },
-        { "ru": "таблицах и списках", "en": "tables and lists" }
+        { "ru": "официальных отчётах и научных статьях", "en": "official reports and scientific articles" },
+        { "ru": "учебниках и инструкциях по сборке", "en": "textbooks and assembly instructions" }
       ],
       "answer": 0
     }

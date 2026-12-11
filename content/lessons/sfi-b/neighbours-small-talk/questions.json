@@ -83,7 +83,7 @@
         "ru": "Соседка спрашивает: «Hur står det till?» Что она хочет узнать?",
         "en": "Your neighbour asks: \"Hur står det till?\" What is she asking?"
       },
-      "choices": ["Var bor du?", "Hur mår du / hur går det för dig?", "Vad heter du?", "Var är hissen?"],
+      "choices": ["Var bor du?", "Hur mår du?", "Vad heter du?", "Var är hissen?"],
       "answer": 1
     },
     {
@@ -94,7 +94,7 @@
         "ru": "Ты хочешь постирать одеяло, но у тебя нет своей стиральной машины. Куда идти?",
         "en": "You want to wash a blanket but don't have your own washing machine. Where do you go?"
       },
-      "choices": ["Till sopnedkastet", "Till den gemensamma tvättstugan", "Till brevlådan", "Till portkoden"],
+      "choices": ["Till det gemensamma miljörummet", "Till den gemensamma tvättstugan", "Till det gemensamma cykelrummet", "Till den gemensamma hissen"],
       "answer": 1,
       "explanation": {
         "ru": "«Gemensam tvättstuga» — это общая прачечная, которой пользуются все жильцы дома.",

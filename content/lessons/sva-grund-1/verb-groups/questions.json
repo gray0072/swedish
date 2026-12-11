@@ -1,8 +1,8 @@
 {
   "generators": [
-    { "type": "sv-to-native-mc", "from": "vocab", "count": "all" },
-    { "type": "native-to-sv-mc", "from": "vocab", "count": "all" },
-    { "type": "verb-form", "from": "vocab", "filter": { "pos": "verb" }, "targets": ["present", "past", "supine"] }
+    { "type": "sv-to-native-mc", "from": "vocab", "count": 4 },
+    { "type": "native-to-sv-mc", "from": "vocab", "count": 3 },
+    { "type": "verb-form", "from": "vocab", "count": "all", "filter": { "pos": "verb" }, "targets": ["present", "past", "supine"] }
   ],
   "items": [
     {
@@ -18,7 +18,7 @@
       "type": "mc",
       "difficulty": 2,
       "prompt": { "ru": "К какой группе относится «skriva» (писать)?", "en": "Which group does \"skriva\" (to write) belong to?" },
-      "choices": ["1", "2", "3", "4 (сильные)"],
+      "choices": ["1 (-ar, -ade)", "2 (-er, -de)", "3 (-r, -dde)", "4 (сильные)"],
       "answer": 3,
       "explanation": { "ru": "skriva — skriver — skrev — skrivit: гласная меняется, окончания -de/-te нет.", "en": "skriva — skriver — skrev — skrivit: the stem vowel changes, no -de/-te ending." }
     },

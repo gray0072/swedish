@@ -23,8 +23,9 @@
       "type": "mc",
       "prompt": { "ru": "Что случилось после du-reformen?", "en": "What happened after the du-reform?" },
       "choices": [
-        { "ru": "Почти всех стали называть на «ты»", "en": "Almost everyone started being addressed with \"du\"" },
-        { "ru": "Появились новые праздники", "en": "New holidays were introduced" }
+        { "ru": "Почти ко всем стали обращаться на «ты»", "en": "Almost everyone began to be addressed as \"du\"" },
+        { "ru": "Формальные титулы стали обязательными на работе", "en": "Formal titles became required at work" },
+        { "ru": "Вежливое «ni» стало стандартным обращением", "en": "The polite \"ni\" became the standard address" }
       ],
       "answer": 0
     },

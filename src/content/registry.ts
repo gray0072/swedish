@@ -1,7 +1,8 @@
 import { getContentRegistry, type DialogueEntry, type LessonContent } from './loader';
 import { generateHistoryQuestions, historyQuestionId } from './historyQuestions';
 import { dialogueQuestionId, generateDialogueQuestions } from './dialogueQuestions';
-import type { LocalizedString, Question, VocabItem } from './schema';
+import type { Question, VocabItem } from './schema';
+import { buildVerbRows, type WordBankRow } from './wordBank';
 
 export function getTracks() {
   return getContentRegistry().tracks;
@@ -81,11 +82,7 @@ export function findNextOpenLesson(isPassed: (lessonId: string) => boolean, afte
 
 export type WordBankSectionKey = 'verbs' | 'nouns' | 'adjectives' | 'other';
 
-export interface WordBankRow {
-  vocab: VocabItem;
-  lessonId: string;
-  lessonTitle: LocalizedString;
-}
+export type { WordBankRow };
 
 export interface WordBankBand {
   from: number;
@@ -120,7 +117,9 @@ let wordBankCache: WordBankSection[] | null = null;
 
 /**
  * Deduplicated by (part of speech, lowercased Swedish word) — a word taught in several
- * lessons keeps one row, pointing at the first (i.e. most basic) lesson that teaches it.
+ * lessons keeps one row, pointing at the first (i.e. most basic) lesson that teaches it. Verbs
+ * are deduplicated by infinitive instead (`wordBank.ts`): "komma" and "kommer" are one row, and an
+ * entry that cannot be traced to an infinitive is left out.
  * Rows stay in curriculum order within each part-of-speech bucket, which is this app's
  * only available proxy for "how common a word is" (there is no real frequency corpus here) —
  * a word introduced in SFI kurs A is assumed more basic/frequent than one introduced in SVA
@@ -137,19 +136,24 @@ export function getWordBank(): WordBankSection[] {
     adjectives: [],
     other: [],
   };
+  const verbSources: Parameters<typeof buildVerbRows>[0] = [];
 
   for (const lesson of getLessonsInCurriculumOrder()) {
     for (const item of lesson.vocab) {
+      const source = { vocab: item, lessonId: lesson.meta.id, lessonTitle: lesson.meta.title };
+      // Verbs are entered as imperatives ("Läs!"), finite forms ("bor") and infinitives alike: they
+      // are grouped by infinitive afterwards, so the bank lists each verb once, under its infinitive.
+      if (item.pos === 'verb') {
+        verbSources.push(source);
+        continue;
+      }
       const key = `${item.pos}:${item.sv.trim().toLowerCase()}`;
       if (seen.has(key)) continue;
       seen.add(key);
-      buckets[sectionKeyFor(item.pos)].push({
-        vocab: item,
-        lessonId: lesson.meta.id,
-        lessonTitle: lesson.meta.title,
-      });
+      buckets[sectionKeyFor(item.pos)].push({ ...source, head: item.sv });
     }
   }
+  buckets.verbs = buildVerbRows(verbSources);
 
   wordBankCache = (['verbs', 'nouns', 'adjectives', 'other'] as const).map((key) => ({
     key,

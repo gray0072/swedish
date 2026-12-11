@@ -129,7 +129,7 @@
         "ru": "Что лучше всего ответить на неожиданно сложный вопрос из аудитории?",
         "en": "What is the best way to respond to an unexpectedly hard question from the audience?"
       },
-      "choices": ["Det är en bra fråga som jag inte har ett enkelt svar på, men...", "Jag vet inte, nästa fråga.", "Den frågan är dum.", "Ignorera frågan helt."],
+      "choices": ["Det är en bra fråga som jag inte har ett enkelt svar på, men...", "Tack, men den frågan har jag inte tid att svara på.", "Det där är en konstig fråga som inte hör hemma här.", "Jag har ingen aning, så vi hoppar över den frågan."],
       "answer": 0
     },
     {
@@ -151,7 +151,7 @@
         "ru": "Зачем нужен риторический вопрос в начале презентации?",
         "en": "Why use a rhetorical question at the start of a presentation?"
       },
-      "choices": ["чтобы вовлечь аудиторию и заставить её задуматься", "чтобы проверить знания аудитории", "чтобы заполнить время презентации", "чтобы завершить выступление"],
+      "choices": ["чтобы вовлечь аудиторию и заставить её задуматься", "чтобы проверить, внимательно ли слушает аудитория", "чтобы заполнить время и не готовить основную часть", "чтобы заранее услышать ответы слушателей"],
       "answer": 0
     }
   ]

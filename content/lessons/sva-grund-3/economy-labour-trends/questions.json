@@ -16,8 +16,9 @@
       "type": "mc",
       "prompt": { "ru": "Что измеряет BNP?", "en": "What does GDP measure?" },
       "choices": [
-        { "ru": "Стоимость всего произведённого в стране за год", "en": "The value of everything produced in the country in a year" },
-        { "ru": "Уровень безработицы", "en": "The unemployment rate" }
+        { "ru": "Общая стоимость произведённых товаров и услуг", "en": "The total value of goods and services produced" },
+        { "ru": "Средний доход обычного домохозяйства", "en": "The average income of an ordinary household" },
+        { "ru": "Годовой объём государственных расходов на социальную сферу", "en": "The yearly total of state spending on welfare" }
       ],
       "answer": 0
     },

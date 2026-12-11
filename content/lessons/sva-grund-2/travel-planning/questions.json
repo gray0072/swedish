@@ -10,9 +10,9 @@
       "type": "mc",
       "prompt": { "ru": "Что такое en paketresa?", "en": "What is en paketresa?" },
       "choices": [
-        { "ru": "Пакетный тур с перелётом и отелем вместе", "en": "A package holiday with flight and hotel together" },
-        { "ru": "Только билет на самолёт", "en": "Just a plane ticket" },
-        { "ru": "Страховка на поездку", "en": "Travel insurance" }
+        { "ru": "Поездка, продаваемая как перелёт плюс отель", "en": "A holiday sold as flight plus hotel" },
+        { "ru": "Билет на самолёт в одну сторону", "en": "A one-way plane ticket for a trip" },
+        { "ru": "Страховка на случай отмены поездки", "en": "Insurance covering a cancelled trip" }
       ],
       "answer": 0
     },
@@ -22,7 +22,8 @@
       "prompt": { "ru": "Когда обычно открывается incheckning перед вылетом?", "en": "When does check-in usually open before a flight?" },
       "choices": [
         { "ru": "За пару часов до вылета", "en": "A couple of hours before departure" },
-        { "ru": "За неделю до вылета", "en": "A week before departure" }
+        { "ru": "Примерно за неделю до вылета", "en": "About a week before departure" },
+        { "ru": "На следующий день после покупки билета", "en": "The day after you buy the ticket" }
       ],
       "answer": 0
     },

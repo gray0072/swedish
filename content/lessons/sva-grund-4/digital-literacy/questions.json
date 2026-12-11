@@ -9,9 +9,9 @@
       "type": "mc",
       "prompt": { "ru": "Что означает «digital källkritik»?", "en": "What does \"digital källkritik\" mean?" },
       "choices": [
-        { "ru": "умение оценивать достоверность онлайн-источников", "en": "the ability to judge the credibility of online sources" },
-        { "ru": "техническая защита данных", "en": "technical data protection" },
-        { "ru": "программирование сайтов", "en": "website programming" }
+        { "ru": "умение оценивать достоверность онлайн-источников", "en": "the ability to judge online sources' credibility" },
+        { "ru": "техническая защита личных данных", "en": "the technical protection of personal data" },
+        { "ru": "умение создавать сайты и приложения", "en": "the skill of building websites and apps" }
       ],
       "answer": 0
     },
@@ -31,9 +31,9 @@
       "type": "mc",
       "prompt": { "ru": "Что делает «algoritm» в соцсетях?", "en": "What does an \"algoritm\" do on social media?" },
       "choices": [
-        { "ru": "показывает контент, похожий на то, что вы уже смотрели", "en": "it shows content similar to what you've already viewed" },
-        { "ru": "проверяет факты", "en": "it fact-checks" },
-        { "ru": "удаляет ваши данные", "en": "it deletes your data" }
+        { "ru": "показывает контент, похожий на уже просмотренный", "en": "it shows content like what you already viewed" },
+        { "ru": "проверяет, что каждая публикация правдива", "en": "it checks that every post is truthful" },
+        { "ru": "блокирует тех, кто публикует слишком часто", "en": "it blocks users who post too often" }
       ],
       "answer": 0
     },
@@ -41,7 +41,7 @@
       "id": "mc-4",
       "type": "mc",
       "prompt": { "ru": "Что значит «trovärdig»?", "en": "What does \"trovärdig\" mean?" },
-      "choices": ["заслуживающий доверия", "устаревший", "анонимный"],
+      "choices": ["заслуживающий доверия", "вызывающий сомнения", "заслуживающий награды"],
       "answer": 0
     },
     {

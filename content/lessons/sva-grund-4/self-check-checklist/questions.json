@@ -19,9 +19,9 @@
       "difficulty": 2,
       "prompt": { "ru": "Что проверяет пункт чек-листа про род существительных?", "en": "What does the checklist item about noun gender check?" },
       "choices": [
-        { "ru": "Что род одного и того же слова не меняется по всему тексту", "en": "That the gender of the same word doesn't change throughout the text" },
-        { "ru": "Что все существительные — en-слова", "en": "That all nouns are en-words" },
-        { "ru": "Что в тексте нет существительных вообще", "en": "That the text has no nouns at all" }
+        { "ru": "Что слово сохраняет один и тот же род во всём тексте", "en": "That a word keeps the same gender throughout the text" },
+        { "ru": "Что каждое существительное в тексте стоит в определённой форме", "en": "That every noun in the text is in the definite form" },
+        { "ru": "Что en-слов и ett-слов в тексте поровну", "en": "That en-words and ett-words appear in equal numbers" }
       ],
       "answer": 0
     },
@@ -46,7 +46,7 @@
       "type": "mc",
       "difficulty": 2,
       "prompt": { "ru": "«Anna älskar ___ bror» — брат кого-то другого (не Анны). Какое слово?", "en": "\"Anna älskar ___ bror\" — someone else's brother (not Anna's). Which word fits?" },
-      "choices": ["sin", "hans/hennes", "sina"],
+      "choices": ["sitt/sina", "hans/hennes", "sin egen"],
       "answer": 1
     },
     {

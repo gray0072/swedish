@@ -15,9 +15,9 @@
       "type": "mc",
       "prompt": { "ru": "Чем tankstreck отличается от bindestreck?", "en": "How does tankstreck differ from bindestreck?" },
       "choices": [
-        { "ru": "Tankstreck длиннее и стоит с пробелами; bindestreck короткий, без пробелов, в сложных словах", "en": "Tankstreck is longer and has spaces around it; bindestreck is short, with no spaces, used in compounds" },
-        { "ru": "Это два названия одного и того же знака", "en": "They are two names for the same mark" },
-        { "ru": "Bindestreck используется только в конце предложения", "en": "Bindestreck is only used at the end of a sentence" }
+        { "ru": "Tankstreck длиннее и с пробелами; bindestreck короткий, без пробелов", "en": "Tankstreck is longer and spaced; bindestreck is short, with no spaces" },
+        { "ru": "Bindestreck длиннее и стоит между пробелами", "en": "Bindestreck is the longer one and sits between spaces" },
+        { "ru": "Tankstreck короткий и используется только в сложных словах", "en": "Tankstreck is short and only used in compound words" }
       ],
       "answer": 0
     },
@@ -50,8 +50,8 @@
       "type": "mc",
       "prompt": { "ru": "«Min bror, som bor i Malmö, är lärare.» — почему тут запятые нужны?", "en": "\"Min bror, som bor i Malmö, är lärare.\" — why are the commas needed here?" },
       "choices": [
-        { "ru": "Придаточное — необязательное пояснение, не меняющее, о ком речь", "en": "The clause is an optional extra remark that doesn't change who is meant" },
-        { "ru": "Потому что «bror» — существительное общего рода", "en": "Because \"bror\" is a common-gender noun" },
+        { "ru": "Это пояснение, которое не указывает, о каком брате речь", "en": "It's an extra remark that doesn't say which brother" },
+        { "ru": "Потому что придаточное с som всегда выделяется запятыми", "en": "Because relative clauses always get commas" },
         { "ru": "Это правило только для имён городов", "en": "This is a rule that applies only to city names" }
       ],
       "answer": 0
@@ -93,8 +93,8 @@
       "type": "mc",
       "prompt": { "ru": "Как проверить, ограничительное перед вами придаточное с «som» или пояснительное?", "en": "How do you test whether a \"som\" clause is restrictive or an extra remark?" },
       "choices": [
-        { "ru": "Убрать придаточное: если непонятно, о ком/чём речь — оно ограничительное", "en": "Remove the clause: if it becomes unclear who or what is meant, it's restrictive" },
-        { "ru": "Посчитать количество слов в придаточном", "en": "Count the number of words in the clause" },
+        { "ru": "Убрать придаточное: если неясно, о ком речь, — оно ограничительное", "en": "Remove it: if the reference becomes unclear, it's restrictive" },
+        { "ru": "Проверить, длиннее ли придаточное пяти слов", "en": "Check whether the clause has more than five words" },
         { "ru": "Проверить, стоит ли придаточное в начале предложения", "en": "Check whether the clause is at the start of the sentence" }
       ],
       "answer": 0

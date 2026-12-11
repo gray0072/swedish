@@ -18,8 +18,8 @@
     {
       "id": "mc-2",
       "type": "mc",
-      "prompt": { "ru": "Как изменится местоимение при переходе от прямой речи «Jag har inte tid» к косвенной?", "en": "How does the pronoun change when \"Jag har inte tid\" becomes reported speech?" },
-      "choices": ["jag → han/hon", "jag → du", "jag → vi"],
+      "prompt": { "ru": "Anna sa: «Jag har inte tid». Как изменится местоимение, когда ты пересказываешь её слова третьему человеку?", "en": "Anna said: \"Jag har inte tid\". How does the pronoun change when you report her words to a third person?" },
+      "choices": ["jag → han/hon", "jag → du/ni", "jag → vi/oss"],
       "answer": 0
     },
     {
@@ -72,9 +72,9 @@
       "type": "mc",
       "prompt": { "ru": "Зачем в referat указывают источник (Enligt NN..., NN skriver att...)?", "en": "Why does a referat name the source (Enligt NN..., NN skriver att...)?" },
       "choices": [
-        { "ru": "Чтобы читатель видел, где чужая мысль, а где ваш анализ", "en": "So the reader can see where someone else's idea ends and your analysis begins" },
+        { "ru": "Чтобы читатель отличал чужие мысли от ваших", "en": "So the reader can tell their ideas from yours" },
         { "ru": "Это требование только для научных текстов", "en": "It's a requirement only for scientific texts" },
-        { "ru": "Чтобы предложение звучало длиннее", "en": "To make the sentence sound longer" }
+        { "ru": "Чтобы текст звучал внушительнее", "en": "To make the text sound more impressive" }
       ],
       "answer": 0
     },
@@ -88,7 +88,7 @@
       "id": "mc-4",
       "type": "mc",
       "prompt": { "ru": "Какая фраза вводит вывод из прочитанной статьи?", "en": "Which phrase introduces a conclusion drawn from an article you've read?" },
-      "choices": ["I artikeln framgår det att...", "Jag tycker att...", "Det var en gång..."],
+      "choices": ["I artikeln framgår det att...", "Jag tycker personligen att...", "Det var en gång en kung som..."],
       "answer": 0
     }
   ]

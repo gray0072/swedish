@@ -20,9 +20,9 @@
       "type": "mc",
       "prompt": { "ru": "Что означает «kodväxling»?", "en": "What does \"kodväxling\" mean?" },
       "choices": [
-        { "ru": "переключение кодов/языков в разговоре", "en": "code-switching between languages in a conversation" },
-        { "ru": "изучение нового алфавита", "en": "learning a new alphabet" },
-        { "ru": "перевод текста", "en": "translating a text" }
+        { "ru": "переключение между языками в одном разговоре", "en": "switching between languages in one conversation" },
+        { "ru": "заимствование слова из мёртвого языка", "en": "borrowing a word from a dead language" },
+        { "ru": "исправление ошибок в речи собеседника", "en": "correcting a speaker's grammar mistakes" }
       ],
       "answer": 0
     },
@@ -32,8 +32,8 @@
       "prompt": { "ru": "Что такое «språknorm»?", "en": "What is \"språknorm\"?" },
       "choices": [
         { "ru": "то, что считается правильным в языке в данный момент", "en": "what counts as correct in a language at a given time" },
-        { "ru": "региональный диалект", "en": "a regional dialect" },
-        { "ru": "иностранный акцент", "en": "a foreign accent" }
+        { "ru": "список всех слов, которые люди используют в речи", "en": "a list of all words people use in speech" },
+        { "ru": "манера речи, усвоенная человеком в семье", "en": "the way of speaking a person learned at home" }
       ],
       "answer": 0
     },
@@ -95,7 +95,7 @@
       "id": "mc-5",
       "type": "mc",
       "prompt": { "ru": "Что значит «myndighetstext»?", "en": "What does \"myndighetstext\" mean?" },
-      "choices": ["официальный текст госоргана", "личное письмо", "диалог в фильме"],
+      "choices": ["официальный текст госоргана", "рекламный текст компании", "школьное сочинение ученика"],
       "answer": 0
     }
   ]

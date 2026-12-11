@@ -9,8 +9,9 @@
       "type": "mc",
       "prompt": { "ru": "Что такое elevhälsa?", "en": "What is elevhälsa?" },
       "choices": [
-        { "ru": "Школьная служба здоровья и поддержки учеников", "en": "The school's student health/support service" },
-        { "ru": "Утренний завтрак в школе", "en": "The school's morning breakfast" }
+        { "ru": "Школьная служба здоровья учеников", "en": "The school's student health service" },
+        { "ru": "Школьная группа продлённого дня", "en": "The school's after-school club" },
+        { "ru": "Школьная столовая и питание", "en": "The school's lunch and meal service" }
       ],
       "answer": 0
     },
@@ -19,8 +20,9 @@
       "type": "mc",
       "prompt": { "ru": "Кто такой mentor в шведской школе?", "en": "Who is the mentor at a Swedish school?" },
       "choices": [
-        { "ru": "Учитель, закреплённый именно за этим учеником", "en": "A teacher assigned specifically to that student" },
-        { "ru": "Директор школы", "en": "The school principal" }
+        { "ru": "Учитель, закреплённый за этим учеником", "en": "A teacher assigned to that student" },
+        { "ru": "Ученик, который помогает новичкам", "en": "A student who helps new classmates" },
+        { "ru": "Директор, который руководит школой", "en": "The principal who runs the school" }
       ],
       "answer": 0
     },

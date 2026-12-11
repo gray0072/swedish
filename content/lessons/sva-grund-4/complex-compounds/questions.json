@@ -9,7 +9,7 @@
       "type": "mc",
       "difficulty": 1,
       "prompt": { "ru": "С какого элемента лучше всего начинать разбор длинного сложного слова?", "en": "Which element is the best place to start parsing a long compound?" },
-      "choices": ["С первого (крайнего слева)", "С последнего (крайнего справа) — главного", "С середины"],
+      "choices": ["С первого (крайнего слева) слова", "С последнего (крайнего справа) — главного", "С самого длинного из компонентов"],
       "answer": 1
     },
     {
@@ -26,9 +26,9 @@
       "difficulty": 2,
       "prompt": { "ru": "Что задаёт главный (последний) элемент сложного слова?", "en": "What does the head (last) element of a compound determine?" },
       "choices": [
-        { "ru": "Смысл и грамматический род всего слова", "en": "The meaning and grammatical gender of the whole word" },
-        { "ru": "Только произношение", "en": "Only the pronunciation" },
-        { "ru": "Ничего важного", "en": "Nothing important" }
+        { "ru": "Значение и род всего слова", "en": "The meaning and gender of the whole word" },
+        { "ru": "Только ударение и написание слова", "en": "Only the stress and spelling of the word" },
+        { "ru": "Ничего: всё решает первый элемент", "en": "Nothing: the first element decides it all" }
       ],
       "answer": 0
     },

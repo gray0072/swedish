@@ -9,9 +9,9 @@
       "type": "mc",
       "prompt": { "ru": "Что такое «socialförsäkring»?", "en": "What is \"socialförsäkring\"?" },
       "choices": [
-        { "ru": "система государственных выплат (больничный, отпуск, пенсия)", "en": "the system of state payments (sick pay, leave, pension)" },
-        { "ru": "частное медицинское страхование", "en": "private health insurance" },
-        { "ru": "плата за визит к врачу", "en": "a fee for a doctor's visit" }
+        { "ru": "государственная система выплат: больничный, отпуск, пенсия", "en": "the state system of sick pay, leave and pension" },
+        { "ru": "частная страховка на лечение зубов", "en": "a private insurance plan for dental treatment" },
+        { "ru": "плата пациента за каждую госпитализацию", "en": "the patient fee for each hospital stay" }
       ],
       "answer": 0
     },
@@ -32,8 +32,8 @@
       "prompt": { "ru": "Что означает «jämlik vård»?", "en": "What does \"jämlik vård\" mean?" },
       "choices": [
         { "ru": "равное здравоохранение для всех", "en": "equal healthcare for everyone" },
-        { "ru": "бесплатное здравоохранение", "en": "free healthcare" },
-        { "ru": "частное здравоохранение", "en": "private healthcare" }
+        { "ru": "здравоохранение для тех, кто может платить", "en": "healthcare for those who can pay" },
+        { "ru": "здравоохранение только в больших городах", "en": "healthcare only in large cities" }
       ],
       "answer": 0
     },
@@ -95,7 +95,7 @@
       "id": "mc-5",
       "type": "mc",
       "prompt": { "ru": "Что значит «vårdgaranti»?", "en": "What does \"vårdgaranti\" mean?" },
-      "choices": ["гарантия максимального времени ожидания", "гарантия возврата денег", "страховой полис"],
+      "choices": ["гарантия максимального времени ожидания", "гарантия бесплатных лекарств для всех", "гарантия выбора врача по желанию"],
       "answer": 0
     }
   ]

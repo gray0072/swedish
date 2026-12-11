@@ -17,8 +17,8 @@
       "prompt": { "ru": "Что означает «bemöta»?", "en": "What does \"bemöta\" mean?" },
       "choices": [
         { "ru": "отвечать на аргумент", "en": "to counter an argument" },
-        { "ru": "соглашаться", "en": "to agree" },
-        { "ru": "прерывать", "en": "to interrupt" }
+        { "ru": "повторять аргумент", "en": "to repeat an argument" },
+        { "ru": "цитировать аргумент", "en": "to quote an argument" }
       ],
       "answer": 0
     },
@@ -91,7 +91,7 @@
       "id": "mc-5",
       "type": "mc",
       "prompt": { "ru": "Что значит «motargument»?", "en": "What does \"motargument\" mean?" },
-      "choices": ["контраргумент / counterargument", "победа / win", "позиция / position"],
+      "choices": ["контраргумент / counterargument", "довод в защиту / supporting argument", "итоговый вывод / final conclusion"],
       "answer": 0
     }
   ]

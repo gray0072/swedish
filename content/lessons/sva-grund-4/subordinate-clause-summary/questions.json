@@ -41,7 +41,7 @@
       "type": "mc",
       "difficulty": 3,
       "prompt": { "ru": "«Om du inte kommer i tid, väntar vi inte» — почему во второй части «väntar vi», а не «vi väntar»?", "en": "\"Om du inte kommer i tid, väntar vi inte\" — why is it \"väntar vi\" and not \"vi väntar\" in the second part?" },
-      "choices": ["Потому что это тоже придаточное с BIFF", "Потому что придаточное в начале заняло fundament, и по V2 глагол стоит на втором месте", "Это ошибка, порядок должен быть vi väntar", "Потому что väntar — модальный глагол"],
+      "choices": ["Потому что вторая часть — тоже придаточное, и там порядок BIFF", "Потому что придаточное заняло fundament, и по V2 глагол идёт вторым", "Потому что отрицание «inte» требует инверсии в любом предложении", "Потому что «väntar» — вспомогательный глагол, а они всегда первые"],
       "answer": 1
     },
     {

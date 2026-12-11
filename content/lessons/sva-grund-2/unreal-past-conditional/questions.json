@@ -64,8 +64,9 @@
       "type": "mc",
       "prompt": { "ru": "«Om jag hade vetat det...» — о чём это условие?", "en": "\"Om jag hade vetat det...\" — what is this condition about?" },
       "choices": [
-        { "ru": "О конкретном моменте в прошлом, который уже не изменить", "en": "A specific moment in the past that can no longer change" },
-        { "ru": "О будущем", "en": "The future" }
+        { "ru": "О моменте в прошлом, который не изменить", "en": "A past moment that can no longer change" },
+        { "ru": "О нынешней ситуации, которая ещё открыта", "en": "A present situation that is still open" },
+        { "ru": "О будущем событии, которое вполне вероятно", "en": "A future event that is still likely" }
       ],
       "answer": 0
     },
@@ -81,8 +82,9 @@
       "type": "mc",
       "prompt": { "ru": "Проверочный вопрос, который помогает выбрать нужную ступень условия:", "en": "The check question that helps you pick the right conditional step:" },
       "choices": [
-        { "ru": "Условие про сейчас или про тот конкретный раз, тогда?", "en": "Is the condition about now, or about that specific time, back then?" },
-        { "ru": "Условие длинное или короткое?", "en": "Is the condition long or short?" }
+        { "ru": "Про сейчас или про конкретный момент в прошлом?", "en": "Is it about now or one specific past time?" },
+        { "ru": "Подлежащее — единственное или множественное число?", "en": "Is the subject singular or plural?" },
+        { "ru": "Глагол правильный или неправильный?", "en": "Is the main verb regular or irregular?" }
       ],
       "answer": 0
     },

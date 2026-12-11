@@ -27,8 +27,8 @@
       "prompt": { "ru": "«Alla kom inte.» отрицает что?", "en": "What does \"Alla kom inte.\" negate?" },
       "choices": [
         { "ru": "Не все пришли (кто-то пришёл, кто-то нет)", "en": "Not everyone came (some came, some didn't)" },
-        { "ru": "Никто вообще не пришёл", "en": "No one at all came" },
-        { "ru": "Все определённо пришли", "en": "Everyone definitely came" }
+        { "ru": "Никто не пришёл: все остались дома", "en": "Nobody came: all of them stayed away" },
+        { "ru": "Пришли все, но не все остались до конца", "en": "Everyone came, but not all stayed to the end" }
       ],
       "answer": 0
     },
@@ -38,9 +38,9 @@
       "difficulty": 3,
       "prompt": { "ru": "«Inte alla kom.» отрицает что, в отличие от предыдущего примера?", "en": "What does \"Inte alla kom.\" negate, compared to the previous example?" },
       "choices": [
-        { "ru": "То же самое: не все пришли", "en": "The same thing: not everyone came" },
-        { "ru": "Что пришли вообще все, полностью отрицается сама идея «все»", "en": "The very idea of \"everyone\" is negated up front, more emphatically" },
-        { "ru": "Что никто не пришёл", "en": "That no one came" }
+        { "ru": "То же самое, без различия в силе", "en": "The same thing, with no difference in emphasis" },
+        { "ru": "Отрицает «все» с самого начала, более акцентированно", "en": "It negates \"everyone\" up front, more emphatically" },
+        { "ru": "Другое: никто вообще не пришёл", "en": "Something different: that no one came at all" }
       ],
       "answer": 1
     },

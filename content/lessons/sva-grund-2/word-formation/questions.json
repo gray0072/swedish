@@ -69,8 +69,9 @@
       "type": "mc",
       "prompt": { "ru": "«Besvara» отличается от «svara» тем, что...", "en": "\"Besvara\" differs from \"svara\" in that..." },
       "choices": [
-        { "ru": "у него всегда есть прямой объект (ответить на что-то конкретное)", "en": "it always takes a direct object (to answer something specific)" },
-        { "ru": "оно значит «спрашивать», а не «отвечать»", "en": "it means \"to ask\", not \"to answer\"" }
+        { "ru": "у него есть прямой объект: besvara en fråga", "en": "it takes a direct object: besvara en fråga" },
+        { "ru": "оно значит «задавать вопрос»", "en": "it means \"to ask a question\" instead" },
+        { "ru": "оно используется только в устной речи", "en": "it is used only in spoken Swedish" }
       ],
       "answer": 0
     },

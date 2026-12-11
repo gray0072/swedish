@@ -12,10 +12,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Что такое utvecklingssamtal?", "en": "What is an utvecklingssamtal?" },
       "choices": [
-        { "ru": "Личная беседа об успехах твоего ребёнка", "en": "A one-on-one talk about your own child's progress" },
-        { "ru": "Собрание для всего класса", "en": "A meeting for the whole class" },
-        { "ru": "Больничный лист", "en": "A medical certificate" },
-        { "ru": "Годовой отчёт компании", "en": "A company's annual report" }
+        { "ru": "Беседа об успехах вашего ребёнка", "en": "A talk about your own child's progress" },
+        { "ru": "Собрание для всех родителей класса", "en": "A meeting for all parents of the class" },
+        { "ru": "Письменный отчёт, который присылают домой каждый семестр", "en": "A written report sent home each term" },
+        { "ru": "Школьная поездка, организованная учителями", "en": "A school trip planned by the teachers" }
       ],
       "answer": 0
     },

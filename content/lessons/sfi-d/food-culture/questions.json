@@ -20,10 +20,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Что значит «lagom»?", "en": "What does \"lagom\" mean?" },
       "choices": [
-        { "ru": "В самый раз, не слишком много и не мало", "en": "Just the right amount, neither too much nor too little" },
-        { "ru": "Очень остро", "en": "Very spicy" },
-        { "ru": "Совсем без вкуса", "en": "Completely tasteless" },
-        { "ru": "Слишком дорого", "en": "Too expensive" }
+        { "ru": "В самый раз, не слишком много и не слишком мало", "en": "Just enough, not too much or too little" },
+        { "ru": "Много, сколько получится взять", "en": "Plenty, as much as you can get" },
+        { "ru": "Просто, дёшево и без излишеств", "en": "Simple, cheap and without frills" },
+        { "ru": "Совсем чуть-чуть, почти ничего", "en": "Only a tiny amount, barely any" }
       ],
       "answer": 0
     },

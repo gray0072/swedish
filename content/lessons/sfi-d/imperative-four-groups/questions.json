@@ -1,9 +1,8 @@
 {
   "generators": [
-    { "type": "sv-to-native-mc", "from": "vocab", "count": "all" },
-    { "type": "native-to-sv-mc", "from": "vocab", "count": "all" },
-    { "type": "listen-mc", "from": "vocab", "count": "all" },
-    { "type": "verb-form", "from": "vocab", "filter": { "pos": "verb" }, "targets": ["present", "past", "supine"] }
+    { "type": "sv-to-native-mc", "from": "vocab", "count": 4 },
+    { "type": "native-to-sv-mc", "from": "vocab", "count": 3 },
+    { "type": "verb-form", "from": "vocab", "count": "all", "filter": { "pos": "verb" }, "targets": ["imperative"] }
   ],
   "items": [
     {

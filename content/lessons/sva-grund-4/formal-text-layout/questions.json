@@ -24,8 +24,8 @@
       "prompt": { "ru": "Можно ли в одном документе смешивать отступ (indrag) и пустую строку (blankrad) для разделения абзацев?", "en": "Can a single document mix indentation (indrag) and a blank line (blankrad) to separate paragraphs?" },
       "choices": [
         { "ru": "Нет, выбирается один способ на весь документ", "en": "No, one method is chosen for the whole document" },
-        { "ru": "Да, это не имеет значения", "en": "Yes, it doesn't matter" },
-        { "ru": "Только в академических текстах", "en": "Only in academic texts" }
+        { "ru": "Да, если абзацы примерно одинаковой длины", "en": "Yes, if the paragraphs are roughly the same length" },
+        { "ru": "Да, но только в текстах длиннее десяти страниц", "en": "Yes, but only in texts longer than ten pages" }
       ],
       "answer": 0
     },
@@ -122,8 +122,8 @@
       "prompt": { "ru": "Где типичнее разделение абзацев пустой строкой (blankrad)?", "en": "Where is separating paragraphs with a blank line (blankrad) more typical?" },
       "choices": [
         { "ru": "В письмах, отчётах, цифровых документах", "en": "In letters, reports, digital documents" },
-        { "ru": "Только в поэзии", "en": "Only in poetry" },
-        { "ru": "Никогда не используется", "en": "It is never used" }
+        { "ru": "Только в рукописных школьных тетрадях", "en": "Only in handwritten school notebooks" },
+        { "ru": "Только в печатных романах и учебниках", "en": "Only in printed novels and textbooks" }
       ],
       "answer": 0
     }

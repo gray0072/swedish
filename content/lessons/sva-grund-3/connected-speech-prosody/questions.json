@@ -10,8 +10,8 @@
       "difficulty": 2,
       "prompt": { "ru": "Что такое «fokusord»?", "en": "What is a \"fokusord\"?" },
       "choices": [
-        { "ru": "Слово, несущее главное ударение в предложении", "en": "The word carrying the main stress of the sentence" },
-        { "ru": "Любое служебное слово", "en": "Any function word" },
+        { "ru": "Слово, несущее ударение фразы", "en": "The word that carries the sentence stress" },
+        { "ru": "Самое длинное слово в предложении", "en": "The longest word in the sentence" },
         { "ru": "Слово в начале предложения", "en": "A word at the start of a sentence" }
       ],
       "answer": 0

@@ -18,7 +18,7 @@
       "type": "mc",
       "difficulty": 2,
       "prompt": { "ru": "Что выделяется в «Det är tidningen som Erik läser»?", "en": "What is emphasized in \"Det är tidningen som Erik läser\"?" },
-      "choices": ["Erik", "tidningen", "läser", "Det"],
+      "choices": ["Erik läser", "tidningen", "som Erik", "Det är"],
       "answer": 1
     },
     {
@@ -54,10 +54,10 @@
         "en": "Why use a cleft construction instead of a plain sentence?"
       },
       "choices": [
-        { "ru": "Чтобы исправить грамматическую ошибку", "en": "To correct a grammar mistake" },
-        { "ru": "Чтобы сделать предложение прошедшим временем", "en": "To make the sentence past tense" },
-        { "ru": "Чтобы явно выделить одну конкретную часть информации", "en": "To explicitly highlight one specific piece of information" },
-        { "ru": "Чтобы задать вопрос", "en": "To ask a question" }
+        { "ru": "Чтобы исправить грамматическую ошибку, допущенную ранее", "en": "To correct a grammar mistake made earlier" },
+        { "ru": "Чтобы перевести предложение в прошедшее время", "en": "To turn the sentence into the past tense" },
+        { "ru": "Чтобы выделить одну конкретную часть информации", "en": "To highlight one specific piece of information" },
+        { "ru": "Чтобы превратить утверждение в вопрос", "en": "To turn a statement into a question" }
       ],
       "answer": 2
     },

@@ -180,6 +180,9 @@ Leitner-box scheduler (boxes 0–5 → intervals 0, 1, 3, 7, 16, 35 days).
 - similar length to the right option, measured on what is shown (the translation for
   sv → native), with a small seeded jitter so the same neighbours are not offered every time (the
   pool stays deterministic per lesson);
+- the translations shown are the item's `quizGloss`, or the translation without its explanatory notes
+  (§5.4), so an option never carries "= 8:30" or the item's own Swedish; two options that read the same
+  in a quiz are never offered together;
 - never a homograph, and never a synonym of the answer or of another option: two vocabulary items
   are synonyms when they share a base gloss in a language (brackets dropped, "to" and a plural "s"
   ignored; two translations that each carry a *different* bracketed note are told apart, so

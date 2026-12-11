@@ -17,7 +17,7 @@
       "type": "mc",
       "difficulty": 1,
       "prompt": { "ru": "Какая связка вводит заключение?", "en": "Which connector introduces the conclusion?" },
-      "choices": ["Vidare", "Å ena sidan", "Sammanfattningsvis", "Dessutom"],
+      "choices": ["Till att börja med", "Å andra sidan", "Sammanfattningsvis", "Utöver detta"],
       "answer": 2
     },
     {
@@ -25,7 +25,7 @@
       "type": "mc",
       "difficulty": 2,
       "prompt": { "ru": "«Inledningsvis bör man notera att...» — почему после «inledningsvis» идёт «bör», а не «man bör»?", "en": "\"Inledningsvis bör man notera att...\" — why does \"bör\" come right after \"inledningsvis\" instead of \"man bör\"?" },
-      "choices": ["Потому что это ошибка", "Потому что связка заняла fundament, и по V2 глагол стоит на втором месте", "Потому что «bör» — модальный и всегда стоит первым", "Потому что это вопросительное предложение"],
+      "choices": ["Потому что в формальном стиле подлежащее принято опускать", "Потому что связка заняла fundament, а глагол по V2 — второй", "Потому что «bör» — модальный и всегда стоит первым", "Потому что это вопросительное предложение с пропущенным «hur»"],
       "answer": 1
     },
     {
@@ -41,7 +41,7 @@
       "type": "mc",
       "difficulty": 2,
       "prompt": { "ru": "Что из этого — классический скелет utredande text (аргументирующего эссе)?", "en": "Which of these is the classic skeleton of an utredande text (argumentative essay)?" },
-      "choices": ["Только вывод, без введения", "Inledning → argument (vidare/dessutom) → motargument (å andra sidan) → avslutning", "Случайный порядок абзацев", "Один длинный абзац без связок"],
+      "choices": ["Avslutning → motargument (å andra sidan) → argument (vidare) → inledning", "Inledning → argument (vidare/dessutom) → motargument (å andra sidan) → avslutning", "Inledning → avslutning → argument (dessutom) → motargument (å andra sidan)", "Argument (vidare/dessutom) → inledning → avslutning → motargument"],
       "answer": 1
     },
     {

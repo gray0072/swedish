@@ -7,7 +7,7 @@
       "id": "mc-1",
       "type": "mc",
       "prompt": { "ru": "Какое слово относится к формальному, канцелярскому регистру?", "en": "Which word belongs to the formal, officialese register?" },
-      "choices": ["vederbörande", "personen", "typen"],
+      "choices": ["vederbörande", "den personen", "den där killen"],
       "answer": 0
     },
     {
@@ -72,9 +72,9 @@
       "type": "mc",
       "prompt": { "ru": "Почему «vederbörande» в SMS другу звучит странно?", "en": "Why does \"vederbörande\" sound strange in a text message to a friend?" },
       "choices": [
-        { "ru": "Это слишком формальный, канцелярский регистр для неформальной переписки", "en": "It's too formal, officialese a register for informal texting" },
-        { "ru": "Это грамматически неправильное слово", "en": "It's a grammatically incorrect word" },
-        { "ru": "Это слово вообще не существует в шведском", "en": "The word doesn't exist in Swedish at all" }
+        { "ru": "Это канцелярит, слишком сухо для сообщения другу", "en": "It's officialese, too stiff for a text to a friend" },
+        { "ru": "Это устаревшее слово, которого сегодня никто не понимает", "en": "It's an outdated word nobody understands now" },
+        { "ru": "Это молодёжный сленг, который используют только подростки", "en": "It's a slang word that only teenagers use" }
       ],
       "answer": 0
     },

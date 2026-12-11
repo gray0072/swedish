@@ -25,6 +25,18 @@ list stays current and short). The per-lesson topic list lives separately, in
   groups and adjective forms across nearly all 400 lesson folders; a couple of hundred items
   are still open where two agents ran out of their rate-limit window — see REFERENCE.md §5.1
   for the exact remaining counts and which lesson folders still need a pass.
+- [ ] **Grammar lessons still lean on plain-vocabulary questions.** The pool of a grammar lesson is
+  its ~10 handwritten questions plus what its generators make from the vocabulary. Form generators
+  exist for verb tenses (`verb-form`: present, past, supine, passive, imperative), adjective
+  agreement and comparison (`adjective-form`), plurals and articles, and 17 lessons use them with the
+  plain-vocabulary questions cut to a few (`count`; list in the 2026-12-11 CHANGELOG entry). The other
+  morphology lessons — definite forms, pluperfect, present participle, conditionals and `vore`,
+  reflexive / particle / deponent verbs, `liten`, double definiteness, nominalisation, the passive
+  lessons other than `sva-grund-2/passive-voice` (their verbs carry no `forms.passive` yet) — still
+  show "what does *X* mean?" next to a handful of handwritten questions. They need either authored
+  questions about the topic or a generator (definite form, pluperfect, participles) and the matching
+  `forms` data; `sfi-d/relative-clauses` and the other function-word lessons need more handwritten
+  questions, not generators.
 - [ ] Dialogues are not started, by request (out of scope for this pass) —
   `/reference/dialogues` is still a placeholder. Full plan in [DIALOGUES.md](specs/DIALOGUES.md).
 - [ ] The "real text-lesson format" (a reading-passage field, comprehension question

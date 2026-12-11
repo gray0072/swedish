@@ -20,7 +20,7 @@
       "id": "mc-2",
       "type": "mc",
       "prompt": { "ru": "Что означает «engagera sig»?", "en": "What does \"engagera sig\" mean?" },
-      "choices": ["вовлекаться, активно заниматься чем-то / to get involved", "отдыхать / to relax", "переезжать / to move house"],
+      "choices": ["вовлекаться, участвовать / to get involved", "отказываться от дела / to give up a task", "знакомиться с соседями / to meet neighbours"],
       "answer": 0
     },
     {
@@ -74,8 +74,9 @@
       "type": "mc",
       "prompt": { "ru": "С чего часто начинается гражданское участие?", "en": "What does civic participation often start with?" },
       "choices": [
-        { "ru": "С малого: помощи соседу, местного объединения", "en": "With something small: helping a neighbour, a local association" },
-        { "ru": "Только с работы в крупной организации", "en": "Only with work at a large organisation" }
+        { "ru": "С малого, например помощи соседу", "en": "With something small, like helping a neighbour" },
+        { "ru": "Только с работы в крупной организации", "en": "Only with work at a large organisation" },
+        { "ru": "Только с вступления в политическую партию", "en": "Only with joining a political party" }
       ],
       "answer": 0
     }
