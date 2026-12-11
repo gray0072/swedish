@@ -31,9 +31,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag vet inte ___ han kommer i tid. (ли)" },
+      "prompt": { "sv": "Jag vet inte ___ han kommer i tid." },
       "answer": ["om"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "ли", "en": "whether" }
     },
     {
       "id": "order-1",
@@ -49,10 +50,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слово с переводом", "en": "Match the word with its translation" },
       "pairs": [
-        ["undra", "интересоваться"],
-        ["påstå", "утверждать"],
-        ["direkt tal", "прямая речь"],
-        ["indirekt tal", "косвенная речь"]
+        ["undra", { "ru": "интересоваться", "en": "to wonder" }],
+        ["påstå", { "ru": "утверждать", "en": "to claim" }],
+        ["direkt tal", { "ru": "прямая речь", "en": "direct speech" }],
+        ["indirekt tal", { "ru": "косвенная речь", "en": "reported/indirect speech" }]
       ]
     },
     {

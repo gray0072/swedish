@@ -41,10 +41,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слово с переводом", "en": "Match the word with its translation" },
       "pairs": [
-        ["utmaning", "трудность"],
-        ["framsteg", "прогресс"],
-        ["målsättning", "цель"],
-        ["tacksam", "благодарный"]
+        ["utmaning", { "ru": "трудность", "en": "challenge" }],
+        ["framsteg", { "ru": "прогресс", "en": "progress" }],
+        ["målsättning", { "ru": "цель", "en": "goal" }],
+        ["tacksam", { "ru": "благодарный", "en": "grateful" }]
       ]
     },
     {
@@ -66,9 +66,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "___ steg blir SVA grund. (следующий)" },
+      "prompt": { "sv": "___ steg blir SVA grund." },
       "answer": ["Nästa"],
-      "acceptAlso": ["nästa"]
+      "acceptAlso": ["nästa"],
+      "hint": { "ru": "следующий", "en": "next" }
     }
   ]
 }

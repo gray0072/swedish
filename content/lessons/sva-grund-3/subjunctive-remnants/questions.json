@@ -18,7 +18,7 @@
       "difficulty": 2,
       "prompt": { "ru": "В каком стиле чаще встречается vore?", "en": "In which style is vore more commonly found?" },
       "choices": [
-        { "ru": "В непринуждённой устной речи", "en": "In casual spoken speech" },
+        { "ru": "В непринуждённой устной речи", "en": "In casual speech" },
         { "ru": "В приподнятом, письменном стиле", "en": "In elevated, written style" },
         { "ru": "Только в детских сказках", "en": "Only in children's fairy tales" }
       ],
@@ -50,20 +50,23 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "Det ___ bra om du kunde komma. (книжный конъюнктив vara)" },
-      "answer": ["vore"]
+      "prompt": { "sv": "Det ___ bra om du kunde komma." },
+      "answer": ["vore"],
+      "hint": { "ru": "книжный конъюнктив vara", "en": "literary subjunctive of vara" }
     },
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "___ det gå dig väl! (застывшее пожелание)" },
-      "answer": ["Må"]
+      "prompt": { "sv": "___ det gå dig väl!" },
+      "answer": ["Må"],
+      "hint": { "ru": "застывшее пожелание", "en": "fixed wish" }
     },
     {
       "id": "gap-3",
       "type": "gap",
-      "prompt": { "sv": "___ det bli sol imorgon! (расширенная форма для пожелания о будущем)" },
-      "answer": ["Måtte"]
+      "prompt": { "sv": "___ det bli sol imorgon!" },
+      "answer": ["Måtte"],
+      "hint": { "ru": "расширенная форма для пожелания о будущем", "en": "extended form for a wish about the future" }
     },
     {
       "id": "tf-1",
@@ -71,7 +74,7 @@
       "difficulty": 1,
       "prompt": { "ru": "В современном шведском есть живой, продуктивный конъюнктив, как в немецком.", "en": "Modern Swedish has a living, productive subjunctive, like German does." },
       "answer": false,
-      "explanation": { "ru": "От конъюнктива остались только окаменевшие формы vore и må/måtte.", "en": "Only fossilised forms remain: vore and må/måtte." }
+      "explanation": { "ru": "От конъюнктива остались только окаменевшие формы vore и må/måtte.", "en": "Only fossilized forms remain: vore and må/måtte." }
     },
     {
       "id": "tf-2",
@@ -102,9 +105,12 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь форму с её употреблением", "en": "Match the form with its use" },
       "pairs": [
-        ["vore", "заменяет skulle vara в письменном стиле / replaces skulle vara in written style"],
-        ["må", "застывшие пожелания и восклицания / fixed wishes and exclamations"],
-        ["måtte", "пожелание о будущем / a wish about the future"]
+        [
+          "vore",
+          { "ru": "заменяет skulle vara в письменном стиле / replaces skulle vara in written style", "en": "replaces skulle vara in written style" }
+        ],
+        ["må", { "ru": "застывшие пожелания и восклицания / fixed wishes and exclamations", "en": "fixed wishes and exclamations" }],
+        ["måtte", { "ru": "пожелание о будущем / a wish about the future", "en": "a wish about the future" }]
       ]
     }
   ]

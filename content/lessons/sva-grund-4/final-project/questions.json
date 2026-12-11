@@ -15,7 +15,11 @@
       "id": "mc-2",
       "type": "mc",
       "prompt": { "ru": "Что значит «dra slutsatser»?", "en": "What does \"dra slutsatser\" mean?" },
-      "choices": ["делать выводы / to draw conclusions", "выбирать тему / to choose a topic", "защищать работу / to defend one's work"],
+      "choices": [
+        { "ru": "делать выводы / to draw conclusions", "en": "to draw conclusions" },
+        { "ru": "выбирать тему / to choose a topic", "en": "to choose a topic" },
+        { "ru": "защищать работу / to defend one's work", "en": "to defend one's work" }
+      ],
       "answer": 0
     },
     {
@@ -64,7 +68,7 @@
     {
       "id": "tf-1",
       "type": "true-false",
-      "prompt": { "ru": "Slutprojektet соединяет письменный текст и устную защиту.", "en": "The slutprojektet brings together a written text and an oral defence." },
+      "prompt": { "ru": "Slutprojektet соединяет письменный текст и устную защиту.", "en": "The slutprojektet brings together a written text and an oral defense." },
       "answer": true
     },
     {
@@ -85,10 +89,10 @@
       "type": "match",
       "prompt": { "ru": "Сопоставь слово с переводом", "en": "Match the word with its translation" },
       "pairs": [
-        ["metod", "метод / method"],
-        ["slutsats", "вывод / conclusion"],
-        ["ämne", "тема / topic"],
-        ["disposition", "структура / outline"]
+        ["metod", { "ru": "метод / method", "en": "method" }],
+        ["slutsats", { "ru": "вывод / conclusion", "en": "conclusion" }],
+        ["ämne", { "ru": "тема / topic", "en": "topic" }],
+        ["disposition", { "ru": "структура / outline", "en": "outline" }]
       ]
     },
     {

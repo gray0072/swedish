@@ -41,10 +41,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слово с переводом", "en": "Match the word with its translation" },
       "pairs": [
-        ["husmanskost", "традиционная домашняя кухня"],
-        ["kanelbulle", "булочка с корицей"],
-        ["smörgås", "бутерброд"],
-        ["öppettider", "часы работы"]
+        ["husmanskost", { "ru": "традиционная домашняя кухня", "en": "traditional Swedish home cooking" }],
+        ["kanelbulle", { "ru": "булочка с корицей", "en": "cinnamon bun" }],
+        ["smörgås", { "ru": "бутерброд", "en": "open sandwich" }],
+        ["öppettider", { "ru": "часы работы", "en": "opening hours" }]
       ]
     },
     {
@@ -66,9 +66,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Ta med ___ om du köper alkohol. (документ)" },
+      "prompt": { "sv": "Ta med ___ om du köper alkohol." },
       "answer": ["legitimation"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "документ", "en": "ID document" }
     }
   ]
 }

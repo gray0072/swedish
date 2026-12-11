@@ -30,10 +30,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь комнаты с переводом", "en": "Match the rooms with their translation" },
       "pairs": [
-        ["kök", "кухня"],
-        ["sovrum", "спальня"],
-        ["badrum", "ванная"],
-        ["vardagsrum", "гостиная"]
+        ["kök", { "ru": "кухня", "en": "kitchen" }],
+        ["sovrum", { "ru": "спальня", "en": "bedroom" }],
+        ["badrum", { "ru": "ванная", "en": "bathroom" }],
+        ["vardagsrum", { "ru": "гостиная", "en": "living room" }]
       ]
     },
     {
@@ -58,9 +58,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Mjölken är i ___. (холодильник, опред. форма)" },
+      "prompt": { "sv": "Mjölken är i ___." },
       "answer": ["kylskåpet"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "холодильник, опред. форма", "en": "fridge, definite form" }
     },
     {
       "id": "mc-1",

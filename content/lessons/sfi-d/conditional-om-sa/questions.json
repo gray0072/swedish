@@ -25,9 +25,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Om det regnar, ___ stannar vi hemma. (то)" },
+      "prompt": { "sv": "Om det regnar, ___ stannar vi hemma." },
       "answer": ["så"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "то", "en": "then" }
     },
     {
       "id": "order-1",
@@ -43,10 +44,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слово с переводом", "en": "Match the word with its translation" },
       "pairs": [
-        ["ifall", "на случай если"],
-        ["i så fall", "в таком случае"],
-        ["annars", "иначе"],
-        ["villkor", "условие"]
+        ["ifall", { "ru": "на случай если", "en": "in case" }],
+        ["i så fall", { "ru": "в таком случае", "en": "in that case" }],
+        ["annars", { "ru": "иначе", "en": "otherwise" }],
+        ["villkor", { "ru": "условие", "en": "condition" }]
       ]
     },
     {

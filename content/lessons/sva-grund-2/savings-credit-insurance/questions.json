@@ -31,10 +31,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь понятия с переводом", "en": "Match the terms with their translation" },
       "pairs": [
-        ["sparande", "сбережение"],
-        ["ränta", "процентная ставка"],
-        ["bolån", "ипотечный кредит"],
-        ["skuld", "долг"]
+        ["sparande", { "ru": "сбережение", "en": "saving(s)" }],
+        ["ränta", { "ru": "процентная ставка", "en": "interest (rate)" }],
+        ["bolån", { "ru": "ипотечный кредит", "en": "mortgage" }],
+        ["skuld", { "ru": "долг", "en": "debt" }]
       ]
     },
     {
@@ -43,10 +43,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь понятия с переводом", "en": "Match the terms with their translation" },
       "pairs": [
-        ["kreditvärdighet", "кредитоспособность"],
-        ["hemförsäkring", "страхование жилья"],
-        ["självrisk", "франшиза"],
-        ["borgensman", "поручитель"]
+        ["kreditvärdighet", { "ru": "кредитоспособность", "en": "creditworthiness" }],
+        ["hemförsäkring", { "ru": "страхование жилья", "en": "home insurance" }],
+        ["självrisk", { "ru": "франшиза", "en": "deductible" }],
+        ["borgensman", { "ru": "поручитель", "en": "guarantor" }]
       ]
     },
     {
@@ -82,25 +82,28 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Banken bedömer din ___ innan lånet godkänns. (кредитоспособность)" },
+      "prompt": { "sv": "Banken bedömer din ___ innan lånet godkänns." },
       "answer": ["kreditvärdighet"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "кредитоспособность", "en": "creditworthiness" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Du behöver minst femton procent i ___. (первоначальный взнос)" },
+      "prompt": { "sv": "Du behöver minst femton procent i ___." },
       "answer": ["kontantinsats"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "первоначальный взнос", "en": "down payment" }
     },
     {
       "id": "gap-3",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "Alla bör ha en ___. (страховка жилья)" },
+      "prompt": { "sv": "Alla bör ha en ___." },
       "answer": ["hemförsäkring"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "страховка жилья", "en": "home insurance" }
     },
     {
       "id": "mc-1",

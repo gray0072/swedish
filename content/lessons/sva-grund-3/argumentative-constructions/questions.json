@@ -32,27 +32,37 @@
       "id": "mc-3",
       "type": "mc",
       "difficulty": 2,
-      "prompt": { "ru": "Что происходит с порядком слов после «å ena sidan» в начале предложения?", "en": "What happens to word order after a sentence-initial \"å ena sidan\"?" },
-      "choices": ["V2-инверсия: подлежащее после глагола", "Порядок не меняется", "Глагол уходит в конец предложения"],
+      "prompt": {
+        "ru": "Что происходит с порядком слов после «å ena sidan» в начале предложения?",
+        "en": "What happens to word order after a sentence-initial \"å ena sidan\"?"
+      },
+      "choices": [
+        { "ru": "V2-инверсия: подлежащее после глагола", "en": "V2 inversion: subject after the verb" },
+        { "ru": "Порядок не меняется", "en": "Word order doesn't change" },
+        { "ru": "Глагол уходит в конец предложения", "en": "The verb goes to the end of the sentence" }
+      ],
       "answer": 0
     },
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "___ ena sidan vill jag flytta, å andra sidan trivs jag här. (первая часть конструкции)" },
-      "answer": ["Å"]
+      "prompt": { "sv": "___ ena sidan vill jag flytta, å andra sidan trivs jag här." },
+      "answer": ["Å"],
+      "hint": { "ru": "первая часть конструкции", "en": "first part of the construction" }
     },
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "Visserligen är hyran hög, ___ det är nära till jobbet. (противопоставление)" },
-      "answer": ["men"]
+      "prompt": { "sv": "Visserligen är hyran hög, ___ det är nära till jobbet." },
+      "answer": ["men"],
+      "hint": { "ru": "противопоставление", "en": "contrast" }
     },
     {
       "id": "gap-3",
       "type": "gap",
-      "prompt": { "sv": "___ är hyran hög i city, men det är nära till jobbet. (уступка перед men)" },
-      "answer": ["Visserligen"]
+      "prompt": { "sv": "___ är hyran hög i city, men det är nära till jobbet." },
+      "answer": ["Visserligen"],
+      "hint": { "ru": "уступка перед men", "en": "concession before men" }
     },
     {
       "id": "tf-1",
@@ -91,8 +101,11 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь конструкцию с её функцией", "en": "Match the construction with its function" },
       "pairs": [
-        ["å ena sidan … å andra sidan", "взвесить два равноправных взгляда / weigh two equally valid views"],
-        ["visserligen … men", "уступить и тут же возразить / concede and then push back"]
+        [
+          "å ena sidan … å andra sidan",
+          { "ru": "взвесить два равноправных взгляда / weigh two equally valid views", "en": "weigh two equally valid views" }
+        ],
+        ["visserligen … men", { "ru": "уступить и тут же возразить / concede and then push back", "en": "concede and then push back" }]
       ]
     }
   ]

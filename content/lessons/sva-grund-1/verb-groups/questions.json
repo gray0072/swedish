@@ -10,7 +10,12 @@
       "type": "mc",
       "difficulty": 1,
       "prompt": { "ru": "К какой группе относится «studera» (учиться)?", "en": "Which group does \"studera\" (to study) belong to?" },
-      "choices": ["1", "2", "3", "4 (сильные)"],
+      "choices": [
+        "1",
+        "2",
+        "3",
+        { "ru": "4 (сильные)", "en": "4 (strong)" }
+      ],
       "answer": 0
     },
     {
@@ -18,9 +23,17 @@
       "type": "mc",
       "difficulty": 2,
       "prompt": { "ru": "К какой группе относится «skriva» (писать)?", "en": "Which group does \"skriva\" (to write) belong to?" },
-      "choices": ["1 (-ar, -ade)", "2 (-er, -de)", "3 (-r, -dde)", "4 (сильные)"],
+      "choices": [
+        "1 (-ar, -ade)",
+        "2 (-er, -de)",
+        "3 (-r, -dde)",
+        { "ru": "4 (сильные)", "en": "4 (strong)" }
+      ],
       "answer": 3,
-      "explanation": { "ru": "skriva — skriver — skrev — skrivit: гласная меняется, окончания -de/-te нет.", "en": "skriva — skriver — skrev — skrivit: the stem vowel changes, no -de/-te ending." }
+      "explanation": {
+        "ru": "skriva — skriver — skrev — skrivit: гласная меняется, окончания -de/-te нет.",
+        "en": "skriva — skriver — skrev — skrivit: the stem vowel changes, no -de/-te ending."
+      }
     },
     {
       "id": "mc-3",
@@ -42,7 +55,7 @@
       "prompt": { "sv": "Igår ___ jag ett brev. (skriva)" },
       "answer": ["skrev"],
       "acceptAlso": [],
-      "hint": { "ru": "Претерит сильного глагола — смена гласной.", "en": "The preteritum of a strong verb has a vowel change." }
+      "hint": { "ru": "Претерит сильного глагола — смена гласной.", "en": "The preterite of a strong verb has a vowel change." }
     },
     {
       "id": "gap-2",
@@ -79,7 +92,7 @@
       "id": "tf-2",
       "type": "true-false",
       "difficulty": 2,
-      "prompt": { "ru": "У всех сильных глаголов (группа 4) в претерите меняется корневая гласная.", "en": "Every strong verb (group 4) changes its stem vowel in the preteritum." },
+      "prompt": { "ru": "У всех сильных глаголов (группа 4) в претерите меняется корневая гласная.", "en": "Every strong verb (group 4) changes its stem vowel in the preterite." },
       "answer": true
     },
     {
@@ -88,7 +101,7 @@
       "difficulty": 2,
       "prompt": { "ru": "«Fara» (ехать) — сильный глагол: far, for, farit.", "en": "\"Fara\" (to travel) is a strong verb: far, for, farit." },
       "answer": true,
-      "explanation": { "ru": "Инфинитив на -a не гарантирует группу 1 — надо проверять презенс и претерит.", "en": "An infinitive ending in -a doesn't guarantee group 1 — check the present and preteritum." }
+      "explanation": { "ru": "Инфинитив на -a не гарантирует группу 1 — надо проверять презенс и претерит.", "en": "An infinitive ending in -a doesn't guarantee group 1 — check the present and preterite." }
     },
     {
       "id": "tf-4",
@@ -111,10 +124,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь глагол с его группой", "en": "Match the verb with its group" },
       "pairs": [
-        ["tala", "1"],
-        ["ringa", "2"],
-        ["bo", "3"],
-        ["skriva", "4"]
+        ["tala", { "ru": "1", "en": "1" }],
+        ["ringa", { "ru": "2", "en": "2" }],
+        ["bo", { "ru": "3", "en": "3" }],
+        ["skriva", { "ru": "4", "en": "4" }]
       ]
     }
   ]

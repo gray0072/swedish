@@ -35,9 +35,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag stannade hemma___ eftersom det regnade. (запятая)" },
+      "prompt": { "sv": "Jag stannade hemma___ eftersom det regnade." },
       "answer": [","],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "запятая", "en": "comma" }
     },
     {
       "id": "order-1",
@@ -53,10 +54,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слово с переводом", "en": "Match the word with its translation" },
       "pairs": [
-        ["komma", "запятая"],
-        ["stycke", "абзац"],
-        ["bisats", "придаточное предложение"],
-        ["huvudsats", "главное предложение"]
+        ["komma", { "ru": "запятая", "en": "comma" }],
+        ["stycke", { "ru": "абзац", "en": "paragraph" }],
+        ["bisats", { "ru": "придаточное предложение", "en": "subordinate clause" }],
+        ["huvudsats", { "ru": "главное предложение", "en": "main clause" }]
       ]
     },
     {

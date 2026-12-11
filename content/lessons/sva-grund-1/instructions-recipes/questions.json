@@ -31,10 +31,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь слова-связки с переводом", "en": "Match the sequence words with their translation" },
       "pairs": [
-        ["först", "сначала"],
-        ["sedan", "потом"],
-        ["därefter", "после этого"],
-        ["till sist", "в конце"]
+        ["först", { "ru": "сначала", "en": "first" }],
+        ["sedan", { "ru": "потом", "en": "then, afterwards" }],
+        ["därefter", { "ru": "после этого", "en": "after that" }],
+        ["till sist", { "ru": "в конце", "en": "finally" }]
       ]
     },
     {
@@ -59,17 +59,19 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "___ salt och peppar. (Добавь)" },
+      "prompt": { "sv": "___ salt och peppar." },
       "answer": ["Tillsätt"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "Добавь", "en": "Add" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Häll ___ soppan i tallrikarna. (глагольная частица «up»)" },
+      "prompt": { "sv": "Häll ___ soppan i tallrikarna." },
       "answer": ["upp"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "глагольная частица «up»", "en": "verb particle \"up\"" }
     },
     {
       "id": "mc-1",

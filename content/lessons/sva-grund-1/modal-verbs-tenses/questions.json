@@ -29,15 +29,16 @@
     {
       "id": "gap-4",
       "type": "gap",
-      "prompt": { "sv": "Igår ___ jag jobba hela dagen. (måste, вчера – прошедшее)" },
+      "prompt": { "sv": "Igår ___ jag jobba hela dagen." },
       "answer": ["måste"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "måste, вчера – прошедшее", "en": "måste, yesterday – past tense" }
     },
     {
       "id": "mc-1",
       "type": "mc",
       "difficulty": 2,
-      "prompt": { "ru": "Как звучит претерит от «vilja»?", "en": "What is the preteritum of \"vilja\"?" },
+      "prompt": { "ru": "Как звучит претерит от «vilja»?", "en": "What is the preterite of \"vilja\"?" },
       "choices": ["vill", "ville", "velat", "viljade"],
       "answer": 1
     },
@@ -55,19 +56,19 @@
       "difficulty": 2,
       "prompt": { "ru": "Какое время используют вместо перфекта у «ska»?", "en": "Which tense is used instead of the perfect with \"ska\"?" },
       "choices": [
-        { "ru": "Претерит skulle", "en": "The preteritum skulle" },
+        { "ru": "Претерит skulle", "en": "The preterite skulle" },
         { "ru": "Супин skolat", "en": "The supine skolat" },
         { "ru": "Презенс ska", "en": "The present ska" },
         { "ru": "Никакое — «ska» не спрягается", "en": "None — \"ska\" doesn't conjugate" }
       ],
       "answer": 0,
-      "explanation": { "ru": "«Ska» практически не встречается в перфекте; вместо него используется претерит skulle.", "en": "\"Ska\" almost never appears in the perfect; instead the preteritum skulle is used." }
+      "explanation": { "ru": "«Ska» практически не встречается в перфекте; вместо него используется претерит skulle.", "en": "\"Ska\" almost never appears in the perfect; instead the preterite skulle is used." }
     },
     {
       "id": "tf-1",
       "type": "true-false",
       "difficulty": 1,
-      "prompt": { "ru": "«Måste» имеет одну и ту же форму в презенсе и претерите.", "en": "\"Måste\" has the same form in the present and the preteritum." },
+      "prompt": { "ru": "«Måste» имеет одну и ту же форму в презенсе и претерите.", "en": "\"Måste\" has the same form in the present and the preterite." },
       "answer": true
     },
     {
@@ -106,10 +107,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь модальный глагол с его супином", "en": "Match the modal verb with its supine" },
       "pairs": [
-        ["vilja", "velat"],
-        ["kunna", "kunnat"],
-        ["få", "fått"],
-        ["böra", "bort"]
+        ["vilja", { "ru": "velat", "en": "velat" }],
+        ["kunna", { "ru": "kunnat", "en": "kunnat" }],
+        ["få", { "ru": "fått", "en": "fått" }],
+        ["böra", { "ru": "bort", "en": "bort" }]
       ]
     }
   ]

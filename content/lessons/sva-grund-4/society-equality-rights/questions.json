@@ -30,7 +30,11 @@
       "id": "mc-3",
       "type": "mc",
       "prompt": { "ru": "Что значит «tillgänglighet»?", "en": "What does \"tillgänglighet\" mean?" },
-      "choices": ["доступность", "гендерное равенство", "разнообразие"],
+      "choices": [
+        { "ru": "доступность", "en": "accessibility" },
+        { "ru": "гендерное равенство", "en": "gender equality" },
+        { "ru": "разнообразие", "en": "diversity" }
+      ],
       "answer": 0
     },
     {
@@ -85,17 +89,21 @@
       "type": "match",
       "prompt": { "ru": "Сопоставь термин с переводом", "en": "Match the term with its translation" },
       "pairs": [
-        ["jämlikhet", "равенство в целом / equality in general"],
-        ["jämställdhet", "гендерное равенство / gender equality"],
-        ["tillgänglighet", "доступность / accessibility"],
-        ["mångfald", "разнообразие / diversity"]
+        ["jämlikhet", { "ru": "равенство в целом / equality in general", "en": "equality in general" }],
+        ["jämställdhet", { "ru": "гендерное равенство / gender equality", "en": "gender equality" }],
+        ["tillgänglighet", { "ru": "доступность / accessibility", "en": "accessibility" }],
+        ["mångfald", { "ru": "разнообразие / diversity", "en": "diversity" }]
       ]
     },
     {
       "id": "mc-5",
       "type": "mc",
       "prompt": { "ru": "Что значит «utanförskap»?", "en": "What does \"utanförskap\" mean?" },
-      "choices": ["социальная изоляция, исключённость", "активное участие в жизни общества", "стабильный рост доходов семьи"],
+      "choices": [
+        { "ru": "социальная изоляция, исключённость", "en": "social isolation, exclusion" },
+        { "ru": "активное участие в жизни общества", "en": "active participation in the life of society" },
+        { "ru": "стабильный рост доходов семьи", "en": "steady growth in a family's income" }
+      ],
       "answer": 0
     }
   ]

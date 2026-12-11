@@ -31,7 +31,11 @@
       "id": "mc-3",
       "type": "mc",
       "prompt": { "ru": "Кого называют «eftervärlden»?", "en": "Who does \"eftervärlden\" refer to?" },
-      "choices": ["будущие поколения / future generations", "современников / contemporaries", "историков / historians"],
+      "choices": [
+        { "ru": "будущие поколения / future generations", "en": "future generations" },
+        { "ru": "современников / contemporaries", "en": "contemporaries" },
+        { "ru": "историков / historians", "en": "historians" }
+      ],
       "answer": 0
     },
     {
@@ -75,17 +79,21 @@
       "type": "match",
       "prompt": { "ru": "Сопоставь термин со значением", "en": "Match the term with its meaning" },
       "pairs": [
-        ["historisk källa", "исторический источник / historical source"],
-        ["händelseförlopp", "ход событий / course of events"],
-        ["eftervärlden", "потомки / posterity"],
-        ["tolkning", "интерпретация / interpretation"]
+        ["historisk källa", { "ru": "исторический источник / historical source", "en": "historical source" }],
+        ["händelseförlopp", { "ru": "ход событий / course of events", "en": "course of events" }],
+        ["eftervärlden", { "ru": "потомки / posterity", "en": "posterity" }],
+        ["tolkning", { "ru": "интерпретация / interpretation", "en": "interpretation" }]
       ]
     },
     {
       "id": "mc-4",
       "type": "mc",
       "prompt": { "ru": "Что значит «skildra»?", "en": "What does \"skildra\" mean?" },
-      "choices": ["описывать / to depict", "публиковать / to publish", "запоминать / to remember"],
+      "choices": [
+        { "ru": "описывать / to depict", "en": "to depict" },
+        { "ru": "публиковать / to publish", "en": "to publish" },
+        { "ru": "запоминать / to remember", "en": "to remember" }
+      ],
       "answer": 0
     }
   ]

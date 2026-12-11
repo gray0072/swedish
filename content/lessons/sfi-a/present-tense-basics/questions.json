@@ -9,16 +9,18 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "Jag ___ Sara. (меня зовут)" },
+      "prompt": { "sv": "Jag ___ Sara." },
       "answer": ["heter"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "меня зовут", "en": "my name is" }
     },
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "Var ___ du? (живёшь)" },
+      "prompt": { "sv": "Var ___ du?" },
       "answer": ["bor"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "живёшь", "en": "you live" }
     },
     {
       "id": "tf-1",
@@ -55,10 +57,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь предложение с переводом", "en": "Match the sentence with its translation" },
       "pairs": [
-        ["jag heter", "меня зовут"],
-        ["vi bor", "мы живём"],
-        ["de kommer", "они приходят / они из"],
-        ["han talar", "он говорит"]
+        ["jag heter", { "ru": "меня зовут", "en": "my name is" }],
+        ["vi bor", { "ru": "мы живём", "en": "we live" }],
+        ["de kommer", { "ru": "они приходят / они из", "en": "they come / they are from" }],
+        ["han talar", { "ru": "он говорит", "en": "he speaks" }]
       ]
     }
   ]

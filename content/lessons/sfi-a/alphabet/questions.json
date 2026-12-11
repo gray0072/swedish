@@ -22,10 +22,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь особые буквы с их звучанием", "en": "Match the extra letters with their sound" },
       "pairs": [
-        ["Å", "звучит как «о» в слове «дом»"],
-        ["Ä", "звучит как «э» в слове «эти»"],
-        ["Ö", "похоже на немецкое ö"],
-        ["J", "звучит как «й»"]
+        ["Å", { "ru": "звучит как «о» в слове «дом»", "en": "sounds like \"o\" in \"more\"" }],
+        ["Ä", { "ru": "звучит как «э» в слове «эти»", "en": "sounds like \"e\" in \"bed\"" }],
+        ["Ö", { "ru": "похоже на немецкое ö", "en": "similar to German ö" }],
+        ["J", { "ru": "звучит как «й»", "en": "sounds like 'y' in 'yes'" }]
       ]
     },
     {
@@ -56,9 +56,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Kan du ___ ditt namn? (произнести по буквам)" },
+      "prompt": { "sv": "Kan du ___ ditt namn?" },
       "answer": ["bokstavera"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "произнести по буквам", "en": "spell out" }
     },
     {
       "id": "mc-1",

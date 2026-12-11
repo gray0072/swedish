@@ -23,10 +23,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь числа с переводом", "en": "Match the numbers with their translation" },
       "pairs": [
-        ["tjugo", "двадцать"],
-        ["fyrtio", "сорок"],
-        ["sjuttio", "семьдесят"],
-        ["hundra", "сто"]
+        ["tjugo", { "ru": "двадцать", "en": "twenty" }],
+        ["fyrtio", { "ru": "сорок", "en": "forty" }],
+        ["sjuttio", { "ru": "семьдесят", "en": "seventy" }],
+        ["hundra", { "ru": "сто", "en": "hundred" }]
       ]
     },
     {
@@ -40,9 +40,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Det kostar ___ kronor. (пятьдесят)" },
+      "prompt": { "sv": "Det kostar ___ kronor." },
       "answer": ["femtio"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "пятьдесят", "en": "fifty" }
     },
     {
       "id": "mc-1",

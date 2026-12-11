@@ -35,19 +35,19 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag har ___ bil. (нет, en-слово)" },
+      "prompt": { "sv": "Jag har ___ bil." },
       "answer": ["ingen"],
       "acceptAlso": [],
-      "hint": { "ru": "согласуется с en-словом", "en": "agrees with an en-word" }
+      "hint": { "ru": "«нет», согласуется с en-словом", "en": "\"no\", agrees with an en-word" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Det finns ___ äpplen på bordet. (несколько)" },
+      "prompt": { "sv": "Det finns ___ äpplen på bordet." },
       "answer": ["några"],
       "acceptAlso": [],
-      "hint": { "ru": "мн. число, исчисляемое", "en": "plural, countable" }
+      "hint": { "ru": "мн. число, исчисляемое (несколько)", "en": "plural, countable (a few)" }
     },
     {
       "id": "order-1",
@@ -63,10 +63,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слово количества с подходящим существительным", "en": "Match the quantifier with the noun it fits" },
       "pairs": [
-        ["mycket", "mjölk"],
-        ["många", "bilar"],
-        ["lite", "bröd"],
-        ["några", "äpplen"]
+        ["mycket", { "ru": "mjölk", "en": "mjölk" }],
+        ["många", { "ru": "bilar", "en": "bilar" }],
+        ["lite", { "ru": "bröd", "en": "bröd" }],
+        ["några", { "ru": "äpplen", "en": "äpplen" }]
       ]
     },
     {

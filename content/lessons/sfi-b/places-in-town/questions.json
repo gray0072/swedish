@@ -27,10 +27,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь место и назначение", "en": "Match the place with its purpose" },
       "pairs": [
-        ["apotek", "medicin"],
-        ["bibliotek", "böcker"],
-        ["mataffär", "mat"],
-        ["bank", "pengar"]
+        ["apotek", { "ru": "medicin", "en": "medicin" }],
+        ["bibliotek", { "ru": "böcker", "en": "böcker" }],
+        ["mataffär", { "ru": "mat", "en": "mat" }],
+        ["bank", { "ru": "pengar", "en": "pengar" }]
       ]
     },
     {

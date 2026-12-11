@@ -30,10 +30,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь виды транспорта с переводом", "en": "Match the vehicles with their translation" },
       "pairs": [
-        ["tåg", "поезд"],
-        ["buss", "автобус"],
-        ["cykel", "велосипед"],
-        ["färja", "паром"]
+        ["tåg", { "ru": "поезд", "en": "train" }],
+        ["buss", { "ru": "автобус", "en": "bus" }],
+        ["cykel", { "ru": "велосипед", "en": "bicycle" }],
+        ["färja", { "ru": "паром", "en": "ferry" }]
       ]
     },
     {
@@ -58,9 +58,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "En ___, tack. (билет)" },
+      "prompt": { "sv": "En ___, tack." },
       "answer": ["biljett"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "билет", "en": "ticket" }
     },
     {
       "id": "mc-1",
@@ -70,7 +71,12 @@
         "ru": "Ты слышишь в динамиках метро: «Dörrarna stängs». Что нужно сделать?",
         "en": "You hear in the metro speakers: \"Dörrarna stängs\". What should you do?"
       },
-      "choices": ["Отойти от дверей", "Купить билет", "Выйти на следующей", "Сесть в поезд"],
+      "choices": [
+        { "ru": "Отойти от дверей", "en": "Step away from the doors" },
+        { "ru": "Купить билет", "en": "Buy a ticket" },
+        { "ru": "Выйти на следующей", "en": "Get off at the next one" },
+        { "ru": "Сесть в поезд", "en": "Get on the train" }
+      ],
       "answer": 0
     }
   ]

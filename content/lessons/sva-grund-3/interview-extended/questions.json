@@ -39,10 +39,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["svaghet", "слабая сторона"],
-        ["styrka", "сильная сторона"],
-        ["nuvarande", "нынешний"],
-        ["motivera", "обосновывать"]
+        ["svaghet", { "ru": "слабая сторона", "en": "weakness" }],
+        ["styrka", { "ru": "сильная сторона", "en": "strength" }],
+        ["nuvarande", { "ru": "нынешний", "en": "current" }],
+        ["motivera", { "ru": "обосновывать", "en": "to justify" }]
       ]
     },
     {
@@ -51,10 +51,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["återkoppling", "обратная связь"],
-        ["löneanspråk", "ожидания по зарплате"],
-        ["referenstagning", "проверка рекомендаций"],
-        ["tillträda", "приступить к должности"]
+        ["återkoppling", { "ru": "обратная связь", "en": "feedback" }],
+        ["löneanspråk", { "ru": "ожидания по зарплате", "en": "salary expectations" }],
+        ["referenstagning", { "ru": "проверка рекомендаций", "en": "reference check" }],
+        ["tillträda", { "ru": "приступить к должности", "en": "to take up a position, to start a job" }]
       ]
     },
     {
@@ -79,11 +79,11 @@
       "id": "tf-3",
       "type": "true-false",
       "difficulty": 2,
-      "prompt": { "ru": "Отвечая на вопрос о причине ухода с текущей работы, стоит подробно критиковать бывшего работодателя.", "en": "When explaining why you are leaving your current job, you should criticise your former employer in detail." },
+      "prompt": { "ru": "Отвечая на вопрос о причине ухода с текущей работы, стоит подробно критиковать бывшего работодателя.", "en": "When explaining why you are leaving your current job, you should criticize your former employer in detail." },
       "answer": false,
       "explanation": {
         "ru": "Лучше отвечать нейтрально и говорить о собственном развитии, а не о критике прежнего работодателя.",
-        "en": "It is better to answer neutrally and talk about your own growth, not criticise the former employer."
+        "en": "It is better to answer neutrally and talk about your own growth, not criticize the former employer."
       }
     },
     {
@@ -101,25 +101,28 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Min ___ är att jag ibland är för detaljfokuserad. (слабая сторона)" },
+      "prompt": { "sv": "Min ___ är att jag ibland är för detaljfokuserad." },
       "answer": ["svaghet"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "слабая сторона", "en": "weakness" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag ___ mig från mitt förra jobb i våras. (уволился/уволилась)" },
+      "prompt": { "sv": "Jag ___ mig från mitt förra jobb i våras." },
       "answer": ["sa upp"],
-      "acceptAlso": ["sade upp"]
+      "acceptAlso": ["sade upp"],
+      "hint": { "ru": "уволился/уволилась", "en": "resigned" }
     },
     {
       "id": "gap-3",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "Jag kan ___ tjänsten om en månad. (приступить к)" },
+      "prompt": { "sv": "Jag kan ___ tjänsten om en månad." },
       "answer": ["tillträda"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "приступить к", "en": "take up" }
     },
     {
       "id": "mc-1",

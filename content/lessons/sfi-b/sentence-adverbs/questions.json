@@ -42,16 +42,18 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "Vi går ___ på bio. (часто)" },
+      "prompt": { "sv": "Vi går ___ på bio." },
       "answer": ["ofta"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "часто", "en": "often" }
     },
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "Jag kommer ___ imorgon. (может быть)" },
+      "prompt": { "sv": "Jag kommer ___ imorgon." },
       "answer": ["kanske"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "может быть", "en": "maybe" }
     },
     {
       "id": "match-1",
@@ -59,10 +61,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь наречие с переводом", "en": "Match the adverb with its translation" },
       "pairs": [
-        ["alltid", "всегда"],
-        ["aldrig", "никогда"],
-        ["ofta", "часто"],
-        ["snart", "скоро"]
+        ["alltid", { "ru": "всегда", "en": "always" }],
+        ["aldrig", { "ru": "никогда", "en": "never" }],
+        ["ofta", { "ru": "часто", "en": "often" }],
+        ["snart", { "ru": "скоро", "en": "soon" }]
       ]
     },
     {
@@ -70,7 +72,12 @@
       "type": "mc",
       "difficulty": 2,
       "prompt": { "ru": "Куда встаёт «inte» в главном предложении?", "en": "Where does \"inte\" go in a main clause?" },
-      "choices": ["Сразу после спрягаемого глагола", "В самом начале предложения", "В самом конце предложения", "Перед подлежащим"],
+      "choices": [
+        { "ru": "Сразу после спрягаемого глагола", "en": "Right after the conjugated verb" },
+        { "ru": "В самом начале предложения", "en": "At the very start of the sentence" },
+        { "ru": "В самом конце предложения", "en": "At the very end of the sentence" },
+        { "ru": "Перед подлежащим", "en": "Before the subject" }
+      ],
       "answer": 0
     },
     {

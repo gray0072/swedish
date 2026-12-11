@@ -25,9 +25,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag sparar pengar ___ köpa en bil. (чтобы)" },
+      "prompt": { "sv": "Jag sparar pengar ___ köpa en bil." },
       "answer": ["för att"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "чтобы", "en": "in order to" }
     },
     {
       "id": "order-1",
@@ -43,10 +44,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь конструкцию с переводом", "en": "Match the construction with its translation" },
       "pairs": [
-        ["för att", "чтобы"],
-        ["utan att", "не делая"],
-        ["genom att", "путём того, что"],
-        ["istället för att", "вместо того чтобы"]
+        ["för att", { "ru": "чтобы", "en": "in order to" }],
+        ["utan att", { "ru": "не делая", "en": "without doing" }],
+        ["genom att", { "ru": "путём того, что", "en": "by doing" }],
+        ["istället för att", { "ru": "вместо того чтобы", "en": "instead of" }]
       ]
     },
     {

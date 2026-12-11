@@ -26,6 +26,7 @@ import { glossProblems } from '../src/content/gloss';
 import { ambiguousOptionPairs } from '../src/content/optionChecks';
 import { exampleBlockProblems } from '../src/content/exampleLine';
 import { longestOptionGiveaways } from '../src/content/mcBias';
+import { questionLanguageProblems } from '../src/content/questionLanguage';
 import { hasTagLabel } from '../src/content/tags';
 import { PLACEHOLDER, acceptedSpellings, withoutNotes } from '../src/content/swedishText';
 import { grade } from '../src/quiz/grading';
@@ -138,7 +139,13 @@ if (existsSync(lessonsRoot)) {
       if (existsSync(questionsPath)) {
         const qParsed = questionsFileSchema.safeParse(readJson(questionsPath));
         if (!qParsed.success) errors.push(`${meta.id}/questions.json: ${qParsed.error.message}`);
-        else questionsFile = qParsed.data as never;
+        else {
+          questionsFile = qParsed.data as never;
+          // Swedish-only fields stay pure Swedish; every Russian text has an English one (SPEC 05 §4).
+          for (const question of qParsed.data.items) {
+            for (const problem of questionLanguageProblems(question)) errors.push(`${meta.id}/${problem}`);
+          }
+        }
       }
 
       const theoryPath = join(dir, 'theory.md');

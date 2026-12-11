@@ -9,25 +9,28 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "Jag tvättar ___. (я мою себя)" },
+      "prompt": { "sv": "Jag tvättar ___." },
       "answer": ["mig"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "я мою себя", "en": "I wash myself" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Vi måste skynda ___! (мы)" },
+      "prompt": { "sv": "Vi måste skynda ___!" },
       "answer": ["oss"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "мы", "en": "we" }
     },
     {
       "id": "gap-3",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Kan du sätta ___, tack? (ты)" },
+      "prompt": { "sv": "Kan du sätta ___, tack?" },
       "answer": ["dig"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "ты", "en": "you" }
     },
     {
       "id": "tf-1",
@@ -74,10 +77,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь местоимение с лицом", "en": "Match the pronoun with its person" },
       "pairs": [
-        ["jag", "mig"],
-        ["du", "dig"],
-        ["vi", "oss"],
-        ["ni", "er"]
+        ["jag", { "ru": "mig", "en": "mig" }],
+        ["du", { "ru": "dig", "en": "dig" }],
+        ["vi", { "ru": "oss", "en": "oss" }],
+        ["ni", { "ru": "er", "en": "er" }]
       ]
     },
     {

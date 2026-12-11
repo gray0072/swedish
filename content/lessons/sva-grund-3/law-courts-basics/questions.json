@@ -31,10 +31,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["domstol", "суд"],
-        ["åklagare", "прокурор"],
-        ["advokat", "адвокат"],
-        ["vittne", "свидетель"]
+        ["domstol", { "ru": "суд", "en": "court" }],
+        ["åklagare", { "ru": "прокурор", "en": "prosecutor" }],
+        ["advokat", { "ru": "адвокат", "en": "lawyer, attorney" }],
+        ["vittne", { "ru": "свидетель", "en": "witness" }]
       ]
     },
     {
@@ -43,10 +43,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["tingsrätt", "суд первой инстанции"],
-        ["hovrätt", "апелляционный суд"],
-        ["brottmål", "уголовное дело"],
-        ["tvistemål", "гражданское дело"]
+        ["tingsrätt", { "ru": "суд первой инстанции", "en": "court of first instance" }],
+        ["hovrätt", { "ru": "апелляционный суд", "en": "court of appeal" }],
+        ["brottmål", { "ru": "уголовное дело", "en": "criminal case" }],
+        ["tvistemål", { "ru": "гражданское дело", "en": "civil case" }]
       ]
     },
     {
@@ -86,32 +86,35 @@
       "answer": false,
       "explanation": {
         "ru": "Свидетель рассказывает, что он видел или слышал; интересы подсудимого представляет адвокат защиты.",
-        "en": "A witness describes what they saw or heard; the defendant's interests are represented by the defence lawyer."
+        "en": "A witness describes what they saw or heard; the defendant's interests are represented by the defense lawyer."
       }
     },
     {
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Mannen ___ till böter. (был приговорён)" },
+      "prompt": { "sv": "Mannen ___ till böter." },
       "answer": ["dömdes"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "был приговорён", "en": "was sentenced" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Du kan ___ domen inom tre veckor. (обжаловать)" },
+      "prompt": { "sv": "Du kan ___ domen inom tre veckor." },
       "answer": ["överklaga"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "обжаловать", "en": "appeal" }
     },
     {
       "id": "gap-3",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "Han fick betala ___ för fortkörning. (штраф)" },
+      "prompt": { "sv": "Han fick betala ___ för fortkörning." },
       "answer": ["böter"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "штраф", "en": "fine" }
     },
     {
       "id": "mc-1",

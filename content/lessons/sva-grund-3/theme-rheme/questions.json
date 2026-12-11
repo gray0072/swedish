@@ -40,11 +40,14 @@
     {
       "id": "match-1",
       "type": "match",
-      "prompt": { "ru": "Сопоставь fundament с тем, о чём «на самом деле» это предложение", "en": "Match the fundament with what the sentence is \"really\" about" },
+      "prompt": {
+        "ru": "Сопоставь fundament с тем, о чём «на самом деле» это предложение",
+        "en": "Match the fundament with what the sentence is \"really\" about"
+      },
       "pairs": [
-        ["Anna köpte boken i går.", "об Анне"],
-        ["Boken köpte Anna i går.", "о книге"],
-        ["I går köpte Anna boken.", "о вчерашнем дне"]
+        ["Anna köpte boken i går.", { "ru": "об Анне", "en": "about Anna" }],
+        ["Boken köpte Anna i går.", { "ru": "о книге", "en": "about the book" }],
+        ["I går köpte Anna boken.", { "ru": "о вчерашнем дне", "en": "about yesterday" }]
       ]
     },
     {
@@ -97,9 +100,10 @@
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "___ köpte Anna i går. (Boken, тема – книга)" },
+      "prompt": { "sv": "___ köpte Anna i går." },
       "answer": ["Boken"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "Boken, тема – книга", "en": "Boken, theme – the book" }
     }
   ]
 }

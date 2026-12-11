@@ -58,10 +58,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь слово с его формой «этот, эта»", "en": "Match the word with its \"the\" form" },
       "pairs": [
-        ["bil", "bilen"],
-        ["hus", "huset"],
-        ["katt", "katten"],
-        ["barn", "barnet"]
+        ["bil", { "ru": "bilen", "en": "bilen" }],
+        ["hus", { "ru": "huset", "en": "huset" }],
+        ["katt", { "ru": "katten", "en": "katten" }],
+        ["barn", { "ru": "barnet", "en": "barnet" }]
       ]
     },
     {

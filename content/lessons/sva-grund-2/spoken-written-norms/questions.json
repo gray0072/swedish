@@ -26,9 +26,10 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "Vi ses ___! (sedan, разговорный вариант)" },
+      "prompt": { "sv": "Vi ses ___!" },
       "answer": ["sen"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "sedan, разговорный вариант", "en": "sedan, colloquial form" }
     },
     {
       "id": "mc-2",
@@ -40,7 +41,7 @@
     {
       "id": "mc-3",
       "type": "mc",
-      "prompt": { "ru": "Какое слово подчёркивает, что что-то очевидно?", "en": "Which word emphasises that something is obvious?" },
+      "prompt": { "ru": "Какое слово подчёркивает, что что-то очевидно?", "en": "Which word emphasizes that something is obvious?" },
       "choices": ["ju", "nog", "väl"],
       "answer": 0
     },
@@ -49,16 +50,16 @@
       "type": "match",
       "prompt": { "ru": "Сопоставь разговорную форму с письменной", "en": "Match the spoken form with the written one" },
       "pairs": [
-        ["sen", "sedan"],
-        ["nån", "någon"],
-        ["nåt", "något"],
-        ["dom", "de / dem"]
+        ["sen", { "ru": "sedan", "en": "sedan" }],
+        ["nån", { "ru": "någon", "en": "någon" }],
+        ["nåt", { "ru": "något", "en": "något" }],
+        ["dom", { "ru": "de / dem", "en": "de / dem" }]
       ]
     },
     {
       "id": "tf-3",
       "type": "true-false",
-      "prompt": { "ru": "Заявление в организацию стоит писать с полными формами (dem, sedan, något), а не с dom/sen/nåt.", "en": "An application to an organisation should be written with the full forms (dem, sedan, något), not dom/sen/nåt." },
+      "prompt": { "ru": "Заявление в организацию стоит писать с полными формами (dem, sedan, något), а не с dom/sen/nåt.", "en": "An application to an organization should be written with the full forms (dem, sedan, något), not dom/sen/nåt." },
       "answer": true
     },
     {
@@ -75,9 +76,10 @@
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "Har du ___ att säga? (något, разговорный вариант)" },
+      "prompt": { "sv": "Har du ___ att säga?" },
       "answer": ["nåt"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "något, разговорный вариант", "en": "något, colloquial form" }
     }
   ]
 }

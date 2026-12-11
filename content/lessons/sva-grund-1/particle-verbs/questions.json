@@ -7,37 +7,46 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "Kom ___ nyckeln! (не забудь / don't forget)" },
+      "prompt": { "sv": "Kom ___ nyckeln!" },
       "answer": ["ihåg"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "не забудь", "en": "don't forget" }
     },
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "Jag ringer ___ dig imorgon. (перезвоню / call back)" },
+      "prompt": { "sv": "Jag ringer ___ dig imorgon." },
       "answer": ["upp"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "перезвоню", "en": "call back" }
     },
     {
       "id": "gap-3",
       "type": "gap",
-      "prompt": { "sv": "Kan du ta ___ filen? (удалить / delete)" },
+      "prompt": { "sv": "Kan du ta ___ filen?" },
       "answer": ["bort"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "удалить", "en": "delete" }
     },
     {
       "id": "gap-4",
       "type": "gap",
-      "prompt": { "sv": "Slå ___ tv:n. (включи / turn on)" },
+      "prompt": { "sv": "Slå ___ tv:n." },
       "answer": ["på"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "включи", "en": "turn on" }
     },
     {
       "id": "mc-1",
       "type": "mc",
       "difficulty": 2,
       "prompt": { "ru": "Что значит «ringa upp»?", "en": "What does \"ringa upp\" mean?" },
-      "choices": ["Звонить наверх, в квартиру этажом выше", "Перезвонить, позвонить по телефону", "Звенеть будильником", "Поднимать трубку, не отвечая"],
+      "choices": [
+        { "ru": "Звонить наверх, в квартиру этажом выше", "en": "To call upstairs, to the apartment above" },
+        { "ru": "Перезвонить, позвонить по телефону", "en": "To call back, to phone" },
+        { "ru": "Звенеть будильником", "en": "To ring as an alarm clock" },
+        { "ru": "Поднимать трубку, не отвечая", "en": "To pick up the phone without answering" }
+      ],
       "answer": 1
     },
     {
@@ -53,8 +62,16 @@
       "id": "mc-3",
       "type": "mc",
       "difficulty": 2,
-      "prompt": { "ru": "Что из перечисленного — обычный предлог, а не партикель?", "en": "Which of these is an ordinary preposition, not a particle?" },
-      "choices": ["upp в «ringa upp»", "ihåg в «komma ihåg»", "till в «gå till skolan»", "på в «slå på»"],
+      "prompt": {
+        "ru": "Что из перечисленного — обычный предлог, а не партикель?",
+        "en": "Which of these is an ordinary preposition, not a particle?"
+      },
+      "choices": [
+        { "ru": "upp в «ringa upp»", "en": "upp in \"ringa upp\"" },
+        { "ru": "ihåg в «komma ihåg»", "en": "ihåg in \"komma ihåg\"" },
+        { "ru": "till в «gå till skolan»", "en": "till in \"gå till skolan\"" },
+        { "ru": "på в «slå på»", "en": "på in \"slå på\"" }
+      ],
       "answer": 2
     },
     {
@@ -62,7 +79,12 @@
       "type": "mc",
       "difficulty": 1,
       "prompt": { "ru": "Что значит «komma på en idé»?", "en": "What does \"komma på en idé\" mean?" },
-      "choices": ["Прийти с идеей на встречу", "Придумать идею", "Отказаться от идеи", "Записать идею"],
+      "choices": [
+        { "ru": "Прийти с идеей на встречу", "en": "To come to a meeting with an idea" },
+        { "ru": "Придумать идею", "en": "To come up with an idea" },
+        { "ru": "Отказаться от идеи", "en": "To give up an idea" },
+        { "ru": "Записать идею", "en": "To write down an idea" }
+      ],
       "answer": 1
     },
     {
@@ -97,10 +119,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь партикельный глагол с его значением", "en": "Match the particle verb with its meaning" },
       "pairs": [
-        ["ringa upp", "перезвонить"],
-        ["ta bort", "удалить"],
-        ["komma ihåg", "помнить"],
-        ["slå på", "включить"]
+        ["ringa upp", { "ru": "перезвонить", "en": "to call back" }],
+        ["ta bort", { "ru": "удалить", "en": "to delete" }],
+        ["komma ihåg", { "ru": "помнить", "en": "to remember" }],
+        ["slå på", { "ru": "включить", "en": "to turn on" }]
       ]
     }
   ]

@@ -15,7 +15,11 @@
       "id": "mc-2",
       "type": "mc",
       "prompt": { "ru": "Что значит «se till att»?", "en": "What does \"se till att\" mean?" },
-      "choices": ["проследить за тем, чтобы / to make sure that", "выключить устройство / to switch off the device", "сохранить изменения / to save the changes"],
+      "choices": [
+        { "ru": "проследить за тем, чтобы / to make sure that", "en": "to make sure that" },
+        { "ru": "выключить устройство / to switch off the device", "en": "to switch off the device" },
+        { "ru": "сохранить изменения / to save the changes", "en": "to save the changes" }
+      ],
       "answer": 0
     },
     {
@@ -81,10 +85,10 @@
       "type": "match",
       "prompt": { "ru": "Сопоставь фразу с переводом", "en": "Match the phrase with its translation" },
       "pairs": [
-        ["skicka in", "отправить, подать / to submit"],
-        ["fylla i", "заполнить / to fill in"],
-        ["logga in", "войти в систему / to log in"],
-        ["fortsätta", "продолжать / to continue"]
+        ["skicka in", { "ru": "отправить, подать / to submit", "en": "to submit" }],
+        ["fylla i", { "ru": "заполнить / to fill in", "en": "to fill in" }],
+        ["logga in", { "ru": "войти в систему / to log in", "en": "to log in" }],
+        ["fortsätta", { "ru": "продолжать / to continue", "en": "to continue" }]
       ]
     },
     {

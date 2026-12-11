@@ -74,9 +74,9 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь знак и его название", "en": "Match the mark with its name" },
       "pairs": [
-        [".", "punkt"],
-        ["?", "frågetecken"],
-        ["!", "utropstecken"]
+        [".", { "ru": "punkt", "en": "punkt" }],
+        ["?", { "ru": "frågetecken", "en": "frågetecken" }],
+        ["!", { "ru": "utropstecken", "en": "utropstecken" }]
       ]
     }
   ]

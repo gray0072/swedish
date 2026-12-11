@@ -9,8 +9,16 @@
       "id": "mc-1",
       "type": "mc",
       "difficulty": 1,
-      "prompt": { "ru": "Какая форма типична для табличек, инструкций и объявлений в Швеции?", "en": "Which form is typical of Swedish signs, instructions, and notices?" },
-      "choices": ["Актив с «vi»/«man»", "-s-пассив", "bli-пассив", "Императив во множественном числе"],
+      "prompt": {
+        "ru": "Какая форма типична для табличек, инструкций и объявлений в Швеции?",
+        "en": "Which form is typical of Swedish signs, instructions, and notices?"
+      },
+      "choices": [
+        { "ru": "Актив с «vi»/«man»", "en": "Active with \"vi\"/\"man\"" },
+        { "ru": "-s-пассив", "en": "-s-passive" },
+        { "ru": "bli-пассив", "en": "bli-passive" },
+        { "ru": "Императив во множественном числе", "en": "Imperative in the plural" }
+      ],
       "answer": 1
     },
     {
@@ -36,26 +44,30 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "Ansökan ___ senast den 1 juni. (lämna in, -s-пассив, официально)" },
-      "answer": ["lämnas in"]
+      "prompt": { "sv": "Ansökan ___ senast den 1 juni." },
+      "answer": ["lämnas in"],
+      "hint": { "ru": "lämna in, -s-пассив, официально", "en": "lämna in, -s-passive, formal" }
     },
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "Frågor ___ via mejl. (besvara, -s-пассив)" },
-      "answer": ["besvaras"]
+      "prompt": { "sv": "Frågor ___ via mejl." },
+      "answer": ["besvaras"],
+      "hint": { "ru": "besvara, -s-пассив", "en": "besvara, -s-passive" }
     },
     {
       "id": "gap-3",
       "type": "gap",
-      "prompt": { "sv": "Rökning ___ förbjuden i hela byggnaden. (vara-пассив, состояние-правило)" },
-      "answer": ["är"]
+      "prompt": { "sv": "Rökning ___ förbjuden i hela byggnaden." },
+      "answer": ["är"],
+      "hint": { "ru": "vara-пассив, состояние-правило", "en": "vara-passive, state-rule" }
     },
     {
       "id": "gap-4",
       "type": "gap",
-      "prompt": { "sv": "Anmälan ___ senast en vecka innan kursstart. (göra, -s-пассив)" },
-      "answer": ["görs"]
+      "prompt": { "sv": "Anmälan ___ senast en vecka innan kursstart." },
+      "answer": ["görs"],
+      "hint": { "ru": "göra, -s-пассив", "en": "göra, -s-passive" }
     },
     {
       "id": "tf-1",
@@ -101,9 +113,9 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь официальную фразу с её бытовым эквивалентом", "en": "Match the official phrase with its everyday equivalent" },
       "pairs": [
-        ["Dörrarna stängs automatiskt.", "Vi stänger dörrarna."],
-        ["Frågor besvaras via mejl.", "Vi svarar på frågor via mejl."],
-        ["Biljetter säljs i receptionen.", "Vi säljer biljetter i receptionen."]
+        ["Dörrarna stängs automatiskt.", { "ru": "Vi stänger dörrarna.", "en": "Vi stänger dörrarna." }],
+        ["Frågor besvaras via mejl.", { "ru": "Vi svarar på frågor via mejl.", "en": "Vi svarar på frågor via mejl." }],
+        ["Biljetter säljs i receptionen.", { "ru": "Vi säljer biljetter i receptionen.", "en": "Vi säljer biljetter i receptionen." }]
       ]
     }
   ]

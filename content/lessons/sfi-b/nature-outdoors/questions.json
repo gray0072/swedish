@@ -27,10 +27,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слово с местом", "en": "Match the word with the place" },
       "pairs": [
-        ["simma", "sjön"],
-        ["vandra", "berget"],
-        ["grilla", "stranden"],
-        ["cykla", "skogen"]
+        ["simma", { "ru": "sjön", "en": "sjön" }],
+        ["vandra", { "ru": "berget", "en": "berget" }],
+        ["grilla", { "ru": "stranden", "en": "stranden" }],
+        ["cykla", { "ru": "skogen", "en": "skogen" }]
       ]
     },
     {

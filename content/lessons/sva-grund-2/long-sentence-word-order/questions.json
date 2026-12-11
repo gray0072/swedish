@@ -150,9 +150,12 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь тип fundament с примером", "en": "Match the type of fundament with its example" },
       "pairs": [
-        ["короткое обстоятельство", "Idag stannar vi hemma."],
-        ["длинное придаточное", "Eftersom det regnade mycket, stannade vi hemma."],
-        ["subjekt", "Vi stannar hemma."]
+        [{ "ru": "короткое обстоятельство", "en": "short adverbial" }, { "ru": "Idag stannar vi hemma.", "en": "Idag stannar vi hemma." }],
+        [
+          { "ru": "длинное придаточное", "en": "long subordinate clause" },
+          { "ru": "Eftersom det regnade mycket, stannade vi hemma.", "en": "Eftersom det regnade mycket, stannade vi hemma." }
+        ],
+        ["subjekt", { "ru": "Vi stannar hemma.", "en": "Vi stannar hemma." }]
       ]
     }
   ]

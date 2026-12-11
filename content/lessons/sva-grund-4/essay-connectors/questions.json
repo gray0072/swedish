@@ -24,8 +24,19 @@
       "id": "mc-3",
       "type": "mc",
       "difficulty": 2,
-      "prompt": { "ru": "«Inledningsvis bör man notera att...» — почему после «inledningsvis» идёт «bör», а не «man bör»?", "en": "\"Inledningsvis bör man notera att...\" — why does \"bör\" come right after \"inledningsvis\" instead of \"man bör\"?" },
-      "choices": ["Потому что в формальном стиле подлежащее принято опускать", "Потому что связка заняла fundament, а глагол по V2 — второй", "Потому что «bör» — модальный и всегда стоит первым", "Потому что это вопросительное предложение с пропущенным «hur»"],
+      "prompt": {
+        "ru": "«Inledningsvis bör man notera att...» — почему после «inledningsvis» идёт «bör», а не «man bör»?",
+        "en": "\"Inledningsvis bör man notera att...\" — why does \"bör\" come right after \"inledningsvis\" instead of \"man bör\"?"
+      },
+      "choices": [
+        { "ru": "Потому что в формальном стиле подлежащее принято опускать", "en": "Because in formal style the subject is usually omitted" },
+        {
+          "ru": "Потому что связка заняла fundament, а глагол по V2 — второй",
+          "en": "Because the link word took the fundament, and by V2 the verb comes second"
+        },
+        { "ru": "Потому что «bör» — модальный и всегда стоит первым", "en": "Because \"bör\" is a modal and always comes first" },
+        { "ru": "Потому что это вопросительное предложение с пропущенным «hur»", "en": "Because it is a question with an omitted \"hur\"" }
+      ],
       "answer": 1
     },
     {
@@ -69,26 +80,30 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "___ bör man notera att frågan är omdiskuterad. (связка введения)" },
-      "answer": ["Inledningsvis"]
+      "prompt": { "sv": "___ bör man notera att frågan är omdiskuterad." },
+      "answer": ["Inledningsvis"],
+      "hint": { "ru": "связка введения", "en": "introduction connector" }
     },
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "___ visar undersökningen att de flesta föredrar distansarbete. (связка добавления)" },
-      "answer": ["Vidare"]
+      "prompt": { "sv": "___ visar undersökningen att de flesta föredrar distansarbete." },
+      "answer": ["Vidare"],
+      "hint": { "ru": "связка добавления", "en": "adding connector" }
     },
     {
       "id": "gap-3",
       "type": "gap",
-      "prompt": { "sv": "___ kan man konstatera att båda sidor har goda argument. (связка заключения)" },
-      "answer": ["Avslutningsvis", "Sammanfattningsvis"]
+      "prompt": { "sv": "___ kan man konstatera att båda sidor har goda argument." },
+      "answer": ["Avslutningsvis", "Sammanfattningsvis"],
+      "hint": { "ru": "связка заключения", "en": "concluding connector" }
     },
     {
       "id": "gap-4",
       "type": "gap",
-      "prompt": { "sv": "Å ena sidan sparar man tid, ___ ökar kostnaden. (вторая часть противопоставления)" },
-      "answer": ["å andra sidan"]
+      "prompt": { "sv": "Å ena sidan sparar man tid, ___ ökar kostnaden." },
+      "answer": ["å andra sidan"],
+      "hint": { "ru": "вторая часть противопоставления", "en": "second part of a contrast" }
     },
     {
       "id": "order-1",
@@ -104,10 +119,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь связку с её функцией в эссе", "en": "Match the connector with its function in an essay" },
       "pairs": [
-        ["inledningsvis", "введение / opening"],
-        ["vidare", "добавление / adding"],
-        ["å andra sidan", "противопоставление / contrasting"],
-        ["sammanfattningsvis", "заключение / concluding"]
+        ["inledningsvis", { "ru": "введение / opening", "en": "opening" }],
+        ["vidare", { "ru": "добавление / adding", "en": "adding" }],
+        ["å andra sidan", { "ru": "противопоставление / contrasting", "en": "contrasting" }],
+        ["sammanfattningsvis", { "ru": "заключение / concluding", "en": "concluding" }]
       ]
     }
   ]

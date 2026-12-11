@@ -9,33 +9,65 @@
       "id": "mc-1",
       "type": "mc",
       "difficulty": 1,
-      "prompt": { "ru": "Какое время выражает результат/факт, важный сейчас, без указания точного момента в прошлом?", "en": "Which tense expresses a result/fact that matters now, with no exact past moment stated?" },
-      "choices": ["Претерит", "Перфект (har + супин)", "Презенс", "Плюсквамперфект"],
+      "prompt": {
+        "ru": "Какое время выражает результат/факт, важный сейчас, без указания точного момента в прошлом?",
+        "en": "Which tense expresses a result/fact that matters now, with no exact past moment stated?"
+      },
+      "choices": [
+        { "ru": "Претерит", "en": "Preterite" },
+        { "ru": "Перфект (har + супин)", "en": "Perfect (har + supine)" },
+        { "ru": "Презенс", "en": "Present" },
+        { "ru": "Плюсквамперфект", "en": "Pluperfect (hade + supine)" }
+      ],
       "answer": 1
     },
     {
       "id": "mc-2",
       "type": "mc",
       "difficulty": 2,
-      "prompt": { "ru": "«Hon hade skrivit boken innan hon fyllde tjugo» — какое это время?", "en": "\"Hon hade skrivit boken innan hon fyllde tjugo\" — which tense is this?" },
-      "choices": ["Перфект (har + супин)", "Плюсквамперфект", "Простой претерит", "Футурум (ska)"],
+      "prompt": {
+        "ru": "«Hon hade skrivit boken innan hon fyllde tjugo» — какое это время?",
+        "en": "\"Hon hade skrivit boken innan hon fyllde tjugo\" — which tense is this?"
+      },
+      "choices": [
+        { "ru": "Перфект (har + супин)", "en": "Perfect (har + supine)" },
+        { "ru": "Плюсквамперфект", "en": "Pluperfect" },
+        { "ru": "Простой претерит", "en": "Simple preterite" },
+        { "ru": "Футурум (ska)", "en": "Future (ska)" }
+      ],
       "answer": 1,
-      "explanation": { "ru": "hade + супин = плюсквамперфект: событие произошло раньше другого события в прошлом.", "en": "hade + supine = pluperfect: the event happened before another past event." }
+      "explanation": {
+        "ru": "hade + супин = плюсквамперфект: событие произошло раньше другого события в прошлом.",
+        "en": "hade + supine = pluperfect: the event happened before another past event."
+      }
     },
     {
       "id": "mc-3",
       "type": "mc",
       "difficulty": 2,
       "prompt": { "ru": "Чем «kommer att regna» отличается от «ska regna»?", "en": "How does \"kommer att regna\" differ from \"ska regna\"?" },
-      "choices": ["Ничем, это просто стилистические варианты", "kommer att — прогноз, ska — план или намерение", "kommer att используется только в прошлом", "ska — прогноз, kommer att — план или намерение"],
+      "choices": [
+        { "ru": "Ничем, это просто стилистические варианты", "en": "No difference, they are just stylistic variants" },
+        { "ru": "kommer att — прогноз, ska — план или намерение", "en": "kommer att is a forecast, ska is a plan or intention" },
+        { "ru": "kommer att используется только в прошлом", "en": "kommer att is used only in the past" },
+        { "ru": "ska — прогноз, kommer att — план или намерение", "en": "ska is a forecast, kommer att is a plan or intention" }
+      ],
       "answer": 1
     },
     {
       "id": "mc-4",
       "type": "mc",
       "difficulty": 2,
-      "prompt": { "ru": "Какой из трёх типов пассива описывает уже достигнутое состояние/результат?", "en": "Which of the three passive types describes an already-reached state/result?" },
-      "choices": ["-s-пассив (skrivs)", "bli-пассив (blir skriven)", "vara-пассив (är skriven)", "Все три одинаковы"],
+      "prompt": {
+        "ru": "Какой из трёх типов пассива описывает уже достигнутое состояние/результат?",
+        "en": "Which of the three passive types describes an already-reached state/result?"
+      },
+      "choices": [
+        { "ru": "-s-пассив (skrivs)", "en": "-s-passive (skrivs)" },
+        { "ru": "bli-пассив (blir skriven)", "en": "bli-passive (blir skriven)" },
+        { "ru": "vara-пассив (är skriven)", "en": "vara-passive (är skriven)" },
+        { "ru": "Все три одинаковы", "en": "All three are the same" }
+      ],
       "answer": 2
     },
     {
@@ -43,15 +75,34 @@
       "type": "mc",
       "difficulty": 2,
       "prompt": { "ru": "Что такое «vore»?", "en": "What is \"vore\"?" },
-      "choices": ["Книжная форма претерита от «vara», равнозначная «var»", "Сослагательное наклонение от «vara», равнозначное «skulle vara»", "Пассивная форма от «vara» в значении «быть сделанным»", "Диалектная форма «var» в южной разговорной речи"],
+      "choices": [
+        { "ru": "Книжная форма претерита от «vara», равнозначная «var»", "en": "A formal preterite form of \"vara\", equal to \"var\"" },
+        { "ru": "Сослагательное наклонение от «vara», равнозначное «skulle vara»", "en": "The subjunctive of \"vara\", equal to \"skulle vara\"" },
+        { "ru": "Пассивная форма от «vara» в значении «быть сделанным»", "en": "The passive form of \"vara\" meaning \"to be done\"" },
+        { "ru": "Диалектная форма «var» в южной разговорной речи", "en": "A dialectal form of \"var\" in southern colloquial speech" }
+      ],
       "answer": 1
     },
     {
       "id": "mc-6",
       "type": "mc",
       "difficulty": 3,
-      "prompt": { "ru": "Что общего у глаголов «hoppas», «trivas», «minnas», «lyckas»?", "en": "What do \"hoppas\", \"trivas\", \"minnas\" and \"lyckas\" have in common?" },
-      "choices": ["Все они модальные и стоят перед инфинитивом без «att»", "Это депонентные глаголы: форма на -s, но значение не пассивное", "Все они неправильные: в претерите меняют корневую гласную", "Все они образуют пассив через «bli», а не через -s"],
+      "prompt": {
+        "ru": "Что общего у глаголов «hoppas», «trivas», «minnas», «lyckas»?",
+        "en": "What do \"hoppas\", \"trivas\", \"minnas\" and \"lyckas\" have in common?"
+      },
+      "choices": [
+        { "ru": "Все они модальные и стоят перед инфинитивом без «att»", "en": "They are all modal and stand before the infinitive without \"att\"" },
+        {
+          "ru": "Это депонентные глаголы: форма на -s, но значение не пассивное",
+          "en": "They are deponent verbs: an -s form with a non-passive meaning"
+        },
+        {
+          "ru": "Все они неправильные: в претерите меняют корневую гласную",
+          "en": "They are all irregular: they change the stem vowel in the preterite"
+        },
+        { "ru": "Все они образуют пассив через «bli», а не через -s", "en": "They all form the passive with \"bli\", not with -s" }
+      ],
       "answer": 1
     },
     {
@@ -59,7 +110,12 @@
       "type": "mc",
       "difficulty": 3,
       "prompt": { "ru": "Чем «måste» отличается от большинства других глаголов?", "en": "How does \"måste\" differ from most other verbs?" },
-      "choices": ["Нет инфинитива; одна форма и для настоящего, и для прошедшего", "Он выражает возможность, а не необходимость, как «kan»", "Он спрягается по лицам и числам, как обычные глаголы", "Он образует перфект через «bli», а не через «ha»"],
+      "choices": [
+        { "ru": "Нет инфинитива; одна форма и для настоящего, и для прошедшего", "en": "No infinitive; one form for both present and past" },
+        { "ru": "Он выражает возможность, а не необходимость, как «kan»", "en": "It expresses possibility, not necessity, like \"kan\"" },
+        { "ru": "Он спрягается по лицам и числам, как обычные глаголы", "en": "It is conjugated by person and number, like ordinary verbs" },
+        { "ru": "Он образует перфект через «bli», а не через «ha»", "en": "It forms the perfect with \"bli\", not with \"ha\"" }
+      ],
       "answer": 0
     },
     {
@@ -74,7 +130,7 @@
       "id": "tf-2",
       "type": "true-false",
       "difficulty": 2,
-      "prompt": { "ru": "«Böra» и «kunna» — оба модальные глаголы, но у «böra» супин «bort» встречается редко и только в книжном стиле.", "en": "\"Böra\" and \"kunna\" are both modal verbs, but \"böra\"'s supine \"bort\" is rare and only bookish." },
+      "prompt": { "ru": "«Böra» и «kunna» — оба модальные глаголы, но у «böra» супин «bort» встречается редко и только в книжном стиле.", "en": "\"Böra\" and \"kunna\" are both modal verbs, but \"böra\"'s supine \"bort\" is rare and only literary." },
       "answer": true
     },
     {
@@ -88,26 +144,30 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "Om jag ___ rik, skulle jag resa jorden runt. (сослагательное от vara)" },
-      "answer": ["vore"]
+      "prompt": { "sv": "Om jag ___ rik, skulle jag resa jorden runt." },
+      "answer": ["vore"],
+      "hint": { "ru": "сослагательное от vara", "en": "subjunctive of vara" }
     },
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "Jag ___ att allt går bra. (депонентный глагол, «надеяться»)" },
-      "answer": ["hoppas"]
+      "prompt": { "sv": "Jag ___ att allt går bra." },
+      "answer": ["hoppas"],
+      "hint": { "ru": "депонентный глагол, «надеяться»", "en": "deponent verb, \"to hope\"" }
     },
     {
       "id": "gap-3",
       "type": "gap",
-      "prompt": { "sv": "Boken ___ av en känd författare. (-s-пассив от skriva, настоящее время)" },
-      "answer": ["skrivs"]
+      "prompt": { "sv": "Boken ___ av en känd författare." },
+      "answer": ["skrivs"],
+      "hint": { "ru": "-s-пассив от skriva, настоящее время", "en": "-s-passive of skriva, present tense" }
     },
     {
       "id": "gap-4",
       "type": "gap",
-      "prompt": { "sv": "Hon ___ redan skrivit brevet när jag kom. (плюсквамперфект – вспомогательный глагол)" },
-      "answer": ["hade"]
+      "prompt": { "sv": "Hon ___ redan skrivit brevet när jag kom." },
+      "answer": ["hade"],
+      "hint": { "ru": "плюсквамперфект – вспомогательный глагол", "en": "pluperfect – auxiliary verb" }
     },
     {
       "id": "order-1",
@@ -123,10 +183,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь форму с её ролью в системе", "en": "Match the form with its role in the system" },
       "pairs": [
-        ["vore", "сослагательное наклонение / subjunctive"],
-        ["skrivs", "-s-пассив / -s passive"],
-        ["hade skrivit", "плюсквамперфект / pluperfect"],
-        ["skrivande", "презенс-партицип / present participle"]
+        ["vore", { "ru": "сослагательное наклонение / subjunctive", "en": "subjunctive" }],
+        ["skrivs", { "ru": "-s-пассив / -s passive", "en": "-s-passive" }],
+        ["hade skrivit", { "ru": "плюсквамперфект / pluperfect", "en": "pluperfect" }],
+        ["skrivande", { "ru": "презенс-партицип / present participle", "en": "present participle" }]
       ]
     }
   ]

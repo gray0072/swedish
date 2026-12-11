@@ -59,14 +59,14 @@
       "id": "match-1",
       "type": "match",
       "difficulty": 2,
-      "prompt": { "ru": "Сопоставь инфинитив с формой прошедшего времени", "en": "Match the infinitive with its past-tense form" },
+      "prompt": { "ru": "Сопоставь инфинитив с формой прошедшего времени", "en": "Match the infinitive with its preterite form" },
       "pairs": [
-        ["vara", "var"],
-        ["ha", "hade"],
-        ["gå", "gick"],
-        ["komma", "kom"],
-        ["säga", "sa"],
-        ["få", "fick"]
+        ["vara", { "ru": "var", "en": "var" }],
+        ["ha", { "ru": "hade", "en": "hade" }],
+        ["gå", { "ru": "gick", "en": "gick" }],
+        ["komma", { "ru": "kom", "en": "kom" }],
+        ["säga", { "ru": "sa", "en": "sa" }],
+        ["få", { "ru": "fick", "en": "fick" }]
       ]
     },
     {

@@ -15,7 +15,11 @@
       "id": "mc-2",
       "type": "mc",
       "prompt": { "ru": "Что значит «bygga på»?", "en": "What does \"bygga på\" mean?" },
-      "choices": ["основываться на / to be based on", "отличаться от / to differ from", "заканчиваться / to end"],
+      "choices": [
+        { "ru": "основываться на / to be based on", "en": "to be based on" },
+        { "ru": "отличаться от / to differ from", "en": "to differ from" },
+        { "ru": "заканчиваться / to end", "en": "to end" }
+      ],
       "answer": 0
     },
     {
@@ -80,10 +84,13 @@
       "type": "match",
       "prompt": { "ru": "Сопоставь фразу с переводом", "en": "Match the phrase with its translation" },
       "pairs": [
-        ["gemensamt för båda är att", "общее для обеих систем то, что / what both have in common is that"],
-        ["vara baserad på", "быть основанным на / to be based on"],
-        ["obligatorisk", "обязательный / compulsory"],
-        ["skolgång", "обучение в школе / schooling"]
+        [
+          "gemensamt för båda är att",
+          { "ru": "общее для обеих систем то, что / what both have in common is that", "en": "what both have in common is that" }
+        ],
+        ["vara baserad på", { "ru": "быть основанным на / to be based on", "en": "to be based on" }],
+        ["obligatorisk", { "ru": "обязательный / compulsory", "en": "compulsory" }],
+        ["skolgång", { "ru": "обучение в школе / schooling", "en": "schooling" }]
       ]
     },
     {

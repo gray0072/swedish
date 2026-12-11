@@ -19,7 +19,11 @@
       "id": "mc-2",
       "type": "mc",
       "prompt": { "ru": "Что значит «avslöja»?", "en": "What does \"avslöja\" mean?" },
-      "choices": ["выдавать, раскрывать (спойлер) / to give away", "рекомендовать / to recommend", "снимать (фильм) / to shoot (a film)"],
+      "choices": [
+        { "ru": "выдавать, раскрывать (спойлер) / to give away", "en": "to give away a spoiler" },
+        { "ru": "рекомендовать / to recommend", "en": "to recommend" },
+        { "ru": "снимать (фильм) / to shoot (a film)", "en": "to shoot (a film)" }
+      ],
       "answer": 0
     },
     {
@@ -48,10 +52,10 @@
       "type": "match",
       "prompt": { "ru": "Сопоставь слово с переводом", "en": "Match the word with its translation" },
       "pairs": [
-        ["recension", "рецензия / a review"],
-        ["skådespelare", "актёр / an actor"],
-        ["rekommendera", "рекомендовать / to recommend"],
-        ["tempo", "темп / pace"]
+        ["recension", { "ru": "рецензия / a review", "en": "review" }],
+        ["skådespelare", { "ru": "актёр / an actor", "en": "actor" }],
+        ["rekommendera", { "ru": "рекомендовать / to recommend", "en": "to recommend" }],
+        ["tempo", { "ru": "темп / pace", "en": "pace" }]
       ]
     },
     {

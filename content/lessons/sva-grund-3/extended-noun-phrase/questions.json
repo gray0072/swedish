@@ -43,26 +43,30 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "Den där ___ (stor) trädgården är fin. (en-слово, определённая группа)" },
-      "answer": ["stora"]
+      "prompt": { "sv": "Den där ___ (stor) trädgården är fin." },
+      "answer": ["stora"],
+      "hint": { "ru": "en-слово, определённая группа", "en": "en-word, definite phrase" }
     },
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "Det där ___ (gammal) huset ska rivas. (ett-слово, неправильная основа)" },
-      "answer": ["gamla"]
+      "prompt": { "sv": "Det där ___ (gammal) huset ska rivas." },
+      "answer": ["gamla"],
+      "hint": { "ru": "ett-слово, неправильная основа", "en": "ett-word, irregular stem" }
     },
     {
       "id": "gap-3",
       "type": "gap",
-      "prompt": { "sv": "De där ___ (vacker) husen ligger vid sjön. (множ. число)" },
-      "answer": ["vackra"]
+      "prompt": { "sv": "De där ___ (vacker) husen ligger vid sjön." },
+      "answer": ["vackra"],
+      "hint": { "ru": "множ. число", "en": "plural" }
     },
     {
       "id": "gap-4",
       "type": "gap",
-      "prompt": { "sv": "Det där lilla, gamla, vackra trähuset ___ ligger vid sjön är till salu. (относительное местоимение)" },
-      "answer": ["som"]
+      "prompt": { "sv": "Det där lilla, gamla, vackra trähuset ___ ligger vid sjön är till salu." },
+      "answer": ["som"],
+      "hint": { "ru": "относительное местоимение", "en": "relative pronoun" }
     },
     {
       "id": "tf-1",
@@ -108,10 +112,19 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь часть именной группы с её ролью", "en": "Match the part of the noun phrase with its role" },
       "pairs": [
-        ["den där / det där / de där", "указатель, задаёт определённость / determiner, sets definiteness"],
-        ["stora, gamla, vackra", "цепочка прилагательных, все на -a / chain of adjectives, all -a"],
-        ["trähuset", "существительное в определённой форме / noun in the definite form"],
-        ["som ligger vid sjön", "придаточное, относится ко всей группе / relative clause, refers to the whole phrase"]
+        [
+          "den där / det där / de där",
+          { "ru": "указатель, задаёт определённость / determiner, sets definiteness", "en": "determiner, sets definiteness" }
+        ],
+        ["stora, gamla, vackra", { "ru": "цепочка прилагательных, все на -a / chain of adjectives, all -a", "en": "chain of adjectives, all -a" }],
+        ["trähuset", { "ru": "существительное в определённой форме / noun in the definite form", "en": "noun in the definite form" }],
+        [
+          "som ligger vid sjön",
+          {
+            "ru": "придаточное, относится ко всей группе / relative clause, refers to the whole phrase",
+            "en": "relative clause, refers to the whole phrase"
+          }
+        ]
       ]
     }
   ]

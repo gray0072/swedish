@@ -10,7 +10,12 @@
       "type": "mc",
       "difficulty": 1,
       "prompt": { "ru": "Как строится плюсквамперфект?", "en": "How is the pluperfect built?" },
-      "choices": ["hade + супин", "har + супин", "ska + инфинитив", "просто основа глагола"],
+      "choices": [
+        { "ru": "hade + супин", "en": "hade + supine" },
+        { "ru": "har + супин", "en": "har + supine" },
+        { "ru": "ska + инфинитив", "en": "ska + infinitive" },
+        { "ru": "просто основа глагола", "en": "just the verb stem" }
+      ],
       "answer": 0
     },
     {
@@ -25,9 +30,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag ___ glömt nyckeln hemma. (плюсквамперфект)" },
+      "prompt": { "sv": "Jag ___ glömt nyckeln hemma." },
       "answer": ["hade"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "плюсквамперфект", "en": "pluperfect" }
     },
     {
       "id": "order-1",
@@ -43,10 +49,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слово с переводом", "en": "Match the word with its translation" },
       "pairs": [
-        ["redan", "уже"],
-        ["innan", "до того как"],
-        ["glömma", "забывать"],
-        ["hinna", "успевать"]
+        ["redan", { "ru": "уже", "en": "already" }],
+        ["innan", { "ru": "до того как", "en": "before" }],
+        ["glömma", { "ru": "забывать", "en": "to forget" }],
+        ["hinna", { "ru": "успевать", "en": "to make it in time, to have time" }]
       ]
     },
     {

@@ -63,10 +63,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь модальный глагол с его значением", "en": "Match the modal verb with its meaning" },
       "pairs": [
-        ["vill", "хотеть"],
-        ["kan", "мочь, уметь"],
-        ["måste", "быть должным"],
-        ["får", "иметь разрешение"]
+        ["vill", { "ru": "хотеть", "en": "to want to" }],
+        ["kan", { "ru": "мочь, уметь", "en": "can, to be able to" }],
+        ["måste", { "ru": "быть должным", "en": "to have to" }],
+        ["får", { "ru": "иметь разрешение", "en": "to be allowed to" }]
       ]
     },
     {

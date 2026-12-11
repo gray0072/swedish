@@ -62,10 +62,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь настоящее время и претерит", "en": "Match the present tense with the preterite" },
       "pairs": [
-        ["kan", "kunde"],
-        ["vill", "ville"],
-        ["ska", "skulle"],
-        ["får", "fick"]
+        ["kan", { "ru": "kunde", "en": "kunde" }],
+        ["vill", { "ru": "ville", "en": "ville" }],
+        ["ska", { "ru": "skulle", "en": "skulle" }],
+        ["får", { "ru": "fick", "en": "fick" }]
       ]
     },
     {

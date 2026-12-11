@@ -39,10 +39,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["krok", "крючок (начало текста)"],
-        ["tes", "тезис"],
-        ["belägg", "доказательство"],
-        ["analys", "анализ"]
+        ["krok", { "ru": "крючок (начало текста)", "en": "hook (the start of a text)" }],
+        ["tes", { "ru": "тезис", "en": "thesis" }],
+        ["belägg", { "ru": "доказательство", "en": "evidence, proof" }],
+        ["analys", { "ru": "анализ", "en": "analysis" }]
       ]
     },
     {
@@ -51,10 +51,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["motargument", "контраргумент"],
-        ["bemötande", "опровержение"],
-        ["disposition", "структура текста"],
-        ["ämnesmening", "тематическое предложение"]
+        ["motargument", { "ru": "контраргумент", "en": "counter-argument" }],
+        ["bemötande", { "ru": "опровержение", "en": "rebuttal" }],
+        ["disposition", { "ru": "структура текста", "en": "text structure" }],
+        ["ämnesmening", { "ru": "тематическое предложение", "en": "topic sentence" }]
       ]
     },
     {
@@ -97,25 +97,28 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "En stark ___ fångar läsarens uppmärksamhet direkt. (крючок)" },
+      "prompt": { "sv": "En stark ___ fångar läsarens uppmärksamhet direkt." },
       "answer": ["krok"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "крючок", "en": "hook" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag ___ det argumentet genom att visa nya siffror. (опровергаю)" },
+      "prompt": { "sv": "Jag ___ det argumentet genom att visa nya siffror." },
       "answer": ["bemöter"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "опровергаю", "en": "I rebut" }
     },
     {
       "id": "gap-3",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "___ visar detta att frågan är mer komplex än den verkar. (в заключение)" },
+      "prompt": { "sv": "___ visar detta att frågan är mer komplex än den verkar." },
       "answer": ["Sammanfattningsvis"],
-      "acceptAlso": ["sammanfattningsvis"]
+      "acceptAlso": ["sammanfattningsvis"],
+      "hint": { "ru": "в заключение", "en": "in conclusion" }
     },
     {
       "id": "mc-1",
@@ -125,7 +128,12 @@
         "ru": "Что должно идти после ämnesmening (тематического предложения) в абзаце?",
         "en": "What should come after the ämnesmening (topic sentence) in a paragraph?"
       },
-      "choices": ["belägg и analys", "новый tes", "ещё одна krok", "заключение всего эссе"],
+      "choices": [
+        { "ru": "belägg и analys", "en": "belägg and analys" },
+        { "ru": "новый tes", "en": "a new tes" },
+        { "ru": "ещё одна krok", "en": "another krok" },
+        { "ru": "заключение всего эссе", "en": "a conclusion of the whole essay" }
+      ],
       "answer": 0
     },
     {
@@ -147,7 +155,12 @@
         "ru": "Что делает хорошее заключение помимо повторения тезиса?",
         "en": "What does a good conclusion do besides restating the thesis?"
       },
-      "choices": ["делает более широкий вывод или задаёт новый вопрос", "полностью повторяет введение", "добавляет новый контраргумент без опровержения", "перечисляет все использованные источники"],
+      "choices": [
+        { "ru": "делает более широкий вывод или задаёт новый вопрос", "en": "draws a broader conclusion or raises a new question" },
+        { "ru": "полностью повторяет введение", "en": "repeats the introduction in full" },
+        { "ru": "добавляет новый контраргумент без опровержения", "en": "adds a new counterargument without a rebuttal" },
+        { "ru": "перечисляет все использованные источники", "en": "lists all the sources used" }
+      ],
       "answer": 0
     }
   ]

@@ -41,7 +41,11 @@
       "id": "mc-4",
       "type": "mc",
       "prompt": { "ru": "Что такое «folkhälsa»?", "en": "What is \"folkhälsa\"?" },
-      "choices": ["общественное здоровье населения", "здоровье одного пациента", "медицинская страховка"],
+      "choices": [
+        { "ru": "общественное здоровье населения", "en": "the public health of the population" },
+        { "ru": "здоровье одного пациента", "en": "the health of a single patient" },
+        { "ru": "медицинская страховка", "en": "health insurance" }
+      ],
       "answer": 0
     },
     {
@@ -85,17 +89,21 @@
       "type": "match",
       "prompt": { "ru": "Сопоставь термин с определением", "en": "Match the term with its definition" },
       "pairs": [
-        ["socialförsäkring", "система гос. выплат / system of state payments"],
-        ["högkostnadsskydd", "лимит расходов пациента / cap on patient costs"],
-        ["folkhälsa", "здоровье населения / population health"],
-        ["vårdgaranti", "гарантия сроков ожидания / waiting-time guarantee"]
+        ["socialförsäkring", { "ru": "система гос. выплат / system of state payments", "en": "system of state payments" }],
+        ["högkostnadsskydd", { "ru": "лимит расходов пациента / cap on patient costs", "en": "cap on patient costs" }],
+        ["folkhälsa", { "ru": "здоровье населения / population health", "en": "population health" }],
+        ["vårdgaranti", { "ru": "гарантия сроков ожидания / waiting-time guarantee", "en": "waiting-time guarantee" }]
       ]
     },
     {
       "id": "mc-5",
       "type": "mc",
       "prompt": { "ru": "Что значит «vårdgaranti»?", "en": "What does \"vårdgaranti\" mean?" },
-      "choices": ["гарантия максимального времени ожидания", "гарантия бесплатных лекарств для всех", "гарантия выбора врача по желанию"],
+      "choices": [
+        { "ru": "гарантия максимального времени ожидания", "en": "a guarantee of a maximum waiting time" },
+        { "ru": "гарантия бесплатных лекарств для всех", "en": "a guarantee of free medicine for everyone" },
+        { "ru": "гарантия выбора врача по желанию", "en": "a guarantee of choosing a doctor at will" }
+      ],
       "answer": 0
     }
   ]

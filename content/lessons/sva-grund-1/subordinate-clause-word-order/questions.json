@@ -144,10 +144,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь союз с переводом", "en": "Match the conjunction with its translation" },
       "pairs": [
-        ["att", "что (союз)"],
-        ["eftersom", "так как"],
-        ["om", "если"],
-        ["när", "когда"]
+        ["att", { "ru": "что (союз)", "en": "that (conjunction)" }],
+        ["eftersom", { "ru": "так как", "en": "since" }],
+        ["om", { "ru": "если", "en": "if" }],
+        ["när", { "ru": "когда", "en": "when" }]
       ]
     }
   ]

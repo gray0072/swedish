@@ -28,23 +28,26 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "möjlig → ___ (невозможный)" },
+      "prompt": { "sv": "möjlig → ___" },
       "answer": ["omöjlig"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "невозможный", "en": "impossible" }
     },
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "läsa → ___ (можно прочитать)" },
+      "prompt": { "sv": "läsa → ___" },
       "answer": ["läsbar"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "можно прочитать", "en": "can be read" }
     },
     {
       "id": "gap-3",
       "type": "gap",
-      "prompt": { "sv": "hopp → ___ (безнадёжный)" },
+      "prompt": { "sv": "hopp → ___" },
       "answer": ["hopplös"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "безнадёжный", "en": "hopeless" }
     },
     {
       "id": "tf-1",
@@ -58,10 +61,10 @@
       "type": "match",
       "prompt": { "ru": "Сопоставь корень с производным словом", "en": "Match the root with the derived word" },
       "pairs": [
-        ["fara (сущ.)", "farlig"],
-        ["hopp", "hopplös"],
-        ["läsa", "läsbar"],
-        ["möjlig", "omöjlig"]
+        [{ "ru": "fara (сущ.)", "en": "fara (noun)" }, { "ru": "farlig", "en": "farlig" }],
+        ["hopp", { "ru": "hopplös", "en": "hopplös" }],
+        ["läsa", { "ru": "läsbar", "en": "läsbar" }],
+        ["möjlig", { "ru": "omöjlig", "en": "omöjlig" }]
       ]
     },
     {

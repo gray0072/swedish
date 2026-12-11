@@ -33,7 +33,7 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag ___ choklad. (нравится, разговорное)" },
+      "prompt": { "sv": "Jag ___ choklad." },
       "answer": ["gillar"],
       "acceptAlso": [],
       "hint": { "ru": "разговорное «нравится»", "en": "casual \"to like\"" }
@@ -42,10 +42,10 @@
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Hon ___ att laga mat. (обожает)" },
+      "prompt": { "sv": "Hon ___ att laga mat." },
       "answer": ["älskar"],
       "acceptAlso": [],
-      "hint": { "ru": "сильнейшее чувство", "en": "strongest feeling" }
+      "hint": { "ru": "сильнейшее чувство (обожает)", "en": "strongest feeling (adores)" }
     },
     {
       "id": "order-1",
@@ -61,10 +61,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь глагол симпатии с силой чувства", "en": "Match the liking verb with its intensity" },
       "pairs": [
-        ["tycker om", "нейтрально"],
-        ["gillar", "разговорно"],
-        ["älskar", "очень сильно"],
-        ["hatar", "противоположность (ненавидеть)"]
+        ["tycker om", { "ru": "нейтрально", "en": "neutral" }],
+        ["gillar", { "ru": "разговорно", "en": "colloquial" }],
+        ["älskar", { "ru": "очень сильно", "en": "very strongly" }],
+        ["hatar", { "ru": "противоположность (ненавидеть)", "en": "the opposite (to hate)" }]
       ]
     },
     {

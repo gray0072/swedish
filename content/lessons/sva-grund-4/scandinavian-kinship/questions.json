@@ -8,14 +8,25 @@
       "id": "mc-1",
       "type": "mc",
       "prompt": { "ru": "Какие языки называют «grannspråk» Швеции?", "en": "Which languages are called Sweden's \"grannspråk\"?" },
-      "choices": ["датский и норвежский", "немецкий и голландский", "финский и исландский"],
+      "choices": [
+        { "ru": "датский и норвежский", "en": "Danish and Norwegian" },
+        { "ru": "немецкий и голландский", "en": "German and Dutch" },
+        { "ru": "финский и исландский", "en": "Finnish and Icelandic" }
+      ],
       "answer": 0
     },
     {
       "id": "mc-2",
       "type": "mc",
-      "prompt": { "ru": "Какой из скандинавских языков большинству шведов труднее всего понимать на слух?", "en": "Which Scandinavian language is hardest for most Swedes to understand by ear?" },
-      "choices": ["датский", "норвежский", "исландский"],
+      "prompt": {
+        "ru": "Какой из скандинавских языков большинству шведов труднее всего понимать на слух?",
+        "en": "Which Scandinavian language is hardest for most Swedes to understand by ear?"
+      },
+      "choices": [
+        { "ru": "датский", "en": "Danish" },
+        { "ru": "норвежский", "en": "Norwegian" },
+        { "ru": "исландский", "en": "Icelandic" }
+      ],
       "answer": 0
     },
     {
@@ -81,10 +92,10 @@
       "type": "match",
       "prompt": { "ru": "Сопоставь слово с переводом", "en": "Match the word with its translation" },
       "pairs": [
-        ["grannspråk", "язык-сосед / neighbour language"],
-        ["falska vänner", "ложные друзья / false friends"],
-        ["uttal", "произношение / pronunciation"],
-        ["germanska språk", "германские языки / Germanic languages"]
+        ["grannspråk", { "ru": "язык-сосед / neighbour language", "en": "neighbor language" }],
+        ["falska vänner", { "ru": "ложные друзья / false friends", "en": "false friends" }],
+        ["uttal", { "ru": "произношение / pronunciation", "en": "pronunciation" }],
+        ["germanska språk", { "ru": "германские языки / Germanic languages", "en": "Germanic languages" }]
       ]
     },
     {
@@ -92,9 +103,9 @@
       "type": "mc",
       "prompt": { "ru": "Что такое «grannspråksförståelse»?", "en": "What is \"grannspråksförståelse\"?" },
       "choices": [
-        { "ru": "понимание близкородственных соседних языков", "en": "understanding closely related neighbouring languages" },
-        { "ru": "официальный перевод законов соседних стран", "en": "the official translation of neighbouring countries' laws" },
-        { "ru": "изучение истории соседней страны", "en": "the study of a neighbouring country's history" }
+        { "ru": "понимание близкородственных соседних языков", "en": "understanding closely related neighboring languages" },
+        { "ru": "официальный перевод законов соседних стран", "en": "the official translation of neighboring countries' laws" },
+        { "ru": "изучение истории соседней страны", "en": "the study of a neighboring country's history" }
       ],
       "answer": 0
     }

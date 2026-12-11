@@ -30,10 +30,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["sömnbrist", "недостаток сна"],
-        ["återhämtning", "восстановление"],
-        ["stillasittande", "сидячий"],
-        ["koppla av", "расслабляться"]
+        ["sömnbrist", { "ru": "недостаток сна", "en": "sleep deprivation" }],
+        ["återhämtning", { "ru": "восстановление", "en": "recovery" }],
+        ["stillasittande", { "ru": "сидячий", "en": "sedentary" }],
+        ["koppla av", { "ru": "расслабляться", "en": "to relax, to unwind" }]
       ]
     },
     {
@@ -82,17 +82,19 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "God ___ är grunden för återhämtning. (сон)" },
+      "prompt": { "sv": "God ___ är grunden för återhämtning." },
       "answer": ["sömn"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "сон", "en": "sleep" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Man bör ___ för mycket socker. (избегать)" },
+      "prompt": { "sv": "Man bör ___ för mycket socker." },
       "answer": ["undvika"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "избегать", "en": "avoid" }
     },
     {
       "id": "mc-1",

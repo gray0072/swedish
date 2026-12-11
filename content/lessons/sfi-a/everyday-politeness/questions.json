@@ -11,10 +11,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь реплику и ответ на неё", "en": "Match the line with its reply" },
       "pairs": [
-        ["Tack så mycket!", "Varsågod!"],
-        ["Förlåt, jag är sen.", "Ingen fara."],
-        ["Ursäkta, var är toaletten?", "Där borta."],
-        ["Kan jag få en kaffe?", "Varsågod."]
+        ["Tack så mycket!", { "ru": "Varsågod!", "en": "Varsågod!" }],
+        ["Förlåt, jag är sen.", { "ru": "Ingen fara.", "en": "Ingen fara." }],
+        ["Ursäkta, var är toaletten?", { "ru": "Där borta.", "en": "Där borta." }],
+        ["Kan jag få en kaffe?", { "ru": "Varsågod.", "en": "Varsågod." }]
       ]
     },
     {

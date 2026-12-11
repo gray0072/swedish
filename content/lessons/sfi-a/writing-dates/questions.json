@@ -48,10 +48,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь число с порядковым числительным", "en": "Match the number with its ordinal" },
       "pairs": [
-        ["1", "första"],
-        ["3", "tredje"],
-        ["8", "åttonde"],
-        ["31", "trettioförsta"]
+        ["1", { "ru": "första", "en": "första" }],
+        ["3", { "ru": "tredje", "en": "tredje" }],
+        ["8", { "ru": "åttonde", "en": "åttonde" }],
+        ["31", { "ru": "trettioförsta", "en": "trettioförsta" }]
       ]
     },
     {
@@ -76,9 +76,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Idag är det ___ sjunde september. (маленькое слово перед числом / the little word before the number)" },
+      "prompt": { "sv": "Idag är det ___ sjunde september." },
       "answer": ["den"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "маленькое слово перед числом", "en": "the little word before the number" }
     },
     {
       "id": "listen-1",

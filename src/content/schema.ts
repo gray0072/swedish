@@ -224,15 +224,38 @@ export const orderQuestionSchema = z.object({
   ...baseQuestion,
   type: z.literal('order'),
   prompt: localizedStringSchema,
-  tokens: z.array(z.string()).min(2),
+  // Swedish words as plain strings; a LocalizedString only where a token is a translation
+  // (the one question that orders the parts of an essay by their Russian/English names).
+  tokens: z.array(choiceSchema).min(2),
   answer: z.array(z.number().int().nonnegative()),
 });
+
+// A pair is [left, right]. Usually left is a Swedish string and right is its translation, a
+// LocalizedString ({ ru, en }) that follows the interface language; a pair that matches a Russian/English
+// description to a Swedish phrase puts the LocalizedString on the left. The old plain-string form (a
+// Russian text) still parses, so a lesson that is not migrated yet, or a run saved before the change,
+// keeps working. `en` is required of finished content by scripts/validate-content.ts, not by the schema.
+export const matchPairSchema = z.tuple([choiceSchema, choiceSchema]);
+export type MatchPair = z.infer<typeof matchPairSchema>;
+
+/** One side of a pair in the study language (an old plain string renders as it is). */
+export function resolvePairNative(native: Choice, lang: StudyLanguage): string {
+  return resolveChoice(native, lang);
+}
+
+/**
+ * What two right-hand sides are compared by: the Russian text (the old plain string is that text),
+ * so pairs that share a translation (en/ett) stay interchangeable in either interface language.
+ */
+export function pairNativeKey(native: Choice): string {
+  return typeof native === 'string' ? native : (native.ru ?? native.en ?? native.sv ?? '');
+}
 
 export const matchQuestionSchema = z.object({
   ...baseQuestion,
   type: z.literal('match'),
   prompt: localizedStringSchema,
-  pairs: z.array(z.tuple([z.string(), z.string()])).min(2),
+  pairs: z.array(matchPairSchema).min(2),
 });
 
 export const listenQuestionSchema = z.object({

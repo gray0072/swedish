@@ -27,10 +27,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь снаряжение с переводом", "en": "Match the equipment with its translation" },
       "pairs": [
-        ["hjälm", "каска"],
-        ["skyddsglasögon", "защитные очки"],
-        ["brandsläckare", "огнетушитель"],
-        ["förbandslåda", "аптечка первой помощи"]
+        ["hjälm", { "ru": "каска", "en": "helmet" }],
+        ["skyddsglasögon", { "ru": "защитные очки", "en": "safety goggles" }],
+        ["brandsläckare", { "ru": "огнетушитель", "en": "fire extinguisher" }],
+        ["förbandslåda", { "ru": "аптечка первой помощи", "en": "first-aid kit" }]
       ]
     },
     {
@@ -61,9 +61,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Du måste ___ en olycka direkt. (сообщить)" },
+      "prompt": { "sv": "Du måste ___ en olycka direkt." },
       "answer": ["rapportera"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "сообщить", "en": "report" }
     },
     {
       "id": "mc-1",

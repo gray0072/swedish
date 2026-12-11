@@ -28,10 +28,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь еду и время дня", "en": "Match the meal with the time of day" },
       "pairs": [
-        ["frukost", "på morgonen"],
-        ["lunch", "klockan tolv"],
-        ["middag", "på kvällen"],
-        ["sova", "på natten"]
+        ["frukost", { "ru": "på morgonen", "en": "på morgonen" }],
+        ["lunch", { "ru": "klockan tolv", "en": "klockan tolv" }],
+        ["middag", { "ru": "på kvällen", "en": "på kvällen" }],
+        ["sova", { "ru": "på natten", "en": "på natten" }]
       ]
     },
     {

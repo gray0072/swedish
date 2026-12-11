@@ -28,10 +28,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь страну и язык", "en": "Match the country with its language" },
       "pairs": [
-        ["Tyskland", "tyska"],
-        ["Polen", "polska"],
-        ["Turkiet", "turkiska"],
-        ["Somalia", "somaliska"]
+        ["Tyskland", { "ru": "tyska", "en": "tyska" }],
+        ["Polen", { "ru": "polska", "en": "polska" }],
+        ["Turkiet", { "ru": "turkiska", "en": "turkiska" }],
+        ["Somalia", { "ru": "somaliska", "en": "somaliska" }]
       ]
     },
     {

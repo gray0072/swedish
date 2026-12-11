@@ -26,24 +26,34 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "___ jobbar jag. (сегодня, в начале предложения)" },
+      "prompt": { "sv": "___ jobbar jag." },
       "answer": ["Idag"],
-      "acceptAlso": ["idag"]
+      "acceptAlso": ["idag"],
+      "hint": { "ru": "сегодня, в начале предложения", "en": "today, at the start of the sentence" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "Jag är hemma ___. (завтра)" },
+      "prompt": { "sv": "Jag är hemma ___." },
       "answer": ["imorgon"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "завтра", "en": "tomorrow" }
     },
     {
       "id": "mc-1",
       "type": "mc",
       "difficulty": 2,
-      "prompt": { "ru": "«Imorgon» стоит в начале предложения. Что идёт сразу за ним?", "en": "\"Imorgon\" opens the sentence. What comes right after it?" },
-      "choices": ["слово действия (например, är, jobbar)", "подлежащее (например, jag, vi)", "вопросительное слово (например, vad)", "ещё одно слово времени (idag, nu)"],
+      "prompt": {
+        "ru": "«Imorgon» стоит в начале предложения. Что идёт сразу за ним?",
+        "en": "\"Imorgon\" opens the sentence. What comes right after it?"
+      },
+      "choices": [
+        { "ru": "слово действия (например, är, jobbar)", "en": "the action word (e.g. är, jobbar)" },
+        { "ru": "подлежащее (например, jag, vi)", "en": "the subject (e.g. jag, vi)" },
+        { "ru": "вопросительное слово (например, vad)", "en": "a question word (e.g. vad)" },
+        { "ru": "ещё одно слово времени (idag, nu)", "en": "another time word (idag, nu)" }
+      ],
       "answer": 0
     },
     {
@@ -74,10 +84,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь слово времени с переводом", "en": "Match the time word with its meaning" },
       "pairs": [
-        ["nu", "сейчас"],
-        ["idag", "сегодня"],
-        ["imorgon", "завтра"],
-        ["igår", "вчера"]
+        ["nu", { "ru": "сейчас", "en": "now" }],
+        ["idag", { "ru": "сегодня", "en": "today" }],
+        ["imorgon", { "ru": "завтра", "en": "tomorrow" }],
+        ["igår", { "ru": "вчера", "en": "yesterday" }]
       ]
     }
   ]

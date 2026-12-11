@@ -10,31 +10,63 @@
       "type": "mc",
       "difficulty": 1,
       "prompt": { "ru": "В каком жанре пассив встречается чаще всего?", "en": "In which genre is the passive most frequent?" },
-      "choices": ["Личное письмо старому другу", "Научный/инструктивный текст", "Разговорная речь в кафе", "Рассказ от первого лица"],
+      "choices": [
+        { "ru": "Личное письмо старому другу", "en": "A personal letter to an old friend" },
+        { "ru": "Научный/инструктивный текст", "en": "A scientific/instructional text" },
+        { "ru": "Разговорная речь в кафе", "en": "Colloquial speech in a café" },
+        { "ru": "Рассказ от первого лица", "en": "A first-person story" }
+      ],
       "answer": 1
     },
     {
       "id": "mc-2",
       "type": "mc",
       "difficulty": 2,
-      "prompt": { "ru": "В новостном репортаже, когда используется пассив, что часто называется?", "en": "In a news report, when the passive is used, what is often named?" },
-      "choices": ["Ничего, агент почти всегда опускается", "Агент — через предлог av", "Только время действия", "Только место действия"],
+      "prompt": {
+        "ru": "В новостном репортаже, когда используется пассив, что часто называется?",
+        "en": "In a news report, when the passive is used, what is often named?"
+      },
+      "choices": [
+        { "ru": "Ничего, агент почти всегда опускается", "en": "Nothing, the agent is almost always omitted" },
+        { "ru": "Агент — через предлог av", "en": "The agent, through the preposition av" },
+        { "ru": "Только время действия", "en": "Only the time of the action" },
+        { "ru": "Только место действия", "en": "Only the place of the action" }
+      ],
       "answer": 1
     },
     {
       "id": "mc-3",
       "type": "mc",
       "difficulty": 2,
-      "prompt": { "ru": "«Provet upphettas till hundra grader och rörs om» — какой это жанр?", "en": "\"Provet upphettas till hundra grader och rörs om\" — what genre is this?" },
-      "choices": ["Личная история из детства", "Научный/инструктивный текст", "Рекламный буклет с призывами", "Разговорная речь в кафе"],
+      "prompt": {
+        "ru": "«Provet upphettas till hundra grader och rörs om» — какой это жанр?",
+        "en": "\"Provet upphettas till hundra grader och rörs om\" — what genre is this?"
+      },
+      "choices": [
+        { "ru": "Личная история из детства", "en": "A personal childhood story" },
+        { "ru": "Научный/инструктивный текст", "en": "A scientific/instructional text" },
+        { "ru": "Рекламный буклет с призывами", "en": "An advertising brochure with calls to action" },
+        { "ru": "Разговорная речь в кафе", "en": "Colloquial speech in a café" }
+      ],
       "answer": 1
     },
     {
       "id": "mc-4",
       "type": "mc",
       "difficulty": 2,
-      "prompt": { "ru": "Почему в инструкции по опыту не называют, кто именно нагревает образец?", "en": "Why doesn't a lab instruction name who exactly heats the sample?" },
-      "choices": ["Потому что это грамматически невозможно", "Потому что важен сам процесс, а деятель обычно и так понятен", "Потому что инструкции всегда пишутся в активном залоге", "Потому что это запрещено правилами клара-språk"],
+      "prompt": {
+        "ru": "Почему в инструкции по опыту не называют, кто именно нагревает образец?",
+        "en": "Why doesn't a lab instruction name who exactly heats the sample?"
+      },
+      "choices": [
+        { "ru": "Потому что это грамматически невозможно", "en": "Because it is grammatically impossible" },
+        {
+          "ru": "Потому что важен сам процесс, а деятель обычно и так понятен",
+          "en": "Because the process itself matters, and the doer is usually clear anyway"
+        },
+        { "ru": "Потому что инструкции всегда пишутся в активном залоге", "en": "Because instructions are always written in the active voice" },
+        { "ru": "Потому что это запрещено правилами клара-språk", "en": "Because it is forbidden by the klarspråk rules" }
+      ],
       "answer": 1
     },
     {
@@ -42,7 +74,21 @@
       "type": "mc",
       "difficulty": 3,
       "prompt": { "ru": "Почему в личном рассказе пассив используется редко?", "en": "Why is the passive rare in personal narrative?" },
-      "choices": ["Потому что в шведском пассив запрещён в прошедшем времени", "Потому что рассказчику важно показать себя как действующее лицо, и он пишет активом", "Потому что личный рассказ всегда пишется в настоящем времени", "Потому что пассив используется только с неодушевлёнными существительными"],
+      "choices": [
+        { "ru": "Потому что в шведском пассив запрещён в прошедшем времени", "en": "Because the passive is forbidden in the past tense in Swedish" },
+        {
+          "ru": "Потому что рассказчику важно показать себя как действующее лицо, и он пишет активом",
+          "en": "Because the narrator wants to show themselves as the actor, so they use the active"
+        },
+        {
+          "ru": "Потому что личный рассказ всегда пишется в настоящем времени",
+          "en": "Because a personal story is always written in the present tense"
+        },
+        {
+          "ru": "Потому что пассив используется только с неодушевлёнными существительными",
+          "en": "Because the passive is used only with inanimate nouns"
+        }
+      ],
       "answer": 1
     },
     {
@@ -70,26 +116,30 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "Rapporten skrevs ___ forskare vid Lunds universitet. (агент в пассиве)" },
-      "answer": ["av"]
+      "prompt": { "sv": "Rapporten skrevs ___ forskare vid Lunds universitet." },
+      "answer": ["av"],
+      "hint": { "ru": "агент в пассиве", "en": "agent in the passive" }
     },
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "Data samlas ___ varje månad. (собирать данные – устойчивое выражение)" },
-      "answer": ["in"]
+      "prompt": { "sv": "Data samlas ___ varje månad." },
+      "answer": ["in"],
+      "hint": { "ru": "собирать данные – устойчивое выражение", "en": "to collect data – a fixed expression" }
     },
     {
       "id": "gap-3",
       "type": "gap",
-      "prompt": { "sv": "Provet ___ till hundra grader. (пассив от upphetta, настоящее время)" },
-      "answer": ["upphettas"]
+      "prompt": { "sv": "Provet ___ till hundra grader." },
+      "answer": ["upphettas"],
+      "hint": { "ru": "пассив от upphetta, настоящее время", "en": "passive of upphetta, present tense" }
     },
     {
       "id": "gap-4",
       "type": "gap",
-      "prompt": { "sv": "Beslutet ___ av regeringen efter förhandlingar. (пассив от fatta, прошедшее время)" },
-      "answer": ["fattades"]
+      "prompt": { "sv": "Beslutet ___ av regeringen efter förhandlingar." },
+      "answer": ["fattades"],
+      "hint": { "ru": "пассив от fatta, прошедшее время", "en": "passive of fatta, past tense" }
     },
     {
       "id": "order-1",
@@ -105,9 +155,18 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь жанр с типичной плотностью пассива", "en": "Match the genre with its typical passive density" },
       "pairs": [
-        ["новостной репортаж / news report", "средняя, агент часто назван / moderate, agent often stated"],
-        ["научный/инструктивный текст / scientific/instructional text", "высокая, агент почти всегда опущен / heavy, agent almost always omitted"],
-        ["личный рассказ / personal narrative", "низкая, обычно актив / low, active preferred"]
+        [
+          { "ru": "новостной репортаж / news report", "en": "news report" },
+          { "ru": "средняя, агент часто назван / moderate, agent often stated", "en": "moderate, agent often stated" }
+        ],
+        [
+          { "ru": "научный/инструктивный текст / scientific/instructional text", "en": "scientific/instructional text" },
+          { "ru": "высокая, агент почти всегда опущен / heavy, agent almost always omitted", "en": "heavy, agent almost always omitted" }
+        ],
+        [
+          { "ru": "личный рассказ / personal narrative", "en": "personal narrative" },
+          { "ru": "низкая, обычно актив / low, active preferred", "en": "low, active preferred" }
+        ]
       ]
     }
   ]

@@ -66,10 +66,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь оборот с типом обстоятельства", "en": "Match the phrase with its adverbial type" },
       "pairs": [
-        ["på grund av regnet", "orsak / cause"],
-        ["med stor glädje", "sätt / manner"],
-        ["under hela sommaren", "tid / time"],
-        ["till följd av kriget", "orsak / cause"]
+        ["på grund av regnet", { "ru": "orsak / cause", "en": "cause" }],
+        ["med stor glädje", { "ru": "sätt / manner", "en": "manner" }],
+        ["under hela sommaren", { "ru": "tid / time", "en": "time" }],
+        ["till följd av kriget", { "ru": "orsak / cause", "en": "cause" }]
       ]
     }
   ]

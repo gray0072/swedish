@@ -25,7 +25,7 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag ringer ___ jag kommer hem. (когда)" },
+      "prompt": { "sv": "Jag ringer ___ jag kommer hem." },
       "answer": ["när"],
       "acceptAlso": [],
       "hint": { "ru": "вопрос «когда»", "en": "asks \"when\"" }
@@ -34,10 +34,10 @@
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Hon talade tydligt ___ alla förstod. (так что)" },
+      "prompt": { "sv": "Hon talade tydligt ___ alla förstod." },
       "answer": ["så att"],
       "acceptAlso": [],
-      "hint": { "ru": "выражает результат/цель", "en": "expresses result/purpose" }
+      "hint": { "ru": "выражает результат/цель (так что)", "en": "expresses result/purpose (so that)" }
     },
     {
       "id": "tf-1",
@@ -63,10 +63,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь союз с его значением", "en": "Match the conjunction with its meaning" },
       "pairs": [
-        ["om", "если / ли"],
-        ["när", "когда"],
-        ["eftersom", "так как"],
-        ["så att", "так что"]
+        ["om", { "ru": "если / ли", "en": "if / whether" }],
+        ["när", { "ru": "когда", "en": "when" }],
+        ["eftersom", { "ru": "так как", "en": "since" }],
+        ["så att", { "ru": "так что", "en": "so that" }]
       ]
     },
     {

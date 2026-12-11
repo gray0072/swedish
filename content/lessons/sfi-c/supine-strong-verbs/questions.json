@@ -66,12 +66,12 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь инфинитив с супином", "en": "Match the infinitive with its supine" },
       "pairs": [
-        ["skriva", "skrivit"],
-        ["äta", "ätit"],
-        ["dricka", "druckit"],
-        ["sova", "sovit"],
-        ["ta", "tagit"],
-        ["se", "sett"]
+        ["skriva", { "ru": "skrivit", "en": "skrivit" }],
+        ["äta", { "ru": "ätit", "en": "ätit" }],
+        ["dricka", { "ru": "druckit", "en": "druckit" }],
+        ["sova", { "ru": "sovit", "en": "sovit" }],
+        ["ta", { "ru": "tagit", "en": "tagit" }],
+        ["se", { "ru": "sett", "en": "sett" }]
       ]
     },
     {

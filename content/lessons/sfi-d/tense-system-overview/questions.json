@@ -25,9 +25,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag ___ redan arbetat i tre år när jag flyttade hit. (плюсквамперфект от har)" },
+      "prompt": { "sv": "Jag ___ redan arbetat i tre år när jag flyttade hit." },
       "answer": ["hade"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "плюсквамперфект от har", "en": "pluperfect of har" }
     },
     {
       "id": "gap-2",
@@ -51,10 +52,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь время с его функцией", "en": "Match the tense with its function" },
       "pairs": [
-        ["presens", "сейчас или привычка"],
-        ["preteritum", "завершённое событие в прошлом"],
-        ["perfekt", "прошлое, связанное с настоящим"],
-        ["futurum", "будущее"]
+        ["presens", { "ru": "сейчас или привычка", "en": "now or habit" }],
+        ["preteritum", { "ru": "завершённое событие в прошлом", "en": "completed event in the past" }],
+        ["perfekt", { "ru": "прошлое, связанное с настоящим", "en": "past connected to the present" }],
+        ["futurum", { "ru": "будущее", "en": "future" }]
       ]
     },
     {

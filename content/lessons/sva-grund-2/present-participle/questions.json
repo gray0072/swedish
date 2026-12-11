@@ -88,10 +88,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь глагол с его причастием настоящего времени", "en": "Match the verb with its present participle" },
       "pairs": [
-        ["le", "leende"],
-        ["bo", "boende"],
-        ["studera", "studerande"],
-        ["ske", "skeende"]
+        ["le", { "ru": "leende", "en": "leende" }],
+        ["bo", { "ru": "boende", "en": "boende" }],
+        ["studera", { "ru": "studerande", "en": "studerande" }],
+        ["ske", { "ru": "skeende", "en": "skeende" }]
       ]
     },
     {
@@ -111,10 +111,13 @@
       "id": "gap-4",
       "type": "gap",
       "difficulty": 3,
-      "prompt": { "sv": "Många ___ läser på biblioteket. (studerande, мн.ч.)" },
+      "prompt": { "sv": "Många ___ läser på biblioteket." },
       "answer": ["studerande"],
       "acceptAlso": [],
-      "hint": { "ru": "Форма во мн.ч. совпадает с формой в ед.ч.", "en": "The plural form is identical to the singular." }
+      "hint": {
+        "ru": "Форма во мн.ч. совпадает с формой в ед.ч. (studerande, мн.ч.)",
+        "en": "The plural form is identical to the singular. (studerande, plural)"
+      }
     },
     {
       "id": "tf-4",

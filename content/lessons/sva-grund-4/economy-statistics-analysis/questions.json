@@ -37,7 +37,11 @@
       "id": "mc-4",
       "type": "mc",
       "prompt": { "ru": "Что значит «konjunktur»?", "en": "What does \"konjunktur\" mean?" },
-      "choices": ["экономическая конъюнктура", "процентная ставка", "государственный бюджет"],
+      "choices": [
+        { "ru": "экономическая конъюнктура", "en": "economic cycle" },
+        { "ru": "процентная ставка", "en": "interest rate" },
+        { "ru": "государственный бюджет", "en": "state budget" }
+      ],
       "answer": 0
     },
     {
@@ -81,17 +85,21 @@
       "type": "match",
       "prompt": { "ru": "Сопоставь фразу с её функцией", "en": "Match the phrase with its function" },
       "pairs": [
-        ["statistiken tyder på att", "интерпретация данных / interpreting data"],
-        ["en möjlig förklaring är", "объяснение / offering an explanation"],
-        ["det är svårt att säga säkert", "осторожность в выводах / being cautious"],
-        ["jämfört med föregående år", "сравнение / comparison"]
+        ["statistiken tyder på att", { "ru": "интерпретация данных / interpreting data", "en": "interpreting data" }],
+        ["en möjlig förklaring är", { "ru": "объяснение / offering an explanation", "en": "offering an explanation" }],
+        ["det är svårt att säga säkert", { "ru": "осторожность в выводах / being cautious", "en": "being cautious" }],
+        ["jämfört med föregående år", { "ru": "сравнение / comparison", "en": "comparison" }]
       ]
     },
     {
       "id": "mc-5",
       "type": "mc",
       "prompt": { "ru": "Что значит «slutsats»?", "en": "What does \"slutsats\" mean?" },
-      "choices": ["вывод, заключение", "источник данных", "погрешность"],
+      "choices": [
+        { "ru": "вывод, заключение", "en": "conclusion" },
+        { "ru": "источник данных", "en": "data source" },
+        { "ru": "погрешность", "en": "margin of error" }
+      ],
       "answer": 0
     }
   ]

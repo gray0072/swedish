@@ -25,19 +25,19 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Rabatten är femtio ___. (процентов)" },
+      "prompt": { "sv": "Rabatten är femtio ___." },
       "answer": ["procent"],
       "acceptAlso": ["Procent"],
-      "hint": { "ru": "%", "en": "%" }
+      "hint": { "ru": "процентов (%)", "en": "percent (%)" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "___ av kakan är kvar. (половина)" },
+      "prompt": { "sv": "___ av kakan är kvar." },
       "answer": ["Hälften"],
       "acceptAlso": ["hälften"],
-      "hint": { "ru": "half", "en": "half" }
+      "hint": { "ru": "половина", "en": "half" }
     },
     {
       "id": "order-1",
@@ -53,10 +53,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь число с его значением", "en": "Match the number with its meaning" },
       "pairs": [
-        ["hälften", "half"],
-        ["dubbelt", "double"],
-        ["en tredjedel", "a third"],
-        ["hundra procent", "one hundred percent"]
+        ["hälften", { "ru": "half", "en": "half" }],
+        ["dubbelt", { "ru": "double", "en": "double" }],
+        ["en tredjedel", { "ru": "a third", "en": "a third" }],
+        ["hundra procent", { "ru": "one hundred percent", "en": "one hundred percent" }]
       ]
     },
     {

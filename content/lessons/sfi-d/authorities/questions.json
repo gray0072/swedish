@@ -31,10 +31,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь ведомство с его переводом", "en": "Match the agency with its translation" },
       "pairs": [
-        ["Skatteverket", "Налоговое агентство"],
-        ["Försäkringskassan", "Агентство социального страхования"],
-        ["blankett", "бланк"],
-        ["ansökan", "заявление"]
+        ["Skatteverket", { "ru": "Налоговое агентство", "en": "the Swedish Tax Agency" }],
+        ["Försäkringskassan", { "ru": "Агентство социального страхования", "en": "the Swedish Social Insurance Agency" }],
+        ["blankett", { "ru": "бланк", "en": "form" }],
+        ["ansökan", { "ru": "заявление", "en": "application" }]
       ]
     },
     {
@@ -59,9 +59,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Du måste visa ___ när du hämtar paketet. (удостоверение личности)" },
+      "prompt": { "sv": "Du måste visa ___ när du hämtar paketet." },
       "answer": ["legitimation"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "удостоверение личности", "en": "ID" }
     },
     {
       "id": "mc-1",

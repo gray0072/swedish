@@ -31,10 +31,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь комнаты квартиры с переводом", "en": "Match the rooms of an apartment with their translation" },
       "pairs": [
-        ["kök", "кухня"],
-        ["badrum", "ванная"],
-        ["sovrum", "спальня"],
-        ["balkong", "балкон"]
+        ["kök", { "ru": "кухня", "en": "kitchen" }],
+        ["badrum", { "ru": "ванная", "en": "bathroom" }],
+        ["sovrum", { "ru": "спальня", "en": "bedroom" }],
+        ["balkong", { "ru": "балкон", "en": "balcony" }]
       ]
     },
     {
@@ -59,9 +59,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Vi skrev under ___ igår. (договор)" },
+      "prompt": { "sv": "Vi skrev under ___ igår." },
       "answer": ["kontraktet"],
-      "acceptAlso": ["kontrakt"]
+      "acceptAlso": ["kontrakt"],
+      "hint": { "ru": "договор", "en": "contract" }
     },
     {
       "id": "mc-1",

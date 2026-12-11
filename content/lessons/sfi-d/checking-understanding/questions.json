@@ -25,9 +25,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Det är kallt idag, ___? (не так ли)" },
+      "prompt": { "sv": "Det är kallt idag, ___?" },
       "answer": ["eller hur"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "не так ли", "en": "isn't that right" }
     },
     {
       "id": "order-1",
@@ -43,10 +44,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь фразу с переводом", "en": "Match the phrase with its translation" },
       "pairs": [
-        ["eller hur?", "не так ли?"],
-        ["va?", "что?"],
-        ["just det", "именно так"],
-        ["förstår du?", "ты понимаешь?"]
+        ["eller hur?", { "ru": "не так ли?", "en": "isn't that right?" }],
+        ["va?", { "ru": "что?", "en": "what?" }],
+        ["just det", { "ru": "именно так", "en": "exactly" }],
+        ["förstår du?", { "ru": "ты понимаешь?", "en": "do you understand?" }]
       ]
     },
     {

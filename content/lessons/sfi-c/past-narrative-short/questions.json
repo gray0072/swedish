@@ -27,10 +27,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь фразы с переводом", "en": "Match the phrases with their translation" },
       "pairs": [
-        ["jag åkte", "я поехал(а)"],
-        ["jag träffade", "я встретил(а)"],
-        ["jag handlade", "я делал(а) покупки"],
-        ["till slut", "в конце концов"]
+        ["jag åkte", { "ru": "я поехал(а)", "en": "I went (traveled)" }],
+        ["jag träffade", { "ru": "я встретил(а)", "en": "I met" }],
+        ["jag handlade", { "ru": "я делал(а) покупки", "en": "I shopped, I did the shopping" }],
+        ["till slut", { "ru": "в конце концов", "en": "in the end" }]
       ]
     },
     {
@@ -55,9 +55,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "___ handlade jag mat, och sedan lagade jag middag. (сначала)" },
+      "prompt": { "sv": "___ handlade jag mat, och sedan lagade jag middag." },
       "answer": ["Först"],
-      "acceptAlso": ["först"]
+      "acceptAlso": ["först"],
+      "hint": { "ru": "сначала", "en": "first" }
     },
     {
       "id": "mc-1",

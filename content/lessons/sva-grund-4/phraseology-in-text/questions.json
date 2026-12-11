@@ -112,10 +112,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь фразеологизм с его значением", "en": "Match the phrase with its meaning" },
       "pairs": [
-        ["dra nytta av", "извлекать пользу из / to benefit from"],
-        ["sätta fingret på", "точно указать на / to pinpoint"],
-        ["ta hänsyn till", "принимать во внимание / to take into account"],
-        ["lägga vikt vid", "придавать значение / to attach importance to"]
+        ["dra nytta av", { "ru": "извлекать пользу из / to benefit from", "en": "to benefit from" }],
+        ["sätta fingret på", { "ru": "точно указать на / to pinpoint", "en": "to pinpoint" }],
+        ["ta hänsyn till", { "ru": "принимать во внимание / to take into account", "en": "to take into account" }],
+        ["lägga vikt vid", { "ru": "придавать значение / to attach importance to", "en": "to attach importance to" }]
       ]
     }
   ]

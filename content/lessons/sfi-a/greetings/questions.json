@@ -37,10 +37,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь приветствия с переводом", "en": "Match the greetings with their translation" },
       "pairs": [
-        ["Hej då", "Пока"],
-        ["Vi ses", "Увидимся"],
-        ["God natt", "Спокойной ночи"],
-        ["Tack", "Спасибо"]
+        ["Hej då", { "ru": "Пока", "en": "Bye" }],
+        ["Vi ses", { "ru": "Увидимся", "en": "See you" }],
+        ["God natt", { "ru": "Спокойной ночи", "en": "Good night" }],
+        ["Tack", { "ru": "Спасибо", "en": "Thanks" }]
       ]
     },
     {

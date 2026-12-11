@@ -31,10 +31,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слово с переводом", "en": "Match the word with its translation" },
       "pairs": [
-        ["utvecklingssamtal", "развитийная беседа"],
-        ["läxa", "домашнее задание"],
-        ["betyg", "оценка"],
-        ["mentor", "наставник"]
+        ["utvecklingssamtal", { "ru": "развитийная беседа", "en": "parent-teacher conference" }],
+        ["läxa", { "ru": "домашнее задание", "en": "homework (assignment)" }],
+        ["betyg", { "ru": "оценка", "en": "grade" }],
+        ["mentor", { "ru": "наставник", "en": "mentor" }]
       ]
     },
     {
@@ -59,17 +59,19 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Läraren pratade om barnets styrkor och ___. (слабые стороны)" },
+      "prompt": { "sv": "Läraren pratade om barnets styrkor och ___." },
       "answer": ["svagheter"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "слабые стороны", "en": "weaknesses" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "Gör han ___ varje dag? (домашние задания)" },
+      "prompt": { "sv": "Gör han ___ varje dag?" },
       "answer": ["läxorna"],
-      "acceptAlso": ["läxor"]
+      "acceptAlso": ["läxor"],
+      "hint": { "ru": "домашние задания", "en": "homework" }
     },
     {
       "id": "mc-1",

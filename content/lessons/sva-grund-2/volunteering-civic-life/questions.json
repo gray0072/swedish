@@ -20,15 +20,19 @@
       "id": "mc-2",
       "type": "mc",
       "prompt": { "ru": "Что означает «engagera sig»?", "en": "What does \"engagera sig\" mean?" },
-      "choices": ["вовлекаться, участвовать / to get involved", "отказываться от дела / to give up a task", "знакомиться с соседями / to meet neighbours"],
+      "choices": [
+        { "ru": "вовлекаться, участвовать / to get involved", "en": "to get involved" },
+        { "ru": "отказываться от дела / to give up a task", "en": "to give up a task" },
+        { "ru": "знакомиться с соседями / to meet neighbours", "en": "to meet neighbors" }
+      ],
       "answer": 0
     },
     {
       "id": "tf-1",
       "type": "true-false",
-      "prompt": { "ru": "Гражданская жизнь сводится только к формальному волонтёрству в крупных организациях.", "en": "Civic life comes down only to formal volunteering at large organisations." },
+      "prompt": { "ru": "Гражданская жизнь сводится только к формальному волонтёрству в крупных организациях.", "en": "Civic life comes down only to formal volunteering at large organizations." },
       "answer": false,
-      "explanation": { "ru": "Небольшой личный вклад — помощь соседу, местное объединение — тоже часть гражданской жизни.", "en": "A small personal contribution — helping a neighbour, a local association — is also part of civic life." }
+      "explanation": { "ru": "Небольшой личный вклад — помощь соседу, местное объединение — тоже часть гражданской жизни.", "en": "A small personal contribution — helping a neighbor, a local association — is also part of civic life." }
     },
     {
       "id": "gap-1",
@@ -49,10 +53,10 @@
       "type": "match",
       "prompt": { "ru": "Сопоставь слово с переводом", "en": "Match the word with its translation" },
       "pairs": [
-        ["medborgare", "гражданин / citizen"],
-        ["samhälle", "общество / society"],
-        ["delta i", "участвовать в / to take part in"],
-        ["engagera sig", "вовлекаться / to get involved"]
+        ["medborgare", { "ru": "гражданин / citizen", "en": "citizen" }],
+        ["samhälle", { "ru": "общество / society", "en": "society" }],
+        ["delta i", { "ru": "участвовать в / to take part in", "en": "to take part in" }],
+        ["engagera sig", { "ru": "вовлекаться / to get involved", "en": "to get involved" }]
       ]
     },
     {
@@ -66,7 +70,7 @@
     {
       "id": "tf-2",
       "type": "true-false",
-      "prompt": { "ru": "Волонтёрство в Швеции часто организовано через некоммерческие объединения.", "en": "Volunteering in Sweden is often organised through non-profit associations." },
+      "prompt": { "ru": "Волонтёрство в Швеции часто организовано через некоммерческие объединения.", "en": "Volunteering in Sweden is often organized through non-profit associations." },
       "answer": true
     },
     {
@@ -74,8 +78,8 @@
       "type": "mc",
       "prompt": { "ru": "С чего часто начинается гражданское участие?", "en": "What does civic participation often start with?" },
       "choices": [
-        { "ru": "С малого, например помощи соседу", "en": "With something small, like helping a neighbour" },
-        { "ru": "Только с работы в крупной организации", "en": "Only with work at a large organisation" },
+        { "ru": "С малого, например помощи соседу", "en": "With something small, like helping a neighbor" },
+        { "ru": "Только с работы в крупной организации", "en": "Only with work at a large organization" },
         { "ru": "Только с вступления в политическую партию", "en": "Only with joining a political party" }
       ],
       "answer": 0

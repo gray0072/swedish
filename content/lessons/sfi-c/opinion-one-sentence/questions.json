@@ -54,10 +54,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь фразу и её перевод", "en": "Match the phrase with its translation" },
       "pairs": [
-        ["Jag tycker att …", "I think that …"],
-        ["Jag tror att …", "I believe that …"],
-        ["Jag anser att …", "I consider that …"],
-        ["eftersom", "because"]
+        ["Jag tycker att …", { "ru": "I think that …", "en": "I think that …" }],
+        ["Jag tror att …", { "ru": "I believe that …", "en": "I believe that …" }],
+        ["Jag anser att …", { "ru": "I consider that …", "en": "I consider that …" }],
+        ["eftersom", { "ru": "because", "en": "because" }]
       ]
     },
     {

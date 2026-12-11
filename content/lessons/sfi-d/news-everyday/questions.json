@@ -42,10 +42,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слово с переводом", "en": "Match the word with its translation" },
       "pairs": [
-        ["rubrik", "заголовок"],
-        ["källa", "источник"],
-        ["händelse", "событие"],
-        ["myndighet", "ведомство"]
+        ["rubrik", { "ru": "заголовок", "en": "headline" }],
+        ["källa", { "ru": "источник", "en": "source" }],
+        ["händelse", { "ru": "событие", "en": "event" }],
+        ["myndighet", { "ru": "ведомство", "en": "authority (government agency)" }]
       ]
     },
     {
@@ -67,9 +67,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Kan du ___ artikeln i två meningar? (кратко изложить)" },
+      "prompt": { "sv": "Kan du ___ artikeln i två meningar?" },
       "answer": ["sammanfatta"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "кратко изложить", "en": "summarize" }
     }
   ]
 }

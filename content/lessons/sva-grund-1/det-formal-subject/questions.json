@@ -39,7 +39,7 @@
       "answer": false,
       "explanation": {
         "ru": "«Det finns» подчёркивает существование/наличие («имеется»), а «det är» скорее указывает или описывает («это есть»).",
-        "en": "\"Det finns\" emphasises existence/presence (\"there is\"), while \"det är\" points at or describes something (\"it is\")."
+        "en": "\"Det finns\" emphasizes existence/presence (\"there is\"), while \"det är\" points at or describes something (\"it is\")."
       }
     },
     {
@@ -53,8 +53,9 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "___ regnar mycket idag. (формальное подлежащее)" },
-      "answer": ["Det"]
+      "prompt": { "sv": "___ regnar mycket idag." },
+      "answer": ["Det"],
+      "hint": { "ru": "формальное подлежащее", "en": "formal subject" }
     },
     {
       "id": "match-1",
@@ -62,10 +63,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь фразу с «det» и её значение", "en": "Match the \"det\" phrase with its meaning" },
       "pairs": [
-        ["det finns", "there is/are"],
-        ["det regnar", "it's raining"],
-        ["det är viktigt att", "it's important to"],
-        ["det är kallt", "it's cold"]
+        ["det finns", { "ru": "there is/are", "en": "there is/are" }],
+        ["det regnar", { "ru": "it's raining", "en": "it's raining" }],
+        ["det är viktigt att", { "ru": "it's important to", "en": "it's important to" }],
+        ["det är kallt", { "ru": "it's cold", "en": "it's cold" }]
       ]
     }
   ]

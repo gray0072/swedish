@@ -27,10 +27,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["mörker", "темнота"],
-        ["halka", "гололёд"],
-        ["mössa", "шапка"],
-        ["skotta", "чистить снег лопатой"]
+        ["mörker", { "ru": "темнота", "en": "darkness" }],
+        ["halka", { "ru": "гололёд", "en": "black ice" }],
+        ["mössa", { "ru": "шапка", "en": "beanie, winter hat" }],
+        ["skotta", { "ru": "чистить снег лопатой", "en": "to shovel snow" }]
       ]
     },
     {
@@ -65,17 +65,19 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag måste ___ trappan innan jag går till jobbet. (чистить снег)" },
+      "prompt": { "sv": "Jag måste ___ trappan innan jag går till jobbet." },
       "answer": ["skotta"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "чистить снег", "en": "shovel snow" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "Det är tio ___ ute idag. (минус десять градусов)" },
+      "prompt": { "sv": "Det är tio ___ ute idag." },
       "answer": ["minusgrader"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "минус десять градусов", "en": "minus ten degrees" }
     },
     {
       "id": "mc-1",

@@ -20,10 +20,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слово с его громким слогом", "en": "Match the word with its stressed syllable" },
       "pairs": [
-        ["måndag", "MÅNdag"],
-        ["arbetar", "arBEtar"],
-        ["tisdag", "TISdag"],
-        ["Sverige", "SVErige"]
+        ["måndag", { "ru": "MÅNdag", "en": "MÅNdag" }],
+        ["arbetar", { "ru": "arBEtar", "en": "arBEtar" }],
+        ["tisdag", { "ru": "TISdag", "en": "TISdag" }],
+        ["Sverige", { "ru": "SVErige", "en": "SVErige" }]
       ]
     },
     {
@@ -46,7 +46,12 @@
       "type": "mc",
       "difficulty": 2,
       "prompt": { "ru": "Какой слог громче в слове «arbetar»?", "en": "Which syllable is loudest in \"arbetar\"?" },
-      "choices": ["первый", "второй", "третий", "ни один"],
+      "choices": [
+        { "ru": "первый", "en": "first" },
+        { "ru": "второй", "en": "second" },
+        { "ru": "третий", "en": "third" },
+        { "ru": "ни один", "en": "none of them" }
+      ],
       "answer": 1
     },
     {
@@ -61,9 +66,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag ___ svenska. (говорю)" },
+      "prompt": { "sv": "Jag ___ svenska." },
       "answer": ["talar"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "говорю", "en": "I speak" }
     }
   ]
 }

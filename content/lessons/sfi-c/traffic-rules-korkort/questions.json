@@ -54,10 +54,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слово и его значение", "en": "Match the word with its meaning" },
       "pairs": [
-        ["vägmärke", "дорожный знак"],
-        ["körfält", "полоса движения"],
-        ["bilbälte", "ремень безопасности"],
-        ["fartkamera", "камера контроля скорости"]
+        ["vägmärke", { "ru": "дорожный знак", "en": "road sign" }],
+        ["körfält", { "ru": "полоса движения", "en": "traffic lane" }],
+        ["bilbälte", { "ru": "ремень безопасности", "en": "seatbelt" }],
+        ["fartkamera", { "ru": "камера контроля скорости", "en": "speed camera" }]
       ]
     },
     {

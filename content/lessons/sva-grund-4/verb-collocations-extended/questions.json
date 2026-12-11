@@ -117,10 +117,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь коллокацию с переводом", "en": "Match the collocation with its translation" },
       "pairs": [
-        ["ta ställning till", "занять позицию по / take a position on"],
-        ["dra slutsatsen att", "сделать вывод, что / draw the conclusion that"],
-        ["lägga fram ett förslag", "выдвинуть предложение / put forward a proposal"],
-        ["ge uttryck för", "выразить / express"]
+        ["ta ställning till", { "ru": "занять позицию по / take a position on", "en": "take a position on" }],
+        ["dra slutsatsen att", { "ru": "сделать вывод, что / draw the conclusion that", "en": "draw the conclusion that" }],
+        ["lägga fram ett förslag", { "ru": "выдвинуть предложение / put forward a proposal", "en": "put forward a proposal" }],
+        ["ge uttryck för", { "ru": "выразить / express", "en": "express" }]
       ]
     }
   ]

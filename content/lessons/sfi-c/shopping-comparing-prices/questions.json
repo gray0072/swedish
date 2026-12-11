@@ -27,10 +27,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["rabatt", "скидка"],
-        ["rea", "распродажа"],
-        ["reklamera", "жаловаться на покупку"],
-        ["garanti", "гарантия"]
+        ["rabatt", { "ru": "скидка", "en": "discount" }],
+        ["rea", { "ru": "распродажа", "en": "sale" }],
+        ["reklamera", { "ru": "жаловаться на покупку", "en": "to complain about a purchase" }],
+        ["garanti", { "ru": "гарантия", "en": "warranty" }]
       ]
     },
     {
@@ -55,9 +55,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag vill ___ den här produkten, den är trasig. (подать рекламацию)" },
+      "prompt": { "sv": "Jag vill ___ den här produkten, den är trasig." },
       "answer": ["reklamera"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "подать рекламацию", "en": "make a complaint" }
     },
     {
       "id": "mc-1",

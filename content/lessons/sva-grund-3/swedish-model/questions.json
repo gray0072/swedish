@@ -30,10 +30,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["staten", "государство"],
-        ["regionen", "регион"],
-        ["kommunen", "коммуна"],
-        ["riksdagen", "риксдаг (парламент)"]
+        ["staten", { "ru": "государство", "en": "the state" }],
+        ["regionen", { "ru": "регион", "en": "the region" }],
+        ["kommunen", { "ru": "коммуна", "en": "municipality" }],
+        ["riksdagen", { "ru": "риксдаг (парламент)", "en": "Riksdag (parliament)" }]
       ]
     },
     {
@@ -42,10 +42,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["självstyre", "самоуправление"],
-        ["skattemedel", "налоговые средства"],
-        ["myndighet", "ведомство"],
-        ["välfärd", "социальное обеспечение"]
+        ["självstyre", { "ru": "самоуправление", "en": "self-governance" }],
+        ["skattemedel", { "ru": "налоговые средства", "en": "tax funds" }],
+        ["myndighet", { "ru": "ведомство", "en": "authority (government agency)" }],
+        ["välfärd", { "ru": "социальное обеспечение", "en": "welfare" }]
       ]
     },
     {
@@ -63,7 +63,7 @@
       "id": "tf-2",
       "type": "true-false",
       "difficulty": 2,
-      "prompt": { "ru": "Коммуны в Швеции обладают самоуправлением и сами решают, как организовать школы.", "en": "Swedish municipalities have self-governance and decide for themselves how to organise schools." },
+      "prompt": { "ru": "Коммуны в Швеции обладают самоуправлением и сами решают, как организовать школы.", "en": "Swedish municipalities have self-governance and decide for themselves how to organize schools." },
       "answer": true
     },
     {
@@ -88,25 +88,28 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "___ genomför de beslut som riksdagen fattar. (правительство)" },
+      "prompt": { "sv": "___ genomför de beslut som riksdagen fattar." },
       "answer": ["Regeringen"],
-      "acceptAlso": ["regeringen"]
+      "acceptAlso": ["regeringen"],
+      "hint": { "ru": "правительство", "en": "the government" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Skatteverket är en statlig ___. (ведомство)" },
+      "prompt": { "sv": "Skatteverket är en statlig ___." },
       "answer": ["myndighet"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "ведомство", "en": "agency" }
     },
     {
       "id": "gap-3",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "___ finansieras med skattemedel. (школа)" },
+      "prompt": { "sv": "___ finansieras med skattemedel." },
       "answer": ["Skolan"],
-      "acceptAlso": ["skolan"]
+      "acceptAlso": ["skolan"],
+      "hint": { "ru": "школа", "en": "school" }
     },
     {
       "id": "mc-1",

@@ -25,7 +25,7 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "Jag ser ___. (тебя)" },
+      "prompt": { "sv": "Jag ser ___." },
       "answer": ["dig"],
       "acceptAlso": [],
       "hint": { "ru": "тебя", "en": "you" }
@@ -34,7 +34,7 @@
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Läraren hjälper ___. (нам)" },
+      "prompt": { "sv": "Läraren hjälper ___." },
       "answer": ["oss"],
       "acceptAlso": [],
       "hint": { "ru": "нам", "en": "us" }
@@ -45,12 +45,12 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь местоимение-подлежащее с местоимением-дополнением", "en": "Match the subject pronoun with its object form" },
       "pairs": [
-        ["jag", "mig"],
-        ["du", "dig"],
-        ["han", "honom"],
-        ["hon", "henne"],
-        ["vi", "oss"],
-        ["de", "dem"]
+        ["jag", { "ru": "mig", "en": "mig" }],
+        ["du", { "ru": "dig", "en": "dig" }],
+        ["han", { "ru": "honom", "en": "honom" }],
+        ["hon", { "ru": "henne", "en": "henne" }],
+        ["vi", { "ru": "oss", "en": "oss" }],
+        ["de", { "ru": "dem", "en": "dem" }]
       ]
     },
     {

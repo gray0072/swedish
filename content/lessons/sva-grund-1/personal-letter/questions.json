@@ -76,9 +76,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Hoppas allt är bra ___ dig! (с тобой)" },
+      "prompt": { "sv": "Hoppas allt är bra ___ dig!" },
       "answer": ["med"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "с тобой", "en": "with you" }
     },
     {
       "id": "match-1",
@@ -86,10 +87,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь формулу письма с переводом", "en": "Match the letter formula with its translation" },
       "pairs": [
-        ["Hör av dig snart!", "Дай знать о себе поскорее!"],
-        ["Vi ses snart!", "Скоро увидимся!"],
-        ["Med vänlig hälsning", "С наилучшими пожеланиями"],
-        ["Puss och kram", "Целую и обнимаю"]
+        ["Hör av dig snart!", { "ru": "Дай знать о себе поскорее!", "en": "Get in touch soon!" }],
+        ["Vi ses snart!", { "ru": "Скоро увидимся!", "en": "See you soon!" }],
+        ["Med vänlig hälsning", { "ru": "С наилучшими пожеланиями", "en": "Kind regards" }],
+        ["Puss och kram", { "ru": "Целую и обнимаю", "en": "Love and hugs" }]
       ]
     },
     {

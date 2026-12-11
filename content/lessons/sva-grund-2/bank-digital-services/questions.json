@@ -31,10 +31,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь понятия с переводом", "en": "Match the terms with their translation" },
       "pairs": [
-        ["bankkonto", "банковский счёт"],
-        ["kontonummer", "номер счёта"],
-        ["bankkort", "дебетовая карта"],
-        ["kundtjänst", "служба поддержки"]
+        ["bankkonto", { "ru": "банковский счёт", "en": "bank account" }],
+        ["kontonummer", { "ru": "номер счёта", "en": "account number" }],
+        ["bankkort", { "ru": "дебетовая карта", "en": "debit card" }],
+        ["kundtjänst", { "ru": "служба поддержки", "en": "support (customer service)" }]
       ]
     },
     {
@@ -43,10 +43,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь понятия с переводом", "en": "Match the terms with their translation" },
       "pairs": [
-        ["myndighetspost", "почта от госорганов"],
-        ["överföring", "перевод денег"],
-        ["dosa", "кодогенератор"],
-        ["bedrägeri", "мошенничество"]
+        ["myndighetspost", { "ru": "почта от госорганов", "en": "official mail" }],
+        ["överföring", { "ru": "перевод денег", "en": "money transfer" }],
+        ["dosa", { "ru": "кодогенератор", "en": "code generator" }],
+        ["bedrägeri", { "ru": "мошенничество", "en": "fraud" }]
       ]
     },
     {
@@ -78,25 +78,28 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Kan du ___ mig hundra kronor? (перевести через Swish)" },
+      "prompt": { "sv": "Kan du ___ mig hundra kronor?" },
       "answer": ["swisha"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "перевести через Swish", "en": "to transfer via Swish" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Du behöver legitimation för att öppna ett ___. (банковский счёт)" },
+      "prompt": { "sv": "Du behöver legitimation för att öppna ett ___." },
       "answer": ["bankkonto"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "банковский счёт", "en": "bank account" }
     },
     {
       "id": "gap-3",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "Ring bankens ___ om du har frågor. (служба поддержки)" },
+      "prompt": { "sv": "Ring bankens ___ om du har frågor." },
       "answer": ["kundtjänst"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "служба поддержки", "en": "customer service" }
     },
     {
       "id": "mc-1",

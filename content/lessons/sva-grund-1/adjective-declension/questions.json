@@ -131,12 +131,15 @@
       "id": "match-1",
       "type": "match",
       "difficulty": 2,
-      "prompt": { "ru": "Сопоставь контекст с правильным окончанием прилагательного «stor»", "en": "Match the context with the correct ending of \"stor\"" },
+      "prompt": {
+        "ru": "Сопоставь контекст с правильным окончанием прилагательного «stor»",
+        "en": "Match the context with the correct ending of \"stor\""
+      },
       "pairs": [
-        ["en bil (сильное, en)", "stor bil"],
-        ["ett hus (сильное, ett)", "stort hus"],
-        ["bilar (сильное, мн.ч.)", "stora bilar"],
-        ["den ... bilen (слабое)", "stora bilen"]
+        [{ "ru": "en bil (сильное, en)", "en": "en bil (strong, en)" }, { "ru": "stor bil", "en": "stor bil" }],
+        [{ "ru": "ett hus (сильное, ett)", "en": "ett hus (strong, ett)" }, { "ru": "stort hus", "en": "stort hus" }],
+        [{ "ru": "bilar (сильное, мн.ч.)", "en": "bilar (strong, plural)" }, { "ru": "stora bilar", "en": "stora bilar" }],
+        [{ "ru": "den ... bilen (слабое)", "en": "den ... bilen (weak)" }, { "ru": "stora bilen", "en": "stora bilen" }]
       ]
     },
     {

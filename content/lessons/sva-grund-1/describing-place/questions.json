@@ -23,10 +23,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["grönområde", "зелёная зона"],
-        ["granne", "сосед"],
-        ["utsikt", "вид"],
-        ["stadsdel", "район города"]
+        ["grönområde", { "ru": "зелёная зона", "en": "green area, park area" }],
+        ["granne", { "ru": "сосед", "en": "neighbor" }],
+        ["utsikt", { "ru": "вид", "en": "view" }],
+        ["stadsdel", { "ru": "район города", "en": "district, city area" }]
       ]
     },
     {
@@ -47,9 +47,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Lägenheten är ___ nära centrum. (расположена)" },
+      "prompt": { "sv": "Lägenheten är ___ nära centrum." },
       "answer": ["belägen"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "расположена", "en": "is located" }
     },
     {
       "id": "mc-1",
@@ -68,7 +69,7 @@
       "difficulty": 2,
       "prompt": {
         "ru": "Anna vill inte pendla långt till jobbet. Vad är viktigt för henne när hon väljer lägenhet?",
-        "en": "Anna doesn't want a long commute to work. What matters most when she chooses a flat?"
+        "en": "Anna doesn't want a long commute to work. What matters most when she chooses an apartment?"
       },
       "choices": ["kort avstånd till jobbet", "dyr hyra varje månad", "mycket trafik utanför", "dålig utsikt från balkongen"],
       "answer": 0

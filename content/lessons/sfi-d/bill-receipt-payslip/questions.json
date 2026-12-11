@@ -41,10 +41,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слово с переводом", "en": "Match the word with its translation" },
       "pairs": [
-        ["faktura", "счёт"],
-        ["kvitto", "чек"],
-        ["bruttolön", "зарплата до вычета налогов"],
-        ["nettolön", "зарплата после вычета налогов"]
+        ["faktura", { "ru": "счёт", "en": "invoice" }],
+        ["kvitto", { "ru": "чек", "en": "receipt" }],
+        ["bruttolön", { "ru": "зарплата до вычета налогов", "en": "gross pay" }],
+        ["nettolön", { "ru": "зарплата после вычета налогов", "en": "net pay" }]
       ]
     },
     {
@@ -66,9 +66,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Spara ___ om du vill byta varan. (чек)" },
+      "prompt": { "sv": "Spara ___ om du vill byta varan." },
       "answer": ["kvittot"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "чек", "en": "receipt" }
     }
   ]
 }

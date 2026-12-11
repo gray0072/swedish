@@ -29,10 +29,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь слова и фразы с переводом", "en": "Match the words and phrases with their translation" },
       "pairs": [
-        ["vändpunkt", "поворотный момент"],
-        ["tacksam", "благодарный"],
-        ["i efterhand", "оглядываясь назад"],
-        ["påverka", "влиять на"]
+        ["vändpunkt", { "ru": "поворотный момент", "en": "turning point" }],
+        ["tacksam", { "ru": "благодарный", "en": "grateful" }],
+        ["i efterhand", { "ru": "оглядываясь назад", "en": "in hindsight" }],
+        ["påverka", { "ru": "влиять на", "en": "to affect, to influence" }]
       ]
     },
     {
@@ -77,17 +77,19 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Det ___ mig att inse att tiden är dyrbar. (заставило)" },
+      "prompt": { "sv": "Det ___ mig att inse att tiden är dyrbar." },
       "answer": ["fick"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "заставило", "en": "made" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag blev ___ att lämna allt bakom mig. (вынужден)" },
+      "prompt": { "sv": "Jag blev ___ att lämna allt bakom mig." },
       "answer": ["tvungen"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "вынужден", "en": "forced" }
     },
     {
       "id": "mc-1",

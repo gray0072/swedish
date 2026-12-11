@@ -38,9 +38,10 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "Anna ___ att hon kommer imorgon. (косвенная речь от säga)" },
+      "prompt": { "sv": "Anna ___ att hon kommer imorgon." },
       "answer": ["säger"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "косвенная речь от säga", "en": "indirect speech from säga" }
     },
     {
       "id": "gap-2",
@@ -54,9 +55,9 @@
       "type": "match",
       "prompt": { "ru": "Сопоставь прямую речь с её косвенным вариантом", "en": "Match the direct speech with its reported version" },
       "pairs": [
-        ["”Jag har inte tid”, sa Erik.", "Erik sa att han inte hade tid."],
-        ["”Jag kommer imorgon”, säger Anna.", "Anna säger att hon kommer imorgon."],
-        ["”Jag vet inte”, sa hon.", "Hon sa att hon inte visste."]
+        ["”Jag har inte tid”, sa Erik.", { "ru": "Erik sa att han inte hade tid.", "en": "Erik sa att han inte hade tid." }],
+        ["”Jag kommer imorgon”, säger Anna.", { "ru": "Anna säger att hon kommer imorgon.", "en": "Anna säger att hon kommer imorgon." }],
+        ["”Jag vet inte”, sa hon.", { "ru": "Hon sa att hon inte visste.", "en": "Hon sa att hon inte visste." }]
       ]
     },
     {

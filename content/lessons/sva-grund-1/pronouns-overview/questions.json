@@ -7,23 +7,26 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "Hon ringer ___. (jag, объектное / object)" },
+      "prompt": { "sv": "Hon ringer ___." },
       "answer": ["mig"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "jag, объектное", "en": "jag, object" }
     },
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "Det är ___ bok. (jag, притяжательное / possessive)" },
+      "prompt": { "sv": "Det är ___ bok." },
       "answer": ["min"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "jag, притяжательное", "en": "jag, possessive" }
     },
     {
       "id": "gap-3",
       "type": "gap",
-      "prompt": { "sv": "Jag känner ___. (han, объектное / object)" },
+      "prompt": { "sv": "Jag känner ___." },
       "answer": ["honom"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "han, объектное", "en": "han, object" }
     },
     {
       "id": "mc-1",
@@ -81,10 +84,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь личное местоимение с его объектной формой", "en": "Match the personal pronoun with its object form" },
       "pairs": [
-        ["jag", "mig"],
-        ["du", "dig"],
-        ["han", "honom"],
-        ["hon", "henne"]
+        ["jag", { "ru": "mig", "en": "mig" }],
+        ["du", { "ru": "dig", "en": "dig" }],
+        ["han", { "ru": "honom", "en": "honom" }],
+        ["hon", { "ru": "henne", "en": "henne" }]
       ]
     },
     {
@@ -93,10 +96,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь личное местоимение с его притяжательной формой", "en": "Match the personal pronoun with its possessive form" },
       "pairs": [
-        ["vi", "vår"],
-        ["ni", "er"],
-        ["de", "deras"],
-        ["hon", "hennes"]
+        ["vi", { "ru": "vår", "en": "vår" }],
+        ["ni", { "ru": "er", "en": "er" }],
+        ["de", { "ru": "deras", "en": "deras" }],
+        ["hon", { "ru": "hennes", "en": "hennes" }]
       ]
     },
     {

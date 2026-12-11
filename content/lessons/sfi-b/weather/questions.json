@@ -30,10 +30,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь погодные слова с переводом", "en": "Match the weather words with their translation" },
       "pairs": [
-        ["soligt", "солнечно"],
-        ["regnigt", "дождливо"],
-        ["blåsigt", "ветрено"],
-        ["molnigt", "облачно"]
+        ["soligt", { "ru": "солнечно", "en": "sunny" }],
+        ["regnigt", { "ru": "дождливо", "en": "rainy" }],
+        ["blåsigt", { "ru": "ветрено", "en": "windy" }],
+        ["molnigt", { "ru": "облачно", "en": "cloudy" }]
       ]
     },
     {
@@ -61,9 +61,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Det är fem ___ ute. (градусов)" },
+      "prompt": { "sv": "Det är fem ___ ute." },
       "answer": ["grader"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "градусов", "en": "degrees" }
     },
     {
       "id": "mc-1",

@@ -31,10 +31,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["val", "выборы"],
-        ["rösta", "голосовать"],
-        ["valsedel", "избирательный бюллетень"],
-        ["mandat", "мандат"]
+        ["val", { "ru": "выборы", "en": "election" }],
+        ["rösta", { "ru": "голосовать", "en": "to vote" }],
+        ["valsedel", { "ru": "избирательный бюллетень", "en": "ballot" }],
+        ["mandat", { "ru": "мандат", "en": "mandate" }]
       ]
     },
     {
@@ -43,10 +43,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["riksdagsparti", "парламентская партия"],
-        ["regering", "правительство"],
-        ["opposition", "оппозиция"],
-        ["väljare", "избиратель"]
+        ["riksdagsparti", { "ru": "парламентская партия", "en": "parliamentary party" }],
+        ["regering", { "ru": "правительство", "en": "government" }],
+        ["opposition", { "ru": "оппозиция", "en": "opposition" }],
+        ["väljare", { "ru": "избиратель", "en": "voter" }]
       ]
     },
     {
@@ -89,25 +89,28 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Riksdagen har 349 ___. (мандатов)" },
+      "prompt": { "sv": "Riksdagen har 349 ___." },
       "answer": ["mandat"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "мандатов", "en": "mandates" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Flera partier bildade en ___. (коалиция)" },
+      "prompt": { "sv": "Flera partier bildade en ___." },
       "answer": ["koalition"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "коалиция", "en": "coalition" }
     },
     {
       "id": "gap-3",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "Man lägger sin ___ i ett kuvert. (бюллетень)" },
+      "prompt": { "sv": "Man lägger sin ___ i ett kuvert." },
       "answer": ["valsedel"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "бюллетень", "en": "ballot" }
     },
     {
       "id": "mc-1",
@@ -137,7 +140,7 @@
       "difficulty": 1,
       "prompt": {
         "ru": "Кто из перечисленных критикует решения правительства?",
-        "en": "Which of the following criticises the government's decisions?"
+        "en": "Which of the following criticizes the government's decisions?"
       },
       "choices": ["oppositionen", "regeringen", "väljarna", "valkretsen"],
       "answer": 0

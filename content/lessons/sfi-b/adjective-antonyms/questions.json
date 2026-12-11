@@ -12,12 +12,12 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь прилагательные с их антонимами", "en": "Match the adjectives with their antonyms" },
       "pairs": [
-        ["stor", "liten"],
-        ["lång", "kort"],
-        ["ny", "gammal"],
-        ["snabb", "långsam"],
-        ["tung", "lätt"],
-        ["dyr", "billig"]
+        ["stor", { "ru": "liten", "en": "liten" }],
+        ["lång", { "ru": "kort", "en": "kort" }],
+        ["ny", { "ru": "gammal", "en": "gammal" }],
+        ["snabb", { "ru": "långsam", "en": "långsam" }],
+        ["tung", { "ru": "lätt", "en": "lätt" }],
+        ["dyr", { "ru": "billig", "en": "billig" }]
       ]
     },
     {
@@ -26,11 +26,11 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь прилагательные с их антонимами", "en": "Match the adjectives with their antonyms" },
       "pairs": [
-        ["ren", "smutsig"],
-        ["öppen", "stängd"],
-        ["full", "tom"],
-        ["hög", "låg"],
-        ["bred", "smal"]
+        ["ren", { "ru": "smutsig", "en": "smutsig" }],
+        ["öppen", { "ru": "stängd", "en": "stängd" }],
+        ["full", { "ru": "tom", "en": "tom" }],
+        ["hög", { "ru": "låg", "en": "låg" }],
+        ["bred", { "ru": "smal", "en": "smal" }]
       ]
     },
     {
@@ -102,13 +102,14 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Flaskan är tom, men glaset är ___. (полный)" },
+      "prompt": { "sv": "Flaskan är tom, men glaset är ___." },
       "answer": ["fullt"],
       "acceptAlso": ["Fullt"],
       "explanation": {
         "ru": "«Glaset» — слово среднего рода (ett glas), поэтому прилагательное получает окончание -t: fullt.",
         "en": "\"Glaset\" is an ett-word (ett glas), so the adjective takes the -t ending: fullt."
-      }
+      },
+      "hint": { "ru": "полный", "en": "full" }
     }
   ]
 }

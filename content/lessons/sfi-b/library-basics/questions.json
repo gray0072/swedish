@@ -31,10 +31,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слова о библиотеке с переводом", "en": "Match the library words with their translation" },
       "pairs": [
-        ["bibliotek", "библиотека"],
-        ["lånekort", "читательский билет"],
-        ["hylla", "полка"],
-        ["tidskrift", "журнал"]
+        ["bibliotek", { "ru": "библиотека", "en": "library" }],
+        ["lånekort", { "ru": "читательский билет", "en": "library card" }],
+        ["hylla", { "ru": "полка", "en": "shelf" }],
+        ["tidskrift", { "ru": "журнал", "en": "magazine" }]
       ]
     },
     {
@@ -59,17 +59,19 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Boken är sen, så jag måste betala en ___. (штраф за просрочку)" },
+      "prompt": { "sv": "Boken är sen, så jag måste betala en ___." },
       "answer": ["förseningsavgift"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "штраф за просрочку", "en": "late fee" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "___ den här boken innan den blir populär och tar slut. (зарезервируй)" },
+      "prompt": { "sv": "___ den här boken innan den blir populär och tar slut." },
       "answer": ["Reservera"],
-      "acceptAlso": ["reservera"]
+      "acceptAlso": ["reservera"],
+      "hint": { "ru": "зарезервируй", "en": "reserve" }
     },
     {
       "id": "mc-1",

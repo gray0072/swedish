@@ -41,10 +41,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слово с переводом", "en": "Match the word with its translation" },
       "pairs": [
-        ["ansökan", "заявка"],
-        ["krav", "требование"],
-        ["erfarenhet", "опыт"],
-        ["styrka", "сильная сторона"]
+        ["ansökan", { "ru": "заявка", "en": "application" }],
+        ["krav", { "ru": "требование", "en": "requirement" }],
+        ["erfarenhet", { "ru": "опыт", "en": "experience" }],
+        ["styrka", { "ru": "сильная сторона", "en": "strength" }]
       ]
     },
     {
@@ -66,9 +66,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Kan du ___ dig kort? (представиться)" },
+      "prompt": { "sv": "Kan du ___ dig kort?" },
       "answer": ["presentera"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "представиться", "en": "introduce yourself" }
     }
   ]
 }

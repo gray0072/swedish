@@ -10,7 +10,12 @@
       "type": "mc",
       "difficulty": 1,
       "prompt": { "ru": "Что значит «Vi ses imorgon»?", "en": "What does \"Vi ses imorgon\" mean?" },
-      "choices": ["Увидимся завтра", "Мы видим друг друга сейчас", "Он видит меня завтра", "Мы никогда не увидимся"],
+      "choices": [
+        { "ru": "Увидимся завтра", "en": "See you tomorrow" },
+        { "ru": "Мы видим друг друга сейчас", "en": "We see each other now" },
+        { "ru": "Он видит меня завтра", "en": "He sees me tomorrow" },
+        { "ru": "Мы никогда не увидимся", "en": "We will never see each other" }
+      ],
       "answer": 0
     },
     {
@@ -25,17 +30,19 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag ___ att det blir soligt imorgon. (надеюсь)" },
+      "prompt": { "sv": "Jag ___ att det blir soligt imorgon." },
       "answer": ["hoppas"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "надеюсь", "en": "I hope" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag ___ inte hans namn. (не помню)" },
+      "prompt": { "sv": "Jag ___ inte hans namn." },
       "answer": ["minns"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "не помню", "en": "I don't remember" }
     },
     {
       "id": "tf-1",
@@ -66,10 +73,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь глагол с переводом", "en": "Match the verb with its meaning" },
       "pairs": [
-        ["hoppas", "надеяться"],
-        ["minnas", "помнить"],
-        ["trivas", "чувствовать себя хорошо"],
-        ["andas", "дышать"]
+        ["hoppas", { "ru": "надеяться", "en": "to hope" }],
+        ["minnas", { "ru": "помнить", "en": "to remember" }],
+        ["trivas", { "ru": "чувствовать себя хорошо", "en": "to feel good" }],
+        ["andas", { "ru": "дышать", "en": "to breathe" }]
       ]
     },
     {

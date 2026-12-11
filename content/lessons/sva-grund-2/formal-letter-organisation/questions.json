@@ -27,10 +27,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь слово с переводом", "en": "Match the word with its translation" },
       "pairs": [
-        ["myndighet", "ведомство"],
-        ["ärende", "дело"],
-        ["bilaga", "приложение"],
-        ["mottagare", "получатель"]
+        ["myndighet", { "ru": "ведомство", "en": "authority (government agency)" }],
+        ["ärende", { "ru": "дело", "en": "matter" }],
+        ["bilaga", { "ru": "приложение", "en": "attachment" }],
+        ["mottagare", { "ru": "получатель", "en": "recipient" }]
       ]
     },
     {
@@ -39,10 +39,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь формальную фразу с переводом", "en": "Match the formal phrase with its translation" },
       "pairs": [
-        ["jag vänder mig till er angående...", "я обращаюсь к вам относительно..."],
-        ["jag skulle vilja fråga om...", "я хотел(а) бы спросить о..."],
-        ["med anledning av", "в связи с"],
-        ["med vänlig hälsning", "с уважением"]
+        ["jag vänder mig till er angående...", { "ru": "я обращаюсь к вам относительно...", "en": "I am contacting you regarding..." }],
+        ["jag skulle vilja fråga om...", { "ru": "я хотел(а) бы спросить о...", "en": "I would like to ask about..." }],
+        ["med anledning av", { "ru": "в связи с", "en": "in connection with, due to" }],
+        ["med vänlig hälsning", { "ru": "с уважением", "en": "kind regards" }]
       ]
     },
     {
@@ -51,7 +51,7 @@
       "difficulty": 1,
       "prompt": {
         "ru": "«Kram» — подходящая подпись для формального письма в организацию.",
-        "en": "\"Kram\" is a suitable sign-off for a formal letter to an organisation."
+        "en": "\"Kram\" is a suitable sign-off for a formal letter to an organization."
       },
       "answer": false,
       "explanation": {
@@ -73,17 +73,19 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag ___ mig till er angående mitt ärende. (обращаюсь)" },
+      "prompt": { "sv": "Jag ___ mig till er angående mitt ärende." },
       "answer": ["vänder"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "обращаюсь", "en": "am contacting" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "Med vänlig ___, Maria Andersson (уважением)" },
+      "prompt": { "sv": "Med vänlig ___, Maria Andersson" },
       "answer": ["hälsning"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "уважением", "en": "regards" }
     },
     {
       "id": "mc-1",
@@ -100,11 +102,13 @@
       "id": "mc-2",
       "type": "mc",
       "difficulty": 2,
-      "prompt": {
-        "ru": "Что означает «en bilaga» в формальном письме?",
-        "en": "What does \"en bilaga\" mean in a formal letter?"
-      },
-      "choices": ["приложение к письму", "прощание в конце письма", "личное мнение автора", "получатель письма"],
+      "prompt": { "ru": "Что означает «en bilaga» в формальном письме?", "en": "What does \"en bilaga\" mean in a formal letter?" },
+      "choices": [
+        { "ru": "приложение к письму", "en": "an attachment to the letter" },
+        { "ru": "прощание в конце письма", "en": "the closing at the end of the letter" },
+        { "ru": "личное мнение автора", "en": "the author's personal opinion" },
+        { "ru": "получатель письма", "en": "the recipient of the letter" }
+      ],
       "answer": 0
     },
     {

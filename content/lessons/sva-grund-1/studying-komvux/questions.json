@@ -23,10 +23,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["schema", "расписание"],
-        ["uppgift", "задание"],
-        ["betyg", "оценка"],
-        ["återkoppling", "обратная связь"]
+        ["schema", { "ru": "расписание", "en": "schedule, timetable" }],
+        ["uppgift", { "ru": "задание", "en": "assignment, task" }],
+        ["betyg", { "ru": "оценка", "en": "grade" }],
+        ["återkoppling", { "ru": "обратная связь", "en": "feedback" }]
       ]
     },
     {
@@ -44,9 +44,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag fick ___ på kursen. (зачёт, сдано)" },
+      "prompt": { "sv": "Jag fick ___ på kursen." },
       "answer": ["godkänt"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "зачёт, сдано", "en": "pass, passed" }
     },
     {
       "id": "mc-1",

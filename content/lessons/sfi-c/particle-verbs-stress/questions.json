@@ -25,7 +25,7 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag kommer inte ___ hans namn. (помнить)" },
+      "prompt": { "sv": "Jag kommer inte ___ hans namn." },
       "answer": ["ihåg"],
       "acceptAlso": [],
       "hint": { "ru": "помнить", "en": "remember" }
@@ -63,11 +63,11 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь частичный глагол с переводом", "en": "Match the particle verb with its translation" },
       "pairs": [
-        ["ringa upp", "перезвонить"],
-        ["skriva av", "списывать"],
-        ["ta av sig", "снимать"],
-        ["komma ihåg", "помнить"],
-        ["fylla i", "заполнять"]
+        ["ringa upp", { "ru": "перезвонить", "en": "to call back" }],
+        ["skriva av", { "ru": "списывать", "en": "to copy" }],
+        ["ta av sig", { "ru": "снимать", "en": "to take off" }],
+        ["komma ihåg", { "ru": "помнить", "en": "to remember" }],
+        ["fylla i", { "ru": "заполнять", "en": "to fill in" }]
       ]
     },
     {
@@ -75,7 +75,12 @@
       "type": "mc",
       "difficulty": 2,
       "prompt": { "ru": "Где стоит ударение в «ringer UPP»?", "en": "Where does the stress fall in \"ringer UPP\"?" },
-      "choices": ["на частице upp", "на ringer", "на обоих одинаково", "ударения нет"],
+      "choices": [
+        { "ru": "на частице upp", "en": "on the particle upp" },
+        { "ru": "на ringer", "en": "on ringer" },
+        { "ru": "на обоих одинаково", "en": "equally on both" },
+        { "ru": "ударения нет", "en": "no stress" }
+      ],
       "answer": 0
     },
     {

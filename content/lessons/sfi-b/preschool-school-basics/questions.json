@@ -31,11 +31,11 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["förskola", "детский сад"],
-        ["läxa", "домашнее задание"],
-        ["rast", "перемена"],
-        ["klasskompis", "одноклассник"],
-        ["lekplats", "детская площадка"]
+        ["förskola", { "ru": "детский сад", "en": "preschool" }],
+        ["läxa", { "ru": "домашнее задание", "en": "homework" }],
+        ["rast", { "ru": "перемена", "en": "break" }],
+        ["klasskompis", { "ru": "одноклассник", "en": "classmate" }],
+        ["lekplats", { "ru": "детская площадка", "en": "playground" }]
       ]
     },
     {
@@ -63,9 +63,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "Jag måste göra min ___ innan middagen. (домашнее задание)" },
+      "prompt": { "sv": "Jag måste göra min ___ innan middagen." },
       "answer": ["läxa"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "домашнее задание", "en": "homework" }
     },
     {
       "id": "gap-2",

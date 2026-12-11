@@ -39,10 +39,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["äkthet", "подлинность"],
-        ["tidssamband", "связь по времени"],
-        ["beroende", "зависимость"],
-        ["tendens", "тенденциозность"]
+        ["äkthet", { "ru": "подлинность", "en": "authenticity" }],
+        ["tidssamband", { "ru": "связь по времени", "en": "time connection" }],
+        ["beroende", { "ru": "зависимость", "en": "dependence" }],
+        ["tendens", { "ru": "тенденциозность", "en": "bias" }]
       ]
     },
     {
@@ -51,10 +51,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["primärkälla", "первичный источник"],
-        ["sekundärkälla", "вторичный источник"],
-        ["referat", "пересказ"],
-        ["trovärdighet", "достоверность"]
+        ["primärkälla", { "ru": "первичный источник", "en": "primary source" }],
+        ["sekundärkälla", { "ru": "вторичный источник", "en": "secondary source" }],
+        ["referat", { "ru": "пересказ", "en": "summary" }],
+        ["trovärdighet", { "ru": "достоверность", "en": "credibility" }]
       ]
     },
     {
@@ -97,35 +97,40 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Källan verkar ha en tydlig ___ eftersom avsändaren vill sälja en produkt. (тенденциозность)" },
+      "prompt": { "sv": "Källan verkar ha en tydlig ___ eftersom avsändaren vill sälja en produkt." },
       "answer": ["tendens"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "тенденциозность", "en": "bias" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "___ alltid viktiga fakta i minst två källor. (верифицируй)" },
+      "prompt": { "sv": "___ alltid viktiga fakta i minst två källor." },
       "answer": ["Verifiera"],
-      "acceptAlso": ["verifiera"]
+      "acceptAlso": ["verifiera"],
+      "hint": { "ru": "верифицируй", "en": "verify" }
     },
     {
       "id": "gap-3",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Vad är ___ med den här texten – att informera eller att övertyga? (замысел, цель)" },
+      "prompt": { "sv": "Vad är ___ med den här texten – att informera eller att övertyga?" },
       "answer": ["syftet"],
-      "acceptAlso": ["syfte"]
+      "acceptAlso": ["syfte"],
+      "hint": { "ru": "замысел, цель", "en": "intent, purpose" }
     },
     {
       "id": "mc-1",
       "type": "mc",
       "difficulty": 2,
-      "prompt": {
-        "ru": "Что проверяет критерий «beroende»?",
-        "en": "What does the \"beroende\" criterion check?"
-      },
-      "choices": ["независим ли источник от других источников", "насколько источник свежий по времени", "подлинность источника", "есть ли у источника скрытая цель"],
+      "prompt": { "ru": "Что проверяет критерий «beroende»?", "en": "What does the \"beroende\" criterion check?" },
+      "choices": [
+        { "ru": "независим ли источник от других источников", "en": "whether the source is independent of other sources" },
+        { "ru": "насколько источник свежий по времени", "en": "how recent the source is in time" },
+        { "ru": "подлинность источника", "en": "the authenticity of the source" },
+        { "ru": "есть ли у источника скрытая цель", "en": "whether the source has a hidden purpose" }
+      ],
       "answer": 0
     },
     {
@@ -143,11 +148,13 @@
       "id": "mc-3",
       "type": "mc",
       "difficulty": 2,
-      "prompt": {
-        "ru": "Зачем нужна källkritik?",
-        "en": "What is källkritik for?"
-      },
-      "choices": ["чтобы оценить надёжность источника и не поверить фейку", "чтобы быстрее найти нужный текст в интернете", "чтобы красиво оформить список литературы", "чтобы перевести источник на родной язык"],
+      "prompt": { "ru": "Зачем нужна källkritik?", "en": "What is källkritik for?" },
+      "choices": [
+        { "ru": "чтобы оценить надёжность источника и не поверить фейку", "en": "to assess a source's reliability and not fall for a fake" },
+        { "ru": "чтобы быстрее найти нужный текст в интернете", "en": "to find the text you need on the internet faster" },
+        { "ru": "чтобы красиво оформить список литературы", "en": "to format a reference list nicely" },
+        { "ru": "чтобы перевести источник на родной язык", "en": "to translate a source into your native language" }
+      ],
       "answer": 0
     }
   ]

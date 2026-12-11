@@ -125,10 +125,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь член предложения с вопросом", "en": "Match the sentence element with its question" },
       "pairs": [
-        ["subjekt", "Кто? Что? (действует)"],
-        ["predikat", "Что делает?"],
-        ["objekt", "Кого? Что? (испытывает действие)"],
-        ["adverbial", "Где? Когда? Как?"]
+        ["subjekt", { "ru": "Кто? Что? (действует)", "en": "Who? What? (does the action)" }],
+        ["predikat", { "ru": "Что делает?", "en": "What does the subject do?" }],
+        ["objekt", { "ru": "Кого? Что? (испытывает действие)", "en": "Whom? What? (receives the action)" }],
+        ["adverbial", { "ru": "Где? Когда? Как?", "en": "Where? When? How?" }]
       ]
     },
     {

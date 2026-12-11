@@ -25,7 +25,7 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Mannen ___ bor här är min granne. (который – обязательно!)" },
+      "prompt": { "sv": "Mannen ___ bor här är min granne." },
       "answer": ["som"],
       "acceptAlso": [],
       "hint": { "ru": "som здесь подлежащее, его нельзя убрать", "en": "som is the subject here, it cannot be dropped" }
@@ -34,7 +34,7 @@
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Boken (___) jag läste var bra. (можно опустить)" },
+      "prompt": { "sv": "Boken (___) jag läste var bra." },
       "answer": ["som"],
       "acceptAlso": [""],
       "hint": { "ru": "som — дополнение, можно опустить", "en": "som is the object, it can be dropped" }
@@ -63,10 +63,10 @@
       "difficulty": 3,
       "prompt": { "ru": "Сопоставь предложение с тем, можно ли опустить som", "en": "Match the sentence with whether som can be dropped" },
       "pairs": [
-        ["Mannen som bor här är min granne.", "нельзя — som подлежащее"],
-        ["Boken (som) jag läste var bra.", "можно — som дополнение"],
-        ["Kvinnan (som) jag träffade var trevlig.", "можно — som дополнение"],
-        ["Arbetet som hon fick var bra.", "можно — som дополнение"]
+        ["Mannen som bor här är min granne.", { "ru": "нельзя — som подлежащее", "en": "cannot be dropped — som is the subject" }],
+        ["Boken (som) jag läste var bra.", { "ru": "можно — som дополнение", "en": "can be dropped — som is the object" }],
+        ["Kvinnan (som) jag träffade var trevlig.", { "ru": "можно — som дополнение", "en": "can be dropped — som is the object" }],
+        ["Arbetet som hon fick var bra.", { "ru": "можно — som дополнение", "en": "can be dropped — som is the object" }]
       ]
     },
     {

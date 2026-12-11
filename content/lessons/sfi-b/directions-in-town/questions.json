@@ -31,10 +31,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слово с переводом", "en": "Match the word with its translation" },
       "pairs": [
-        ["rondell", "кольцевая развязка"],
-        ["karta", "карта"],
-        ["övergångsställe", "пешеходный переход"],
-        ["hållplats", "остановка"]
+        ["rondell", { "ru": "кольцевая развязка", "en": "roundabout" }],
+        ["karta", { "ru": "карта", "en": "map" }],
+        ["övergångsställe", { "ru": "пешеходный переход", "en": "crosswalk" }],
+        ["hållplats", { "ru": "остановка", "en": "bus/tram stop" }]
       ]
     },
     {
@@ -59,17 +59,19 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "Vid nästa ___ ska du svänga höger. (перекрёсток / crossing)" },
+      "prompt": { "sv": "Vid nästa ___ ska du svänga höger." },
       "answer": ["korsning"],
-      "acceptAlso": ["korsningen"]
+      "acceptAlso": ["korsningen"],
+      "hint": { "ru": "перекрёсток", "en": "intersection" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag kan inte ___ rätt gata. (найти / find)" },
+      "prompt": { "sv": "Jag kan inte ___ rätt gata." },
       "answer": ["hitta"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "найти", "en": "find" }
     },
     {
       "id": "mc-1",

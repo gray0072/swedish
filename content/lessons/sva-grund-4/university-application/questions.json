@@ -13,7 +13,7 @@
       "id": "order-1",
       "type": "order",
       "difficulty": 2,
-      "prompt": { "ru": "Собери предложение: «Базовое право на поступление требуется для всех вузовских программ.»", "en": "Build the sentence: \"General eligibility is required for every university programme.\"" },
+      "prompt": { "ru": "Собери предложение: «Базовое право на поступление требуется для всех вузовских программ.»", "en": "Build the sentence: \"General eligibility is required for every university program.\"" },
       "tokens": ["krävs", "Grundläggande behörighet", "för alla högskoleprogram."],
       "answer": [1, 0, 2]
     },
@@ -39,10 +39,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["högskola", "вуз"],
-        ["termin", "семестр"],
-        ["urval", "отбор"],
-        ["studielån", "учебный кредит"]
+        ["högskola", { "ru": "вуз", "en": "university" }],
+        ["termin", { "ru": "семестр", "en": "term, semester" }],
+        ["urval", { "ru": "отбор", "en": "selection" }],
+        ["studielån", { "ru": "учебный кредит", "en": "student loan" }]
       ]
     },
     {
@@ -51,10 +51,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["meritpoäng", "мерит-баллы"],
-        ["antagningsbesked", "уведомление о зачислении"],
-        ["reservplats", "резервное место"],
-        ["studiebidrag", "учебное пособие"]
+        ["meritpoäng", { "ru": "мерит-баллы", "en": "merit points" }],
+        ["antagningsbesked", { "ru": "уведомление о зачислении", "en": "admission notice" }],
+        ["reservplats", { "ru": "резервное место", "en": "waiting-list place" }],
+        ["studiebidrag", { "ru": "учебное пособие", "en": "study grant/aid" }]
       ]
     },
     {
@@ -79,11 +79,11 @@
       "id": "tf-3",
       "type": "true-false",
       "difficulty": 2,
-      "prompt": { "ru": "«Särskild behörighet» одинакова для абсолютно всех программ.", "en": "\"Särskild behörighet\" is exactly the same for every programme." },
+      "prompt": { "ru": "«Särskild behörighet» одинакова для абсолютно всех программ.", "en": "\"Särskild behörighet\" is exactly the same for every program." },
       "answer": false,
       "explanation": {
         "ru": "Специальные требования зависят от конкретной программы: у каждой свои обязательные предметы.",
-        "en": "Specific eligibility requirements depend on the programme: each one has its own required subjects."
+        "en": "Specific eligibility requirements depend on the program: each one has its own required subjects."
       }
     },
     {
@@ -97,35 +97,40 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag ___ om studiemedel hos CSN. (подал/подала заявку)" },
+      "prompt": { "sv": "Jag ___ om studiemedel hos CSN." },
       "answer": ["ansökte"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "подал/подала заявку", "en": "applied" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "Om jag saknar en kurs kan jag ___ den på komvux. (досдать)" },
+      "prompt": { "sv": "Om jag saknar en kurs kan jag ___ den på komvux." },
       "answer": ["komplettera"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "досдать", "en": "to make up" }
     },
     {
       "id": "gap-3",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "___ till hösttermin brukar vara i mars-april. (период подачи заявок)" },
+      "prompt": { "sv": "___ till hösttermin brukar vara i mars-april." },
       "answer": ["Ansökningsperioden"],
-      "acceptAlso": ["ansökningsperioden"]
+      "acceptAlso": ["ansökningsperioden"],
+      "hint": { "ru": "период подачи заявок", "en": "application period" }
     },
     {
       "id": "mc-1",
       "type": "mc",
       "difficulty": 2,
-      "prompt": {
-        "ru": "Что такое «meritpoäng»?",
-        "en": "What are \"meritpoäng\"?"
-      },
-      "choices": ["дополнительные баллы к среднему баллу при отборе", "баллы за посещаемость занятий в вузе", "размер студенческого пособия за семестр", "минимальный балл для допуска к экзамену"],
+      "prompt": { "ru": "Что такое «meritpoäng»?", "en": "What are \"meritpoäng\"?" },
+      "choices": [
+        { "ru": "дополнительные баллы к среднему баллу при отборе", "en": "extra points added to your average grade in selection" },
+        { "ru": "баллы за посещаемость занятий в вузе", "en": "points for attending classes at university" },
+        { "ru": "размер студенческого пособия за семестр", "en": "the size of the student allowance per semester" },
+        { "ru": "минимальный балл для допуска к экзамену", "en": "the minimum score for admission to an exam" }
+      ],
       "answer": 0
     },
     {
@@ -145,7 +150,7 @@
       "difficulty": 2,
       "prompt": {
         "ru": "Что получает абитуриент, если для него сразу не нашлось места на программе?",
-        "en": "What does an applicant get if there was no place for them on the programme right away?"
+        "en": "What does an applicant get if there was no place for them on the program right away?"
       },
       "choices": ["reservplats", "antagningsbesked", "meritvärde", "urvalsgrupp"],
       "answer": 0

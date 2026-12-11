@@ -31,10 +31,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["dröm", "мечта"],
-        ["mål", "цель"],
-        ["karriär", "карьера"],
-        ["familj", "семья"]
+        ["dröm", { "ru": "мечта", "en": "dream" }],
+        ["mål", { "ru": "цель", "en": "goal" }],
+        ["karriär", { "ru": "карьера", "en": "career" }],
+        ["familj", { "ru": "семья", "en": "family" }]
       ]
     },
     {
@@ -65,9 +65,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag ___ att söka jobb inom vården. (планирую)" },
+      "prompt": { "sv": "Jag ___ att söka jobb inom vården." },
       "answer": ["planerar"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "планирую", "en": "plan" }
     },
     {
       "id": "mc-1",

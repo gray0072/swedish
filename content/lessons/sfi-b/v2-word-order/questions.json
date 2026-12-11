@@ -61,12 +61,15 @@
       "id": "match-1",
       "type": "match",
       "difficulty": 2,
-      "prompt": { "ru": "Сопоставь начало предложения с продолжением — глагол всегда на втором месте", "en": "Match the sentence opening with its continuation — the verb always comes second" },
+      "prompt": {
+        "ru": "Сопоставь начало предложения с продолжением — глагол всегда на втором месте",
+        "en": "Match the sentence opening with its continuation — the verb always comes second"
+      },
       "pairs": [
-        ["Jag", "heter Anna."],
-        ["På morgonen", "dricker jag kaffe."],
-        ["På kvällen", "tittar vi på tv."],
-        ["Tyvärr", "kan jag inte komma."]
+        ["Jag", { "ru": "heter Anna.", "en": "heter Anna." }],
+        ["På morgonen", { "ru": "dricker jag kaffe.", "en": "dricker jag kaffe." }],
+        ["På kvällen", { "ru": "tittar vi på tv.", "en": "tittar vi på tv." }],
+        ["Tyvärr", { "ru": "kan jag inte komma.", "en": "kan jag inte komma." }]
       ]
     },
     {

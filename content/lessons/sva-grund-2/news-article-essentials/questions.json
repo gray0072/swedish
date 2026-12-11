@@ -31,10 +31,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["rubrik", "заголовок"],
-        ["ingress", "вводный абзац"],
-        ["brödtext", "основной текст"],
-        ["källa", "источник"]
+        ["rubrik", { "ru": "заголовок", "en": "headline" }],
+        ["ingress", { "ru": "вводный абзац", "en": "lead paragraph" }],
+        ["brödtext", { "ru": "основной текст", "en": "body text" }],
+        ["källa", { "ru": "источник", "en": "source" }]
       ]
     },
     {
@@ -43,10 +43,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["journalist", "журналист"],
-        ["citat", "цитата"],
-        ["läsare", "читатель"],
-        ["sammanfatta", "резюмировать"]
+        ["journalist", { "ru": "журналист", "en": "journalist" }],
+        ["citat", { "ru": "цитата", "en": "quote" }],
+        ["läsare", { "ru": "читатель", "en": "reader" }],
+        ["sammanfatta", { "ru": "резюмировать", "en": "to summarize" }]
       ]
     },
     {
@@ -82,9 +82,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "___ är källan en rapport från myndigheten. (согласно статье)" },
+      "prompt": { "sv": "___ är källan en rapport från myndigheten." },
       "answer": ["Enligt artikeln"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "согласно статье", "en": "according to the article" }
     },
     {
       "id": "mc-1",

@@ -19,10 +19,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь материалы с переводом", "en": "Match the materials with their translation" },
       "pairs": [
-        ["glas", "стекло"],
-        ["metall", "металл"],
-        ["papper", "бумага"],
-        ["plast", "пластик"]
+        ["glas", { "ru": "стекло", "en": "glass" }],
+        ["metall", { "ru": "металл", "en": "metal" }],
+        ["papper", { "ru": "бумага", "en": "paper" }],
+        ["plast", { "ru": "пластик", "en": "plastic" }]
       ]
     },
     {
@@ -53,9 +53,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Vi ___ soporna i olika kärl. (сортируем)" },
+      "prompt": { "sv": "Vi ___ soporna i olika kärl." },
       "answer": ["sorterar"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "сортируем", "en": "we sort" }
     },
     {
       "id": "mc-1",

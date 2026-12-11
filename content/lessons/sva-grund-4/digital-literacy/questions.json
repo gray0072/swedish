@@ -41,7 +41,11 @@
       "id": "mc-4",
       "type": "mc",
       "prompt": { "ru": "Что значит «trovärdig»?", "en": "What does \"trovärdig\" mean?" },
-      "choices": ["заслуживающий доверия", "вызывающий сомнения", "заслуживающий награды"],
+      "choices": [
+        { "ru": "заслуживающий доверия", "en": "deserving trust" },
+        { "ru": "вызывающий сомнения", "en": "raising doubts" },
+        { "ru": "заслуживающий награды", "en": "deserving an award" }
+      ],
       "answer": 0
     },
     {
@@ -85,17 +89,21 @@
       "type": "match",
       "prompt": { "ru": "Сопоставь термин с переводом", "en": "Match the term with its translation" },
       "pairs": [
-        ["faktagranskning", "проверка фактов / fact-checking"],
-        ["desinformation", "дезинформация / disinformation"],
-        ["algoritm", "алгоритм / algorithm"],
-        ["oberoende källa", "независимый источник / independent source"]
+        ["faktagranskning", { "ru": "проверка фактов / fact-checking", "en": "fact-checking" }],
+        ["desinformation", { "ru": "дезинформация / disinformation", "en": "disinformation" }],
+        ["algoritm", { "ru": "алгоритм / algorithm", "en": "algorithm" }],
+        ["oberoende källa", { "ru": "независимый источник / independent source", "en": "independent source" }]
       ]
     },
     {
       "id": "mc-5",
       "type": "mc",
       "prompt": { "ru": "Что значит «publiceringsdatum»?", "en": "What does \"publiceringsdatum\" mean?" },
-      "choices": ["дата публикации", "имя автора", "название сайта"],
+      "choices": [
+        { "ru": "дата публикации", "en": "publication date" },
+        { "ru": "имя автора", "en": "the author's name" },
+        { "ru": "название сайта", "en": "the website name" }
+      ],
       "answer": 0
     }
   ]

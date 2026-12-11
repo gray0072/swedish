@@ -54,10 +54,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь оборот и его значение", "en": "Match the expression with its meaning" },
       "pairs": [
-        ["för … sedan", "… ago"],
-        ["redan", "already"],
-        ["ännu", "yet, still"],
-        ["i tid", "on time"]
+        ["för … sedan", { "ru": "… ago", "en": "… ago" }],
+        ["redan", { "ru": "already", "en": "already" }],
+        ["ännu", { "ru": "yet, still", "en": "yet, still" }],
+        ["i tid", { "ru": "on time", "en": "on time" }]
       ]
     },
     {

@@ -76,10 +76,13 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь оборот с его типом", "en": "Match the phrase with its type" },
       "pairs": [
-        ["min syster (после Anna,)", "apposition"],
-        ["tyvärr (внутри предложения)", "inskjuten sats"],
-        ["enligt min mening", "inskjuten sats"],
-        ["Sveriges huvudstad (после Stockholm,)", "apposition"]
+        [{ "ru": "min syster (после Anna,)", "en": "min syster (after Anna,)" }, { "ru": "apposition", "en": "apposition" }],
+        [{ "ru": "tyvärr (внутри предложения)", "en": "tyvärr (inside the sentence)" }, { "ru": "inskjuten sats", "en": "inskjuten sats" }],
+        ["enligt min mening", { "ru": "inskjuten sats", "en": "inskjuten sats" }],
+        [
+          { "ru": "Sveriges huvudstad (после Stockholm,)", "en": "Sveriges huvudstad (after Stockholm,)" },
+          { "ru": "apposition", "en": "apposition" }
+        ]
       ]
     }
   ]

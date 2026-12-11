@@ -25,19 +25,19 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "___ bilarna är dyra. (эти)" },
+      "prompt": { "sv": "___ bilarna är dyra." },
       "answer": ["De här"],
       "acceptAlso": ["de här"],
-      "hint": { "ru": "множественное число", "en": "plural" }
+      "hint": { "ru": "множественное число (эти)", "en": "plural (these)" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Den ___ bilen är gammal. (та)" },
+      "prompt": { "sv": "Den ___ bilen är gammal." },
       "answer": ["där"],
       "acceptAlso": [],
-      "hint": { "ru": "не «здесь», а «там»", "en": "not \"here\", but \"there\"" }
+      "hint": { "ru": "не «здесь», а «там» (та)", "en": "not \"here\", but \"there\" (that)" }
     },
     {
       "id": "tf-1",
@@ -63,10 +63,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь указательное местоимение с существительным", "en": "Match the demonstrative with the noun" },
       "pairs": [
-        ["den här", "bilen"],
-        ["det här", "huset"],
-        ["de här", "bilarna"],
-        ["den där", "bilen (той)"]
+        ["den här", { "ru": "bilen", "en": "bilen" }],
+        ["det här", { "ru": "huset", "en": "huset" }],
+        ["de här", { "ru": "bilarna", "en": "bilarna" }],
+        ["den där", { "ru": "bilen (той)", "en": "bilen (that one)" }]
       ]
     },
     {

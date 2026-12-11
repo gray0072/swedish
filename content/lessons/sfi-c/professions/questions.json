@@ -23,10 +23,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь профессии с переводом", "en": "Match the professions with their translation" },
       "pairs": [
-        ["lärare", "учитель"],
-        ["kock", "повар"],
-        ["ingenjör", "инженер"],
-        ["förare", "водитель"]
+        ["lärare", { "ru": "учитель", "en": "teacher" }],
+        ["kock", { "ru": "повар", "en": "cook, chef" }],
+        ["ingenjör", { "ru": "инженер", "en": "engineer" }],
+        ["förare", { "ru": "водитель", "en": "driver" }]
       ]
     },
     {
@@ -44,9 +44,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag har inget jobb. Jag är ___. (безработный)" },
+      "prompt": { "sv": "Jag har inget jobb. Jag är ___." },
       "answer": ["arbetslös"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "безработный", "en": "unemployed" }
     },
     {
       "id": "mc-1",

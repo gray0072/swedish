@@ -181,11 +181,11 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь относительное слово с его значением", "en": "Match the relative word with its meaning" },
       "pairs": [
-        ["som", "который (универсальное)"],
-        ["vars", "чей"],
-        ["där", "где (место)"],
-        ["dit", "куда (направление)"],
-        ["vilket", "что (весь bisats)"]
+        ["som", { "ru": "который (универсальное)", "en": "who, which, that (general)" }],
+        ["vars", { "ru": "чей", "en": "whose" }],
+        ["där", { "ru": "где (место)", "en": "where (location)" }],
+        ["dit", { "ru": "куда (направление)", "en": "where to, to which place (motion)" }],
+        ["vilket", { "ru": "что (весь bisats)", "en": "which (the whole clause)" }]
       ]
     }
   ]

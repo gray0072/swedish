@@ -31,9 +31,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "___ regering sammanträder på tisdagar. (Швеции)" },
+      "prompt": { "sv": "___ regering sammanträder på tisdagar." },
       "answer": ["Sveriges"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "Швеции", "en": "Sweden's" }
     },
     {
       "id": "order-1",
@@ -49,10 +50,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слово с переводом", "en": "Match the word with its translation" },
       "pairs": [
-        ["kompis", "приятель"],
-        ["regering", "правительство"],
-        ["syster", "сестра"],
-        ["huvudstad", "столица"]
+        ["kompis", { "ru": "приятель", "en": "friend" }],
+        ["regering", { "ru": "правительство", "en": "government" }],
+        ["syster", { "ru": "сестра", "en": "sister" }],
+        ["huvudstad", { "ru": "столица", "en": "capital" }]
       ]
     },
     {

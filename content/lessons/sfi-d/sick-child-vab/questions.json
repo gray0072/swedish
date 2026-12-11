@@ -42,10 +42,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слово с переводом", "en": "Match the word with its translation" },
       "pairs": [
-        ["feber", "температура"],
-        ["smittsam", "заразный"],
-        ["symtom", "симптом"],
-        ["frisk", "здоровый"]
+        ["feber", { "ru": "температура", "en": "fever" }],
+        ["smittsam", { "ru": "заразный", "en": "contagious" }],
+        ["symtom", { "ru": "симптом", "en": "symptom" }],
+        ["frisk", { "ru": "здоровый", "en": "healthy, well" }]
       ]
     },
     {
@@ -67,9 +67,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "___ förskolan innan klockan åtta. (сообщи)" },
+      "prompt": { "sv": "___ förskolan innan klockan åtta." },
       "answer": ["Meddela"],
-      "acceptAlso": ["meddela"]
+      "acceptAlso": ["meddela"],
+      "hint": { "ru": "сообщи", "en": "notify" }
     }
   ]
 }

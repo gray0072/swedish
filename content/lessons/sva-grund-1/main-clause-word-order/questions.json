@@ -52,7 +52,7 @@
         { "ru": "Всегда на втором месте", "en": "Always in the second slot" },
         { "ru": "Всегда в конце предложения", "en": "Always at the end of the clause" },
         { "ru": "Где угодно, как в русском", "en": "Anywhere, as in Russian" },
-        { "ru": "Всегда сразу после fundament, но перед subjekt", "en": "Always right after the fundament, but before the fundament" }
+        { "ru": "Всегда сразу после fundament, но перед subjekt", "en": "Always right after the fundament, but before the subject" }
       ],
       "answer": 0
     },
@@ -131,12 +131,13 @@
       "type": "gap",
       "difficulty": 2,
       "prompt": {
-        "sv": "___ du i Stockholm? (общий вопрос, глагол \"bo\")",
+        "sv": "___ du i Stockholm?",
         "ru": "___ du i Stockholm? (общий вопрос, глагол «bo»)",
         "en": "___ du i Stockholm? (yes/no question, verb \"bo\")"
       },
       "answer": ["Bor"],
-      "acceptAlso": ["bor"]
+      "acceptAlso": ["bor"],
+      "hint": { "ru": "общий вопрос, глагол \"bo\"", "en": "yes/no question, verb \"bo\"" }
     },
     {
       "id": "match-1",
@@ -144,9 +145,9 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь тип fundament с примером", "en": "Match the fundament type with its example" },
       "pairs": [
-        ["subjekt", "Jag bor i Malmö."],
-        ["adverbial", "Idag bor jag i Stockholm."],
-        ["frågeord", "Var bor du?"]
+        ["subjekt", { "ru": "Jag bor i Malmö.", "en": "Jag bor i Malmö." }],
+        ["adverbial", { "ru": "Idag bor jag i Stockholm.", "en": "Idag bor jag i Stockholm." }],
+        ["frågeord", { "ru": "Var bor du?", "en": "Var bor du?" }]
       ]
     }
   ]

@@ -48,10 +48,10 @@
       "type": "match",
       "prompt": { "ru": "Сопоставь фразу с её ролью в выступлении", "en": "Match the phrase with its role in the talk" },
       "pairs": [
-        ["idag ska jag berätta om", "начало / opening"],
-        ["sedan kommer jag att gå in på", "середина / middle"],
-        ["till sist tar jag upp", "переход к концу / near the end"],
-        ["tack för att ni lyssnade", "завершение / closing"]
+        ["idag ska jag berätta om", { "ru": "начало / opening", "en": "opening" }],
+        ["sedan kommer jag att gå in på", { "ru": "середина / middle", "en": "middle" }],
+        ["till sist tar jag upp", { "ru": "переход к концу / near the end", "en": "near the end" }],
+        ["tack för att ni lyssnade", { "ru": "завершение / closing", "en": "closing" }]
       ]
     },
     {

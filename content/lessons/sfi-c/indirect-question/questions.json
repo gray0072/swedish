@@ -54,10 +54,13 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь вопрос и его смысл", "en": "Match the question with its meaning" },
       "pairs": [
-        ["Vet du var stationen är?", "Do you know where the station is?"],
-        ["Kan du säga om affären är öppen?", "Can you say if the shop is open?"],
-        ["Jag undrar om hon kommer.", "I wonder if she is coming."],
-        ["Han frågade om jag visste var stationen var.", "He asked if I knew where the station was."]
+        ["Vet du var stationen är?", { "ru": "Do you know where the station is?", "en": "Do you know where the station is?" }],
+        ["Kan du säga om affären är öppen?", { "ru": "Can you say if the shop is open?", "en": "Can you say if the shop is open?" }],
+        ["Jag undrar om hon kommer.", { "ru": "I wonder if she is coming.", "en": "I wonder if she is coming." }],
+        [
+          "Han frågade om jag visste var stationen var.",
+          { "ru": "He asked if I knew where the station was.", "en": "He asked if I knew where the station was." }
+        ]
       ]
     },
     {

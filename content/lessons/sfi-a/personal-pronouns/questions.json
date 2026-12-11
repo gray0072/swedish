@@ -12,10 +12,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь местоимение с переводом", "en": "Match the pronoun with its translation" },
       "pairs": [
-        ["jag", "я"],
-        ["du", "ты"],
-        ["vi", "мы"],
-        ["de", "они"]
+        ["jag", { "ru": "я", "en": "I" }],
+        ["du", { "ru": "ты", "en": "you" }],
+        ["vi", { "ru": "мы", "en": "we" }],
+        ["de", { "ru": "они", "en": "they" }]
       ]
     },
     {
@@ -29,16 +29,18 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "___ heter Ali. (я)" },
+      "prompt": { "sv": "___ heter Ali." },
       "answer": ["Jag"],
-      "acceptAlso": ["jag"]
+      "acceptAlso": ["jag"],
+      "hint": { "ru": "я", "en": "I" }
     },
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "___ bor i Sverige. (мы)" },
+      "prompt": { "sv": "___ bor i Sverige." },
       "answer": ["Vi"],
-      "acceptAlso": ["vi"]
+      "acceptAlso": ["vi"],
+      "hint": { "ru": "мы", "en": "we" }
     },
     {
       "id": "tf-1",

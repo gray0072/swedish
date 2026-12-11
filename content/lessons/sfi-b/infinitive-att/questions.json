@@ -63,10 +63,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь глагол и его инфинитив", "en": "Match the verb with its infinitive" },
       "pairs": [
-        ["vill", "vilja"],
-        ["äter", "äta"],
-        ["sover", "sova"],
-        ["läser", "läsa"]
+        ["vill", { "ru": "vilja", "en": "vilja" }],
+        ["äter", { "ru": "äta", "en": "äta" }],
+        ["sover", { "ru": "sova", "en": "sova" }],
+        ["läser", { "ru": "läsa", "en": "läsa" }]
       ]
     },
     {

@@ -30,10 +30,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь части тела с переводом", "en": "Match the body parts with their translation" },
       "pairs": [
-        ["öga", "глаз"],
-        ["öra", "ухо"],
-        ["hand", "рука (кисть)"],
-        ["fot", "нога (стопа)"]
+        ["öga", { "ru": "глаз", "en": "eye" }],
+        ["öra", { "ru": "ухо", "en": "ear" }],
+        ["hand", { "ru": "рука (кисть)", "en": "hand" }],
+        ["fot", { "ru": "нога (стопа)", "en": "foot" }]
       ]
     },
     {
@@ -58,9 +58,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag har ont i ___. (живот)" },
+      "prompt": { "sv": "Jag har ont i ___." },
       "answer": ["magen"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "живот", "en": "stomach" }
     },
     {
       "id": "mc-1",

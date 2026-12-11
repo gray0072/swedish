@@ -54,10 +54,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь слово и его значение", "en": "Match the word with its meaning" },
       "pairs": [
-        ["rörmokare", "сантехник"],
-        ["elektriker", "электрик"],
-        ["hantverkare", "мастер"],
-        ["offert", "смета"]
+        ["rörmokare", { "ru": "сантехник", "en": "plumber" }],
+        ["elektriker", { "ru": "электрик", "en": "electrician" }],
+        ["hantverkare", { "ru": "мастер", "en": "tradesperson" }],
+        ["offert", { "ru": "смета", "en": "quote" }]
       ]
     },
     {

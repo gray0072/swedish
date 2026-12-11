@@ -25,16 +25,18 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "___ heter du? (что)" },
+      "prompt": { "sv": "___ heter du?" },
       "answer": ["Vad"],
-      "acceptAlso": ["vad"]
+      "acceptAlso": ["vad"],
+      "hint": { "ru": "что", "en": "what" }
     },
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "___ är det? (кто)" },
+      "prompt": { "sv": "___ är det?" },
       "answer": ["Vem"],
-      "acceptAlso": ["vem"]
+      "acceptAlso": ["vem"],
+      "hint": { "ru": "кто", "en": "who" }
     },
     {
       "id": "mc-1",
@@ -48,8 +50,16 @@
       "id": "mc-2",
       "type": "mc",
       "difficulty": 1,
-      "prompt": { "ru": "Что стоит на первом месте в вопросе с вопросительным словом?", "en": "What comes first in a question with a question word?" },
-      "choices": ["слово-действие (глагол)", "вопросительное слово", "подлежащее (jag, du)", "предлог (på, i, till)"],
+      "prompt": {
+        "ru": "Что стоит на первом месте в вопросе с вопросительным словом?",
+        "en": "What comes first in a question with a question word?"
+      },
+      "choices": [
+        { "ru": "слово-действие (глагол)", "en": "the action word (verb)" },
+        { "ru": "вопросительное слово", "en": "the question word" },
+        { "ru": "подлежащее (jag, du)", "en": "the subject (jag, du)" },
+        { "ru": "предлог (på, i, till)", "en": "a preposition (på, i, till)" }
+      ],
       "answer": 1
     },
     {
@@ -71,11 +81,11 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь вопросительное слово с переводом", "en": "Match the question word with its translation" },
       "pairs": [
-        ["vad", "что"],
-        ["var", "где"],
-        ["hur", "как"],
-        ["vem", "кто"],
-        ["när", "когда"]
+        ["vad", { "ru": "что", "en": "what" }],
+        ["var", { "ru": "где", "en": "where" }],
+        ["hur", { "ru": "как", "en": "how" }],
+        ["vem", { "ru": "кто", "en": "who" }],
+        ["när", { "ru": "когда", "en": "when" }]
       ]
     }
   ]

@@ -30,10 +30,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["förskola", "детский сад"],
-        ["grundskola", "обязательная школа"],
-        ["gymnasium", "гимназия"],
-        ["universitet", "университет"]
+        ["förskola", { "ru": "детский сад", "en": "preschool" }],
+        ["grundskola", { "ru": "обязательная школа", "en": "compulsory school" }],
+        ["gymnasium", { "ru": "гимназия", "en": "upper secondary school" }],
+        ["universitet", { "ru": "университет", "en": "university" }]
       ]
     },
     {
@@ -42,10 +42,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["behörighet", "право на поступление"],
-        ["antagning", "зачисление"],
-        ["meritvärde", "средний балл"],
-        ["examen", "диплом"]
+        ["behörighet", { "ru": "право на поступление", "en": "eligibility" }],
+        ["antagning", { "ru": "зачисление", "en": "admission" }],
+        ["meritvärde", { "ru": "средний балл", "en": "merit rating" }],
+        ["examen", { "ru": "диплом", "en": "degree" }]
       ]
     },
     {
@@ -77,17 +77,19 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag läser upp mina betyg på komvux för att få ___ till högskolan. (право на поступление)" },
+      "prompt": { "sv": "Jag läser upp mina betyg på komvux för att få ___ till högskolan." },
       "answer": ["behörighet"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "право на поступление", "en": "eligibility for admission" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Hon valde en ___ till elektriker istället för en teoretisk utbildning. (профессиональное обучение)" },
+      "prompt": { "sv": "Hon valde en ___ till elektriker istället för en teoretisk utbildning." },
       "answer": ["yrkesutbildning"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "профессиональное обучение", "en": "vocational education" }
     },
     {
       "id": "mc-1",

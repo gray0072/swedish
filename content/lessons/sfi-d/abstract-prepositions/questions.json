@@ -25,9 +25,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Hon är rädd ___ spindlar. (боится)" },
+      "prompt": { "sv": "Hon är rädd ___ spindlar." },
       "answer": ["för"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "боится", "en": "is afraid" }
     },
     {
       "id": "order-1",
@@ -43,10 +44,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь фразу с переводом", "en": "Match the phrase with its translation" },
       "pairs": [
-        ["rädd för", "боящийся"],
-        ["trött på", "уставший от"],
-        ["bra på", "хорош в"],
-        ["tacksam för", "благодарный за"]
+        ["rädd för", { "ru": "боящийся", "en": "afraid of" }],
+        ["trött på", { "ru": "уставший от", "en": "tired of" }],
+        ["bra på", { "ru": "хорош в", "en": "good at" }],
+        ["tacksam för", { "ru": "благодарный за", "en": "grateful for" }]
       ]
     },
     {

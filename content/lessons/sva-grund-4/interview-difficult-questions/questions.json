@@ -39,10 +39,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["misstag", "ошибка"],
-        ["glapp", "пробел (в резюме)"],
-        ["konflikt", "конфликт"],
-        ["vändpunkt", "поворотный момент"]
+        ["misstag", { "ru": "ошибка", "en": "mistake" }],
+        ["glapp", { "ru": "пробел (в резюме)", "en": "gap (in a CV)" }],
+        ["konflikt", { "ru": "конфликт", "en": "conflict" }],
+        ["vändpunkt", { "ru": "поворотный момент", "en": "turning point" }]
       ]
     },
     {
@@ -51,10 +51,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["karriärmål", "карьерная цель"],
-        ["karriärpaus", "перерыв в карьере"],
-        ["reflektera", "размышлять"],
-        ["hantera kritik", "справляться с критикой"]
+        ["karriärmål", { "ru": "карьерная цель", "en": "career goal" }],
+        ["karriärpaus", { "ru": "перерыв в карьере", "en": "career break" }],
+        ["reflektera", { "ru": "размышлять", "en": "to reflect" }],
+        ["hantera kritik", { "ru": "справляться с критикой", "en": "to handle criticism" }]
       ]
     },
     {
@@ -79,11 +79,11 @@
       "id": "tf-3",
       "type": "true-false",
       "difficulty": 2,
-      "prompt": { "ru": "Рассказывая о конфликте на прежней работе, стоит подробно ругать бывших коллег.", "en": "When talking about a past conflict, you should criticise former colleagues in detail." },
+      "prompt": { "ru": "Рассказывая о конфликте на прежней работе, стоит подробно ругать бывших коллег.", "en": "When talking about a past conflict, you should criticize former colleagues in detail." },
       "answer": false,
       "explanation": {
         "ru": "Лучше сфокусироваться на том, как конфликт был конструктивно разрешён, а не на критике коллег.",
-        "en": "It is better to focus on how the conflict was resolved constructively, not on criticising colleagues."
+        "en": "It is better to focus on how the conflict was resolved constructively, not on criticizing colleagues."
       }
     },
     {
@@ -100,25 +100,28 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag ___ av misstaget och blev mer noggrann. (извлёк(ла) урок)" },
+      "prompt": { "sv": "Jag ___ av misstaget och blev mer noggrann." },
       "answer": ["lärde mig"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "извлёк(ла) урок", "en": "learned a lesson" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Mitt ___ är att bli teamledare inom några år. (карьерная цель)" },
+      "prompt": { "sv": "Mitt ___ är att bli teamledare inom några år." },
       "answer": ["karriärmål"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "карьерная цель", "en": "career goal" }
     },
     {
       "id": "gap-3",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "Vi löste ___ genom att prata öppet. (конфликт)" },
+      "prompt": { "sv": "Vi löste ___ genom att prata öppet." },
       "answer": ["konflikten"],
-      "acceptAlso": ["konflikt"]
+      "acceptAlso": ["konflikt"],
+      "hint": { "ru": "конфликт", "en": "conflict" }
     },
     {
       "id": "mc-1",
@@ -128,7 +131,12 @@
         "ru": "Как лучше всего ответить на вопрос про причину пробела в резюме?",
         "en": "What is the best way to answer a question about the reason for a CV gap?"
       },
-      "choices": ["коротко и честно, затем перейти к дальнейшему", "отказаться отвечать, сославшись на личное", "долго и подробно рассказывать о каждой неудаче", "придумать более приятную причину пропуска"],
+      "choices": [
+        { "ru": "коротко и честно, затем перейти к дальнейшему", "en": "briefly and honestly, then move on" },
+        { "ru": "отказаться отвечать, сославшись на личное", "en": "refuse to answer, citing personal reasons" },
+        { "ru": "долго и подробно рассказывать о каждой неудаче", "en": "talk at length and in detail about every failure" },
+        { "ru": "придумать более приятную причину пропуска", "en": "invent a more pleasant reason for the gap" }
+      ],
       "answer": 0
     },
     {
@@ -150,7 +158,12 @@
         "ru": "Что стоит сделать перед собеседованием, чтобы увереннее отвечать на сложные вопросы?",
         "en": "What should you do before an interview to answer difficult questions more confidently?"
       },
-      "choices": ["заранее reflektera над своими ответами и примерами", "полностью избегать подготовки", "заучить один универсальный ответ на все вопросы", "просить друга ответить вместо себя"],
+      "choices": [
+        { "ru": "заранее reflektera над своими ответами и примерами", "en": "reflektera on your answers and examples in advance" },
+        { "ru": "полностью избегать подготовки", "en": "avoid preparation entirely" },
+        { "ru": "заучить один универсальный ответ на все вопросы", "en": "memorize one universal answer for all questions" },
+        { "ru": "просить друга ответить вместо себя", "en": "ask a friend to answer instead of you" }
+      ],
       "answer": 0
     }
   ]

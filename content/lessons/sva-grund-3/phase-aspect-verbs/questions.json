@@ -8,16 +8,32 @@
       "id": "mc-1",
       "type": "mc",
       "difficulty": 2,
-      "prompt": { "ru": "Какая конструкция выражает, что действие происходит прямо сейчас?", "en": "Which construction expresses that an action is happening right now?" },
-      "choices": ["hålla på att + инфинитив", "försöka + инфинитив", "bruka + инфинитив", "börja + инфинитив"],
+      "prompt": {
+        "ru": "Какая конструкция выражает, что действие происходит прямо сейчас?",
+        "en": "Which construction expresses that an action is happening right now?"
+      },
+      "choices": [
+        { "ru": "hålla på att + инфинитив", "en": "hålla på att + infinitive" },
+        { "ru": "försöka + инфинитив", "en": "försöka + infinitive" },
+        { "ru": "bruka + инфинитив", "en": "bruka + infinitive" },
+        { "ru": "börja + инфинитив", "en": "börja + infinitive" }
+      ],
       "answer": 0
     },
     {
       "id": "mc-2",
       "type": "mc",
       "difficulty": 2,
-      "prompt": { "ru": "Какая конструкция выражает привычное, регулярное действие?", "en": "Which construction expresses a habitual, regular action?" },
-      "choices": ["bruka + инфинитив", "hålla på att + инфинитив", "sluta + инфинитив", "fortsätta + инфинитив"],
+      "prompt": {
+        "ru": "Какая конструкция выражает привычное, регулярное действие?",
+        "en": "Which construction expresses a habitual, regular action?"
+      },
+      "choices": [
+        { "ru": "bruka + инфинитив", "en": "bruka + infinitive" },
+        { "ru": "hålla på att + инфинитив", "en": "hålla på att + infinitive" },
+        { "ru": "sluta + инфинитив", "en": "sluta + infinitive" },
+        { "ru": "fortsätta + инфинитив", "en": "fortsätta + infinitive" }
+      ],
       "answer": 0
     },
     {
@@ -53,14 +69,16 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "Jag ___ på att laga mat just nu. (прямо сейчас в процессе)" },
-      "answer": ["håller"]
+      "prompt": { "sv": "Jag ___ på att laga mat just nu." },
+      "answer": ["håller"],
+      "hint": { "ru": "прямо сейчас в процессе", "en": "in the middle of it right now" }
     },
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "Hon ___ träna varje morgon. (привычно, регулярно)" },
-      "answer": ["brukar"]
+      "prompt": { "sv": "Hon ___ träna varje morgon." },
+      "answer": ["brukar"],
+      "hint": { "ru": "привычно, регулярно", "en": "habitually, regularly" }
     },
     {
       "id": "order-1",
@@ -76,10 +94,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь конструкцию с выражаемым видом действия", "en": "Match the construction with the aspect it expresses" },
       "pairs": [
-        ["börja", "начало / beginning"],
-        ["hålla på att", "процесс / ongoing"],
-        ["bruka", "привычка / habit"],
-        ["få gjort", "результат / completion"]
+        ["börja", { "ru": "начало / beginning", "en": "beginning" }],
+        ["hålla på att", { "ru": "процесс / ongoing", "en": "ongoing" }],
+        ["bruka", { "ru": "привычка / habit", "en": "habit" }],
+        ["få gjort", { "ru": "результат / completion", "en": "completion" }]
       ]
     }
   ]

@@ -31,10 +31,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["personligt brev", "сопроводительное письмо"],
-        ["intervju", "собеседование"],
-        ["ansökan", "заявление"],
-        ["referens", "рекомендация"]
+        ["personligt brev", { "ru": "сопроводительное письмо", "en": "cover letter" }],
+        ["intervju", { "ru": "собеседование", "en": "interview" }],
+        ["ansökan", { "ru": "заявление", "en": "application" }],
+        ["referens", { "ru": "рекомендация", "en": "recommendation" }]
       ]
     },
     {
@@ -43,10 +43,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["merit", "заслуга, достижение"],
-        ["tjänst", "должность"],
-        ["rekryterare", "рекрутёр"],
-        ["bifoga", "прикладывать"]
+        ["merit", { "ru": "заслуга, достижение", "en": "merit" }],
+        ["tjänst", { "ru": "должность", "en": "position" }],
+        ["rekryterare", { "ru": "рекрутёр", "en": "recruiter" }],
+        ["bifoga", { "ru": "прикладывать", "en": "to attach" }]
       ]
     },
     {
@@ -86,25 +86,28 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Kan du ge mig namn på två ___? (рекомендателей)" },
+      "prompt": { "sv": "Kan du ge mig namn på två ___?" },
       "answer": ["referenser"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "рекомендателей", "en": "references" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag ___ min ansökan igår. (отправил(а))" },
+      "prompt": { "sv": "Jag ___ min ansökan igår." },
       "answer": ["skickade in"],
-      "acceptAlso": ["skickade"]
+      "acceptAlso": ["skickade"],
+      "hint": { "ru": "отправил(а)", "en": "sent" }
     },
     {
       "id": "gap-3",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "Jag har en ___ på onsdag. (собеседование)" },
+      "prompt": { "sv": "Jag har en ___ på onsdag." },
       "answer": ["intervju"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "собеседование", "en": "interview" }
     },
     {
       "id": "mc-1",

@@ -29,10 +29,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь маркеры времени с переводом", "en": "Match the time markers with their translation" },
       "pairs": [
-        ["igår", "вчера"],
-        ["förra veckan", "на прошлой неделе"],
-        ["förra året", "в прошлом году"],
-        ["till slut", "в конце концов"]
+        ["igår", { "ru": "вчера", "en": "yesterday" }],
+        ["förra veckan", { "ru": "на прошлой неделе", "en": "last week" }],
+        ["förra året", { "ru": "в прошлом году", "en": "last year" }],
+        ["till slut", { "ru": "в конце концов", "en": "in the end" }]
       ]
     },
     {
@@ -41,7 +41,7 @@
       "difficulty": 2,
       "prompt": {
         "ru": "Когда указано точное время в прошлом (например, «igår»), обычно используется претерит, а не перфект.",
-        "en": "When a precise past time is given (like \"igår\"), you normally use the preteritum, not the perfect."
+        "en": "When a precise past time is given (like \"igår\"), you normally use the preterite, not the perfect."
       },
       "answer": true
     },
@@ -63,9 +63,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "___ gick vi hem tillsammans. (в конце концов)" },
+      "prompt": { "sv": "___ gick vi hem tillsammans." },
       "answer": ["Till slut"],
-      "acceptAlso": ["till slut"]
+      "acceptAlso": ["till slut"],
+      "hint": { "ru": "в конце концов", "en": "in the end" }
     },
     {
       "id": "mc-1",

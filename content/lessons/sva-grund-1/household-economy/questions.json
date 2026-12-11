@@ -31,10 +31,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["sparkonto", "сберегательный счёт"],
-        ["lönekonto", "зарплатный счёт"],
-        ["autogiro", "автоплатёж"],
-        ["e-faktura", "электронный счёт"]
+        ["sparkonto", { "ru": "сберегательный счёт", "en": "savings account" }],
+        ["lönekonto", { "ru": "зарплатный счёт", "en": "salary account" }],
+        ["autogiro", { "ru": "автоплатёж", "en": "autopay" }],
+        ["e-faktura", { "ru": "электронный счёт", "en": "e-invoice" }]
       ]
     },
     {
@@ -59,17 +59,19 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Räkningen ___ om tio dagar. (наступает срок)" },
+      "prompt": { "sv": "Räkningen ___ om tio dagar." },
       "answer": ["förfaller"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "наступает срок", "en": "falls due" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag sätter in pengar på ___ varje månad. (сберегательный счёт)" },
+      "prompt": { "sv": "Jag sätter in pengar på ___ varje månad." },
       "answer": ["sparkontot"],
-      "acceptAlso": ["sparkonto"]
+      "acceptAlso": ["sparkonto"],
+      "hint": { "ru": "сберегательный счёт", "en": "savings account" }
     },
     {
       "id": "mc-1",

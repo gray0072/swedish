@@ -10,15 +10,26 @@
       "type": "mc",
       "difficulty": 1,
       "prompt": { "ru": "Какая конструкция более книжная и формальная?", "en": "Which construction is more formal and written?" },
-      "choices": ["ju … desto", "i takt med att", "Обе одинаково нейтральны"],
+      "choices": [
+        "ju … desto",
+        "i takt med att",
+        { "ru": "Обе одинаково нейтральны", "en": "Both are equally neutral" }
+      ],
       "answer": 1
     },
     {
       "id": "mc-2",
       "type": "mc",
       "difficulty": 2,
-      "prompt": { "ru": "«Ju mer du övar, desto bättre blir du» — в какой части подлежащее стоит после глагола?", "en": "\"Ju mer du övar, desto bättre blir du\" — in which half does the subject come after the verb?" },
-      "choices": ["В ju-части", "В desto-части", "Ни в одной"],
+      "prompt": {
+        "ru": "«Ju mer du övar, desto bättre blir du» — в какой части подлежащее стоит после глагола?",
+        "en": "\"Ju mer du övar, desto bättre blir du\" — in which half does the subject come after the verb?"
+      },
+      "choices": [
+        { "ru": "В ju-части", "en": "In the ju-part" },
+        { "ru": "В desto-части", "en": "In the desto-part" },
+        { "ru": "Ни в одной", "en": "In neither" }
+      ],
       "answer": 1
     },
     {
@@ -26,7 +37,11 @@
       "type": "mc",
       "difficulty": 1,
       "prompt": { "ru": "Что вводит «i takt med att»?", "en": "What does \"i takt med att\" introduce?" },
-      "choices": ["Придаточное предложение", "Причастный оборот", "Перечисление через запятую"],
+      "choices": [
+        { "ru": "Придаточное предложение", "en": "A subordinate clause" },
+        { "ru": "Причастный оборот", "en": "A participial phrase" },
+        { "ru": "Перечисление через запятую", "en": "A list separated by commas" }
+      ],
       "answer": 0
     },
     {
@@ -44,8 +59,9 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "___ mer du övar, desto bättre blir du. (первая часть конструкции)" },
-      "answer": ["Ju"]
+      "prompt": { "sv": "___ mer du övar, desto bättre blir du." },
+      "answer": ["Ju"],
+      "hint": { "ru": "первая часть конструкции", "en": "first part of the construction" }
     },
     {
       "id": "gap-2",
@@ -62,8 +78,9 @@
     {
       "id": "gap-4",
       "type": "gap",
-      "prompt": { "sv": "Ju äldre man blir, ___ klokare blir man. (вторая часть конструкции)" },
-      "answer": ["desto"]
+      "prompt": { "sv": "Ju äldre man blir, ___ klokare blir man." },
+      "answer": ["desto"],
+      "hint": { "ru": "вторая часть конструкции", "en": "second part of the construction" }
     },
     {
       "id": "tf-1",
@@ -109,9 +126,9 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь конструкцию с её характеристикой", "en": "Match the construction with its property" },
       "pairs": [
-        ["ju … desto", "инверсия только во второй половине / inversion only in the second half"],
-        ["i takt med att", "одно предложение с att-придаточным / one sentence with an att-clause"],
-        ["takt", "существительное «такт, ритм» / noun \"beat, pace\""]
+        ["ju … desto", { "ru": "инверсия только во второй половине / inversion only in the second half", "en": "inversion only in the second half" }],
+        ["i takt med att", { "ru": "одно предложение с att-придаточным / one sentence with an att-clause", "en": "one sentence with an att-clause" }],
+        ["takt", { "ru": "существительное «такт, ритм» / noun \"beat, pace\"", "en": "noun \"beat, pace\"" }]
       ]
     },
     {

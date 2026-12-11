@@ -1,4 +1,4 @@
-import type { Question } from '@/content/schema';
+import { resolveChoice, resolvePairNative, type Question, type StudyLanguage } from '../content/schema';
 
 /**
  * What spending one hint token does to the question in front of the learner (SPEC §8.4).
@@ -27,7 +27,7 @@ export function hasHint(question: Question): boolean {
   return question.type !== 'true-false';
 }
 
-export function buildHint(question: Question): Hint | null {
+export function buildHint(question: Question, lang: StudyLanguage = 'en'): Hint | null {
   switch (question.type) {
     case 'mc':
     case 'listen': {
@@ -48,7 +48,7 @@ export function buildHint(question: Question): Hint | null {
       return { eliminated: [], messageKey: 'quiz.hint.startsWith', messageValue: reveal };
     }
     case 'order': {
-      const first = question.tokens[question.answer[0]] ?? '';
+      const first = resolveChoice(question.tokens[question.answer[0]] ?? '', lang);
       return { eliminated: [], messageKey: 'quiz.hint.firstToken', messageValue: first };
     }
     case 'match': {
@@ -56,7 +56,7 @@ export function buildHint(question: Question): Hint | null {
       return {
         eliminated: [],
         messageKey: 'quiz.hint.onePair',
-        messageValue: `${sv} = ${native}`,
+        messageValue: `${resolvePairNative(sv, lang)} = ${resolvePairNative(native, lang)}`,
       };
     }
     case 'true-false':

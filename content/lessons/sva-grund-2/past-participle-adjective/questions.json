@@ -6,23 +6,26 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "Ett ___ brev. (skriven, ett-род)" },
+      "prompt": { "sv": "Ett ___ brev." },
       "answer": ["skrivet"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "skriven, ett-род", "en": "skriven, ett-form" }
     },
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "En ___ bok. (skriven, en-род)" },
+      "prompt": { "sv": "En ___ bok." },
       "answer": ["skriven"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "skriven, en-род", "en": "skriven, en-form" }
     },
     {
       "id": "gap-3",
       "type": "gap",
-      "prompt": { "sv": "___ brev. (skriven, мн.ч.)" },
+      "prompt": { "sv": "___ brev." },
       "answer": ["Skrivna"],
-      "acceptAlso": ["skrivna"]
+      "acceptAlso": ["skrivna"],
+      "hint": { "ru": "skriven, мн.ч.", "en": "skriven, plural" }
     },
     {
       "id": "tf-1",
@@ -77,9 +80,9 @@
       "type": "match",
       "prompt": { "ru": "Сопоставь причастие в ett-роде с en-родом", "en": "Match the ett-form participle with its en-form" },
       "pairs": [
-        ["skrivet", "skriven"],
-        ["stängt", "stängd"],
-        ["målat", "målad"]
+        ["skrivet", { "ru": "skriven", "en": "skriven" }],
+        ["stängt", { "ru": "stängd", "en": "stängd" }],
+        ["målat", { "ru": "målad", "en": "målad" }]
       ]
     },
     {

@@ -65,8 +65,9 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "___ fler väljer att cykla till jobbet. (всё больше)" },
-      "answer": ["Allt"]
+      "prompt": { "sv": "___ fler väljer att cykla till jobbet." },
+      "answer": ["Allt"],
+      "hint": { "ru": "всё больше", "en": "more and more" }
     },
     {
       "id": "match-1",
@@ -74,10 +75,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слово-квантификатор с переводом", "en": "Match the quantifier with its translation" },
       "pairs": [
-        ["de flesta", "most"],
-        ["en tredjedel", "a third"],
-        ["andelen", "the share"],
-        ["ungefär hälften", "roughly half"]
+        ["de flesta", { "ru": "most", "en": "most" }],
+        ["en tredjedel", { "ru": "a third", "en": "a third" }],
+        ["andelen", { "ru": "the share", "en": "the share" }],
+        ["ungefär hälften", { "ru": "roughly half", "en": "roughly half" }]
       ]
     }
   ]

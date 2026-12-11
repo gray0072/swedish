@@ -41,10 +41,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слово с переводом", "en": "Match the word with its translation" },
       "pairs": [
-        ["landskap", "провинция"],
-        ["huvudstad", "столица"],
-        ["kust", "побережье"],
-        ["invånare", "житель"]
+        ["landskap", { "ru": "провинция", "en": "province" }],
+        ["huvudstad", { "ru": "столица", "en": "capital" }],
+        ["kust", { "ru": "побережье", "en": "coast" }],
+        ["invånare", { "ru": "житель", "en": "inhabitant" }]
       ]
     },
     {
@@ -66,9 +66,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Sverige ___ till Norge och Finland. (граничит)" },
+      "prompt": { "sv": "Sverige ___ till Norge och Finland." },
       "answer": ["gränsar"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "граничит", "en": "borders" }
     }
   ]
 }

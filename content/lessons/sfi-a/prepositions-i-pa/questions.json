@@ -77,10 +77,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь место с нужным предлогом", "en": "Match the place with the correct preposition" },
       "pairs": [
-        ["Sverige", "i"],
-        ["Malmö", "i"],
-        ["Storgatan 5", "på"],
-        ["ett kontor", "på"]
+        ["Sverige", { "ru": "i", "en": "i" }],
+        ["Malmö", { "ru": "i", "en": "i" }],
+        ["Storgatan 5", { "ru": "på", "en": "på" }],
+        ["ett kontor", { "ru": "på", "en": "på" }]
       ]
     }
   ]

@@ -1,3 +1,10 @@
+import { resolveChoice, type Choice, type StudyLanguage } from '../content/schema';
+
+/** The tokens as strings in the study language (a token is Swedish text unless it is a translation). */
+export function orderTokenTexts(tokens: Choice[], lang: StudyLanguage): string[] {
+  return tokens.map((token) => resolveChoice(token, lang));
+}
+
 /** Typographic punctuation folded to its plain form, so “Hej” and "Hej" are the same token. */
 export function foldPunctuation(text: string): string {
   return text

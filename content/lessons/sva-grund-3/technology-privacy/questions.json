@@ -9,7 +9,11 @@
       "id": "mc-1",
       "type": "mc",
       "prompt": { "ru": "Что такое «personuppgifter»?", "en": "What are \"personuppgifter\"?" },
-      "choices": ["персональные данные", "пароли", "камеры наблюдения"],
+      "choices": [
+        { "ru": "персональные данные", "en": "personal data" },
+        { "ru": "пароли", "en": "passwords" },
+        { "ru": "камеры наблюдения", "en": "surveillance cameras" }
+      ],
       "answer": 0
     },
     {
@@ -71,17 +75,21 @@
       "type": "match",
       "prompt": { "ru": "Сопоставь термин со значением", "en": "Match the term with its meaning" },
       "pairs": [
-        ["integritet", "приватность / privacy"],
-        ["samtycke", "согласие / consent"],
-        ["kryptering", "шифрование / encryption"],
-        ["hackare", "хакер / hacker"]
+        ["integritet", { "ru": "приватность / privacy", "en": "privacy" }],
+        ["samtycke", { "ru": "согласие / consent", "en": "consent" }],
+        ["kryptering", { "ru": "шифрование / encryption", "en": "encryption" }],
+        ["hackare", { "ru": "хакер / hacker", "en": "hacker" }]
       ]
     },
     {
       "id": "mc-4",
       "type": "mc",
       "prompt": { "ru": "Что такое «digitalt fotavtryck»?", "en": "What is a \"digitalt fotavtryck\"?" },
-      "choices": ["цифровой след / digital footprint", "цифровой пароль / digital password", "облачный сервис / cloud service"],
+      "choices": [
+        { "ru": "цифровой след / digital footprint", "en": "digital footprint" },
+        { "ru": "цифровой пароль / digital password", "en": "digital password" },
+        { "ru": "облачный сервис / cloud service", "en": "cloud service" }
+      ],
       "answer": 0
     }
   ]

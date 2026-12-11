@@ -1,4 +1,4 @@
-import type { Question } from '@/content/schema';
+import { pairNativeKey, resolveChoice, type Question } from '../content/schema';
 import { PLACEHOLDER, acceptedSpellings } from '../content/swedishText';
 import { isClosedClass, isKnownWord } from './lexicon';
 import { foldPunctuation, sameToken } from './orderTokens';
@@ -179,7 +179,7 @@ export function grade(question: Question, answer: Answer): GradeResult {
       return {
         correct:
           answer.order.length === question.answer.length &&
-          answer.order.every((v, i) => sameToken(question.tokens[v], question.tokens[question.answer[i]])),
+          answer.order.every((v, i) => sameToken(resolveChoice(question.tokens[v], 'ru'), resolveChoice(question.tokens[question.answer[i]], 'ru'))),
       };
 
     case 'match':
@@ -189,7 +189,7 @@ export function grade(question: Question, answer: Answer): GradeResult {
       return {
         correct:
           answer.pairs.length === question.pairs.length &&
-          answer.pairs.every(([left, right]) => question.pairs[left]?.[1] === question.pairs[right]?.[1]),
+          answer.pairs.every(([left, right]) => pairNativeKey(question.pairs[left]?.[1] ?? '') === pairNativeKey(question.pairs[right]?.[1] ?? '')),
       };
 
     case 'true-false':

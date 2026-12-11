@@ -78,10 +78,10 @@
       "type": "match",
       "prompt": { "ru": "Сопоставь слово с тем, что после него идёт", "en": "Match the word with what follows it" },
       "pairs": [
-        ["eftersom", "подлежащее + глагол / subject + verb"],
-        ["på grund av", "существительное / a noun phrase"],
-        ["tack vare", "существительное (положительная причина) / a noun phrase (positive cause)"],
-        ["så att", "подлежащее + глагол (результат) / subject + verb (result)"]
+        ["eftersom", { "ru": "подлежащее + глагол / subject + verb", "en": "subject + verb" }],
+        ["på grund av", { "ru": "существительное / a noun phrase", "en": "a noun phrase" }],
+        ["tack vare", { "ru": "существительное (положительная причина) / a noun phrase (positive cause)", "en": "a noun phrase (positive cause)" }],
+        ["så att", { "ru": "подлежащее + глагол (результат) / subject + verb (result)", "en": "subject + verb (result)" }]
       ]
     },
     {

@@ -25,19 +25,19 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Det är ___ kallt. (очень)" },
+      "prompt": { "sv": "Det är ___ kallt." },
       "answer": ["väldigt"],
       "acceptAlso": ["Väldigt"],
-      "hint": { "ru": "very", "en": "very" }
+      "hint": { "ru": "очень", "en": "very" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag äter ___ kött. (редко)" },
+      "prompt": { "sv": "Jag äter ___ kött." },
       "answer": ["sällan"],
       "acceptAlso": ["Sällan"],
-      "hint": { "ru": "rarely", "en": "rarely" }
+      "hint": { "ru": "редко", "en": "rarely" }
     },
     {
       "id": "order-1",
@@ -53,10 +53,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь наречие с переводом", "en": "Match the adverb with its translation" },
       "pairs": [
-        ["ganska", "fairly, rather"],
-        ["väldigt", "very"],
-        ["sällan", "rarely"],
-        ["ibland", "sometimes"]
+        ["ganska", { "ru": "fairly, rather", "en": "fairly, rather" }],
+        ["väldigt", { "ru": "very", "en": "very" }],
+        ["sällan", { "ru": "rarely", "en": "rarely" }],
+        ["ibland", { "ru": "sometimes", "en": "sometimes" }]
       ]
     },
     {

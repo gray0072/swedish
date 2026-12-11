@@ -70,17 +70,21 @@
       "type": "match",
       "prompt": { "ru": "Сопоставь термин со значением", "en": "Match the term with its meaning" },
       "pairs": [
-        ["klimatförändringar", "изменение климата / climate change"],
-        ["förnybar energi", "возобновляемая энергия / renewable energy"],
-        ["konsekvens", "последствие / consequence"],
-        ["globalt", "глобально / globally"]
+        ["klimatförändringar", { "ru": "изменение климата / climate change", "en": "climate change" }],
+        ["förnybar energi", { "ru": "возобновляемая энергия / renewable energy", "en": "renewable energy" }],
+        ["konsekvens", { "ru": "последствие / consequence", "en": "consequence" }],
+        ["globalt", { "ru": "глобально / globally", "en": "globally" }]
       ]
     },
     {
       "id": "mc-4",
       "type": "mc",
       "prompt": { "ru": "Что значит «hållbar utveckling»?", "en": "What does \"hållbar utveckling\" mean?" },
-      "choices": ["устойчивое развитие / sustainable development", "изменение климата / climate change", "выбросы углекислого газа / carbon dioxide emissions"],
+      "choices": [
+        { "ru": "устойчивое развитие / sustainable development", "en": "sustainable development" },
+        { "ru": "изменение климата / climate change", "en": "climate change" },
+        { "ru": "выбросы углекислого газа / carbon dioxide emissions", "en": "carbon dioxide emissions" }
+      ],
       "answer": 0
     }
   ]

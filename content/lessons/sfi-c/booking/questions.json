@@ -31,10 +31,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["boka", "бронировать, записываться"],
-        ["avboka", "отменять запись"],
-        ["ledig", "свободный"],
-        ["upptagen", "занят"]
+        ["boka", { "ru": "бронировать, записываться", "en": "to book" }],
+        ["avboka", { "ru": "отменять запись", "en": "to cancel (a booking)" }],
+        ["ledig", { "ru": "свободный", "en": "free" }],
+        ["upptagen", { "ru": "занят", "en": "busy" }]
       ]
     },
     {
@@ -59,9 +59,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag måste ___ min tid imorgon. (отменить)" },
+      "prompt": { "sv": "Jag måste ___ min tid imorgon." },
       "answer": ["avboka"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "отменить", "en": "cancel" }
     },
     {
       "id": "mc-1",
@@ -82,7 +83,12 @@
         "ru": "Ты получил(а) смс-подтверждение записи, но не можешь прийти. Что нужно сделать?",
         "en": "You got a text confirming your appointment, but you can't make it. What should you do?"
       },
-      "choices": ["Игнорировать смс", "Позвонить и lämna återbud", "Записаться ещё раз", "Ждать в очереди"],
+      "choices": [
+        { "ru": "Игнорировать смс", "en": "Ignore the text message" },
+        { "ru": "Позвонить и lämna återbud", "en": "Call and lämna återbud" },
+        { "ru": "Записаться ещё раз", "en": "Book again" },
+        { "ru": "Ждать в очереди", "en": "Wait in line" }
+      ],
       "answer": 1
     }
   ]

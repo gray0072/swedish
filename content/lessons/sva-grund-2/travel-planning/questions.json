@@ -10,7 +10,7 @@
       "type": "mc",
       "prompt": { "ru": "Что такое en paketresa?", "en": "What is en paketresa?" },
       "choices": [
-        { "ru": "Поездка, продаваемая как перелёт плюс отель", "en": "A holiday sold as flight plus hotel" },
+        { "ru": "Поездка, продаваемая как перелёт плюс отель", "en": "A vacation sold as flight plus hotel" },
         { "ru": "Билет на самолёт в одну сторону", "en": "A one-way plane ticket for a trip" },
         { "ru": "Страховка на случай отмены поездки", "en": "Insurance covering a cancelled trip" }
       ],
@@ -59,10 +59,10 @@
       "type": "match",
       "prompt": { "ru": "Сопоставь слово с переводом", "en": "Match the word with its translation" },
       "pairs": [
-        ["resmål", "пункт назначения / destination"],
-        ["packlista", "список вещей / packing list"],
-        ["avresa", "отправление / departure"],
-        ["gränskontroll", "пограничный контроль / border control"]
+        ["resmål", { "ru": "пункт назначения / destination", "en": "destination" }],
+        ["packlista", { "ru": "список вещей / packing list", "en": "packing list" }],
+        ["avresa", { "ru": "отправление / departure", "en": "departure" }],
+        ["gränskontroll", { "ru": "пограничный контроль / border control", "en": "border control" }]
       ]
     },
     {
@@ -76,7 +76,7 @@
     {
       "id": "mc-3",
       "type": "mc",
-      "prompt": { "ru": "Что нужно взять с собой на gränskontroll при поездке utomlands?", "en": "What do you need to bring to border control when travelling abroad?" },
+      "prompt": { "ru": "Что нужно взять с собой на gränskontroll при поездке utomlands?", "en": "What do you need to bring to border control when traveling abroad?" },
       "choices": ["passet", "packlistan", "avbokningen"],
       "answer": 0
     },

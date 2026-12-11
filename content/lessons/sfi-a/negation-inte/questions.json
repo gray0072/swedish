@@ -25,23 +25,30 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "Han talar ___ engelska. (не)" },
+      "prompt": { "sv": "Han talar ___ engelska." },
       "answer": ["inte"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "не", "en": "not" }
     },
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "Hon ___ inte i Malmö. (работает)" },
+      "prompt": { "sv": "Hon ___ inte i Malmö." },
       "answer": ["jobbar"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "работает", "en": "works" }
     },
     {
       "id": "mc-1",
       "type": "mc",
       "difficulty": 1,
       "prompt": { "ru": "Куда ставится inte в простом предложении?", "en": "Where does inte go in a simple sentence?" },
-      "choices": ["В начало предложения", "Сразу после слова-действия", "В самый конец", "Перед словом-действием"],
+      "choices": [
+        { "ru": "В начало предложения", "en": "At the start of the sentence" },
+        { "ru": "Сразу после слова-действия", "en": "Right after the action word" },
+        { "ru": "В самый конец", "en": "At the very end" },
+        { "ru": "Перед словом-действием", "en": "Before the action word" }
+      ],
       "answer": 1
     },
     {
@@ -71,10 +78,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь утверждение с отрицанием", "en": "Match the statement with its negation" },
       "pairs": [
-        ["Jag bor i Lund.", "Jag bor inte i Lund."],
-        ["Vi har bil.", "Vi har inte bil."],
-        ["Han talar engelska.", "Han talar inte engelska."],
-        ["Du heter Erik.", "Du heter inte Erik."]
+        ["Jag bor i Lund.", { "ru": "Jag bor inte i Lund.", "en": "Jag bor inte i Lund." }],
+        ["Vi har bil.", { "ru": "Vi har inte bil.", "en": "Vi har inte bil." }],
+        ["Han talar engelska.", { "ru": "Han talar inte engelska.", "en": "Han talar inte engelska." }],
+        ["Du heter Erik.", { "ru": "Du heter inte Erik.", "en": "Du heter inte Erik." }]
       ]
     }
   ]

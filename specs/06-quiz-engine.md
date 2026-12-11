@@ -24,7 +24,7 @@ createSession(lessonId, opts) →
   session so a run can be replayed exactly (useful for bug reports and tests).
 - The RNG is a deterministic `mulberry32` — no `Math.random()` in engine code, so tests are
   reproducible.
-- Question type mix is balanced: never more than 40% of a run from a single generated type.
+- A run stays varied: at most two questions about one word, never two in a row about one word or with the same wrong options.
 - **One word does not take over a run.** After the weighted draw a post-pass (`spaceOut` and
   `capLemmaRepeats` in `quiz/selection.ts`) keeps a run varied without changing its length or the
   SRS weighting: at most two questions about the same word (`Question.lemma` — set by every
@@ -49,7 +49,7 @@ State machine: `idle → question → feedback → (question | summary)`.
   every remaining listening question in the run for unused non-listening questions from the
   pool, so the run keeps its length; if the pool runs out of them, the leftover listening
   questions are dropped and the pass threshold shrinks in proportion. It lasts until the run ends.
-- Progress bar with per-question dots; keyboard-first: `1`–`N` picks the option with that number
+- Progress bar with the question counter ("Question 3/10"); keyboard-first: `1`–`N` picks the option with that number
   in multiple-choice and listening questions (the digits shown on the buttons; ignored while typing
   in an input, while a dialog is open, once the answer is checked, and for an option a hint crossed out), `Enter`
   checks / continues.
@@ -65,7 +65,11 @@ State machine: `idle → question → feedback → (question | summary)`.
   input is 14 px at body-text contrast.
 - **Match** pairs can be corrected: tapping a paired word or its translation undoes that pair
   (paired buttons carry a number so the pairs can be told apart). Only a complete set of pairs is an
-  answer; it is graded on Check, as before.
+  answer; it is graded on Check, as before. The right-hand column follows the interface language
+  (`[sv, { ru, en }]`, falling back to Russian when a pair has no English yet); grading compares the pairs
+  by their Russian text, so an en/ett pair stays interchangeable in both languages. A gap's grammar hint
+  is shown under the input in the interface language (`hint`), and the sentence itself stays pure Swedish
+  (§5.5 of the content model).
 - **Order** (build the sentence): the pool shows the sentence-initial token in lower case when it
   is the only capitalised token in the pool (a capital would give away which word goes first; a
   pool with a name keeps its capitals). Grading is case-insensitive.

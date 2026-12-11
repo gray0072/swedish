@@ -39,10 +39,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["myndighet", "государственный орган"],
-        ["ärende", "дело"],
-        ["beslut", "решение"],
-        ["avslag", "отказ"]
+        ["myndighet", { "ru": "государственный орган", "en": "public authority" }],
+        ["ärende", { "ru": "дело", "en": "matter" }],
+        ["beslut", { "ru": "решение", "en": "decision" }],
+        ["avslag", { "ru": "отказ", "en": "rejection" }]
       ]
     },
     {
@@ -51,10 +51,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["handläggare", "куратор дела"],
-        ["diarienummer", "регистрационный номер"],
-        ["yttrande", "заключение"],
-        ["bifall", "положительное решение"]
+        ["handläggare", { "ru": "куратор дела", "en": "case officer" }],
+        ["diarienummer", { "ru": "регистрационный номер", "en": "reference number" }],
+        ["yttrande", { "ru": "заключение", "en": "statement" }],
+        ["bifall", { "ru": "положительное решение", "en": "approval" }]
       ]
     },
     {
@@ -97,25 +97,28 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag skriver ___ mitt avslag från förra månaden. (по поводу)" },
+      "prompt": { "sv": "Jag skriver ___ mitt avslag från förra månaden." },
       "answer": ["angående"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "по поводу", "en": "regarding" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Ange alltid ditt ___ när du kontaktar myndigheten. (регистрационный номер)" },
+      "prompt": { "sv": "Ange alltid ditt ___ när du kontaktar myndigheten." },
       "answer": ["diarienummer"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "регистрационный номер", "en": "reference number" }
     },
     {
       "id": "gap-3",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "Jag vill ___ avslaget på min ansökan. (обжаловать)" },
+      "prompt": { "sv": "Jag vill ___ avslaget på min ansökan." },
       "answer": ["överklaga"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "обжаловать", "en": "to appeal" }
     },
     {
       "id": "mc-1",

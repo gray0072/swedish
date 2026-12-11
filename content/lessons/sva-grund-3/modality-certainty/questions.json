@@ -47,26 +47,30 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "Hon ___ vara hemma nu, lampan är tänd. (почти уверен, сильный вывод)" },
-      "answer": ["måste"]
+      "prompt": { "sv": "Hon ___ vara hemma nu, lampan är tänd." },
+      "answer": ["måste"],
+      "hint": { "ru": "почти уверен, сильный вывод", "en": "almost certain, strong inference" }
     },
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "Hon ___ vara hemma nu, klockan är sex. (ожидаемо, но не полная уверенность)" },
-      "answer": ["borde"]
+      "prompt": { "sv": "Hon ___ vara hemma nu, klockan är sex." },
+      "answer": ["borde"],
+      "hint": { "ru": "ожидаемо, но не полная уверенность", "en": "expected, but not completely certain" }
     },
     {
       "id": "gap-3",
       "type": "gap",
-      "prompt": { "sv": "Det ___ bli regn imorgon. (говорят, что...)" },
-      "answer": ["lär"]
+      "prompt": { "sv": "Det ___ bli regn imorgon." },
+      "answer": ["lär"],
+      "hint": { "ru": "говорят, что...", "en": "it is said that..." }
     },
     {
       "id": "gap-4",
       "type": "gap",
-      "prompt": { "sv": "Priset ___ stiga nästa år. (книжн., осторожное предположение)" },
-      "answer": ["torde"]
+      "prompt": { "sv": "Priset ___ stiga nästa år." },
+      "answer": ["torde"],
+      "hint": { "ru": "книжн., осторожное предположение", "en": "formal, cautious assumption" }
     },
     {
       "id": "tf-1",
@@ -105,11 +109,11 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь модальное слово со степенью уверенности", "en": "Match the modal word with its degree of certainty" },
       "pairs": [
-        ["måste", "почти уверен / near-certain"],
-        ["borde", "высокая, но не полная уверенность / high but not full certainty"],
-        ["lär", "по чужим словам / from hearsay"],
-        ["torde", "осторожное книжное предположение / a cautious written guess"],
-        ["kanske", "чистое предположение / pure speculation"]
+        ["måste", { "ru": "почти уверен / near-certain", "en": "near-certain" }],
+        ["borde", { "ru": "высокая, но не полная уверенность / high but not full certainty", "en": "high but not full certainty" }],
+        ["lär", { "ru": "по чужим словам / from hearsay", "en": "from hearsay" }],
+        ["torde", { "ru": "осторожное книжное предположение / a cautious written guess", "en": "a cautious formal assumption" }],
+        ["kanske", { "ru": "чистое предположение / pure speculation", "en": "pure speculation" }]
       ]
     }
   ]

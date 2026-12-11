@@ -41,10 +41,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слово с переводом", "en": "Match the word with its translation" },
       "pairs": [
-        ["lösenord", "пароль"],
-        ["app", "приложение"],
-        ["logga ut", "выйти из системы"],
-        ["säker", "надёжный"]
+        ["lösenord", { "ru": "пароль", "en": "password" }],
+        ["app", { "ru": "приложение", "en": "app" }],
+        ["logga ut", { "ru": "выйти из системы", "en": "to log out" }],
+        ["säker", { "ru": "надёжный", "en": "secure" }]
       ]
     },
     {
@@ -66,9 +66,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Du behöver en ___ för att logga in på Mina sidor. (электронное удостоверение)" },
+      "prompt": { "sv": "Du behöver en ___ för att logga in på Mina sidor." },
       "answer": ["e-legitimation"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "электронное удостоверение", "en": "electronic ID" }
     }
   ]
 }

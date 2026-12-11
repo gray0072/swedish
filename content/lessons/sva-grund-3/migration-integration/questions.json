@@ -9,7 +9,11 @@
       "id": "mc-1",
       "type": "mc",
       "prompt": { "ru": "Что означает «migration»?", "en": "What does \"migration\" mean?" },
-      "choices": ["переезд людей в другую страну", "получение вида на жительство", "изучение шведского языка"],
+      "choices": [
+        { "ru": "переезд людей в другую страну", "en": "people moving to another country" },
+        { "ru": "получение вида на жительство", "en": "obtaining a residence permit" },
+        { "ru": "изучение шведского языка", "en": "learning Swedish" }
+      ],
       "answer": 0
     },
     {
@@ -27,7 +31,11 @@
       "id": "mc-3",
       "type": "mc",
       "prompt": { "ru": "Что означает «etablering på arbetsmarknaden»?", "en": "What does \"etablering på arbetsmarknaden\" mean?" },
-      "choices": ["закрепление на рынке труда", "получение гражданства", "изучение местных обычаев"],
+      "choices": [
+        { "ru": "закрепление на рынке труда", "en": "settling into the job market" },
+        { "ru": "получение гражданства", "en": "obtaining citizenship" },
+        { "ru": "изучение местных обычаев", "en": "learning local customs" }
+      ],
       "answer": 0
     },
     {
@@ -71,10 +79,10 @@
       "type": "match",
       "prompt": { "ru": "Сопоставь термин со значением", "en": "Match the term with its meaning" },
       "pairs": [
-        ["migration", "миграция / migration"],
-        ["mångfald", "разнообразие / diversity"],
-        ["fördom", "предрассудок / prejudice"],
-        ["jämlikhet", "равенство / equality"]
+        ["migration", { "ru": "миграция / migration", "en": "migration" }],
+        ["mångfald", { "ru": "разнообразие / diversity", "en": "diversity" }],
+        ["fördom", { "ru": "предрассудок / prejudice", "en": "prejudice" }],
+        ["jämlikhet", { "ru": "равенство / equality", "en": "equality" }]
       ]
     },
     {

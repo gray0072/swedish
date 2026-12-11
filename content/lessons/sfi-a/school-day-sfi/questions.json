@@ -12,10 +12,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь слово и его значение", "en": "Match the word with its meaning" },
       "pairs": [
-        ["lektion", "урок"],
-        ["rast", "перемена"],
-        ["läxa", "домашнее задание"],
-        ["schema", "расписание"]
+        ["lektion", { "ru": "урок", "en": "lesson" }],
+        ["rast", { "ru": "перемена", "en": "break" }],
+        ["läxa", { "ru": "домашнее задание", "en": "homework" }],
+        ["schema", { "ru": "расписание", "en": "schedule" }]
       ]
     },
     {

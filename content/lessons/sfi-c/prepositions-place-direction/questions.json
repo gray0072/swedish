@@ -25,7 +25,7 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "Jag är ___ jobbet. (нахождение)" },
+      "prompt": { "sv": "Jag är ___ jobbet." },
       "answer": ["på"],
       "acceptAlso": [],
       "hint": { "ru": "на (нахождение)", "en": "at (static)" }
@@ -34,7 +34,7 @@
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Hon åker ___ jobbet klockan åtta. (направление)" },
+      "prompt": { "sv": "Hon åker ___ jobbet klockan åtta." },
       "answer": ["till"],
       "acceptAlso": [],
       "hint": { "ru": "к, в (направление)", "en": "to (direction)" }
@@ -63,10 +63,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь предложение с типом (статика/направление)", "en": "Match the sentence with its type (static/direction)" },
       "pairs": [
-        ["Jag är i skolan.", "статика"],
-        ["Jag går till skolan.", "направление"],
-        ["Jag är hos min vän.", "статика"],
-        ["Jag ska till min vän.", "направление"]
+        ["Jag är i skolan.", { "ru": "статика", "en": "static" }],
+        ["Jag går till skolan.", { "ru": "направление", "en": "direction" }],
+        ["Jag är hos min vän.", { "ru": "статика", "en": "static" }],
+        ["Jag ska till min vän.", { "ru": "направление", "en": "direction" }]
       ]
     },
     {

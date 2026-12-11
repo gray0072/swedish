@@ -52,10 +52,10 @@
       "type": "match",
       "prompt": { "ru": "Сопоставь слово с переводом", "en": "Match the word with its translation" },
       "pairs": [
-        ["mentor", "закреплённый учитель / assigned teacher"],
-        ["elevhälsa", "школьная служба поддержки / student health service"],
-        ["särskilt stöd", "дополнительная поддержка / extra support"],
-        ["svårigheter", "трудности / difficulties"]
+        ["mentor", { "ru": "закреплённый учитель / assigned teacher", "en": "assigned teacher" }],
+        ["elevhälsa", { "ru": "школьная служба поддержки / student health service", "en": "student health service" }],
+        ["särskilt stöd", { "ru": "дополнительная поддержка / extra support", "en": "extra support" }],
+        ["svårigheter", { "ru": "трудности / difficulties", "en": "difficulties" }]
       ]
     },
     {

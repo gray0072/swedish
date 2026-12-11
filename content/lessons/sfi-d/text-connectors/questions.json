@@ -25,9 +25,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Han är sjuk, ___ kommer han inte idag. (значит)" },
+      "prompt": { "sv": "Han är sjuk, ___ kommer han inte idag." },
       "answer": ["alltså"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "значит", "en": "so" }
     },
     {
       "id": "order-1",
@@ -43,10 +44,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слово с переводом", "en": "Match the word with its translation" },
       "pairs": [
-        ["dessutom", "к тому же"],
-        ["däremot", "напротив"],
-        ["alltså", "следовательно"],
-        ["därför", "поэтому"]
+        ["dessutom", { "ru": "к тому же", "en": "besides" }],
+        ["däremot", { "ru": "напротив", "en": "on the other hand" }],
+        ["alltså", { "ru": "следовательно", "en": "consequently" }],
+        ["därför", { "ru": "поэтому", "en": "that's why" }]
       ]
     },
     {

@@ -27,10 +27,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь слово-связку с переводом", "en": "Match the connector with its translation" },
       "pairs": [
-        ["först", "сначала"],
-        ["sedan", "потом"],
-        ["plötsligt", "вдруг"],
-        ["till slut", "в конце концов"]
+        ["först", { "ru": "сначала", "en": "first" }],
+        ["sedan", { "ru": "потом", "en": "then, afterwards" }],
+        ["plötsligt", { "ru": "вдруг", "en": "suddenly" }],
+        ["till slut", { "ru": "в конце концов", "en": "in the end" }]
       ]
     },
     {
@@ -61,17 +61,19 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Hon sa att hon ___ kunde komma. (не)" },
+      "prompt": { "sv": "Hon sa att hon ___ kunde komma." },
       "answer": ["inte"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "не", "en": "not" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "___ gick Anna till affären, och ___ tappade hon sin telefon. (сначала / потом)" },
+      "prompt": { "sv": "___ gick Anna till affären, och ___ tappade hon sin telefon." },
       "answer": ["Först", "sedan"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "сначала / потом", "en": "first / then" }
     },
     {
       "id": "mc-1",

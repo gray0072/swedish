@@ -17,8 +17,16 @@
       "id": "mc-2",
       "type": "mc",
       "difficulty": 2,
-      "prompt": { "ru": "«Priset sköt i höjden med hela 10 procent» — что здесь добавляет оценку?", "en": "\"Priset sköt i höjden med hela 10 procent\" — what adds the evaluative judgment here?" },
-      "choices": ["Число 10", "Глагол «sköt i höjden» и усилитель «hela»", "Слово «procent»", "Ничего, это нейтральное предложение"],
+      "prompt": {
+        "ru": "«Priset sköt i höjden med hela 10 procent» — что здесь добавляет оценку?",
+        "en": "\"Priset sköt i höjden med hela 10 procent\" — what adds the evaluative judgment here?"
+      },
+      "choices": [
+        { "ru": "Число 10", "en": "The number 10" },
+        { "ru": "Глагол «sköt i höjden» и усилитель «hela»", "en": "The verb \"sköt i höjden\" and \"hela\"" },
+        { "ru": "Слово «procent»", "en": "The word \"procent\"" },
+        { "ru": "Ничего, это нейтральное предложение", "en": "Nothing, it is a neutral sentence" }
+      ],
       "answer": 1
     },
     {
@@ -26,23 +34,50 @@
       "type": "mc",
       "difficulty": 2,
       "prompt": { "ru": "Меняет ли оценочная лексика сами факты?", "en": "Does evaluative vocabulary change the facts themselves?" },
-      "choices": ["Да, полностью меняет", "Нет, она добавляет скрытую позицию автора, не меняя факты", "Да, но только числа", "Оценочная лексика делает текст грамматически неверным"],
+      "choices": [
+        { "ru": "Да, полностью меняет", "en": "Yes, it changes them completely" },
+        {
+          "ru": "Нет, она добавляет скрытую позицию автора, не меняя факты",
+          "en": "No, it adds the author's hidden stance without changing the facts"
+        },
+        { "ru": "Да, но только числа", "en": "Yes, but only the numbers" },
+        { "ru": "Оценочная лексика делает текст грамматически неверным", "en": "Evaluative vocabulary makes a text grammatically incorrect" }
+      ],
       "answer": 1
     },
     {
       "id": "mc-4",
       "type": "mc",
       "difficulty": 2,
-      "prompt": { "ru": "В каком жанре уместна оценочная лексика вроде «rasa», «enorm», «chockerande»?", "en": "In which genre is evaluative vocabulary like \"rasa\", \"enorm\", \"chockerande\" appropriate?" },
-      "choices": ["В utredande text", "В debattartikel (статье-мнении)", "Нигде не уместна", "Только в юридических документах"],
+      "prompt": {
+        "ru": "В каком жанре уместна оценочная лексика вроде «rasa», «enorm», «chockerande»?",
+        "en": "In which genre is evaluative vocabulary like \"rasa\", \"enorm\", \"chockerande\" appropriate?"
+      },
+      "choices": [
+        { "ru": "В utredande text", "en": "In an utredande text" },
+        { "ru": "В debattartikel (статье-мнении)", "en": "In a debattartikel (opinion piece)" },
+        { "ru": "Нигде не уместна", "en": "It is appropriate nowhere" },
+        { "ru": "Только в юридических документах", "en": "Only in legal documents" }
+      ],
       "answer": 1
     },
     {
       "id": "mc-5",
       "type": "mc",
       "difficulty": 3,
-      "prompt": { "ru": "Почему utredande text на письменном экзамене требует нейтральной лексики?", "en": "Why does the exam's utredande text require neutral vocabulary?" },
-      "choices": ["Потому что жанр требует объективного изложения фактов без позиции", "Потому что оценочная лексика грамматически запрещена", "Потому что экзаменатор не любит прилагательные и наречия", "Потому что utredande text — это художественный жанр"],
+      "prompt": {
+        "ru": "Почему utredande text на письменном экзамене требует нейтральной лексики?",
+        "en": "Why does the exam's utredande text require neutral vocabulary?"
+      },
+      "choices": [
+        {
+          "ru": "Потому что жанр требует объективного изложения фактов без позиции",
+          "en": "Because the genre requires an objective presentation of facts without a stance"
+        },
+        { "ru": "Потому что оценочная лексика грамматически запрещена", "en": "Because evaluative vocabulary is grammatically forbidden" },
+        { "ru": "Потому что экзаменатор не любит прилагательные и наречия", "en": "Because the examiner does not like adjectives and adverbs" },
+        { "ru": "Потому что utredande text — это художественный жанр", "en": "Because the utredande text is a literary genre" }
+      ],
       "answer": 0
     },
     {
@@ -64,26 +99,29 @@
       "id": "tf-3",
       "type": "true-false",
       "difficulty": 2,
-      "prompt": { "ru": "Умение распознавать оценочную лексику полезно и для нейтрального письма, и для убеждающего.", "en": "Recognising evaluative vocabulary is useful for both neutral and persuasive writing." },
+      "prompt": { "ru": "Умение распознавать оценочную лексику полезно и для нейтрального письма, и для убеждающего.", "en": "Recognizing evaluative vocabulary is useful for both neutral and persuasive writing." },
       "answer": true
     },
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "Priset ___ med 10 procent. (нейтральный глагол роста)" },
-      "answer": ["ökade"]
+      "prompt": { "sv": "Priset ___ med 10 procent." },
+      "answer": ["ökade"],
+      "hint": { "ru": "нейтральный глагол роста", "en": "neutral verb of increase" }
     },
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "Priset sköt i höjden med ___ 10 procent. (усилитель)" },
-      "answer": ["hela"]
+      "prompt": { "sv": "Priset sköt i höjden med ___ 10 procent." },
+      "answer": ["hela"],
+      "hint": { "ru": "усилитель", "en": "intensifier" }
     },
     {
       "id": "gap-3",
       "type": "gap",
-      "prompt": { "sv": "Antalet arbetslösa ___ dramatiskt under året. (оценочный глагол убывания)" },
-      "answer": ["rasade"]
+      "prompt": { "sv": "Antalet arbetslösa ___ dramatiskt under året." },
+      "answer": ["rasade"],
+      "hint": { "ru": "оценочный глагол убывания", "en": "evaluative verb of decrease" }
     },
     {
       "id": "order-1",
@@ -99,9 +137,9 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь нейтральное слово с его оценочным аналогом", "en": "Match the neutral word with its evaluative counterpart" },
       "pairs": [
-        ["öka", "skjuta i höjden"],
-        ["minska", "rasa"],
-        ["en vinst på en miljon kronor", "en enorm vinst på hela en miljon kronor"]
+        ["öka", { "ru": "skjuta i höjden", "en": "skjuta i höjden" }],
+        ["minska", { "ru": "rasa", "en": "rasa" }],
+        ["en vinst på en miljon kronor", { "ru": "en enorm vinst på hela en miljon kronor", "en": "en enorm vinst på hela en miljon kronor" }]
       ]
     }
   ]

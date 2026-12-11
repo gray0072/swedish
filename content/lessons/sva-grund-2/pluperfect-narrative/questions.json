@@ -26,33 +26,45 @@
       "id": "mc-3",
       "type": "mc",
       "difficulty": 2,
-      "prompt": { "ru": "«Jag kom hem klockan sju. Jag hade redan ätit middag på jobbet. Sedan somnade jag direkt.» Какое событие произошло раньше всех?", "en": "\"Jag kom hem klockan sju. Jag hade redan ätit middag på jobbet. Sedan somnade jag direkt.\" Which event happened earliest?" },
-      "choices": ["Пришёл домой / Got home", "Поел на работе / Ate at work", "Заснул / Fell asleep", "Все одновременно / All at the same time"],
+      "prompt": {
+        "ru": "«Jag kom hem klockan sju. Jag hade redan ätit middag på jobbet. Sedan somnade jag direkt.» Какое событие произошло раньше всех?",
+        "en": "\"Jag kom hem klockan sju. Jag hade redan ätit middag på jobbet. Sedan somnade jag direkt.\" Which event happened earliest?"
+      },
+      "choices": [
+        { "ru": "Пришёл домой / Got home", "en": "Got home" },
+        { "ru": "Поел на работе / Ate at work", "en": "Ate at work" },
+        { "ru": "Заснул / Fell asleep", "en": "Fell asleep" },
+        { "ru": "Все одновременно / All at the same time", "en": "All at the same time" }
+      ],
       "answer": 1
     },
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "När hon kom till stationen ___ tåget redan. (плюсквамперфект, gå)" },
-      "answer": ["hade gått"]
+      "prompt": { "sv": "När hon kom till stationen ___ tåget redan." },
+      "answer": ["hade gått"],
+      "hint": { "ru": "плюсквамперфект, gå", "en": "pluperfect, gå" }
     },
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "Han var trött eftersom han inte ___ på natten. (плюсквамперфект, sova)" },
-      "answer": ["hade sovit"]
+      "prompt": { "sv": "Han var trött eftersom han inte ___ på natten." },
+      "answer": ["hade sovit"],
+      "hint": { "ru": "плюсквамперфект, sova", "en": "pluperfect, sova" }
     },
     {
       "id": "gap-3",
       "type": "gap",
-      "prompt": { "sv": "Jag ___ middag innan jag kom hem. (плюсквамперфект, äta)" },
-      "answer": ["hade ätit"]
+      "prompt": { "sv": "Jag ___ middag innan jag kom hem." },
+      "answer": ["hade ätit"],
+      "hint": { "ru": "плюсквамперфект, äta", "en": "pluperfect, äta" }
     },
     {
       "id": "gap-4",
       "type": "gap",
-      "prompt": { "sv": "Klockan sju ___ jag hem, och sedan somnade jag direkt. (претерит, komma)" },
-      "answer": ["kom"]
+      "prompt": { "sv": "Klockan sju ___ jag hem, och sedan somnade jag direkt." },
+      "answer": ["kom"],
+      "hint": { "ru": "претерит, komma", "en": "preterite, komma" }
     },
     {
       "id": "tf-1",
@@ -67,7 +79,7 @@
       "difficulty": 2,
       "prompt": { "ru": "Плюсквамперфект используется для главной, хронологической линии событий в рассказе, а не для более раннего события.", "en": "The pluperfect is used for the main, chronological timeline of a story, not for an earlier event." },
       "answer": false,
-      "explanation": { "ru": "Наоборот: главная линия обычно идёт в претерите, а плюсквамперфект отмечает событие, случившееся раньше.", "en": "It's the opposite: the main timeline usually runs in the preteritum, and the pluperfect marks an event that happened earlier." }
+      "explanation": { "ru": "Наоборот: главная линия обычно идёт в претерите, а плюсквамперфект отмечает событие, случившееся раньше.", "en": "It's the opposite: the main timeline usually runs in the preterite, and the pluperfect marks an event that happened earlier." }
     },
     {
       "id": "tf-3",
@@ -105,9 +117,18 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь предложение с его ролью в рассказе", "en": "Match the sentence with its role in the story" },
       "pairs": [
-        ["Главная линия (претерит)", "Jag kom hem klockan sju."],
-        ["Более раннее событие (плюсквамперфект)", "Jag hade redan ätit middag på jobbet."],
-        ["Продолжение линии (претерит)", "Sedan somnade jag direkt."]
+        [
+          { "ru": "Главная линия (претерит)", "en": "Main storyline (preterite)" },
+          { "ru": "Jag kom hem klockan sju.", "en": "Jag kom hem klockan sju." }
+        ],
+        [
+          { "ru": "Более раннее событие (плюсквамперфект)", "en": "Earlier event (pluperfect)" },
+          { "ru": "Jag hade redan ätit middag på jobbet.", "en": "Jag hade redan ätit middag på jobbet." }
+        ],
+        [
+          { "ru": "Продолжение линии (претерит)", "en": "Storyline continues (preterite)" },
+          { "ru": "Sedan somnade jag direkt.", "en": "Sedan somnade jag direkt." }
+        ]
       ]
     }
   ]

@@ -39,10 +39,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["arbetsprov", "пример работы"],
-        ["profil", "профиль"],
-        ["portfolio", "портфолио"],
-        ["meritförteckning", "резюме (перечень заслуг)"]
+        ["arbetsprov", { "ru": "пример работы", "en": "work sample" }],
+        ["profil", { "ru": "профиль", "en": "profile" }],
+        ["portfolio", { "ru": "портфолио", "en": "portfolio" }],
+        ["meritförteckning", { "ru": "резюме (перечень заслуг)", "en": "CV (list of qualifications)" }]
       ]
     },
     {
@@ -51,10 +51,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["skräddarsy", "подгонять под вакансию"],
-        ["utmärka sig", "выделяться"],
-        ["sammanfatta", "обобщать"],
-        ["kompetensprofil", "профиль компетенций"]
+        ["skräddarsy", { "ru": "подгонять под вакансию", "en": "to tailor to a job" }],
+        ["utmärka sig", { "ru": "выделяться", "en": "to stand out" }],
+        ["sammanfatta", { "ru": "обобщать", "en": "to summarize" }],
+        ["kompetensprofil", { "ru": "профиль компетенций", "en": "competence profile" }]
       ]
     },
     {
@@ -97,35 +97,40 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag ___ för att arbeta med människor. (всегда горел(а) страстью)" },
+      "prompt": { "sv": "Jag ___ för att arbeta med människor." },
       "answer": ["har alltid brunnit"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "всегда горел(а) страстью", "en": "always burned with passion" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "___ ditt personliga brev för varje tjänst du söker. (подгоняй под вакансию)" },
+      "prompt": { "sv": "___ ditt personliga brev för varje tjänst du söker." },
       "answer": ["Skräddarsy"],
-      "acceptAlso": ["skräddarsy"]
+      "acceptAlso": ["skräddarsy"],
+      "hint": { "ru": "подгоняй под вакансию", "en": "tailor to the job" }
     },
     {
       "id": "gap-3",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Ett skräddarsytt brev gör att du ___ bland andra sökande. (выделяешься)" },
+      "prompt": { "sv": "Ett skräddarsytt brev gör att du ___ bland andra sökande." },
       "answer": ["utmärker dig"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "выделяешься", "en": "you stand out" }
     },
     {
       "id": "mc-1",
       "type": "mc",
       "difficulty": 2,
-      "prompt": {
-        "ru": "Что означает фраза «Jag brinner för...»?",
-        "en": "What does the phrase \"Jag brinner för...\" mean?"
-      },
-      "choices": ["Я по-настоящему увлечён(а) чем-то", "Я выгорел(а) из-за чего-то", "Я с недоверием отношусь к чему-то", "Я сильно устал(а) от чего-то"],
+      "prompt": { "ru": "Что означает фраза «Jag brinner för...»?", "en": "What does the phrase \"Jag brinner för...\" mean?" },
+      "choices": [
+        { "ru": "Я по-настоящему увлечён(а) чем-то", "en": "I am truly passionate about something" },
+        { "ru": "Я выгорел(а) из-за чего-то", "en": "I burned out because of something" },
+        { "ru": "Я с недоверием отношусь к чему-то", "en": "I am distrustful of something" },
+        { "ru": "Я сильно устал(а) от чего-то", "en": "I am very tired of something" }
+      ],
       "answer": 0
     },
     {
@@ -143,11 +148,13 @@
       "id": "mc-3",
       "type": "mc",
       "difficulty": 2,
-      "prompt": {
-        "ru": "Что должен делать короткий «profil» в начале резюме?",
-        "en": "What should the short \"profil\" at the top of a CV do?"
-      },
-      "choices": ["обобщать опыт и цели кандидата", "перечислять все места работы по датам", "содержать полный список рекомендаций", "заменять сопроводительное письмо целиком"],
+      "prompt": { "ru": "Что должен делать короткий «profil» в начале резюме?", "en": "What should the short \"profil\" at the top of a CV do?" },
+      "choices": [
+        { "ru": "обобщать опыт и цели кандидата", "en": "summarize the candidate's experience and goals" },
+        { "ru": "перечислять все места работы по датам", "en": "list all workplaces by date" },
+        { "ru": "содержать полный список рекомендаций", "en": "contain a full list of references" },
+        { "ru": "заменять сопроводительное письмо целиком", "en": "replace the cover letter entirely" }
+      ],
       "answer": 0
     }
   ]

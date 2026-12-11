@@ -20,11 +20,11 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь глаголы с переводом", "en": "Match the verbs with their translation" },
       "pairs": [
-        ["gå", "идти пешком"],
-        ["springa", "бежать"],
-        ["sitta", "сидеть"],
-        ["stå", "стоять"],
-        ["ligga", "лежать"]
+        ["gå", { "ru": "идти пешком", "en": "to walk" }],
+        ["springa", { "ru": "бежать", "en": "to run" }],
+        ["sitta", { "ru": "сидеть", "en": "to sit" }],
+        ["stå", { "ru": "стоять", "en": "to stand" }],
+        ["ligga", { "ru": "лежать", "en": "to lie, to be lying" }]
       ]
     },
     {

@@ -31,10 +31,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["konsumenträtt", "право потребителя"],
-        ["reklamera", "предъявить претензию"],
-        ["tvist", "спор"],
-        ["kvitto", "чек"]
+        ["konsumenträtt", { "ru": "право потребителя", "en": "consumer rights" }],
+        ["reklamera", { "ru": "предъявить претензию", "en": "to file a claim" }],
+        ["tvist", { "ru": "спор", "en": "dispute" }],
+        ["kvitto", { "ru": "чек", "en": "receipt" }]
       ]
     },
     {
@@ -43,10 +43,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["ångerrätt", "право на отказ от покупки"],
-        ["öppet köp", "право на возврат по усмотрению"],
-        ["bevisbörda", "бремя доказывания"],
-        ["näringsidkare", "предприниматель"]
+        ["ångerrätt", { "ru": "право на отказ от покупки", "en": "right to cancel a purchase" }],
+        ["öppet köp", { "ru": "право на возврат по усмотрению", "en": "return policy at the store's discretion" }],
+        ["bevisbörda", { "ru": "бремя доказывания", "en": "burden of proof" }],
+        ["näringsidkare", { "ru": "предприниматель", "en": "trader" }]
       ]
     },
     {
@@ -93,25 +93,28 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag ___ tvättmaskinen efter en månad. (подал(а) рекламацию на)" },
+      "prompt": { "sv": "Jag ___ tvättmaskinen efter en månad." },
       "answer": ["reklamerade"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "подал(а) рекламацию на", "en": "filed a complaint about" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Spara alltid ___ om du behöver reklamera senare. (чек)" },
+      "prompt": { "sv": "Spara alltid ___ om du behöver reklamera senare." },
       "answer": ["kvittot"],
-      "acceptAlso": ["kvitto"]
+      "acceptAlso": ["kvitto"],
+      "hint": { "ru": "чек", "en": "receipt" }
     },
     {
       "id": "gap-3",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "Produkten har två års ___. (гарантия)" },
+      "prompt": { "sv": "Produkten har två års ___." },
       "answer": ["garanti"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "гарантия", "en": "warranty" }
     },
     {
       "id": "mc-1",

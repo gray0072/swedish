@@ -25,7 +25,7 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "Katten ligger ___ bordet. (под)" },
+      "prompt": { "sv": "Katten ligger ___ bordet." },
       "answer": ["under"],
       "acceptAlso": [],
       "hint": { "ru": "под", "en": "under" }
@@ -34,7 +34,7 @@
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Bilen står ___ huset. (за)" },
+      "prompt": { "sv": "Bilen står ___ huset." },
       "answer": ["bakom"],
       "acceptAlso": [],
       "hint": { "ru": "за", "en": "behind" }
@@ -45,12 +45,12 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь предлог с переводом", "en": "Match the preposition with its translation" },
       "pairs": [
-        ["under", "под"],
-        ["bakom", "за, позади"],
-        ["framför", "перед"],
-        ["mellan", "между"],
-        ["över", "над"],
-        ["bredvid", "рядом с"]
+        ["under", { "ru": "под", "en": "under" }],
+        ["bakom", { "ru": "за, позади", "en": "behind" }],
+        ["framför", { "ru": "перед", "en": "in front of" }],
+        ["mellan", { "ru": "между", "en": "between" }],
+        ["över", { "ru": "над", "en": "above" }],
+        ["bredvid", { "ru": "рядом с", "en": "next to" }]
       ]
     },
     {

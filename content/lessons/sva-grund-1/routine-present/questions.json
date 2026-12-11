@@ -29,10 +29,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь наречия частоты с переводом", "en": "Match the frequency adverbs with their translation" },
       "pairs": [
-        ["alltid", "всегда"],
-        ["ofta", "часто"],
-        ["ibland", "иногда"],
-        ["sällan", "редко"]
+        ["alltid", { "ru": "всегда", "en": "always" }],
+        ["ofta", { "ru": "часто", "en": "often" }],
+        ["ibland", { "ru": "иногда", "en": "sometimes" }],
+        ["sällan", { "ru": "редко", "en": "rarely" }]
       ]
     },
     {
@@ -63,9 +63,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag ___ till jobbet med bussen varje dag. (добираюсь)" },
+      "prompt": { "sv": "Jag ___ till jobbet med bussen varje dag." },
       "answer": ["pendlar"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "добираюсь", "en": "travel" }
     },
     {
       "id": "mc-1",

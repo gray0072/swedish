@@ -31,10 +31,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слова-связки с переводом", "en": "Match the connectors with their translation" },
       "pairs": [
-        ["sedan dess", "с тех пор"],
-        ["numera", "в наши дни, теперь"],
-        ["just nu", "прямо сейчас"],
-        ["i framtiden", "в будущем"]
+        ["sedan dess", { "ru": "с тех пор", "en": "since then" }],
+        ["numera", { "ru": "в наши дни, теперь", "en": "nowadays" }],
+        ["just nu", { "ru": "прямо сейчас", "en": "right now" }],
+        ["i framtiden", { "ru": "в будущем", "en": "in the future" }]
       ]
     },
     {
@@ -65,9 +65,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag kom till Sverige ___ tre år sedan. (тому назад)" },
+      "prompt": { "sv": "Jag kom till Sverige ___ tre år sedan." },
       "answer": ["för"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "тому назад", "en": "ago" }
     },
     {
       "id": "mc-1",

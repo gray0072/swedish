@@ -22,10 +22,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["skjorta", "рубашка"],
-        ["kjol", "юбка"],
-        ["hatt", "шляпа"],
-        ["väska", "сумка"]
+        ["skjorta", { "ru": "рубашка", "en": "shirt" }],
+        ["kjol", { "ru": "юбка", "en": "skirt" }],
+        ["hatt", { "ru": "шляпа", "en": "hat" }],
+        ["väska", { "ru": "сумка", "en": "bag" }]
       ]
     },
     {
@@ -53,9 +53,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Ta på dig en ___, det är kallt ute. (шапка)" },
+      "prompt": { "sv": "Ta på dig en ___, det är kallt ute." },
       "answer": ["mössa"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "шапка", "en": "warm hat" }
     },
     {
       "id": "mc-1",

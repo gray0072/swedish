@@ -52,20 +52,23 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "Han gick länge i skogen. Plötsligt ___ han ett ljud bakom sig. (презенс от höra)" },
-      "answer": ["hör"]
+      "prompt": { "sv": "Han gick länge i skogen. Plötsligt ___ han ett ljud bakom sig." },
+      "answer": ["hör"],
+      "hint": { "ru": "презенс от höra", "en": "present tense of höra" }
     },
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "Det ___ år 1863. Kungen reser till huvudstaden. (презенс от vara)" },
-      "answer": ["är"]
+      "prompt": { "sv": "Det ___ år 1863. Kungen reser till huvudstaden." },
+      "answer": ["är"],
+      "hint": { "ru": "презенс от vara", "en": "present tense of vara" }
     },
     {
       "id": "gap-3",
       "type": "gap",
-      "prompt": { "sv": "Kungen ___ till huvudstaden 1863 och möttes av jublande folkmassor. (претерит от resa)" },
-      "answer": ["reste"]
+      "prompt": { "sv": "Kungen ___ till huvudstaden 1863 och möttes av jublande folkmassor." },
+      "answer": ["reste"],
+      "hint": { "ru": "претерит от resa", "en": "preterite of resa" }
     },
     {
       "id": "tf-1",
@@ -104,9 +107,12 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь форму времени с её ролью в повествовании", "en": "Match the tense form with its narrative role" },
       "pairs": [
-        ["Preteritum", "основная линия событий / main storyline"],
-        ["Pluskvamperfekt", "отступление к более раннему событию / step back to an earlier event"],
-        ["Historiskt presens", "живость, эффект «здесь и сейчас» / vividness, \"here and now\" effect"]
+        ["Preteritum", { "ru": "основная линия событий / main storyline", "en": "main storyline" }],
+        ["Pluskvamperfekt", { "ru": "отступление к более раннему событию / step back to an earlier event", "en": "step back to an earlier event" }],
+        [
+          "Historiskt presens",
+          { "ru": "живость, эффект «здесь и сейчас» / vividness, \"here and now\" effect", "en": "vividness, \"here and now\" effect" }
+        ]
       ]
     },
     {

@@ -9,15 +9,28 @@
       "type": "mc",
       "difficulty": 2,
       "prompt": { "ru": "Где стоит «inte» в главном предложении?", "en": "Where does \"inte\" go in a main clause?" },
-      "choices": ["Сразу после спрягаемого глагола", "Перед спрягаемым глаголом", "В самом конце предложения", "В самом начале предложения"],
+      "choices": [
+        { "ru": "Сразу после спрягаемого глагола", "en": "Right after the finite verb" },
+        { "ru": "Перед спрягаемым глаголом", "en": "Before the finite verb" },
+        { "ru": "В самом конце предложения", "en": "At the very end of the sentence" },
+        { "ru": "В самом начале предложения", "en": "At the very start of the sentence" }
+      ],
       "answer": 0
     },
     {
       "id": "mc-2",
       "type": "mc",
       "difficulty": 2,
-      "prompt": { "ru": "Где стоит «inte» в придаточном предложении (правило BIFF)?", "en": "Where does \"inte\" go in a subordinate clause (the BIFF rule)?" },
-      "choices": ["Перед спрягаемым глаголом", "После спрягаемого глагола", "После подлежащего и после глагола", "В конце предложения"],
+      "prompt": {
+        "ru": "Где стоит «inte» в придаточном предложении (правило BIFF)?",
+        "en": "Where does \"inte\" go in a subordinate clause (the BIFF rule)?"
+      },
+      "choices": [
+        { "ru": "Перед спрягаемым глаголом", "en": "Before the finite verb" },
+        { "ru": "После спрягаемого глагола", "en": "After the finite verb" },
+        { "ru": "После подлежащего и после глагола", "en": "After the subject and after the verb" },
+        { "ru": "В конце предложения", "en": "At the end of the sentence" }
+      ],
       "answer": 0
     },
     {
@@ -71,8 +84,9 @@
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "Jag har ___ svar rätt. (никакого правильного ответа)" },
-      "answer": ["inget"]
+      "prompt": { "sv": "Jag har ___ svar rätt." },
+      "answer": ["inget"],
+      "hint": { "ru": "никакого правильного ответа", "en": "no correct answer" }
     },
     {
       "id": "match-1",
@@ -80,10 +94,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слово отрицания с его переводом", "en": "Match the negation word with its translation" },
       "pairs": [
-        ["ingen/inget/inga", "no, none"],
-        ["aldrig", "never"],
-        ["knappast", "hardly, scarcely"],
-        ["inte", "not"]
+        ["ingen/inget/inga", { "ru": "no, none", "en": "no, none" }],
+        ["aldrig", { "ru": "never", "en": "never" }],
+        ["knappast", { "ru": "hardly, scarcely", "en": "hardly, scarcely" }],
+        ["inte", { "ru": "not", "en": "not" }]
       ]
     }
   ]

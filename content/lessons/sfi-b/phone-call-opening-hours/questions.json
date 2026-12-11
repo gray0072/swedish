@@ -31,10 +31,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слова с их значением", "en": "Match the words with their meaning" },
       "pairs": [
-        ["öppettider", "opening hours"],
-        ["stängd", "closed"],
-        ["upptaget", "busy (line)"],
-        ["telefonsvarare", "answering machine"]
+        ["öppettider", { "ru": "opening hours", "en": "opening hours" }],
+        ["stängd", { "ru": "closed", "en": "closed" }],
+        ["upptaget", { "ru": "busy (line)", "en": "busy (line)" }],
+        ["telefonsvarare", { "ru": "answering machine", "en": "answering machine" }]
       ]
     },
     {
@@ -59,17 +59,19 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "Jag ___ dig imorgon. (я позвоню / I will call)" },
+      "prompt": { "sv": "Jag ___ dig imorgon." },
       "answer": ["ringer"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "я позвоню", "en": "I will call" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Kan jag få ___ med Anna? (поговорить / speak)" },
+      "prompt": { "sv": "Kan jag få ___ med Anna?" },
       "answer": ["prata"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "поговорить", "en": "speak" }
     },
     {
       "id": "mc-1",

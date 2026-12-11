@@ -38,10 +38,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["källa", "источник"],
-        ["syfte", "цель"],
-        ["trovärdighet", "надёжность"],
-        ["vinkling", "предвзятая подача"]
+        ["källa", { "ru": "источник", "en": "source" }],
+        ["syfte", { "ru": "цель", "en": "goal" }],
+        ["trovärdighet", { "ru": "надёжность", "en": "reliability" }],
+        ["vinkling", { "ru": "предвзятая подача", "en": "biased presentation" }]
       ]
     },
     {
@@ -50,10 +50,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["primärkälla", "первичный источник"],
-        ["sekundärkälla", "вторичный источник"],
-        ["faktagranskning", "проверка фактов"],
-        ["desinformation", "дезинформация"]
+        ["primärkälla", { "ru": "первичный источник", "en": "primary source" }],
+        ["sekundärkälla", { "ru": "вторичный источник", "en": "secondary source" }],
+        ["faktagranskning", { "ru": "проверка фактов", "en": "fact-checking" }],
+        ["desinformation", { "ru": "дезинформация", "en": "disinformation" }]
       ]
     },
     {
@@ -100,25 +100,28 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Vad är ___ med den här texten? (цель)" },
+      "prompt": { "sv": "Vad är ___ med den här texten?" },
       "answer": ["syftet"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "цель", "en": "purpose" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Myndigheten varnade för ___ inför valet. (дезинформация)" },
+      "prompt": { "sv": "Myndigheten varnade för ___ inför valet." },
       "answer": ["desinformation"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "дезинформация", "en": "disinformation" }
     },
     {
       "id": "gap-3",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "Vem är ___ bakom det här inlägget? (автор, отправитель)" },
+      "prompt": { "sv": "Vem är ___ bakom det här inlägget?" },
       "answer": ["avsändaren"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "автор, отправитель", "en": "author, sender" }
     },
     {
       "id": "mc-1",

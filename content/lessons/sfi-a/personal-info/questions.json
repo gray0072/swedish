@@ -22,10 +22,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["förnamn", "имя"],
-        ["efternamn", "фамилия"],
-        ["adress", "адрес"],
-        ["underskrift", "подпись"]
+        ["förnamn", { "ru": "имя", "en": "first name" }],
+        ["efternamn", { "ru": "фамилия", "en": "surname, last name" }],
+        ["adress", { "ru": "адрес", "en": "address" }],
+        ["underskrift", { "ru": "подпись", "en": "signature" }]
       ]
     },
     {
@@ -53,9 +53,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "Jag ___ Anna. (меня зовут)" },
+      "prompt": { "sv": "Jag ___ Anna." },
       "answer": ["heter"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "меня зовут", "en": "my name is" }
     },
     {
       "id": "mc-1",

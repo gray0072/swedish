@@ -69,10 +69,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь предложение с его смыслом", "en": "Match the sentence with its meaning" },
       "pairs": [
-        ["Jag ska ringa dig.", "promise/decision"],
-        ["Det kommer att regna.", "prediction"],
-        ["Jag tänker flytta.", "intention"],
-        ["Bussen går klockan åtta.", "schedule"]
+        ["Jag ska ringa dig.", { "ru": "promise/decision", "en": "promise/decision" }],
+        ["Det kommer att regna.", { "ru": "prediction", "en": "prediction" }],
+        ["Jag tänker flytta.", { "ru": "intention", "en": "intention" }],
+        ["Bussen går klockan åtta.", { "ru": "schedule", "en": "schedule" }]
       ]
     },
     {

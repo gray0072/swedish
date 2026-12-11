@@ -28,10 +28,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь вопрос и правильный короткий ответ", "en": "Match each question with the right short answer" },
       "pairs": [
-        ["Är du gift?", "Ja, det är jag."],
-        ["Har du barn?", "Ja, det har jag."],
-        ["Bor du i Malmö?", "Ja, det gör jag."],
-        ["Bor du inte här?", "Jo, jag bor här."]
+        ["Är du gift?", { "ru": "Ja, det är jag.", "en": "Ja, det är jag." }],
+        ["Har du barn?", { "ru": "Ja, det har jag.", "en": "Ja, det har jag." }],
+        ["Bor du i Malmö?", { "ru": "Ja, det gör jag.", "en": "Ja, det gör jag." }],
+        ["Bor du inte här?", { "ru": "Jo, jag bor här.", "en": "Jo, jag bor här." }]
       ]
     },
     {

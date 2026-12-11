@@ -9,16 +9,18 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "Det är ___ hus. (дом)" },
+      "prompt": { "sv": "Det är ___ hus." },
       "answer": ["ett"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "дом", "en": "house" }
     },
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "Jag har ___ katt. (кошка)" },
+      "prompt": { "sv": "Jag har ___ katt." },
       "answer": ["en"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "кошка", "en": "cat" }
     },
     {
       "id": "mc-1",
@@ -58,10 +60,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь слово с его маленьким словом-спутником", "en": "Match the noun with its own little word" },
       "pairs": [
-        ["bil", "en"],
-        ["hus", "ett"],
-        ["katt", "en"],
-        ["barn", "ett"]
+        ["bil", { "ru": "en", "en": "en" }],
+        ["hus", { "ru": "ett", "en": "ett" }],
+        ["katt", { "ru": "en", "en": "en" }],
+        ["barn", { "ru": "ett", "en": "ett" }]
       ]
     },
     {

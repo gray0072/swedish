@@ -39,10 +39,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["perspektiv", "точка зрения"],
-        ["aspekt", "аспект"],
-        ["slutsats", "вывод"],
-        ["belysa", "освещать"]
+        ["perspektiv", { "ru": "точка зрения", "en": "point of view" }],
+        ["aspekt", { "ru": "аспект", "en": "aspect" }],
+        ["slutsats", { "ru": "вывод", "en": "conclusion" }],
+        ["belysa", { "ru": "освещать", "en": "to shed light on" }]
       ]
     },
     {
@@ -51,10 +51,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["neutral", "нейтральный"],
-        ["objektiv", "объективный"],
-        ["mångfacetterad", "многогранный"],
-        ["undersöka", "исследовать"]
+        ["neutral", { "ru": "нейтральный", "en": "neutral" }],
+        ["objektiv", { "ru": "объективный", "en": "objective" }],
+        ["mångfacetterad", { "ru": "многогранный", "en": "multifaceted" }],
+        ["undersöka", { "ru": "исследовать", "en": "to investigate" }]
       ]
     },
     {
@@ -101,25 +101,28 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Skribenten förhåller sig ___ genom hela texten. (нейтральный)" },
+      "prompt": { "sv": "Skribenten förhåller sig ___ genom hela texten." },
       "answer": ["neutral"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "нейтральный", "en": "neutral" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "Texten ___ frågan ur flera perspektiv. (исследует)" },
+      "prompt": { "sv": "Texten ___ frågan ur flera perspektiv." },
       "answer": ["undersöker"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "исследует", "en": "examines" }
     },
     {
       "id": "gap-3",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "___ visar detta att frågan är mer komplex än den verkar. (в совокупности)" },
+      "prompt": { "sv": "___ visar detta att frågan är mer komplex än den verkar." },
       "answer": ["Sammantaget"],
-      "acceptAlso": ["sammantaget"]
+      "acceptAlso": ["sammantaget"],
+      "hint": { "ru": "в совокупности", "en": "taken together" }
     },
     {
       "id": "mc-1",
@@ -129,7 +132,12 @@
         "ru": "Чем главное отличие utredande text от argumenterande text?",
         "en": "What is the main difference between an utredande text and an argumenterande text?"
       },
-      "choices": ["utredande text нейтрален и не занимает чью-то сторону", "utredande text всегда пишется от первого лица", "utredande text всегда заканчивается призывом к действию", "разницы нет: оба жанра защищают свою позицию"],
+      "choices": [
+        { "ru": "utredande text нейтрален и не занимает чью-то сторону", "en": "utredande text is neutral and does not take anyone's side" },
+        { "ru": "utredande text всегда пишется от первого лица", "en": "utredande text is always written in the first person" },
+        { "ru": "utredande text всегда заканчивается призывом к действию", "en": "utredande text always ends with a call to action" },
+        { "ru": "разницы нет: оба жанра защищают свою позицию", "en": "there is no difference: both genres defend a position" }
+      ],
       "answer": 0
     },
     {
@@ -147,11 +155,13 @@
       "id": "mc-3",
       "type": "mc",
       "difficulty": 2,
-      "prompt": {
-        "ru": "Как должно звучать заключение хорошего utredande text?",
-        "en": "How should the conclusion of a good utredande text sound?"
-      },
-      "choices": ["как сбалансированное обобщение разных точек зрения", "как личный вердикт автора", "как повторение введения слово в слово", "как список использованных слов"],
+      "prompt": { "ru": "Как должно звучать заключение хорошего utredande text?", "en": "How should the conclusion of a good utredande text sound?" },
+      "choices": [
+        { "ru": "как сбалансированное обобщение разных точек зрения", "en": "like a balanced summary of different points of view" },
+        { "ru": "как личный вердикт автора", "en": "like the author's personal verdict" },
+        { "ru": "как повторение введения слово в слово", "en": "like a word-for-word repetition of the introduction" },
+        { "ru": "как список использованных слов", "en": "like a list of the words used" }
+      ],
       "answer": 0
     }
   ]

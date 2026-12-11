@@ -25,10 +25,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "___ namn är Lisa. (имя ребёнка)" },
+      "prompt": { "sv": "___ namn är Lisa." },
       "answer": ["Barnets"],
       "acceptAlso": ["barnets"],
-      "hint": { "ru": "barnet + s", "en": "barnet + s" }
+      "hint": { "ru": "barnet + s (имя ребёнка)", "en": "barnet + s (the child's name)" }
     },
     {
       "id": "gap-2",
@@ -63,10 +63,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь владельца с предметом", "en": "Match the owner with the object" },
       "pairs": [
-        ["Annas", "bok"],
-        ["mammas", "bil"],
-        ["systerns", "lägenhet"],
-        ["barnets", "namn"]
+        ["Annas", { "ru": "bok", "en": "bok" }],
+        ["mammas", { "ru": "bil", "en": "bil" }],
+        ["systerns", { "ru": "lägenhet", "en": "lägenhet" }],
+        ["barnets", { "ru": "namn", "en": "namn" }]
       ]
     },
     {

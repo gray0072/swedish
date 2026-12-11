@@ -10,39 +10,85 @@
       "type": "mc",
       "difficulty": 1,
       "prompt": { "ru": "Что сжимает инфинитивный оборот с «för att»?", "en": "What does an infinitive phrase with \"för att\" compress?" },
-      "choices": ["Придаточное времени", "Придаточное цели", "Относительное придаточное", "Условное придаточное"],
+      "choices": [
+        { "ru": "Придаточное времени", "en": "Time clause" },
+        { "ru": "Придаточное цели", "en": "Purpose clause" },
+        { "ru": "Относительное придаточное", "en": "Relative clause" },
+        { "ru": "Условное придаточное", "en": "Conditional clause" }
+      ],
       "answer": 1
     },
     {
       "id": "mc-2",
       "type": "mc",
       "difficulty": 2,
-      "prompt": { "ru": "«Hon sprang för att hon skulle hinna med tåget» — можно ли здесь просто убрать «hon skulle» и оставить инфинитив?", "en": "\"Hon sprang för att hon skulle hinna med tåget\" — can you just drop \"hon skulle\" and keep the infinitive here?" },
-      "choices": ["Можно, если подлежащие совпадают: Hon sprang för att hinna med tåget.", "Нельзя: с «för att» всегда нужна личная форма глагола", "Нельзя: подлежащие совпадают, значит «hon» нужно повторить", "Можно только в официальном стиле, в разговорной речи нет"],
+      "prompt": {
+        "ru": "«Hon sprang för att hon skulle hinna med tåget» — можно ли здесь просто убрать «hon skulle» и оставить инфинитив?",
+        "en": "\"Hon sprang för att hon skulle hinna med tåget\" — can you just drop \"hon skulle\" and keep the infinitive here?"
+      },
+      "choices": [
+        {
+          "ru": "Можно, если подлежащие совпадают: Hon sprang för att hinna med tåget.",
+          "en": "Yes, if the subjects are the same: Hon sprang för att hinna med tåget."
+        },
+        { "ru": "Нельзя: с «för att» всегда нужна личная форма глагола", "en": "No: \"för att\" always needs a finite verb form" },
+        { "ru": "Нельзя: подлежащие совпадают, значит «hon» нужно повторить", "en": "No: the subjects are the same, so \"hon\" has to be repeated" },
+        { "ru": "Можно только в официальном стиле, в разговорной речи нет", "en": "Only in formal style, not in colloquial speech" }
+      ],
       "answer": 0
     },
     {
       "id": "mc-3",
       "type": "mc",
       "difficulty": 2,
-      "prompt": { "ru": "«Han gick utan att säga hejdå» — что это за оборот?", "en": "\"Han gick utan att säga hejdå\" — what kind of phrase is this?" },
-      "choices": ["Причастный оборот", "Инфинитивный оборот исключения", "Относительное придаточное", "Пассивная конструкция"],
+      "prompt": {
+        "ru": "«Han gick utan att säga hejdå» — что это за оборот?",
+        "en": "\"Han gick utan att säga hejdå\" — what kind of phrase is this?"
+      },
+      "choices": [
+        { "ru": "Причастный оборот", "en": "Participial phrase" },
+        { "ru": "Инфинитивный оборот исключения", "en": "Infinitive exception phrase" },
+        { "ru": "Относительное придаточное", "en": "Relative clause" },
+        { "ru": "Пассивная конструкция", "en": "Passive construction" }
+      ],
       "answer": 1
     },
     {
       "id": "mc-4",
       "type": "mc",
       "difficulty": 2,
-      "prompt": { "ru": "Что сжимает причастный оборот (например, «Leende sprang hon...»)?", "en": "What does a participial phrase (e.g. \"Leende sprang hon...\") compress?" },
-      "choices": ["Придаточное цели", "Придаточное времени/образа действия", "Придаточное исключения", "Изъяснительное придаточное"],
+      "prompt": {
+        "ru": "Что сжимает причастный оборот (например, «Leende sprang hon...»)?",
+        "en": "What does a participial phrase (e.g. \"Leende sprang hon...\") compress?"
+      },
+      "choices": [
+        { "ru": "Придаточное цели", "en": "Purpose clause" },
+        { "ru": "Придаточное времени/образа действия", "en": "Time/manner clause" },
+        { "ru": "Придаточное исключения", "en": "Exception clause" },
+        { "ru": "Изъяснительное придаточное", "en": "Object clause" }
+      ],
       "answer": 1
     },
     {
       "id": "mc-5",
       "type": "mc",
       "difficulty": 3,
-      "prompt": { "ru": "В цепочке «Hon log medan hon sprang, för att hon skulle hinna med tåget» → «Leende sprang hon för att hinna med tåget» — что произошло?", "en": "In the chain \"Hon log medan hon sprang, för att hon skulle hinna med tåget\" → \"Leende sprang hon för att hinna med tåget\" — what happened?" },
-      "choices": ["Ничего не изменилось, предложение лишь стало короче", "Придаточное времени стало причастным оборотом, цели — инфинитивным", "Придаточное времени исчезло, придаточное цели сохранилось", "Причастный оборот заменил придаточное цели, а инфинитивный — времени"],
+      "prompt": {
+        "ru": "В цепочке «Hon log medan hon sprang, för att hon skulle hinna med tåget» → «Leende sprang hon för att hinna med tåget» — что произошло?",
+        "en": "In the chain \"Hon log medan hon sprang, för att hon skulle hinna med tåget\" → \"Leende sprang hon för att hinna med tåget\" — what happened?"
+      },
+      "choices": [
+        { "ru": "Ничего не изменилось, предложение лишь стало короче", "en": "Nothing changed, the sentence just got shorter" },
+        {
+          "ru": "Придаточное времени стало причастным оборотом, цели — инфинитивным",
+          "en": "The time clause became a participial phrase, the purpose clause an infinitive phrase"
+        },
+        { "ru": "Придаточное времени исчезло, придаточное цели сохранилось", "en": "The time clause disappeared, the purpose clause was kept" },
+        {
+          "ru": "Причастный оборот заменил придаточное цели, а инфинитивный — времени",
+          "en": "The participial phrase replaced the purpose clause, and the infinitive phrase the time clause"
+        }
+      ],
       "answer": 1
     },
     {
@@ -50,7 +96,12 @@
       "type": "mc",
       "difficulty": 2,
       "prompt": { "ru": "Что означает «istället för att»?", "en": "What does \"istället för att\" mean?" },
-      "choices": ["Для того чтобы", "Вместо того чтобы", "Не делая чего-либо", "После того как"],
+      "choices": [
+        { "ru": "Для того чтобы", "en": "In order to" },
+        { "ru": "Вместо того чтобы", "en": "Instead of" },
+        { "ru": "Не делая чего-либо", "en": "Without doing something" },
+        { "ru": "После того как", "en": "After" }
+      ],
       "answer": 1
     },
     {
@@ -78,20 +129,23 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "Hon sprang ___ hinna med tåget. (инфинитивный оборот цели)" },
-      "answer": ["för att"]
+      "prompt": { "sv": "Hon sprang ___ hinna med tåget." },
+      "answer": ["för att"],
+      "hint": { "ru": "инфинитивный оборот цели", "en": "infinitive phrase of purpose" }
     },
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "Han gick ___ säga hejdå. (инфинитивный оборот исключения)" },
-      "answer": ["utan att"]
+      "prompt": { "sv": "Han gick ___ säga hejdå." },
+      "answer": ["utan att"],
+      "hint": { "ru": "инфинитивный оборот исключения", "en": "infinitive phrase of exception" }
     },
     {
       "id": "gap-3",
       "type": "gap",
-      "prompt": { "sv": "___ sprang hon för att hinna med tåget. (причастный оборот от le, в начале предложения)" },
-      "answer": ["Leende"]
+      "prompt": { "sv": "___ sprang hon för att hinna med tåget." },
+      "answer": ["Leende"],
+      "hint": { "ru": "причастный оборот от le, в начале предложения", "en": "participial phrase from le, at the start of a sentence" }
     },
     {
       "id": "order-1",
@@ -115,9 +169,9 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь оборот с типом придаточного, который он сжимает", "en": "Match the phrase type with the clause it compresses" },
       "pairs": [
-        ["för att + infinitiv", "придаточное цели / purpose clause"],
-        ["utan att + infinitiv", "придаточное исключения / exception clause"],
-        ["presens particip (leende)", "придаточное времени/образа действия / time-manner clause"]
+        ["för att + infinitiv", { "ru": "придаточное цели / purpose clause", "en": "purpose clause" }],
+        ["utan att + infinitiv", { "ru": "придаточное исключения / exception clause", "en": "exception clause" }],
+        ["presens particip (leende)", { "ru": "придаточное времени/образа действия / time-manner clause", "en": "time-manner clause" }]
       ]
     }
   ]

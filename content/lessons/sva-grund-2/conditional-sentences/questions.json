@@ -85,8 +85,14 @@
       "type": "match",
       "prompt": { "ru": "Сопоставь тип условия с его грамматикой", "en": "Match the condition type with its grammar" },
       "pairs": [
-        ["om + презенс, главное + ska/презенс", "реальное условие / real condition"],
-        ["om + претерит, главное + skulle + инфинитив", "нереальное условие / unreal condition"]
+        [
+          { "ru": "om + презенс, главное + ska/презенс", "en": "om + present tense, main clause + ska/present tense" },
+          { "ru": "реальное условие / real condition", "en": "real condition" }
+        ],
+        [
+          { "ru": "om + претерит, главное + skulle + инфинитив", "en": "om + preterite, main clause + skulle + infinitive" },
+          { "ru": "нереальное условие / unreal condition", "en": "unreal condition" }
+        ]
       ]
     },
     {

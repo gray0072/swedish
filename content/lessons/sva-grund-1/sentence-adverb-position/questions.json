@@ -157,10 +157,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь наречие с переводом", "en": "Match the adverb with its translation" },
       "pairs": [
-        ["aldrig", "никогда"],
-        ["ofta", "часто"],
-        ["kanske", "может быть"],
-        ["snart", "скоро"]
+        ["aldrig", { "ru": "никогда", "en": "never" }],
+        ["ofta", { "ru": "часто", "en": "often" }],
+        ["kanske", { "ru": "может быть", "en": "maybe" }],
+        ["snart", { "ru": "скоро", "en": "soon" }]
       ]
     }
   ]

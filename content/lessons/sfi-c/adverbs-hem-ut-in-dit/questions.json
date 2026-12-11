@@ -25,7 +25,7 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "Jag är ___ ikväll. (дома, нахождение)" },
+      "prompt": { "sv": "Jag är ___ ikväll." },
       "answer": ["hemma"],
       "acceptAlso": [],
       "hint": { "ru": "дома (нахождение)", "en": "at home (location)" }
@@ -34,7 +34,7 @@
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Kom ___! (внутрь, движение)" },
+      "prompt": { "sv": "Kom ___!" },
       "answer": ["in"],
       "acceptAlso": [],
       "hint": { "ru": "внутрь (движение)", "en": "in (movement)" }
@@ -63,12 +63,12 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь наречие с его типом", "en": "Match the adverb with its type" },
       "pairs": [
-        ["hem", "движение"],
-        ["hemma", "нахождение"],
-        ["ut", "движение"],
-        ["ute", "нахождение"],
-        ["in", "движение"],
-        ["inne", "нахождение"]
+        ["hem", { "ru": "движение", "en": "movement" }],
+        ["hemma", { "ru": "нахождение", "en": "location" }],
+        ["ut", { "ru": "движение", "en": "movement" }],
+        ["ute", { "ru": "нахождение", "en": "location" }],
+        ["in", { "ru": "движение", "en": "movement" }],
+        ["inne", { "ru": "нахождение", "en": "location" }]
       ]
     },
     {

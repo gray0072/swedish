@@ -9,30 +9,34 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "bilar -> ___ (определённое множественное)" },
+      "prompt": { "sv": "bilar -> ___" },
       "answer": ["bilarna"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "определённое множественное", "en": "definite plural" }
     },
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "hus -> ___ (определённое множественное)" },
+      "prompt": { "sv": "hus -> ___" },
       "answer": ["husen"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "определённое множественное", "en": "definite plural" }
     },
     {
       "id": "gap-3",
       "type": "gap",
-      "prompt": { "sv": "äpplen -> ___ (определённое множественное)" },
+      "prompt": { "sv": "äpplen -> ___" },
       "answer": ["äpplena"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "определённое множественное", "en": "definite plural" }
     },
     {
       "id": "gap-4",
       "type": "gap",
-      "prompt": { "sv": "flickor -> ___ (определённое множественное)" },
+      "prompt": { "sv": "flickor -> ___" },
       "answer": ["flickorna"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "определённое множественное", "en": "definite plural" }
     },
     {
       "id": "tf-1",
@@ -71,10 +75,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь неопределённое множественное с определённым", "en": "Match the indefinite plural with the definite plural" },
       "pairs": [
-        ["bilar", "bilarna"],
-        ["hus", "husen"],
-        ["äpplen", "äpplena"],
-        ["lägenheter", "lägenheterna"]
+        ["bilar", { "ru": "bilarna", "en": "bilarna" }],
+        ["hus", { "ru": "husen", "en": "husen" }],
+        ["äpplen", { "ru": "äpplena", "en": "äpplena" }],
+        ["lägenheter", { "ru": "lägenheterna", "en": "lägenheterna" }]
       ]
     },
     {

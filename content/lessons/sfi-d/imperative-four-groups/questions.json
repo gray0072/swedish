@@ -25,9 +25,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "___ dörren, tack. (закрой)" },
+      "prompt": { "sv": "___ dörren, tack." },
       "answer": ["Stäng"],
-      "acceptAlso": ["stäng"]
+      "acceptAlso": ["stäng"],
+      "hint": { "ru": "закрой", "en": "close" }
     },
     {
       "id": "order-1",
@@ -43,10 +44,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь инфинитив с повелительным наклонением", "en": "Match the infinitive with its imperative" },
       "pairs": [
-        ["titta", "titta!"],
-        ["ringa", "ring!"],
-        ["tro", "tro!"],
-        ["skriva", "skriv!"]
+        ["titta", { "ru": "titta!", "en": "titta!" }],
+        ["ringa", { "ru": "ring!", "en": "ring!" }],
+        ["tro", { "ru": "tro!", "en": "tro!" }],
+        ["skriva", { "ru": "skriv!", "en": "skriv!" }]
       ]
     },
     {

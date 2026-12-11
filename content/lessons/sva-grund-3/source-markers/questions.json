@@ -22,7 +22,11 @@
       "type": "mc",
       "difficulty": 2,
       "prompt": { "ru": "Что берёт после себя `hävdar`?", "en": "What does `hävdar` take after it?" },
-      "choices": ["Существительное без att", "att + придаточное", "Инфинитив без att"],
+      "choices": [
+        { "ru": "Существительное без att", "en": "A noun without att" },
+        { "ru": "att + придаточное", "en": "att + subordinate clause" },
+        { "ru": "Инфинитив без att", "en": "Infinitive without att" }
+      ],
       "answer": 1
     },
     {
@@ -52,20 +56,23 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "___ Skatteverket ska deklarationen lämnas in senast den 2 maj. (маркер источника + существительное)" },
-      "answer": ["Enligt"]
+      "prompt": { "sv": "___ Skatteverket ska deklarationen lämnas in senast den 2 maj." },
+      "answer": ["Enligt"],
+      "hint": { "ru": "маркер источника + существительное", "en": "source marker + noun" }
     },
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "Myndigheten ___ att systemet fungerar korrekt. (утверждать)" },
-      "answer": ["hävdar"]
+      "prompt": { "sv": "Myndigheten ___ att systemet fungerar korrekt." },
+      "answer": ["hävdar"],
+      "hint": { "ru": "утверждать", "en": "claim" }
     },
     {
       "id": "gap-3",
       "type": "gap",
-      "prompt": { "sv": "Experten ___ att situationen kommer att förbättras. (считать, полагать)" },
-      "answer": ["menar"]
+      "prompt": { "sv": "Experten ___ att situationen kommer att förbättras." },
+      "answer": ["menar"],
+      "hint": { "ru": "считать, полагать", "en": "think, believe" }
     },
     {
       "id": "tf-1",
@@ -104,9 +111,9 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь маркер с тем, что после него следует", "en": "Match the marker with what follows it" },
       "pairs": [
-        ["enligt", "существительное/имя источника / a noun/name of the source"],
-        ["hävdar att", "att-придаточное с утверждением / an att-clause with a claim"],
-        ["menar att", "att-придаточное с мнением / an att-clause with an opinion"]
+        ["enligt", { "ru": "существительное/имя источника / a noun/name of the source", "en": "a noun/name of the source" }],
+        ["hävdar att", { "ru": "att-придаточное с утверждением / an att-clause with a claim", "en": "an att-clause with a claim" }],
+        ["menar att", { "ru": "att-придаточное с мнением / an att-clause with an opinion", "en": "an att-clause with an opinion" }]
       ]
     }
   ]

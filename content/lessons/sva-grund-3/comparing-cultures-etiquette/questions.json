@@ -8,7 +8,11 @@
       "id": "mc-1",
       "type": "mc",
       "prompt": { "ru": "Что значит «punktlighet»?", "en": "What does \"punktlighet\" mean?" },
-      "choices": ["пунктуальность / punctuality", "прямота / directness", "вежливость / politeness"],
+      "choices": [
+        { "ru": "пунктуальность / punctuality", "en": "punctuality" },
+        { "ru": "прямота / directness", "en": "directness" },
+        { "ru": "вежливость / politeness", "en": "politeness" }
+      ],
       "answer": 0
     },
     {
@@ -61,10 +65,10 @@
       "type": "match",
       "prompt": { "ru": "Сопоставь слово с переводом", "en": "Match the word with its translation" },
       "pairs": [
-        ["förväntning", "ожидание / expectation"],
-        ["kroppsspråk", "язык тела / body language"],
-        ["ögonkontakt", "зрительный контакт / eye contact"],
-        ["norm", "норма / norm"]
+        ["förväntning", { "ru": "ожидание / expectation", "en": "expectation" }],
+        ["kroppsspråk", { "ru": "язык тела / body language", "en": "body language" }],
+        ["ögonkontakt", { "ru": "зрительный контакт / eye contact", "en": "eye contact" }],
+        ["norm", { "ru": "норма / norm", "en": "norm" }]
       ]
     },
     {

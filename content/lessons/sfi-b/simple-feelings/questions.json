@@ -20,11 +20,11 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь прилагательное с переводом", "en": "Match the adjective with its translation" },
       "pairs": [
-        ["trött", "усталый"],
-        ["glad", "радостный"],
-        ["ledsen", "грустный"],
-        ["arg", "злой"],
-        ["lugn", "спокойный"]
+        ["trött", { "ru": "усталый", "en": "tired" }],
+        ["glad", { "ru": "радостный", "en": "happy" }],
+        ["ledsen", { "ru": "грустный", "en": "sad" }],
+        ["arg", { "ru": "злой", "en": "angry" }],
+        ["lugn", { "ru": "спокойный", "en": "calm" }]
       ]
     },
     {

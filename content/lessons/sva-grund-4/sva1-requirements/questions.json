@@ -38,10 +38,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["kursplan", "учебный план"],
-        ["slutbetyg", "итоговая оценка"],
-        ["behörighet", "право на поступление"],
-        ["komvux", "образование для взрослых (комвукс)"]
+        ["kursplan", { "ru": "учебный план", "en": "study plan" }],
+        ["slutbetyg", { "ru": "итоговая оценка", "en": "final grade" }],
+        ["behörighet", { "ru": "право на поступление", "en": "eligibility" }],
+        ["komvux", { "ru": "образование для взрослых (комвукс)", "en": "adult education (komvux)" }]
       ]
     },
     {
@@ -50,10 +50,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["yrkesprogram", "профессиональная программа"],
-        ["studievägledare", "консультант по учёбе"],
-        ["betygsskala", "шкала оценок"],
-        ["gymnasieexamen", "аттестат о среднем образовании"]
+        ["yrkesprogram", { "ru": "профессиональная программа", "en": "vocational program" }],
+        ["studievägledare", { "ru": "консультант по учёбе", "en": "study counselor" }],
+        ["betygsskala", { "ru": "шкала оценок", "en": "grading scale" }],
+        ["gymnasieexamen", { "ru": "аттестат о среднем образовании", "en": "upper-secondary diploma" }]
       ]
     },
     {
@@ -96,25 +96,28 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Du behöver ett ___ betyg, alltså minst E. (положительная)" },
+      "prompt": { "sv": "Du behöver ett ___ betyg, alltså minst E." },
       "answer": ["godkänt"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "положительная", "en": "passing" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "___ ger dig behörighet till högskolan. (итоговая оценка)" },
+      "prompt": { "sv": "___ ger dig behörighet till högskolan." },
       "answer": ["Slutbetyget"],
-      "acceptAlso": ["slutbetyget"]
+      "acceptAlso": ["slutbetyget"],
+      "hint": { "ru": "итоговая оценка", "en": "final grade" }
     },
     {
       "id": "gap-3",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "Fråga din ___ vilka kurser du behöver. (консультант по учёбе)" },
+      "prompt": { "sv": "Fråga din ___ vilka kurser du behöver." },
       "answer": ["studievägledare"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "консультант по учёбе", "en": "study counselor" }
     },
     {
       "id": "mc-1",

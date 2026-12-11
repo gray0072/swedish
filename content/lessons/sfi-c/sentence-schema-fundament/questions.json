@@ -25,7 +25,7 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Idag ___ jag inte tidningen. (глагол – второе место)" },
+      "prompt": { "sv": "Idag ___ jag inte tidningen." },
       "answer": ["läser"],
       "acceptAlso": [],
       "hint": { "ru": "глагол занимает второе место", "en": "the verb takes the second slot" }
@@ -34,7 +34,7 @@
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag läser ___ tidningen idag. (не)" },
+      "prompt": { "sv": "Jag läser ___ tidningen idag." },
       "answer": ["inte"],
       "acceptAlso": [],
       "hint": { "ru": "не (сатсадвербиал)", "en": "not (sentence adverb)" }
@@ -57,29 +57,48 @@
       "id": "match-1",
       "type": "match",
       "difficulty": 2,
-      "prompt": { "ru": "Сопоставь слово в предложении «Idag läser jag inte tidningen» с его местом в схеме", "en": "Match the word in \"Idag läser jag inte tidningen\" with its schema slot" },
+      "prompt": {
+        "ru": "Сопоставь слово в предложении «Idag läser jag inte tidningen» с его местом в схеме",
+        "en": "Match the word in \"Idag läser jag inte tidningen\" with its schema slot"
+      },
       "pairs": [
-        ["Idag", "фундамент"],
-        ["läser", "глагол"],
-        ["jag", "подлежащее"],
-        ["inte", "наречие"],
-        ["tidningen", "остальное сказуемое"]
+        ["Idag", { "ru": "фундамент", "en": "fundament" }],
+        ["läser", { "ru": "глагол", "en": "verb" }],
+        ["jag", { "ru": "подлежащее", "en": "subject" }],
+        ["inte", { "ru": "наречие", "en": "adverb" }],
+        ["tidningen", { "ru": "остальное сказуемое", "en": "rest of the predicate" }]
       ]
     },
     {
       "id": "mc-1",
       "type": "mc",
       "difficulty": 2,
-      "prompt": { "ru": "Что стоит в предложении сразу после глагола, если подлежащее не в фундаменте?", "en": "What comes right after the verb if the subject is not in the fundament?" },
-      "choices": ["подлежащее", "сатсадвербиал (inte и т.п.)", "остальная часть сказуемого", "ничего"],
+      "prompt": {
+        "ru": "Что стоит в предложении сразу после глагола, если подлежащее не в фундаменте?",
+        "en": "What comes right after the verb if the subject is not in the fundament?"
+      },
+      "choices": [
+        { "ru": "подлежащее", "en": "subject" },
+        { "ru": "сатсадвербиал (inte и т.п.)", "en": "sentence adverb (inte etc.)" },
+        { "ru": "остальная часть сказуемого", "en": "the rest of the predicate" },
+        { "ru": "ничего", "en": "nothing" }
+      ],
       "answer": 0
     },
     {
       "id": "mc-2",
       "type": "mc",
       "difficulty": 2,
-      "prompt": { "ru": "Какой порядок правильный: фундамент — ? — подлежащее — наречие — остальное сказуемое.", "en": "Which order is correct: fundament — ? — subject — adverb — rest of predicate." },
-      "choices": ["спрягаемый глагол", "инфинитив", "прилагательное", "существительное"],
+      "prompt": {
+        "ru": "Какой порядок правильный: фундамент — ? — подлежащее — наречие — остальное сказуемое.",
+        "en": "Which order is correct: fundament — ? — subject — adverb — rest of predicate."
+      },
+      "choices": [
+        { "ru": "спрягаемый глагол", "en": "the conjugated verb" },
+        { "ru": "инфинитив", "en": "the infinitive" },
+        { "ru": "прилагательное", "en": "adjective" },
+        { "ru": "существительное", "en": "noun" }
+      ],
       "answer": 0
     },
     {

@@ -27,10 +27,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["rast", "перерыв"],
-        ["fikarast", "кофе-пауза"],
-        ["kollega", "коллега"],
-        ["chef", "начальник"]
+        ["rast", { "ru": "перерыв", "en": "break" }],
+        ["fikarast", { "ru": "кофе-пауза", "en": "coffee break" }],
+        ["kollega", { "ru": "коллега", "en": "colleague" }],
+        ["chef", { "ru": "начальник", "en": "boss" }]
       ]
     },
     {
@@ -51,9 +51,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Kan du ___ mig med det här? (помочь)" },
+      "prompt": { "sv": "Kan du ___ mig med det här?" },
       "answer": ["hjälpa"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "помочь", "en": "help" }
     },
     {
       "id": "mc-1",

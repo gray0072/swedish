@@ -55,20 +55,23 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "___ gick hon in i rummet. (le, причастие наст. времени)" },
-      "answer": ["Leende"]
+      "prompt": { "sv": "___ gick hon in i rummet." },
+      "answer": ["Leende"],
+      "hint": { "ru": "le, причастие наст. времени", "en": "le, present participle" }
     },
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "___ gick han längs gatan. (vissla, причастие наст. времени)" },
-      "answer": ["Visslande"]
+      "prompt": { "sv": "___ gick han längs gatan." },
+      "answer": ["Visslande"],
+      "hint": { "ru": "vissla, причастие наст. времени", "en": "vissla, present participle" }
     },
     {
       "id": "gap-3",
       "type": "gap",
-      "prompt": { "sv": "___ lämnade barnen skolan. (skratta, причастие наст. времени)" },
-      "answer": ["Skrattande"]
+      "prompt": { "sv": "___ lämnade barnen skolan." },
+      "answer": ["Skrattande"],
+      "hint": { "ru": "skratta, причастие наст. времени", "en": "skratta, present participle" }
     },
     {
       "id": "tf-1",
@@ -89,7 +92,7 @@
       "id": "tf-3",
       "type": "true-false",
       "difficulty": 2,
-      "prompt": { "ru": "Причастные обороты чаще встречаются в повседневной устной речи, чем в письменной прозе.", "en": "Participial phrases occur more often in everyday spoken speech than in written prose." },
+      "prompt": { "ru": "Причастные обороты чаще встречаются в повседневной устной речи, чем в письменной прозе.", "en": "Participial phrases occur more often in everyday speech than in written prose." },
       "answer": false,
       "explanation": { "ru": "Наоборот, они типичны для письменного, литературного стиля.", "en": "It's the opposite — they're typical of written, literary style." }
     },
@@ -107,9 +110,9 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь причастный оборот с полным придаточным", "en": "Match the participial phrase with its full clause" },
       "pairs": [
-        ["Leende gick hon in.", "Hon log när hon gick in."],
-        ["Visslande gick han längs gatan.", "Han visslade medan han gick längs gatan."],
-        ["Skrattande lämnade barnen skolan.", "Barnen skrattade när de lämnade skolan."]
+        ["Leende gick hon in.", { "ru": "Hon log när hon gick in.", "en": "Hon log när hon gick in." }],
+        ["Visslande gick han längs gatan.", { "ru": "Han visslade medan han gick längs gatan.", "en": "Han visslade medan han gick längs gatan." }],
+        ["Skrattande lämnade barnen skolan.", { "ru": "Barnen skrattade när de lämnade skolan.", "en": "Barnen skrattade när de lämnade skolan." }]
       ]
     }
   ]

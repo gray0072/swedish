@@ -38,10 +38,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["bruttolön", "зарплата до вычета налогов"],
-        ["nettolön", "зарплата после вычета налогов"],
-        ["lönespecifikation", "расчётный листок"],
-        ["tjänstepension", "трудовая пенсия"]
+        ["bruttolön", { "ru": "зарплата до вычета налогов", "en": "gross pay" }],
+        ["nettolön", { "ru": "зарплата после вычета налогов", "en": "net pay" }],
+        ["lönespecifikation", { "ru": "расчётный листок", "en": "payslip" }],
+        ["tjänstepension", { "ru": "трудовая пенсия", "en": "occupational pension" }]
       ]
     },
     {
@@ -50,10 +50,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["arbetsgivaravgift", "взносы работодателя"],
-        ["jämkning", "перерасчёт налога"],
-        ["sjuklön", "оплата по болезни"],
-        ["övertidsersättning", "оплата сверхурочных"]
+        ["arbetsgivaravgift", { "ru": "взносы работодателя", "en": "employer's contributions" }],
+        ["jämkning", { "ru": "перерасчёт налога", "en": "tax adjustment" }],
+        ["sjuklön", { "ru": "оплата по болезни", "en": "sick pay" }],
+        ["övertidsersättning", { "ru": "оплата сверхурочных", "en": "overtime pay" }]
       ]
     },
     {
@@ -85,36 +85,39 @@
       "id": "tf-4",
       "type": "true-false",
       "difficulty": 2,
-      "prompt": { "ru": "Все дни больничного и отпуска по уходу за ребёнком одинаково не засчитываются для отпускных.", "en": "All sick days and all parental-leave days equally never count toward holiday pay." },
+      "prompt": { "ru": "Все дни больничного и отпуска по уходу за ребёнком одинаково не засчитываются для отпускных.", "en": "All sick days and all parental-leave days equally never count toward vacation pay." },
       "answer": false,
       "explanation": {
         "ru": "Часть таких дней является semesterlönegrundande, то есть засчитывается для отпускных, — например, первые 180 дней с родительским пособием.",
-        "en": "Some of these days are semesterlönegrundande, meaning they do count toward holiday pay — for example, the first 180 days on parental benefit."
+        "en": "Some of these days are semesterlönegrundande, meaning they do count toward vacation pay — for example, the first 180 days on parental benefit."
       }
     },
     {
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Skillnaden mellan bruttolön och nettolön är ___ skatt. (удержанный)" },
+      "prompt": { "sv": "Skillnaden mellan bruttolön och nettolön är ___ skatt." },
       "answer": ["avdragen"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "удержанный", "en": "deducted" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "Arbetsgivaren skickar en ___ till Skatteverket varje år. (справка о доходах)" },
+      "prompt": { "sv": "Arbetsgivaren skickar en ___ till Skatteverket varje år." },
       "answer": ["kontrolluppgift"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "справка о доходах", "en": "income statement" }
     },
     {
       "id": "gap-3",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "___ på mitt jobb är den 25:e varje månad. (день выплаты)" },
+      "prompt": { "sv": "___ på mitt jobb är den 25:e varje månad." },
       "answer": ["Utbetalningsdagen"],
-      "acceptAlso": ["utbetalningsdagen"]
+      "acceptAlso": ["utbetalningsdagen"],
+      "hint": { "ru": "день выплаты", "en": "payment day" }
     },
     {
       "id": "mc-1",
@@ -131,11 +134,13 @@
       "id": "mc-2",
       "type": "mc",
       "difficulty": 2,
-      "prompt": {
-        "ru": "Что показывает расчётный листок (lönespecifikation)?",
-        "en": "What does a payslip (lönespecifikation) show?"
-      },
-      "choices": ["зарплату брутто, вычеты и зарплату нетто", "только имя сотрудника и название фирмы", "только график смен на следующий месяц", "только банковские реквизиты работодателя"],
+      "prompt": { "ru": "Что показывает расчётный листок (lönespecifikation)?", "en": "What does a payslip (lönespecifikation) show?" },
+      "choices": [
+        { "ru": "зарплату брутто, вычеты и зарплату нетто", "en": "gross pay, deductions and net pay" },
+        { "ru": "только имя сотрудника и название фирмы", "en": "only the employee's name and the company name" },
+        { "ru": "только график смен на следующий месяц", "en": "only the shift schedule for next month" },
+        { "ru": "только банковские реквизиты работодателя", "en": "only the employer's bank details" }
+      ],
       "answer": 0
     },
     {

@@ -76,24 +76,26 @@
       "type": "gap",
       "difficulty": 2,
       "prompt": {
-        "sv": "Han spelar fotboll ___ han är skadad. (реальный факт)",
+        "sv": "Han spelar fotboll ___ han är skadad.",
         "ru": "Заполни союз для реального факта.",
         "en": "Fill in the conjunction for a real fact."
       },
       "answer": ["fast", "trots att"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "реальный факт", "en": "real fact" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
       "prompt": {
-        "sv": "Han spelar fotboll ___ han är skadad. (неизвестно, факт ли это)",
+        "sv": "Han spelar fotboll ___ han är skadad.",
         "ru": "Заполни союз для гипотезы, возможно неверной.",
         "en": "Fill in the conjunction for a hypothesis, possibly untrue."
       },
       "answer": ["även om"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "неизвестно, факт ли это", "en": "unknown whether it is a fact" }
     },
     {
       "id": "gap-3",
@@ -177,9 +179,9 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь союз со значением", "en": "Match the conjunction with its meaning" },
       "pairs": [
-        ["fast", "хотя (факт, разговорное)"],
-        ["trots att", "хотя (факт, книжное)"],
-        ["även om", "даже если (гипотеза)"]
+        ["fast", { "ru": "хотя (факт, разговорное)", "en": "although (fact, informal)" }],
+        ["trots att", { "ru": "хотя (факт, книжное)", "en": "although (fact, formal)" }],
+        ["även om", { "ru": "даже если (гипотеза)", "en": "even if (hypothetical)" }]
       ]
     }
   ]

@@ -41,10 +41,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слово с переводом", "en": "Match the word with its translation" },
       "pairs": [
-        ["kommun", "муниципалитет"],
-        ["region", "регион"],
-        ["stat", "государство"],
-        ["bygglov", "разрешение на строительство"]
+        ["kommun", { "ru": "муниципалитет", "en": "municipality" }],
+        ["region", { "ru": "регион", "en": "the region" }],
+        ["stat", { "ru": "государство", "en": "the state" }],
+        ["bygglov", { "ru": "разрешение на строительство", "en": "building permit" }]
       ]
     },
     {
@@ -66,9 +66,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Vem ___ för skolorna? (отвечает)" },
+      "prompt": { "sv": "Vem ___ för skolorna?" },
       "answer": ["ansvarar"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "отвечает", "en": "is responsible" }
     }
   ]
 }

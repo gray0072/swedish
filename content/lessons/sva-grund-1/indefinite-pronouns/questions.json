@@ -7,44 +7,50 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "___ ringde. (кто-то / someone)" },
+      "prompt": { "sv": "___ ringde." },
       "answer": ["Någon", "någon"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "кто-то", "en": "someone" }
     },
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "Jag har ___ pengar. (никаких / no)" },
+      "prompt": { "sv": "Jag har ___ pengar." },
       "answer": ["inga"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "никаких", "en": "no" }
     },
     {
       "id": "gap-3",
       "type": "gap",
-      "prompt": { "sv": "Har du ___ att äta? (что-нибудь / anything)" },
+      "prompt": { "sv": "Har du ___ att äta?" },
       "answer": ["något"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "что-нибудь", "en": "anything" }
     },
     {
       "id": "gap-4",
       "type": "gap",
-      "prompt": { "sv": "___ dag läser jag en bok. (каждый / every)" },
+      "prompt": { "sv": "___ dag läser jag en bok." },
       "answer": ["Varje", "varje"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "каждый", "en": "every" }
     },
     {
       "id": "gap-5",
       "type": "gap",
-      "prompt": { "sv": "Vi drack ___ mjölk. (mjölk – en-слово, всё молоко / all the milk)" },
+      "prompt": { "sv": "Vi drack ___ mjölk." },
       "answer": ["all"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "mjölk — en-слово, всё молоко", "en": "mjölk is an en-word, all the milk" }
     },
     {
       "id": "gap-6",
       "type": "gap",
-      "prompt": { "sv": "___ vatten är kallt. (vatten – ett-слово, вся вода / all the water)" },
+      "prompt": { "sv": "___ vatten är kallt." },
       "answer": ["Allt", "allt"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "vatten — ett-слово, вся вода", "en": "vatten is an ett-word, all the water" }
     },
     {
       "id": "mc-1",
@@ -94,12 +100,15 @@
       "id": "match-1",
       "type": "match",
       "difficulty": 1,
-      "prompt": { "ru": "Сопоставь существительное с правильной формой «all/allt/alla»", "en": "Match the noun with the correct \"all/allt/alla\" form" },
+      "prompt": {
+        "ru": "Сопоставь существительное с правильной формой «all/allt/alla»",
+        "en": "Match the noun with the correct \"all/allt/alla\" form"
+      },
       "pairs": [
-        ["mjölk (en, неисч.)", "all"],
-        ["vatten (ett, неисч.)", "allt"],
-        ["elever (мн. число)", "alla"],
-        ["barn (мн. число)", "alla"]
+        [{ "ru": "mjölk (en, неисч.)", "en": "mjölk (en, uncountable)" }, { "ru": "all", "en": "all" }],
+        [{ "ru": "vatten (ett, неисч.)", "en": "vatten (ett, uncountable)" }, { "ru": "allt", "en": "allt" }],
+        [{ "ru": "elever (мн. число)", "en": "elever (plural)" }, { "ru": "alla", "en": "alla" }],
+        [{ "ru": "barn (мн. число)", "en": "barn (plural)" }, { "ru": "alla", "en": "alla" }]
       ]
     },
     {
@@ -108,9 +117,9 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь род/число с формой «ingen/inget/inga»", "en": "Match the gender/number with the \"ingen/inget/inga\" form" },
       "pairs": [
-        ["en-слово", "ingen"],
-        ["ett-слово", "inget"],
-        ["множественное число", "inga"]
+        [{ "ru": "en-слово", "en": "en-word" }, { "ru": "ingen", "en": "ingen" }],
+        [{ "ru": "ett-слово", "en": "ett-word" }, { "ru": "inget", "en": "inget" }],
+        [{ "ru": "множественное число", "en": "plural" }, { "ru": "inga", "en": "inga" }]
       ]
     }
   ]

@@ -57,8 +57,9 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "Klockan är ___ i nio. (без четверти)" },
-      "answer": ["kvart"]
+      "prompt": { "sv": "Klockan är ___ i nio." },
+      "answer": ["kvart"],
+      "hint": { "ru": "без четверти", "en": "a quarter to" }
     },
     {
       "id": "match-1",
@@ -66,10 +67,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь количественное числительное с порядковым", "en": "Match the cardinal number with its ordinal" },
       "pairs": [
-        ["ett", "första"],
-        ["två", "andra"],
-        ["tre", "tredje"],
-        ["fyra", "fjärde"]
+        ["ett", { "ru": "första", "en": "första" }],
+        ["två", { "ru": "andra", "en": "andra" }],
+        ["tre", { "ru": "tredje", "en": "tredje" }],
+        ["fyra", { "ru": "fjärde", "en": "fjärde" }]
       ]
     }
   ]

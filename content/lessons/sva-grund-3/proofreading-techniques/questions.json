@@ -47,19 +47,20 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "Idag ___ jag trött. (är, инверсия после вынесенного обстоятельства)" },
+      "prompt": { "sv": "Idag ___ jag trött." },
       "answer": ["är"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "är, инверсия после вынесенного обстоятельства", "en": "är, inversion after a fronted adverbial" }
     },
     {
       "id": "match-1",
       "type": "match",
       "prompt": { "ru": "Сопоставь неправильный вариант с исправленным", "en": "Match the incorrect version with its correction" },
       "pairs": [
-        ["Jag har bil.", "Jag har en bil."],
-        ["Idag jag är trött.", "Idag är jag trött."],
-        ["Jag tror, att hon kommer.", "Jag tror att hon kommer."],
-        ["den stora hus", "det stora huset"]
+        ["Jag har bil.", { "ru": "Jag har en bil.", "en": "Jag har en bil." }],
+        ["Idag jag är trött.", { "ru": "Idag är jag trött.", "en": "Idag är jag trött." }],
+        ["Jag tror, att hon kommer.", { "ru": "Jag tror att hon kommer.", "en": "Jag tror att hon kommer." }],
+        ["den stora hus", { "ru": "det stora huset", "en": "det stora huset" }]
       ]
     },
     {

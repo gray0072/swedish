@@ -61,10 +61,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слово и суффикс, который его образовал", "en": "Match the word with the suffix that formed it" },
       "pairs": [
-        ["arbetare", "-are (arbeta)"],
-        ["snällhet", "-het (snäll)"],
-        ["undersökning", "-ning (undersöka)"],
-        ["läsare", "-are (läsa)"]
+        ["arbetare", { "ru": "-are (arbeta)", "en": "-are (arbeta)" }],
+        ["snällhet", { "ru": "-het (snäll)", "en": "-het (snäll)" }],
+        ["undersökning", { "ru": "-ning (undersöka)", "en": "-ning (undersöka)" }],
+        ["läsare", { "ru": "-are (läsa)", "en": "-are (läsa)" }]
       ]
     }
   ]

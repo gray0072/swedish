@@ -9,40 +9,89 @@
       "id": "mc-1",
       "type": "mc",
       "difficulty": 1,
-      "prompt": { "ru": "«Han fick jobbet. Det gläder mig.» — к чему относится «det»?", "en": "\"Han fick jobbet. Det gläder mig.\" — what does \"det\" refer to?" },
-      "choices": ["К слову «jobbet», только к нему", "Ко всему факту «он получил работу»", "К местоимению «mig» в конце фразы", "Ни к чему: «det» здесь пустое слово"],
+      "prompt": {
+        "ru": "«Han fick jobbet. Det gläder mig.» — к чему относится «det»?",
+        "en": "\"Han fick jobbet. Det gläder mig.\" — what does \"det\" refer to?"
+      },
+      "choices": [
+        { "ru": "К слову «jobbet», только к нему", "en": "To the word \"jobbet\", and only to it" },
+        { "ru": "Ко всему факту «он получил работу»", "en": "To the whole fact \"he got the job\"" },
+        { "ru": "К местоимению «mig» в конце фразы", "en": "To the pronoun \"mig\" at the end of the sentence" },
+        { "ru": "Ни к чему: «det» здесь пустое слово", "en": "To nothing: \"det\" is an empty word here" }
+      ],
       "answer": 1
     },
     {
       "id": "mc-2",
       "type": "mc",
       "difficulty": 2,
-      "prompt": { "ru": "Почему в примере используется «det», а не «den» (форма для en-слова)?", "en": "Why does the example use \"det\" and not \"den\" (the en-word form)?" },
-      "choices": ["Потому что «den» относится только к людям, а «jobbet» — не человек", "Потому что «det» отсылает ко всей ситуации, а не к слову с родом", "Потому что «den» нельзя употреблять в начале предложения", "Потому что «det» всегда выступает подлежащим предложения"],
+      "prompt": {
+        "ru": "Почему в примере используется «det», а не «den» (форма для en-слова)?",
+        "en": "Why does the example use \"det\" and not \"den\" (the en-word form)?"
+      },
+      "choices": [
+        {
+          "ru": "Потому что «den» относится только к людям, а «jobbet» — не человек",
+          "en": "Because \"den\" refers only to people, and \"jobbet\" is not a person"
+        },
+        {
+          "ru": "Потому что «det» отсылает ко всей ситуации, а не к слову с родом",
+          "en": "Because \"det\" refers to the whole situation, not to a word with a gender"
+        },
+        { "ru": "Потому что «den» нельзя употреблять в начале предложения", "en": "Because \"den\" cannot be used at the start of a sentence" },
+        { "ru": "Потому что «det» всегда выступает подлежащим предложения", "en": "Because \"det\" is always the subject of a sentence" }
+      ],
       "answer": 1
     },
     {
       "id": "mc-3",
       "type": "mc",
       "difficulty": 2,
-      "prompt": { "ru": "«Hon flyttade till Stockholm. Detta beslut kom som en överraskning.» — что называет «detta beslut»?", "en": "\"Hon flyttade till Stockholm. Detta beslut kom som en överraskning.\" — what does \"detta beslut\" name?" },
-      "choices": ["Новое решение, о котором раньше не говорилось", "Сам переезд, названный «решением» задним числом", "Само слово «Stockholm» как название города", "Слово «överraskning» из следующей фразы"],
+      "prompt": {
+        "ru": "«Hon flyttade till Stockholm. Detta beslut kom som en överraskning.» — что называет «detta beslut»?",
+        "en": "\"Hon flyttade till Stockholm. Detta beslut kom som en överraskning.\" — what does \"detta beslut\" name?"
+      },
+      "choices": [
+        { "ru": "Новое решение, о котором раньше не говорилось", "en": "A new decision that was not mentioned before" },
+        { "ru": "Сам переезд, названный «решением» задним числом", "en": "The move itself, called a \"decision\" in hindsight" },
+        { "ru": "Само слово «Stockholm» как название города", "en": "The word \"Stockholm\" itself as the name of a city" },
+        { "ru": "Слово «överraskning» из следующей фразы", "en": "The word \"överraskning\" from the next sentence" }
+      ],
       "answer": 1
     },
     {
       "id": "mc-4",
       "type": "mc",
       "difficulty": 2,
-      "prompt": { "ru": "«Han kom för sent, vilket irriterade henne» — к чему отсылает «vilket»?", "en": "\"Han kom för sent, vilket irriterade henne\" — what does \"vilket\" refer to?" },
-      "choices": ["К местоимению «henne» в конце фразы", "Ко всей первой части: «han kom för sent»", "К слову «sent» в первой части предложения", "«vilket» здесь ничего не заменяет"],
+      "prompt": {
+        "ru": "«Han kom för sent, vilket irriterade henne» — к чему отсылает «vilket»?",
+        "en": "\"Han kom för sent, vilket irriterade henne\" — what does \"vilket\" refer to?"
+      },
+      "choices": [
+        { "ru": "К местоимению «henne» в конце фразы", "en": "To the pronoun \"henne\" at the end of the sentence" },
+        { "ru": "Ко всей первой части: «han kom för sent»", "en": "To the whole first part: \"han kom för sent\"" },
+        { "ru": "К слову «sent» в первой части предложения", "en": "To the word \"sent\" in the first part of the sentence" },
+        { "ru": "«vilket» здесь ничего не заменяет", "en": "\"vilket\" does not replace anything here" }
+      ],
       "answer": 1
     },
     {
       "id": "mc-5",
       "type": "mc",
       "difficulty": 3,
-      "prompt": { "ru": "Чем «vilket» (после запятой) отличается от относительного «som»?", "en": "How does \"vilket\" (after a comma) differ from the relative \"som\"?" },
-      "choices": ["Ничем: «vilket» просто книжный вариант «som»", "«Vilket» отсылает ко всему факту, «som» — к одному слову", "«Som» всегда стоит после запятой, а «vilket» никогда", "«Vilket» стоит только в вопросах, «som» — в придаточных"],
+      "prompt": {
+        "ru": "Чем «vilket» (после запятой) отличается от относительного «som»?",
+        "en": "How does \"vilket\" (after a comma) differ from the relative \"som\"?"
+      },
+      "choices": [
+        { "ru": "Ничем: «vilket» просто книжный вариант «som»", "en": "No difference: \"vilket\" is just the formal variant of \"som\"" },
+        { "ru": "«Vilket» отсылает ко всему факту, «som» — к одному слову", "en": "\"Vilket\" refers to the whole fact, \"som\" to a single word" },
+        { "ru": "«Som» всегда стоит после запятой, а «vilket» никогда", "en": "\"Som\" always comes after a comma, and \"vilket\" never does" },
+        {
+          "ru": "«Vilket» стоит только в вопросах, «som» — в придаточных",
+          "en": "\"Vilket\" is used only in questions, \"som\" in subordinate clauses"
+        }
+      ],
       "answer": 1
     },
     {
@@ -70,20 +119,23 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "Han fick jobbet. ___ gläder mig. (отсылка к целому факту)" },
-      "answer": ["Det"]
+      "prompt": { "sv": "Han fick jobbet. ___ gläder mig." },
+      "answer": ["Det"],
+      "hint": { "ru": "отсылка к целому факту", "en": "refers to a whole fact" }
     },
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "Hon flyttade till Stockholm. ___ beslut kom som en överraskning. (подытоживающая ссылка перед ett-словом)" },
-      "answer": ["Detta"]
+      "prompt": { "sv": "Hon flyttade till Stockholm. ___ beslut kom som en överraskning." },
+      "answer": ["Detta"],
+      "hint": { "ru": "подытоживающая ссылка перед ett-словом", "en": "summarizing reference before an ett-word" }
     },
     {
       "id": "gap-3",
       "type": "gap",
-      "prompt": { "sv": "Priserna steg kraftigt i somras, ___ ledde till stora protester. (отсылка ко всему придаточному)" },
-      "answer": ["vilket"]
+      "prompt": { "sv": "Priserna steg kraftigt i somras, ___ ledde till stora protester." },
+      "answer": ["vilket"],
+      "hint": { "ru": "отсылка ко всему придаточному", "en": "refers to the whole subordinate clause" }
     },
     {
       "id": "order-1",
@@ -99,9 +151,12 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь ссылочное слово с тем, к чему оно отсылает", "en": "Match the referring word with what it refers to" },
       "pairs": [
-        ["det", "целая ситуация / a whole situation"],
-        ["detta + существительное", "итог предыдущего предложения / a summary of the previous sentence"],
-        ["vilket", "всё предыдущее придаточное / the entire preceding clause"]
+        ["det", { "ru": "целая ситуация / a whole situation", "en": "a whole situation" }],
+        [
+          { "ru": "detta + существительное", "en": "detta + noun" },
+          { "ru": "итог предыдущего предложения / a summary of the previous sentence", "en": "a summary of the previous sentence" }
+        ],
+        ["vilket", { "ru": "всё предыдущее придаточное / the entire preceding clause", "en": "the entire preceding clause" }]
       ]
     }
   ]

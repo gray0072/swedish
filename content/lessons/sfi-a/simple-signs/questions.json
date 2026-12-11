@@ -12,10 +12,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь вывески-противоположности", "en": "Match each sign with its opposite" },
       "pairs": [
-        ["ÖPPET", "STÄNGT"],
-        ["INGÅNG", "UTGÅNG"],
-        ["DRA", "TRYCK"],
-        ["DAMER", "HERRAR"]
+        ["ÖPPET", { "ru": "STÄNGT", "en": "STÄNGT" }],
+        ["INGÅNG", { "ru": "UTGÅNG", "en": "UTGÅNG" }],
+        ["DRA", { "ru": "TRYCK", "en": "TRYCK" }],
+        ["DAMER", { "ru": "HERRAR", "en": "HERRAR" }]
       ]
     },
     {

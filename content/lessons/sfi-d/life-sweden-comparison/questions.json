@@ -47,10 +47,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слово с переводом", "en": "Match the word with its translation" },
       "pairs": [
-        ["skillnad", "разница"],
-        ["likhet", "сходство"],
-        ["förväntning", "ожидание"],
-        ["artighet", "вежливость"]
+        ["skillnad", { "ru": "разница", "en": "difference" }],
+        ["likhet", { "ru": "сходство", "en": "similarity" }],
+        ["förväntning", { "ru": "ожидание", "en": "expectation" }],
+        ["artighet", { "ru": "вежливость", "en": "politeness" }]
       ]
     },
     {
@@ -72,9 +72,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag ___ livet här med livet hemma. (сравниваю)" },
+      "prompt": { "sv": "Jag ___ livet här med livet hemma." },
       "answer": ["jämför"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "сравниваю", "en": "I compare" }
     }
   ]
 }

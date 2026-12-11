@@ -9,16 +9,18 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "Bilen är ___. (белая, долгое «и», одна буква t)" },
+      "prompt": { "sv": "Bilen är ___." },
       "answer": ["vit"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "белая, долгое «и», одна буква t", "en": "white, long \"i\", one letter t" }
     },
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "Huset är ___. (белое, ett-слово, две буквы t)" },
+      "prompt": { "sv": "Huset är ___." },
       "answer": ["vitt"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "белое, ett-слово, две буквы t", "en": "white, ett-word, two letters t" }
     },
     {
       "id": "tf-1",
@@ -63,10 +65,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слово с длиной его гласной", "en": "Match the word with the length of its vowel" },
       "pairs": [
-        ["vit", "долгий и"],
-        ["vitt", "короткий и"],
-        ["mat", "долгий а"],
-        ["matt", "короткий а"]
+        ["vit", { "ru": "долгий и", "en": "long i" }],
+        ["vitt", { "ru": "короткий и", "en": "short i" }],
+        ["mat", { "ru": "долгий а", "en": "long a" }],
+        ["matt", { "ru": "короткий а", "en": "short a" }]
       ]
     }
   ]

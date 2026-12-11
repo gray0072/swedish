@@ -27,10 +27,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["bjuda in", "приглашать"],
-        ["tacka ja", "принять приглашение"],
-        ["tacka nej", "отклонить приглашение"],
-        ["inbjudan", "приглашение"]
+        ["bjuda in", { "ru": "приглашать", "en": "to invite" }],
+        ["tacka ja", { "ru": "принять приглашение", "en": "to accept an invitation" }],
+        ["tacka nej", { "ru": "отклонить приглашение", "en": "to decline an invitation" }],
+        ["inbjudan", { "ru": "приглашение", "en": "invitation" }]
       ]
     },
     {
@@ -55,9 +55,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Vi ___ flytta nästa år. (планируем)" },
+      "prompt": { "sv": "Vi ___ flytta nästa år." },
       "answer": ["tänker"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "планируем", "en": "we plan" }
     },
     {
       "id": "mc-1",

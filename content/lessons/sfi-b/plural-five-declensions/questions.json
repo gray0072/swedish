@@ -71,10 +71,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь существительное с его множественным числом", "en": "Match the noun with its plural" },
       "pairs": [
-        ["en hund", "hundar"],
-        ["en gata", "gator"],
-        ["ett barn", "barn"],
-        ["ett bord", "bord"]
+        ["en hund", { "ru": "hundar", "en": "hundar" }],
+        ["en gata", { "ru": "gator", "en": "gator" }],
+        ["ett barn", { "ru": "barn", "en": "barn" }],
+        ["ett bord", { "ru": "bord", "en": "bord" }]
       ]
     },
     {

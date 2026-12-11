@@ -31,10 +31,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["semester", "отпуск"],
-        ["sjukskriven", "на больничном"],
-        ["schema", "график"],
-        ["kollega", "коллега"]
+        ["semester", { "ru": "отпуск", "en": "vacation" }],
+        ["sjukskriven", { "ru": "на больничном", "en": "on sick leave" }],
+        ["schema", { "ru": "график", "en": "schedule" }],
+        ["kollega", { "ru": "коллега", "en": "colleague" }]
       ]
     },
     {
@@ -59,17 +59,19 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag är ___ till fredag. (на больничном)" },
+      "prompt": { "sv": "Jag är ___ till fredag." },
       "answer": ["sjukskriven"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "на больничном", "en": "on sick leave" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Kan vi ändra ___? (график)" },
+      "prompt": { "sv": "Kan vi ändra ___?" },
       "answer": ["schemat"],
-      "acceptAlso": ["schema"]
+      "acceptAlso": ["schema"],
+      "hint": { "ru": "график", "en": "schedule" }
     },
     {
       "id": "mc-1",

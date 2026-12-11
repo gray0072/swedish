@@ -53,8 +53,9 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "___ (голое мн.ч.) är trogna djur. (obestämd plural, generisk)" },
-      "answer": ["Hundar"]
+      "prompt": { "sv": "___ är trogna djur. (obestämd plural, generisk)" },
+      "answer": ["Hundar"],
+      "hint": { "ru": "голое мн.ч.", "en": "bare plural" }
     },
     {
       "id": "order-1",
@@ -68,11 +69,11 @@
       "id": "match-1",
       "type": "match",
       "difficulty": 2,
-      "prompt": { "ru": "Сопоставь предложение с его стилевой окраской", "en": "Match the sentence with its stylistic flavour" },
+      "prompt": { "ru": "Сопоставь предложение с его стилевой окраской", "en": "Match the sentence with its stylistic flavor" },
       "pairs": [
-        ["Hundar är trogna.", "обычная, повседневная / plain, everyday"],
-        ["Hunden är ett troget djur.", "книжная, определяющая / formal, defining"],
-        ["En hund är trogen.", "определяет типичного представителя / defines a typical member"]
+        ["Hundar är trogna.", { "ru": "обычная, повседневная / plain, everyday", "en": "plain, everyday" }],
+        ["Hunden är ett troget djur.", { "ru": "книжная, определяющая / formal, defining", "en": "formal, defining" }],
+        ["En hund är trogen.", { "ru": "определяет типичного представителя / defines a typical member", "en": "defines a typical member" }]
       ]
     }
   ]

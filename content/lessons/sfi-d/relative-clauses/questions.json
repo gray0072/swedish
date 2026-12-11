@@ -26,9 +26,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Staden ___ jag bor är liten. (где)" },
+      "prompt": { "sv": "Staden ___ jag bor är liten." },
       "answer": ["där"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "где", "en": "where" }
     },
     {
       "id": "order-1",
@@ -44,10 +45,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слово с переводом", "en": "Match the word with its translation" },
       "pairs": [
-        ["som", "который"],
-        ["där", "где"],
-        ["dit", "куда"],
-        ["vars", "чей"]
+        ["som", { "ru": "который", "en": "who/which/that" }],
+        ["där", { "ru": "где", "en": "where" }],
+        ["dit", { "ru": "куда", "en": "where to" }],
+        ["vars", { "ru": "чей", "en": "whose" }]
       ]
     },
     {

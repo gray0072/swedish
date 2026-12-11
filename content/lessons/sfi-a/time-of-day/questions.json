@@ -22,10 +22,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь части суток с переводом", "en": "Match the times of day with their translation" },
       "pairs": [
-        ["morgon", "утро"],
-        ["kväll", "вечер"],
-        ["natt", "ночь"],
-        ["dygn", "сутки"]
+        ["morgon", { "ru": "утро", "en": "morning" }],
+        ["kväll", { "ru": "вечер", "en": "evening" }],
+        ["natt", { "ru": "ночь", "en": "night" }],
+        ["dygn", { "ru": "сутки", "en": "24-hour day" }]
       ]
     },
     {
@@ -46,9 +46,10 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "God ___! Vi ses imorgon. (спокойной ночи → natt)" },
+      "prompt": { "sv": "God ___! Vi ses imorgon." },
       "answer": ["natt"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "спокойной ночи → natt", "en": "good night → natt" }
     },
     {
       "id": "mc-1",

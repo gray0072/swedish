@@ -28,10 +28,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь с переводом", "en": "Match with the translation" },
       "pairs": [
-        ["rakt fram", "прямо"],
-        ["till höger", "направо"],
-        ["till vänster", "налево"],
-        ["en korsning", "перекрёсток"]
+        ["rakt fram", { "ru": "прямо", "en": "straight ahead" }],
+        ["till höger", { "ru": "направо", "en": "to the right" }],
+        ["till vänster", { "ru": "налево", "en": "to the left" }],
+        ["en korsning", { "ru": "перекрёсток", "en": "crossroads" }]
       ]
     },
     {
@@ -56,17 +56,19 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "Ursäkta, ___ är stationen? (где / where)" },
+      "prompt": { "sv": "Ursäkta, ___ är stationen?" },
       "answer": ["var"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "где", "en": "where" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Gå ___ fram. (прямо / straight)" },
+      "prompt": { "sv": "Gå ___ fram." },
       "answer": ["rakt"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "прямо", "en": "straight" }
     },
     {
       "id": "mc-1",

@@ -10,7 +10,12 @@
       "type": "mc",
       "difficulty": 2,
       "prompt": { "ru": "Чью книгу читает Анна во фразе «Anna läser sin bok»?", "en": "Whose book is Anna reading in \"Anna läser sin bok\"?" },
-      "choices": ["Свою собственную", "Чью-то чужую (например, брата)", "Книгу учителя", "Непонятно чью"],
+      "choices": [
+        { "ru": "Свою собственную", "en": "Her own" },
+        { "ru": "Чью-то чужую (например, брата)", "en": "Someone else's (for example, a brother's)" },
+        { "ru": "Книгу учителя", "en": "The teacher's book" },
+        { "ru": "Непонятно чью", "en": "It is unclear whose" }
+      ],
       "answer": 0
     },
     {
@@ -18,24 +23,31 @@
       "type": "mc",
       "difficulty": 2,
       "prompt": { "ru": "Чью книгу читает Анна во фразе «Anna läser hans bok»?", "en": "Whose book is Anna reading in \"Anna läser hans bok\"?" },
-      "choices": ["Свою собственную", "Чужую, принадлежащую мужчине", "Книгу, принадлежащую ей самой", "Книгу, принадлежащую другой женщине"],
+      "choices": [
+        { "ru": "Свою собственную", "en": "Her own" },
+        { "ru": "Чужую, принадлежащую мужчине", "en": "Someone else's, belonging to a man" },
+        { "ru": "Книгу, принадлежащую ей самой", "en": "A book belonging to herself" },
+        { "ru": "Книгу, принадлежащую другой женщине", "en": "A book belonging to another woman" }
+      ],
       "answer": 1
     },
     {
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Erik läser ___ brev. (своё собственное)" },
+      "prompt": { "sv": "Erik läser ___ brev." },
       "answer": ["sitt"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "своё собственное", "en": "own" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Erik läser ___ brev. (её, не своё)" },
+      "prompt": { "sv": "Erik läser ___ brev." },
       "answer": ["hennes"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "её, не своё", "en": "her, not his own" }
     },
     {
       "id": "tf-1",
@@ -66,10 +78,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь местоимение со значением", "en": "Match the pronoun with its meaning" },
       "pairs": [
-        ["sin", "свой (подлежащее владеет)"],
-        ["hans", "его (чужой предмет)"],
-        ["sina", "свои (мн. ч.)"],
-        ["deras", "их (чужой предмет)"]
+        ["sin", { "ru": "свой (подлежащее владеет)", "en": "own (the subject is the owner)" }],
+        ["hans", { "ru": "его (чужой предмет)", "en": "his (someone else's)" }],
+        ["sina", { "ru": "свои (мн. ч.)", "en": "own (plural)" }],
+        ["deras", { "ru": "их (чужой предмет)", "en": "their (someone else's)" }]
       ]
     },
     {

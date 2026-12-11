@@ -1,13 +1,13 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import type { Choice, LocalizedString, Question, StudyLanguage } from '@/content/schema';
-import { resolveLocalized, resolveChoice } from '@/content/schema';
+import { resolveLocalized, resolveChoice, resolvePairNative } from '@/content/schema';
 import SwedishText from '@/components/lesson/SwedishText';
 import { useLanguage } from '@/store/settings';
 import { useT } from '@/i18n';
 import { shuffleDisplay } from '@/lib/shuffle';
 import { listenSwedish, speakSwedish } from '@/lib/tts';
 import type { Answer } from '@/quiz/grading';
-import { displayTokens } from '@/quiz/orderTokens';
+import { displayTokens, orderTokenTexts } from '@/quiz/orderTokens';
 import { addPair, removePair } from '@/quiz/matchState';
 import SpecialChars from './SpecialChars';
 import { Volume2 } from 'lucide-react';
@@ -195,8 +195,8 @@ export default function QuestionRenderer({
   }, [disabled, choiceCount, eliminated, question]);
 
   const orderPool = useMemo(
-    () => (question.type === 'order' ? displayTokens(question.tokens, question.answer) : []),
-    [question],
+    () => (question.type === 'order' ? displayTokens(orderTokenTexts(question.tokens, lang), question.answer) : []),
+    [question, lang],
   );
 
   /** Text typed or inserted: keeps the draft answer in step. */
@@ -353,7 +353,7 @@ export default function QuestionRenderer({
               }}
               className="sv-word animate-pop-in rounded-lg bg-blue-flag/10 px-3 py-1.5 text-sm dark:bg-blue-flag/25"
             >
-              <span lang="sv">{orderPool[tokenIdx]}</span>
+              <span lang={typeof question.tokens[tokenIdx] === 'string' ? 'sv' : undefined}>{orderPool[tokenIdx]}</span>
             </button>
           ))}
         </div>
@@ -370,7 +370,7 @@ export default function QuestionRenderer({
               aria-hidden={picked || undefined}
               tabIndex={picked ? -1 : undefined}
               onClick={() => {
-                speakSwedish(token);
+                if (typeof token === 'string') speakSwedish(token);
                 const next = [...orderSeq, tokenIdx];
                 setOrderSeq(next);
                 onChange(next.length === question.tokens.length ? { kind: 'order', order: next } : null);
@@ -380,7 +380,7 @@ export default function QuestionRenderer({
                 (picked ? ' invisible' : '')
               }
             >
-              <span lang="sv">{orderPool[tokenIdx]}</span>
+              <span lang={typeof question.tokens[tokenIdx] === 'string' ? 'sv' : undefined}>{orderPool[tokenIdx]}</span>
             </button>
             );
           })}
@@ -425,7 +425,7 @@ export default function QuestionRenderer({
                     commit(removePair(matchPairs, 'left', i));
                     return;
                   }
-                  speakSwedish(sv);
+                  if (typeof sv === 'string') speakSwedish(sv);
                   setActiveLeft(activeLeft === i ? null : i);
                 }}
                 className={
@@ -438,7 +438,7 @@ export default function QuestionRenderer({
                 }
               >
                 {matchedLeft.has(i) && badge(pairNumber(0, i))}
-                <SwedishText text={sv} />
+                <SwedishText text={resolvePairNative(sv, lang)} lang={typeof sv === 'string' ? 'sv' : false} />
               </button>
             ))}
           </div>
@@ -465,7 +465,7 @@ export default function QuestionRenderer({
                 }
               >
                 {matchedRight.has(originalIdx) && badge(pairNumber(1, originalIdx))}
-                {question.pairs[originalIdx][1]}
+                {resolvePairNative(question.pairs[originalIdx][1], lang)}
               </button>
             ))}
           </div>

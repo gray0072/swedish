@@ -31,10 +31,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь глаголы с переводом", "en": "Match the verbs with their translation" },
       "pairs": [
-        ["läsa", "читать"],
-        ["simma", "плавать"],
-        ["sjunga", "петь"],
-        ["dansa", "танцевать"]
+        ["läsa", { "ru": "читать", "en": "to read" }],
+        ["simma", { "ru": "плавать", "en": "to swim" }],
+        ["sjunga", { "ru": "петь", "en": "to sing" }],
+        ["dansa", { "ru": "танцевать", "en": "to dance" }]
       ]
     },
     {
@@ -59,17 +59,19 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag ___ fotboll varje helg. (играю)" },
+      "prompt": { "sv": "Jag ___ fotboll varje helg." },
       "answer": ["spelar"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "играю", "en": "I play" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Vad ___ du om att göra på fritiden? (любишь)" },
+      "prompt": { "sv": "Vad ___ du om att göra på fritiden?" },
       "answer": ["tycker"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "любишь", "en": "you like" }
     },
     {
       "id": "mc-1",

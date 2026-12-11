@@ -26,9 +26,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Det ___ mörkt tidigt på vintern. (становится)" },
+      "prompt": { "sv": "Det ___ mörkt tidigt på vintern." },
       "answer": ["blir"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "становится", "en": "becomes" }
     },
     {
       "id": "order-1",
@@ -44,10 +45,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слово с переводом", "en": "Match the word with its translation" },
       "pairs": [
-        ["sjuk", "больной"],
-        ["arg", "злой"],
-        ["mörk", "тёмный"],
-        ["lärare", "учитель"]
+        ["sjuk", { "ru": "больной", "en": "ill, sick" }],
+        ["arg", { "ru": "злой", "en": "angry" }],
+        ["mörk", { "ru": "тёмный", "en": "dark" }],
+        ["lärare", { "ru": "учитель", "en": "teacher" }]
       ]
     },
     {

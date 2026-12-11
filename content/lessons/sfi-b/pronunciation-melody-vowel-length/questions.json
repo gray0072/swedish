@@ -58,19 +58,19 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Isen är ___. (скользкий, долгое a)" },
+      "prompt": { "sv": "Isen är ___." },
       "answer": ["hal"],
       "acceptAlso": [],
-      "hint": { "ru": "скользкий", "en": "slippery" }
+      "hint": { "ru": "скользкий, долгое a", "en": "slippery, long \"a\"" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Glaset är ___. (полный, краткое u)" },
+      "prompt": { "sv": "Glaset är ___." },
       "answer": ["fullt"],
       "acceptAlso": ["full"],
-      "hint": { "ru": "полный", "en": "full" }
+      "hint": { "ru": "полный, краткое u", "en": "full, short \"u\"" }
     },
     {
       "id": "order-1",
@@ -86,12 +86,12 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слово с типом гласной (долгая/краткая)", "en": "Match the word with its vowel length" },
       "pairs": [
-        ["ful", "долгое u"],
-        ["full", "краткое u"],
-        ["sil", "долгое i"],
-        ["sill", "краткое i"],
-        ["vek", "долгое e"],
-        ["veck", "краткое e"]
+        ["ful", { "ru": "долгое u", "en": "long u" }],
+        ["full", { "ru": "краткое u", "en": "short u" }],
+        ["sil", { "ru": "долгое i", "en": "long i" }],
+        ["sill", { "ru": "краткое i", "en": "short i" }],
+        ["vek", { "ru": "долгое e", "en": "long e" }],
+        ["veck", { "ru": "краткое e", "en": "short e" }]
       ]
     },
     {

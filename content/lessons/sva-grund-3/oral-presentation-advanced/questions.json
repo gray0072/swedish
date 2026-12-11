@@ -70,10 +70,10 @@
       "type": "match",
       "prompt": { "ru": "Сопоставь фразу с моментом доклада", "en": "Match the phrase with the moment in the talk" },
       "pairs": [
-        ["innan jag avslutar vill jag säga", "перед завершением / near the close"],
-        ["finns det några frågor?", "вопросы в конце / questions at the end"],
-        ["bra fråga, låt mig förklara", "ответ на вопрос / answering a question"],
-        ["jag ska hålla mig till tiden", "контроль времени / pacing" ]
+        ["innan jag avslutar vill jag säga", { "ru": "перед завершением / near the close", "en": "near the close" }],
+        ["finns det några frågor?", { "ru": "вопросы в конце / questions at the end", "en": "questions at the end" }],
+        ["bra fråga, låt mig förklara", { "ru": "ответ на вопрос / answering a question", "en": "answering a question" }],
+        ["jag ska hålla mig till tiden", { "ru": "контроль времени / pacing", "en": "pacing" }]
       ]
     },
     {

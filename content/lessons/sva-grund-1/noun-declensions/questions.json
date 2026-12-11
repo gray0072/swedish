@@ -10,46 +10,54 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "En ___ (flicka, обычн. мн.ч.) leker i parken." },
+      "prompt": { "sv": "En ___ leker i parken." },
       "answer": ["flickor"],
       "acceptAlso": [],
-      "explanation": { "ru": "Класс -or: flicka → flickor.", "en": "The -or class: flicka → flickor." }
+      "explanation": { "ru": "Класс -or: flicka → flickor.", "en": "The -or class: flicka → flickor." },
+      "hint": { "ru": "flicka, обычн. мн.ч.", "en": "flicka, usually plural" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag ser alla ___ (bil, опр. мн.ч.) på gatan." },
+      "prompt": { "sv": "Jag ser alla ___ på gatan." },
       "answer": ["bilarna"],
       "acceptAlso": [],
-      "explanation": { "ru": "Опр. мн. = неопр. мн. + -na: bilar → bilarna.", "en": "Def. pl. = indef. pl. + -na: bilar → bilarna." }
+      "explanation": { "ru": "Опр. мн. = неопр. мн. + -na: bilar → bilarna.", "en": "Def. pl. = indef. pl. + -na: bilar → bilarna." },
+      "hint": { "ru": "bil, опр. мн.ч.", "en": "bil, definite plural" }
     },
     {
       "id": "gap-3",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "Här finns fem ___ (hus, неопр. мн.ч.)." },
+      "prompt": { "sv": "Här finns fem ___." },
       "answer": ["hus"],
       "acceptAlso": [],
-      "explanation": { "ru": "«Hus» не меняется во множественном числе.", "en": "\"Hus\" does not change in the plural." }
+      "explanation": { "ru": "«Hus» не меняется во множественном числе.", "en": "\"Hus\" does not change in the plural." },
+      "hint": { "ru": "hus, неопр. мн.ч.", "en": "hus, indefinite plural" }
     },
     {
       "id": "gap-4",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "___ (äpple, опр. мн.ч.) ligger på bordet." },
+      "prompt": { "sv": "___ ligger på bordet." },
       "answer": ["Äpplena", "äpplena"],
       "acceptAlso": [],
-      "explanation": { "ru": "Класс -n: äpple → äpplen → äpplena.", "en": "The -n class: äpple → äpplen → äpplena." }
+      "explanation": { "ru": "Класс -n: äpple → äpplen → äpplena.", "en": "The -n class: äpple → äpplen → äpplena." },
+      "hint": { "ru": "äpple, опр. мн.ч.", "en": "äpple, definite plural" }
     },
     {
       "id": "gap-5",
       "type": "gap",
       "difficulty": 3,
-      "prompt": { "sv": "Sverige har många ___ (stad, неопр. мн.ч.)." },
+      "prompt": { "sv": "Sverige har många ___." },
       "answer": ["städer"],
       "acceptAlso": [],
-      "explanation": { "ru": "«Stad» — исключение внутри класса -er: гласная меняется a→ä.", "en": "\"Stad\" is irregular within the -er class: the vowel changes a→ä." }
+      "explanation": {
+        "ru": "«Stad» — исключение внутри класса -er: гласная меняется a→ä.",
+        "en": "\"Stad\" is irregular within the -er class: the vowel changes a→ä."
+      },
+      "hint": { "ru": "stad, неопр. мн.ч.", "en": "stad, indefinite plural" }
     },
     {
       "id": "mc-1",
@@ -132,10 +140,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слово с его неопределённым множественным числом", "en": "Match the word with its indefinite plural" },
       "pairs": [
-        ["flicka", "flickor"],
-        ["bil", "bilar"],
-        ["familj", "familjer"],
-        ["äpple", "äpplen"]
+        ["flicka", { "ru": "flickor", "en": "flickor" }],
+        ["bil", { "ru": "bilar", "en": "bilar" }],
+        ["familj", { "ru": "familjer", "en": "familjer" }],
+        ["äpple", { "ru": "äpplen", "en": "äpplen" }]
       ]
     },
     {
@@ -144,10 +152,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь слово с его определённой формой единственного числа", "en": "Match the word with its definite singular form" },
       "pairs": [
-        ["bil", "bilen"],
-        ["hus", "huset"],
-        ["familj", "familjen"],
-        ["äpple", "äpplet"]
+        ["bil", { "ru": "bilen", "en": "bilen" }],
+        ["hus", { "ru": "huset", "en": "huset" }],
+        ["familj", { "ru": "familjen", "en": "familjen" }],
+        ["äpple", { "ru": "äpplet", "en": "äpplet" }]
       ]
     },
     {

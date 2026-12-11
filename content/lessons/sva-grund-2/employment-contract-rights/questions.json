@@ -31,10 +31,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["anställningsavtal", "трудовой договор"],
-        ["kollektivavtal", "коллективный договор"],
-        ["fackförbund", "профсоюз"],
-        ["medlemsavgift", "членский взнос"]
+        ["anställningsavtal", { "ru": "трудовой договор", "en": "employment contract" }],
+        ["kollektivavtal", { "ru": "коллективный договор", "en": "collective agreement" }],
+        ["fackförbund", { "ru": "профсоюз", "en": "trade union" }],
+        ["medlemsavgift", { "ru": "членский взнос", "en": "membership fee" }]
       ]
     },
     {
@@ -43,10 +43,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["tillsvidareanställning", "бессрочная занятость"],
-        ["visstidsanställning", "срочная занятость"],
-        ["provanställning", "испытательный срок"],
-        ["uppsägningstid", "срок предупреждения об увольнении"]
+        ["tillsvidareanställning", { "ru": "бессрочная занятость", "en": "permanent employment" }],
+        ["visstidsanställning", { "ru": "срочная занятость", "en": "fixed-term employment" }],
+        ["provanställning", { "ru": "испытательный срок", "en": "probationary employment" }],
+        ["uppsägningstid", { "ru": "срок предупреждения об увольнении", "en": "notice period" }]
       ]
     },
     {
@@ -82,25 +82,28 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Facket ___ om högre löner varje år. (ведёт переговоры)" },
+      "prompt": { "sv": "Facket ___ om högre löner varje år." },
       "answer": ["förhandlar"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "ведёт переговоры", "en": "negotiates" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Bussförarna gick ut i ___ i går. (забастовка)" },
+      "prompt": { "sv": "Bussförarna gick ut i ___ i går." },
       "answer": ["strejk"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "забастовка", "en": "strike" }
     },
     {
       "id": "gap-3",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "Företaget ___ tio anställda i somras. (уволила)" },
+      "prompt": { "sv": "Företaget ___ tio anställda i somras." },
       "answer": ["sa upp"],
-      "acceptAlso": ["sade upp"]
+      "acceptAlso": ["sade upp"],
+      "hint": { "ru": "уволила", "en": "dismissed" }
     },
     {
       "id": "mc-1",

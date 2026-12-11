@@ -10,7 +10,12 @@
       "type": "mc",
       "difficulty": 1,
       "prompt": { "ru": "Что значит «Man får inte röka här»?", "en": "What does \"Man får inte röka här\" mean?" },
-      "choices": ["Здесь нельзя курить (никому)", "Один мужчина не курит здесь", "Мой муж не курит здесь", "Курение здесь обязательно"],
+      "choices": [
+        { "ru": "Здесь нельзя курить (никому)", "en": "Smoking is not allowed here (for anyone)" },
+        { "ru": "Один мужчина не курит здесь", "en": "One man does not smoke here" },
+        { "ru": "Мой муж не курит здесь", "en": "My husband does not smoke here" },
+        { "ru": "Курение здесь обязательно", "en": "Smoking is mandatory here" }
+      ],
       "answer": 0
     },
     {
@@ -25,17 +30,19 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Det gör ___ glad. (тебя/человека радует)" },
+      "prompt": { "sv": "Det gör ___ glad." },
       "answer": ["en"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "тебя/человека радует", "en": "makes you / a person happy" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "___ ska lyssna på ___ kropp. (люди вообще; своё)" },
+      "prompt": { "sv": "___ ska lyssna på ___ kropp." },
       "answer": ["Man", "ens"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "люди вообще; своё", "en": "people in general; one's own" }
     },
     {
       "id": "tf-1",
@@ -66,10 +73,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь форму с её ролью", "en": "Match the form with its role" },
       "pairs": [
-        ["man", "подлежащее (люди вообще)"],
-        ["en", "объект (тебя/человека)"],
-        ["ens", "притяжательная форма"],
-        ["man (сущ.)", "муж, мужчина"]
+        ["man", { "ru": "подлежащее (люди вообще)", "en": "subject (people in general)" }],
+        ["en", { "ru": "объект (тебя/человека)", "en": "object (you / a person)" }],
+        ["ens", { "ru": "притяжательная форма", "en": "possessive form" }],
+        [{ "ru": "man (сущ.)", "en": "man (noun)" }, { "ru": "муж, мужчина", "en": "husband, man" }]
       ]
     },
     {

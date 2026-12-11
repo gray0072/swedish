@@ -10,7 +10,7 @@ import {
   type RewardResult,
 } from '@/quiz/engine';
 import { grade, type Answer, type GradeResult } from '@/quiz/grading';
-import { resolveLocalized, type Question, type StudyLanguage } from '@/content/schema';
+import { resolveChoice, resolveLocalized, resolvePairNative, type Question, type StudyLanguage } from '@/content/schema';
 import { useLanguage } from '@/store/settings';
 import { useT } from '@/i18n';
 import { useAppStore } from '@/store/appStore';
@@ -187,11 +187,11 @@ export default function QuizRunner({
 
   const handleHint = useCallback(() => {
     if (hintsLeft <= 0 || hint) return;
-    const next = buildHint(question);
+    const next = buildHint(question, lang);
     if (!next) return;
     setHint(next);
     setHintsLeft((n) => n - 1);
-  }, [hintsLeft, hint, question]);
+  }, [hintsLeft, hint, question, lang]);
 
   const handleRetry = useCallback(() => {
     setIsRetryAttempt(true);
@@ -391,8 +391,8 @@ function answerPreview(question: Question, lang: StudyLanguage, t: ReturnType<ty
     case 'true-false':
       return t(question.answer ? 'quiz.trueFalse.true' : 'quiz.trueFalse.false');
     case 'order':
-      return question.answer.map((i) => question.tokens[i]).join(' ');
+      return question.answer.map((i) => resolveChoice(question.tokens[i], lang)).join(' ');
     case 'match':
-      return question.pairs.map(([a, b]) => `${a} = ${b}`).join(', ');
+      return question.pairs.map(([a, b]) => `${resolvePairNative(a, lang)} = ${resolvePairNative(b, lang)}`).join(', ');
   }
 }

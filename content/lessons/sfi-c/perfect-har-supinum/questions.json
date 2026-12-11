@@ -66,10 +66,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь фразу с её временем", "en": "Match the phrase with its tense" },
       "pairs": [
-        ["Jag har läst boken.", "perfect"],
-        ["Jag läste boken igår.", "preterite"],
-        ["Vi har flyttat till Malmö.", "perfect"],
-        ["Vi flyttade till Malmö förra året.", "preterite"]
+        ["Jag har läst boken.", { "ru": "perfect", "en": "perfect" }],
+        ["Jag läste boken igår.", { "ru": "preterite", "en": "preterite" }],
+        ["Vi har flyttat till Malmö.", { "ru": "perfect", "en": "perfect" }],
+        ["Vi flyttade till Malmö förra året.", { "ru": "preterite", "en": "preterite" }]
       ]
     },
     {

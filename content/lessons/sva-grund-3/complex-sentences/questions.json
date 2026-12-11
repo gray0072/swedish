@@ -9,57 +9,92 @@
       "id": "mc-1",
       "type": "mc",
       "difficulty": 2,
-      "prompt": { "ru": "«Läraren undrade om eleven visste varför provet var flyttat» — сколько тут придаточных?", "en": "\"Läraren undrade om eleven visste varför provet var flyttat\" — how many subordinate clauses are there?" },
-      "choices": ["Одно", "Два, одно вложено в другое", "Три, все независимы друг от друга", "Ни одного"],
+      "prompt": {
+        "ru": "«Läraren undrade om eleven visste varför provet var flyttat» — сколько тут придаточных?",
+        "en": "\"Läraren undrade om eleven visste varför provet var flyttat\" — how many subordinate clauses are there?"
+      },
+      "choices": [
+        { "ru": "Одно", "en": "One" },
+        { "ru": "Два, одно вложено в другое", "en": "Two, one nested in the other" },
+        { "ru": "Три, все независимы друг от друга", "en": "Three, all independent of each other" },
+        { "ru": "Ни одного", "en": "None" }
+      ],
       "answer": 1,
-      "explanation": { "ru": "«om eleven visste ...» — придаточное 1, а внутри него «varför provet var flyttat» — придаточное 2.", "en": "\"om eleven visste ...\" is clause 1, and \"varför provet var flyttat\" inside it is clause 2." }
+      "explanation": {
+        "ru": "«om eleven visste ...» — придаточное 1, а внутри него «varför provet var flyttat» — придаточное 2.",
+        "en": "\"om eleven visste ...\" is clause 1, and \"varför provet var flyttat\" inside it is clause 2."
+      }
     },
     {
       "id": "mc-2",
       "type": "mc",
       "difficulty": 2,
-      "prompt": { "ru": "В придаточном предложении, где стоит отрицание «inte» по правилу BIFF?", "en": "In a subordinate clause, where does the negation \"inte\" go according to BIFF?" },
-      "choices": ["После спрягаемого глагола", "Перед спрягаемым глаголом", "В самом конце придаточного", "Перед подлежащим"],
+      "prompt": {
+        "ru": "В придаточном предложении, где стоит отрицание «inte» по правилу BIFF?",
+        "en": "In a subordinate clause, where does the negation \"inte\" go according to BIFF?"
+      },
+      "choices": [
+        { "ru": "После спрягаемого глагола", "en": "After the finite verb" },
+        { "ru": "Перед спрягаемым глаголом", "en": "Before the finite verb" },
+        { "ru": "В самом конце придаточного", "en": "At the very end of the subordinate clause" },
+        { "ru": "Перед подлежащим", "en": "Before the subject" }
+      ],
       "answer": 1,
-      "explanation": { "ru": "BIFF: Bisats, Inte, Finita verbet, Före — «inte» стоит перед финитным глаголом.", "en": "BIFF: Bisats, Inte, Finita verbet, Före — \"inte\" goes before the finite verb." }
+      "explanation": {
+        "ru": "BIFF: Bisats, Inte, Finita verbet, Före — «inte» стоит перед финитным глаголом.",
+        "en": "BIFF: Bisats, Inte, Finita verbet, Före — \"inte\" goes before the finite verb."
+      }
     },
     {
       "id": "mc-3",
       "type": "mc",
       "difficulty": 1,
-      "prompt": { "ru": "«Han sa att han inte kunde komma, eftersom han var sjuk, fastän han hade lovat det» — от чего зависят все три придаточных?", "en": "\"Han sa att han inte kunde komma, eftersom han var sjuk, fastän han hade lovat det\" — what do all three subordinate clauses depend on?" },
-      "choices": ["Друг от друга по цепочке", "Все три — от одного и того же главного предложения", "Первое — от главного, остальные — друг от друга", "Ни от чего, они самостоятельны"],
+      "prompt": {
+        "ru": "«Han sa att han inte kunde komma, eftersom han var sjuk, fastän han hade lovat det» — от чего зависят все три придаточных?",
+        "en": "\"Han sa att han inte kunde komma, eftersom han var sjuk, fastän han hade lovat det\" — what do all three subordinate clauses depend on?"
+      },
+      "choices": [
+        { "ru": "Друг от друга по цепочке", "en": "From each other, in a chain" },
+        { "ru": "Все три — от одного и того же главного предложения", "en": "All three from the same main clause" },
+        { "ru": "Первое — от главного, остальные — друг от друга", "en": "The first from the main clause, the others from each other" },
+        { "ru": "Ни от чего, они самостоятельны", "en": "From nothing, they are independent" }
+      ],
       "answer": 1
     },
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "Hon sa att hon ___ kunde komma. (отрицание перед глаголом, BIFF)" },
-      "answer": ["inte"]
+      "prompt": { "sv": "Hon sa att hon ___ kunde komma." },
+      "answer": ["inte"],
+      "hint": { "ru": "отрицание перед глаголом, BIFF", "en": "negation before the verb, BIFF" }
     },
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "Läraren undrade ___ eleven visste svaret. (вводит да/нет-придаточное)" },
-      "answer": ["om"]
+      "prompt": { "sv": "Läraren undrade ___ eleven visste svaret." },
+      "answer": ["om"],
+      "hint": { "ru": "вводит да/нет-придаточное", "en": "introduces a yes/no subordinate clause" }
     },
     {
       "id": "gap-3",
       "type": "gap",
-      "prompt": { "sv": "Han kom inte, ___ han var sjuk. (придаточное причины)" },
-      "answer": ["eftersom"]
+      "prompt": { "sv": "Han kom inte, ___ han var sjuk." },
+      "answer": ["eftersom"],
+      "hint": { "ru": "придаточное причины", "en": "reason clause" }
     },
     {
       "id": "gap-4",
       "type": "gap",
-      "prompt": { "sv": "Hon gick ut, ___ hon hade lovat att stanna. (придаточное уступки)" },
-      "answer": ["fastän"]
+      "prompt": { "sv": "Hon gick ut, ___ hon hade lovat att stanna." },
+      "answer": ["fastän"],
+      "hint": { "ru": "придаточное уступки", "en": "concessive clause" }
     },
     {
       "id": "gap-5",
       "type": "gap",
-      "prompt": { "sv": "Läraren undrade om eleven visste ___ provet var flyttat. (вводит вложенное придаточное причины/повода)" },
-      "answer": ["varför"]
+      "prompt": { "sv": "Läraren undrade om eleven visste ___ provet var flyttat." },
+      "answer": ["varför"],
+      "hint": { "ru": "вводит вложенное придаточное причины/повода", "en": "introduces a nested clause of reason/grounds" }
     },
     {
       "id": "tf-1",
@@ -105,10 +140,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь союз с типом придаточного", "en": "Match the conjunction with the type of clause it introduces" },
       "pairs": [
-        ["om", "придаточное да/нет-вопроса / yes-no-question clause"],
-        ["eftersom", "придаточное причины / reason clause"],
-        ["fastän", "уступительное придаточное / concessive clause"],
-        ["varför", "придаточное причины/повода в косвенном вопросе / indirect why-question clause"]
+        ["om", { "ru": "придаточное да/нет-вопроса / yes-no-question clause", "en": "yes-no-question clause" }],
+        ["eftersom", { "ru": "придаточное причины / reason clause", "en": "reason clause" }],
+        ["fastän", { "ru": "уступительное придаточное / concessive clause", "en": "concessive clause" }],
+        ["varför", { "ru": "придаточное причины/повода в косвенном вопросе / indirect why-question clause", "en": "indirect why-question clause" }]
       ]
     }
   ]

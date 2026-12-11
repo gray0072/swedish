@@ -99,12 +99,15 @@
       "id": "match-1",
       "type": "match",
       "difficulty": 2,
-      "prompt": { "ru": "Сопоставь глагол с типом инфинитива, который за ним следует", "en": "Match the verb with the type of infinitive that follows it" },
+      "prompt": {
+        "ru": "Сопоставь глагол с типом инфинитива, который за ним следует",
+        "en": "Match the verb with the type of infinitive that follows it"
+      },
       "pairs": [
-        ["hoppas", "att + инфинитив"],
-        ["försöka", "att + инфинитив"],
-        ["vill", "голый инфинитив"],
-        ["se", "голый инфинитив"]
+        ["hoppas", { "ru": "att + инфинитив", "en": "att + infinitive" }],
+        ["försöka", { "ru": "att + инфинитив", "en": "att + infinitive" }],
+        ["vill", { "ru": "голый инфинитив", "en": "bare infinitive" }],
+        ["se", { "ru": "голый инфинитив", "en": "bare infinitive" }]
       ]
     }
   ]

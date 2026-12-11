@@ -14,7 +14,7 @@
     {
       "id": "mc-2",
       "type": "mc",
-      "prompt": { "ru": "Кто помогает выбрать образовательную программу?", "en": "Who helps you choose a study programme?" },
+      "prompt": { "ru": "Кто помогает выбрать образовательную программу?", "en": "Who helps you choose a study program?" },
       "choices": ["en studievägledare", "en tentamensvakt", "en biblioteksvärd"],
       "answer": 0
     },
@@ -59,26 +59,26 @@
     {
       "id": "tf-2",
       "type": "true-false",
-      "prompt": { "ru": "«Sökande» означает «учебный консультант».", "en": "\"Sökande\" means \"study counsellor\"." },
+      "prompt": { "ru": "«Sökande» означает «учебный консультант».", "en": "\"Sökande\" means \"study counselor\"." },
       "answer": false,
-      "explanation": { "ru": "«Sökande» значит «абитуриент, соискатель»; консультант — это «studievägledare».", "en": "\"Sökande\" means \"applicant\"; the counsellor is \"studievägledare\"." }
+      "explanation": { "ru": "«Sökande» значит «абитуриент, соискатель»; консультант — это «studievägledare».", "en": "\"Sökande\" means \"applicant\"; the counselor is \"studievägledare\"." }
     },
     {
       "id": "match-1",
       "type": "match",
       "prompt": { "ru": "Сопоставь слово с переводом", "en": "Match the word with its translation" },
       "pairs": [
-        ["ansökan", "заявление / application"],
-        ["antagning", "приём / admission"],
-        ["meritvärde", "конкурсный балл / merit rating"],
-        ["studieplan", "учебный план / study plan"]
+        ["ansökan", { "ru": "заявление / application", "en": "application" }],
+        ["antagning", { "ru": "приём / admission", "en": "admission" }],
+        ["meritvärde", { "ru": "конкурсный балл / merit rating", "en": "merit rating" }],
+        ["studieplan", { "ru": "учебный план / study plan", "en": "study plan" }]
       ]
     },
     {
       "id": "order-1",
       "type": "order",
       "difficulty": 2,
-      "prompt": { "ru": "Собери предложение: «Учебный консультант помогает выбрать правильную образовательную программу.»", "en": "Build the sentence: \"The study counsellor helps you choose the right study programme.\"" },
+      "prompt": { "ru": "Собери предложение: «Учебный консультант помогает выбрать правильную образовательную программу.»", "en": "Build the sentence: \"The study counselor helps you choose the right study program.\"" },
       "tokens": ["Studievägledaren", "hjälper", "dig", "att", "välja", "rätt", "utbildningsprogram"],
       "answer": [0, 1, 2, 3, 4, 5, 6]
     },
@@ -86,7 +86,11 @@
       "id": "mc-4",
       "type": "mc",
       "prompt": { "ru": "Что значит «behörig»?", "en": "What does \"behörig\" mean?" },
-      "choices": ["имеющий право / eligible", "поступивший / admitted", "безработный / unemployed"],
+      "choices": [
+        { "ru": "имеющий право / eligible", "en": "eligible" },
+        { "ru": "поступивший / admitted", "en": "admitted" },
+        { "ru": "безработный / unemployed", "en": "unemployed" }
+      ],
       "answer": 0
     }
   ]

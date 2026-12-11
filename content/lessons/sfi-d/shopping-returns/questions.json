@@ -46,10 +46,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слово с переводом", "en": "Match the word with its translation" },
       "pairs": [
-        ["reklamation", "претензия"],
-        ["defekt", "дефект"],
-        ["återbetalning", "возврат денег"],
-        ["garanti", "гарантия"]
+        ["reklamation", { "ru": "претензия", "en": "complaint" }],
+        ["defekt", { "ru": "дефект", "en": "defect" }],
+        ["återbetalning", { "ru": "возврат денег", "en": "refund" }],
+        ["garanti", { "ru": "гарантия", "en": "warranty" }]
       ]
     },
     {
@@ -71,9 +71,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag vill ___ varan mot en annan storlek. (обменять)" },
+      "prompt": { "sv": "Jag vill ___ varan mot en annan storlek." },
       "answer": ["byta"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "обменять", "en": "to exchange" }
     }
   ]
 }

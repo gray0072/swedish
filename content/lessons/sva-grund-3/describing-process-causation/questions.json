@@ -15,7 +15,11 @@
       "id": "mc-2",
       "type": "mc",
       "prompt": { "ru": "Что значит «bero på»?", "en": "What does \"bero på\" mean?" },
-      "choices": ["зависеть от / to depend on", "начинаться с / to begin with", "заканчиваться / to end"],
+      "choices": [
+        { "ru": "зависеть от / to depend on", "en": "to depend on" },
+        { "ru": "начинаться с / to begin with", "en": "to begin with" },
+        { "ru": "заканчиваться / to end", "en": "to end" }
+      ],
       "answer": 0
     },
     {
@@ -64,10 +68,10 @@
       "type": "match",
       "prompt": { "ru": "Сопоставь фразу с переводом", "en": "Match the phrase with its translation" },
       "pairs": [
-        ["orsak", "причина / cause"],
-        ["konsekvens", "последствие / consequence"],
-        ["i sin tur", "в свою очередь / in turn"],
-        ["leda till", "приводить к / to lead to"]
+        ["orsak", { "ru": "причина / cause", "en": "cause" }],
+        ["konsekvens", { "ru": "последствие / consequence", "en": "consequence" }],
+        ["i sin tur", { "ru": "в свою очередь / in turn", "en": "in turn" }],
+        ["leda till", { "ru": "приводить к / to lead to", "en": "to lead to" }]
       ]
     },
     {

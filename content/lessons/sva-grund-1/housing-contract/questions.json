@@ -31,10 +31,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь понятия с переводом", "en": "Match the terms with their translation" },
       "pairs": [
-        ["hyresrätt", "аренда (найм)"],
-        ["bostadsrätt", "кооперативная квартира"],
-        ["förstahandskontrakt", "договор первой руки"],
-        ["andrahandskontrakt", "договор субаренды"]
+        ["hyresrätt", { "ru": "аренда (найм)", "en": "rental apartment" }],
+        ["bostadsrätt", { "ru": "кооперативная квартира", "en": "co-operative apartment" }],
+        ["förstahandskontrakt", { "ru": "договор первой руки", "en": "first-hand rental contract" }],
+        ["andrahandskontrakt", { "ru": "договор субаренды", "en": "sublet contract" }]
       ]
     },
     {
@@ -59,17 +59,19 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "___ är oftast tre månader. (Срок предупреждения)" },
+      "prompt": { "sv": "___ är oftast tre månader." },
       "answer": ["Uppsägningstiden"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "Срок предупреждения", "en": "notice period" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Hyresvärden ___ lägenheten innan besiktningen. (осматривает)" },
+      "prompt": { "sv": "Hyresvärden ___ lägenheten innan besiktningen." },
       "answer": ["besiktar"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "осматривает", "en": "inspects" }
     },
     {
       "id": "mc-1",

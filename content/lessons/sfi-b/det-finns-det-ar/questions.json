@@ -25,19 +25,19 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "___ en park här. (есть, существует)" },
+      "prompt": { "sv": "___ en park här." },
       "answer": ["Det finns"],
       "acceptAlso": ["det finns"],
-      "hint": { "ru": "существование", "en": "existence" }
+      "hint": { "ru": "существование (есть, существует)", "en": "existence (there is, there exists)" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "___ kallt idag. (описание погоды)" },
+      "prompt": { "sv": "___ kallt idag." },
       "answer": ["Det är"],
       "acceptAlso": ["det är"],
-      "hint": { "ru": "описание", "en": "description" }
+      "hint": { "ru": "описание погоды", "en": "describing the weather" }
     },
     {
       "id": "order-1",
@@ -53,10 +53,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь предложение с его значением", "en": "Match the sentence with its meaning" },
       "pairs": [
-        ["Det finns en park.", "существование парка"],
-        ["Det är en park.", "описание/опознание объекта"],
-        ["Det är kallt.", "описание погоды"],
-        ["Det finns ett problem.", "существование проблемы"]
+        ["Det finns en park.", { "ru": "существование парка", "en": "existence of a park" }],
+        ["Det är en park.", { "ru": "описание/опознание объекта", "en": "describing/identifying an object" }],
+        ["Det är kallt.", { "ru": "описание погоды", "en": "describing the weather" }],
+        ["Det finns ett problem.", { "ru": "существование проблемы", "en": "existence of a problem" }]
       ]
     },
     {

@@ -87,10 +87,10 @@
       "type": "match",
       "prompt": { "ru": "Сопоставь фразу с её функцией в тексте", "en": "Match the phrase with its function in the text" },
       "pairs": [
-        ["motståndare till detta hävdar att", "контраргумент / counter-argument"],
-        ["men det stämmer inte eftersom", "опровержение / refutation"],
-        ["även om man kan invända att", "уступка / concession"],
-        ["i själva verket", "усиление тезиса / reinforcing the point"]
+        ["motståndare till detta hävdar att", { "ru": "контраргумент / counter-argument", "en": "counter-argument" }],
+        ["men det stämmer inte eftersom", { "ru": "опровержение / refutation", "en": "refutation" }],
+        ["även om man kan invända att", { "ru": "уступка / concession", "en": "concession" }],
+        ["i själva verket", { "ru": "усиление тезиса / reinforcing the point", "en": "reinforcing the point" }]
       ]
     }
   ]

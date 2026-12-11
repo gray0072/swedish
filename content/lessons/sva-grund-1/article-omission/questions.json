@@ -16,8 +16,16 @@
       "id": "mc-2",
       "type": "mc",
       "difficulty": 2,
-      "prompt": { "ru": "Какой тип существительных обычно идёт без артикля («vatten», «bröd»)?", "en": "Which type of noun usually goes without an article (\"vatten\", \"bröd\")?" },
-      "choices": ["Вещественные (неисчисляемые)", "Исчисляемые, в единственном числе", "Одушевлённые существительные", "Сложные слова с двумя корнями"],
+      "prompt": {
+        "ru": "Какой тип существительных обычно идёт без артикля («vatten», «bröd»)?",
+        "en": "Which type of noun usually goes without an article (\"vatten\", \"bröd\")?"
+      },
+      "choices": [
+        { "ru": "Вещественные (неисчисляемые)", "en": "Mass (uncountable) nouns" },
+        { "ru": "Исчисляемые, в единственном числе", "en": "Countable nouns in the singular" },
+        { "ru": "Одушевлённые существительные", "en": "Animate nouns" },
+        { "ru": "Сложные слова с двумя корнями", "en": "Compound words with two roots" }
+      ],
       "answer": 0
     },
     {
@@ -49,14 +57,16 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "Jag dricker ___ varje dag. (вода, без артикля)" },
-      "answer": ["vatten"]
+      "prompt": { "sv": "Jag dricker ___ varje dag." },
+      "answer": ["vatten"],
+      "hint": { "ru": "вода, без артикля", "en": "water, no article" }
     },
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "Barnen går i ___. (устойчивая фраза «учиться в школе»)" },
-      "answer": ["skolan"]
+      "prompt": { "sv": "Barnen går i ___." },
+      "answer": ["skolan"],
+      "hint": { "ru": "устойчивая фраза «учиться в школе»", "en": "fixed phrase \"to go to school\"" }
     },
     {
       "id": "match-1",
@@ -64,10 +74,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь фразу без артикля с её типом", "en": "Match the article-less phrase with its category" },
       "pairs": [
-        ["Hon är lärare.", "yrke / profession"],
-        ["dricka vatten", "ämnesnamn / mass noun"],
-        ["ha feber", "fast fras / fixed phrase"],
-        ["ta buss", "fast fras / fixed phrase"]
+        ["Hon är lärare.", { "ru": "yrke / profession", "en": "profession" }],
+        ["dricka vatten", { "ru": "ämnesnamn / mass noun", "en": "mass noun" }],
+        ["ha feber", { "ru": "fast fras / fixed phrase", "en": "fixed phrase" }],
+        ["ta buss", { "ru": "fast fras / fixed phrase", "en": "fixed phrase" }]
       ]
     }
   ]

@@ -11,11 +11,13 @@
       "id": "mc-1",
       "type": "mc",
       "difficulty": 1,
-      "prompt": {
-        "ru": "Что значит «obligatoriskt fält»?",
-        "en": "What does \"obligatoriskt fält\" mean?"
-      },
-      "choices": ["необязательное поле", "обязательное поле", "пустое поле", "неверное поле"],
+      "prompt": { "ru": "Что значит «obligatoriskt fält»?", "en": "What does \"obligatoriskt fält\" mean?" },
+      "choices": [
+        { "ru": "необязательное поле", "en": "optional field" },
+        { "ru": "обязательное поле", "en": "mandatory field" },
+        { "ru": "пустое поле", "en": "empty field" },
+        { "ru": "неверное поле", "en": "wrong field" }
+      ],
       "answer": 1
     },
     {
@@ -37,7 +39,12 @@
         "ru": "Что нужно сделать с копией паспорта, если бланк просит «bifoga en bilaga»?",
         "en": "What should you do with the passport copy if the form asks to \"bifoga en bilaga\"?"
       },
-      "choices": ["Отправить отдельно по почте", "Приложить её к заявлению как документ", "Показать при личном визите", "Перевести на шведский"],
+      "choices": [
+        { "ru": "Отправить отдельно по почте", "en": "Send it separately by mail" },
+        { "ru": "Приложить её к заявлению как документ", "en": "Attach it to the application" },
+        { "ru": "Показать при личном визите", "en": "Show it in person at a visit" },
+        { "ru": "Перевести на шведский", "en": "Translate it into Swedish" }
+      ],
       "answer": 1
     },
     {
@@ -78,17 +85,19 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "___ blanketten och ange datum och ort. (Подпишите)" },
+      "prompt": { "sv": "___ blanketten och ange datum och ort." },
       "answer": ["Underteckna"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "Подпишите", "en": "Sign" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "___ i rutan om du är student. (Поставь галочку)" },
+      "prompt": { "sv": "___ i rutan om du är student." },
       "answer": ["Kryssa"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "Поставь галочку", "en": "Check the box" }
     },
     {
       "id": "match-1",
@@ -96,10 +105,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слово с бланка с переводом", "en": "Match the form-wording word with its translation" },
       "pairs": [
-        ["obligatoriskt fält", "обязательное поле"],
-        ["kryssa i", "поставить галочку"],
-        ["bifoga", "приложить"],
-        ["underteckna", "подписать"]
+        ["obligatoriskt fält", { "ru": "обязательное поле", "en": "mandatory field" }],
+        ["kryssa i", { "ru": "поставить галочку", "en": "to check a box" }],
+        ["bifoga", { "ru": "приложить", "en": "to attach" }],
+        ["underteckna", { "ru": "подписать", "en": "to sign" }]
       ]
     },
     {
@@ -108,10 +117,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слово с переводом", "en": "Match the word with its translation" },
       "pairs": [
-        ["intyg", "справка"],
-        ["samtycke", "согласие"],
-        ["bilaga", "приложение"],
-        ["enkät", "анкета"]
+        ["intyg", { "ru": "справка", "en": "certificate" }],
+        ["samtycke", { "ru": "согласие", "en": "consent" }],
+        ["bilaga", { "ru": "приложение", "en": "attachment" }],
+        ["enkät", { "ru": "анкета", "en": "questionnaire" }]
       ]
     }
   ]

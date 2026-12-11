@@ -13,8 +13,8 @@
       "choices": [
         { "ru": "Только время перфект", "en": "Only the perfect tense" },
         { "ru": "Перфект и плюсквамперфект", "en": "The perfect and the pluperfect" },
-        { "ru": "Презенс и претерит", "en": "The present and the preteritum" },
-        { "ru": "Претерит и футурум", "en": "The preteritum and the future" }
+        { "ru": "Презенс и претерит", "en": "The present and the preterite" },
+        { "ru": "Претерит и футурум", "en": "The preterite and the future" }
       ],
       "answer": 1
     },
@@ -25,7 +25,7 @@
       "prompt": { "ru": "«Когда я пришёл, она уже поговорила с начальником» — какое время у «поговорила»?", "en": "\"When I arrived, she had already talked to the boss\" — which tense is \"had talked\"?" },
       "choices": [
         { "ru": "Презенс", "en": "Present" },
-        { "ru": "Претерит", "en": "Preteritum" },
+        { "ru": "Претерит", "en": "Preterite" },
         { "ru": "Перфект", "en": "Perfect" },
         { "ru": "Плюсквамперфект", "en": "Pluperfect" }
       ],
@@ -64,7 +64,7 @@
       "id": "tf-2",
       "type": "true-false",
       "difficulty": 2,
-      "prompt": { "ru": "Претерит обычно используется с точным указанием времени, например «igår» или «förra året».", "en": "The preteritum is usually used with a specific time marker, like \"igår\" or \"förra året\"." },
+      "prompt": { "ru": "Претерит обычно используется с точным указанием времени, например «igår» или «förra året».", "en": "The preterite is usually used with a specific time marker, like \"igår\" or \"förra året\"." },
       "answer": true
     },
     {
@@ -96,10 +96,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь время с его формой", "en": "Match the tense with its form" },
       "pairs": [
-        ["Презенс", "skriver"],
-        ["Претерит", "skrev"],
-        ["Перфект", "har skrivit"],
-        ["Плюсквамперфект", "hade skrivit"]
+        [{ "ru": "Презенс", "en": "Present tense" }, { "ru": "skriver", "en": "skriver" }],
+        [{ "ru": "Претерит", "en": "Preterite" }, { "ru": "skrev", "en": "skrev" }],
+        [{ "ru": "Перфект", "en": "Perfect" }, { "ru": "har skrivit", "en": "har skrivit" }],
+        [{ "ru": "Плюсквамперфект", "en": "Pluperfect" }, { "ru": "hade skrivit", "en": "hade skrivit" }]
       ]
     }
   ]

@@ -41,7 +41,11 @@
       "id": "mc-4",
       "type": "mc",
       "prompt": { "ru": "Что значит «tvåspråkig»?", "en": "What does \"tvåspråkig\" mean?" },
-      "choices": ["двуязычный", "одноязычный", "многодиалектный"],
+      "choices": [
+        { "ru": "двуязычный", "en": "bilingual" },
+        { "ru": "одноязычный", "en": "monolingual" },
+        { "ru": "многодиалектный", "en": "multi-dialect" }
+      ],
       "answer": 0
     },
     {
@@ -85,17 +89,21 @@
       "type": "match",
       "prompt": { "ru": "Сопоставь термин с определением", "en": "Match the term with its definition" },
       "pairs": [
-        ["dialekt", "региональный вариант языка / regional language variety"],
-        ["sociolekt", "речь социальной группы / speech of a social group"],
-        ["modersmål", "родной язык / native language"],
-        ["brytning", "иностранный акцент / foreign accent"]
+        ["dialekt", { "ru": "региональный вариант языка / regional language variety", "en": "regional language variety" }],
+        ["sociolekt", { "ru": "речь социальной группы / speech of a social group", "en": "speech of a social group" }],
+        ["modersmål", { "ru": "родной язык / native language", "en": "native language" }],
+        ["brytning", { "ru": "иностранный акцент / foreign accent", "en": "foreign accent" }]
       ]
     },
     {
       "id": "mc-5",
       "type": "mc",
       "prompt": { "ru": "Что значит «myndighetstext»?", "en": "What does \"myndighetstext\" mean?" },
-      "choices": ["официальный текст госоргана", "рекламный текст компании", "школьное сочинение ученика"],
+      "choices": [
+        { "ru": "официальный текст госоргана", "en": "an official government text" },
+        { "ru": "рекламный текст компании", "en": "a company's advertising text" },
+        { "ru": "школьное сочинение ученика", "en": "a pupil's school essay" }
+      ],
       "answer": 0
     }
   ]

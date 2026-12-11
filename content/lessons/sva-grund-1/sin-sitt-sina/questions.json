@@ -7,37 +7,46 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "Anna älskar ___ man. (свой собственный муж / her own husband)" },
+      "prompt": { "sv": "Anna älskar ___ man." },
       "answer": ["sin"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "свой собственный муж", "en": "her own husband" }
     },
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "Han läser ___ brev. (своё письмо / his own letter)" },
+      "prompt": { "sv": "Han läser ___ brev." },
       "answer": ["sitt"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "своё письмо", "en": "his own letter" }
     },
     {
       "id": "gap-3",
       "type": "gap",
-      "prompt": { "sv": "De älskar ___ barn. (своих детей / their own children)" },
+      "prompt": { "sv": "De älskar ___ barn." },
       "answer": ["sina"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "своих детей", "en": "their own children" }
     },
     {
       "id": "gap-4",
       "type": "gap",
-      "prompt": { "sv": "___ bil är ny. Han köpte den igår. (Его машина / His car – не подлежащее того же предложения)" },
+      "prompt": { "sv": "___ bil är ny. Han köpte den igår." },
       "answer": ["Hans", "hans"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "Его машина – не подлежащее того же предложения", "en": "His car – not the subject of the same sentence" }
     },
     {
       "id": "mc-1",
       "type": "mc",
       "difficulty": 2,
       "prompt": { "ru": "«Anna älskar sin man.» Чей это муж?", "en": "\"Anna älskar sin man.\" Whose husband is it?" },
-      "choices": ["Мужа Анны", "Мужа другой женщины", "Мужа неизвестно кого", "Это не муж, а сын"],
+      "choices": [
+        { "ru": "Мужа Анны", "en": "Anna's husband" },
+        { "ru": "Мужа другой женщины", "en": "Another woman's husband" },
+        { "ru": "Мужа неизвестно кого", "en": "Some unknown person's husband" },
+        { "ru": "Это не муж, а сын", "en": "It is not a husband but a son" }
+      ],
       "answer": 0
     },
     {
@@ -45,9 +54,17 @@
       "type": "mc",
       "difficulty": 2,
       "prompt": { "ru": "«Anna älskar hennes man.» Чей это муж?", "en": "\"Anna älskar hennes man.\" Whose husband is it?" },
-      "choices": ["Мужа Анны", "Мужа другой женщины", "Это ошибка, так нельзя сказать", "Мужа Анны и другой женщины"],
+      "choices": [
+        { "ru": "Мужа Анны", "en": "Anna's husband" },
+        { "ru": "Мужа другой женщины", "en": "Another woman's husband" },
+        { "ru": "Это ошибка, так нельзя сказать", "en": "It is a mistake, you cannot say that" },
+        { "ru": "Мужа Анны и другой женщины", "en": "Both Anna's and another woman's husband" }
+      ],
       "answer": 1,
-      "explanation": { "ru": "«Hennes» указывает на кого-то, кто не является подлежащим предложения — то есть не на Анну.", "en": "\"Hennes\" points to someone who isn't the sentence's subject — that is, not Anna." }
+      "explanation": {
+        "ru": "«Hennes» указывает на кого-то, кто не является подлежащим предложения — то есть не на Анну.",
+        "en": "\"Hennes\" points to someone who isn't the sentence's subject — that is, not Anna."
+      }
     },
     {
       "id": "mc-3",
@@ -62,8 +79,16 @@
       "id": "mc-4",
       "type": "mc",
       "difficulty": 1,
-      "prompt": { "ru": "Владелец предмета — местоимение по-другому не показывает, а показывает согласование «sin/sitt/sina». С чем оно согласуется?", "en": "\"Sin/sitt/sina\" doesn't mark the owner directly — what does it agree with?" },
-      "choices": ["С подлежащим", "С предметом, которым владеют", "С глаголом", "Ни с чем, форма не меняется"],
+      "prompt": {
+        "ru": "Владелец предмета — местоимение по-другому не показывает, а показывает согласование «sin/sitt/sina». С чем оно согласуется?",
+        "en": "\"Sin/sitt/sina\" doesn't mark the owner directly — what does it agree with?"
+      },
+      "choices": [
+        { "ru": "С подлежащим", "en": "The subject" },
+        { "ru": "С предметом, которым владеют", "en": "The thing that is owned" },
+        { "ru": "С глаголом", "en": "The verb" },
+        { "ru": "Ни с чем, форма не меняется", "en": "Nothing, the form does not change" }
+      ],
       "answer": 1
     },
     {
@@ -96,12 +121,15 @@
       "id": "match-1",
       "type": "match",
       "difficulty": 2,
-      "prompt": { "ru": "Сопоставь предмет владения с правильной формой «sin/sitt/sina»", "en": "Match the thing owned with the correct \"sin/sitt/sina\" form" },
+      "prompt": {
+        "ru": "Сопоставь предмет владения с правильной формой «sin/sitt/sina»",
+        "en": "Match the thing owned with the correct \"sin/sitt/sina\" form"
+      },
       "pairs": [
-        ["bok (en)", "sin"],
-        ["brev (ett)", "sitt"],
-        ["böcker (pl)", "sina"],
-        ["bil (en)", "sin"]
+        ["bok (en)", { "ru": "sin", "en": "sin" }],
+        ["brev (ett)", { "ru": "sitt", "en": "sitt" }],
+        ["böcker (pl)", { "ru": "sina", "en": "sina" }],
+        ["bil (en)", { "ru": "sin", "en": "sin" }]
       ]
     },
     {

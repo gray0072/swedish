@@ -28,10 +28,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь числа с цифрами", "en": "Match the words to the digits" },
       "pairs": [
-        ["elva", "11"],
-        ["tolv", "12"],
-        ["tretton", "13"],
-        ["tjugo", "20"]
+        ["elva", { "ru": "11", "en": "11" }],
+        ["tolv", { "ru": "12", "en": "12" }],
+        ["tretton", { "ru": "13", "en": "13" }],
+        ["tjugo", { "ru": "20", "en": "20" }]
       ]
     },
     {

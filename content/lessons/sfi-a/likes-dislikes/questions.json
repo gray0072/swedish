@@ -28,10 +28,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь противоположности", "en": "Match the opposites" },
       "pairs": [
-        ["bra", "dåligt"],
-        ["roligt", "tråkigt"],
-        ["älskar", "hatar"],
-        ["mycket", "lite"]
+        ["bra", { "ru": "dåligt", "en": "dåligt" }],
+        ["roligt", { "ru": "tråkigt", "en": "tråkigt" }],
+        ["älskar", { "ru": "hatar", "en": "hatar" }],
+        ["mycket", { "ru": "lite", "en": "lite" }]
       ]
     },
     {

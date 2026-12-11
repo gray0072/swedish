@@ -43,7 +43,7 @@
     {
       "id": "tf-1",
       "type": "true-false",
-      "prompt": { "ru": "В дебатах допустимо критиковать личность оппонента, а не его аргумент.", "en": "In a debate, it's acceptable to criticise the opponent's personality rather than their argument." },
+      "prompt": { "ru": "В дебатах допустимо критиковать личность оппонента, а не его аргумент.", "en": "In a debate, it's acceptable to criticize the opponent's personality rather than their argument." },
       "answer": false,
       "explanation": { "ru": "Нужно критиковать аргумент, а не переходить на личности.", "en": "You should attack the argument, not the person." }
     },
@@ -81,17 +81,21 @@
       "type": "match",
       "prompt": { "ru": "Сопоставь фразу с её функцией", "en": "Match the phrase with its function" },
       "pairs": [
-        ["jag intar ståndpunkten att", "заявить позицию / stating a position"],
-        ["min motståndare hävdar", "ответ оппоненту / answering an opponent"],
-        ["ett tungt vägande skäl", "аргумент / an argument"],
-        ["sammanfattningsvis vidhåller jag", "заключение / concluding"]
+        ["jag intar ståndpunkten att", { "ru": "заявить позицию / stating a position", "en": "stating a position" }],
+        ["min motståndare hävdar", { "ru": "ответ оппоненту / answering an opponent", "en": "answering an opponent" }],
+        ["ett tungt vägande skäl", { "ru": "аргумент / an argument", "en": "an argument" }],
+        ["sammanfattningsvis vidhåller jag", { "ru": "заключение / concluding", "en": "concluding" }]
       ]
     },
     {
       "id": "mc-5",
       "type": "mc",
       "prompt": { "ru": "Что значит «motargument»?", "en": "What does \"motargument\" mean?" },
-      "choices": ["контраргумент / counterargument", "довод в защиту / supporting argument", "итоговый вывод / final conclusion"],
+      "choices": [
+        { "ru": "контраргумент / counterargument", "en": "counterargument" },
+        { "ru": "довод в защиту / supporting argument", "en": "supporting argument" },
+        { "ru": "итоговый вывод / final conclusion", "en": "final conclusion" }
+      ],
       "answer": 0
     }
   ]

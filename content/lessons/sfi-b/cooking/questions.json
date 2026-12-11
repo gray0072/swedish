@@ -31,10 +31,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь кухонные слова с переводом", "en": "Match the kitchen words with their translation" },
       "pairs": [
-        ["kastrull", "кастрюля"],
-        ["kniv", "нож"],
-        ["ugn", "духовка"],
-        ["recept", "рецепт"]
+        ["kastrull", { "ru": "кастрюля", "en": "pot, saucepan" }],
+        ["kniv", { "ru": "нож", "en": "knife" }],
+        ["ugn", { "ru": "духовка", "en": "oven" }],
+        ["recept", { "ru": "рецепт", "en": "recipe" }]
       ]
     },
     {
@@ -59,9 +59,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "___ potatisen i femton minuter. (свари)" },
+      "prompt": { "sv": "___ potatisen i femton minuter." },
       "answer": ["Koka"],
-      "acceptAlso": ["koka"]
+      "acceptAlso": ["koka"],
+      "hint": { "ru": "свари", "en": "boil" }
     },
     {
       "id": "mc-1",

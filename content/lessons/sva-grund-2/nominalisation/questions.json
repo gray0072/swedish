@@ -28,7 +28,7 @@
     {
       "id": "tf-2",
       "type": "true-false",
-      "prompt": { "ru": "-ning — самый продуктивный суффикс номинализации.", "en": "-ning is the most productive nominalisation suffix." },
+      "prompt": { "ru": "-ning — самый продуктивный суффикс номинализации.", "en": "-ning is the most productive nominalization suffix." },
       "answer": true
     },
     {
@@ -43,10 +43,10 @@
       "type": "match",
       "prompt": { "ru": "Сопоставь глагол/прилагательное с существительным", "en": "Match the verb/adjective with the noun" },
       "pairs": [
-        ["berätta", "berättelse"],
-        ["uppleva", "upplevelse"],
-        ["möjlig", "möjlighet"],
-        ["undersöka", "undersökning"]
+        ["berätta", { "ru": "berättelse", "en": "berättelse" }],
+        ["uppleva", { "ru": "upplevelse", "en": "upplevelse" }],
+        ["möjlig", { "ru": "möjlighet", "en": "möjlighet" }],
+        ["undersöka", { "ru": "undersökning", "en": "undersökning" }]
       ]
     },
     {

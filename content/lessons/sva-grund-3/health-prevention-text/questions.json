@@ -8,7 +8,11 @@
       "id": "mc-1",
       "type": "mc",
       "prompt": { "ru": "Что значит «förebygga»?", "en": "What does \"förebygga\" mean?" },
-      "choices": ["предотвращать / to prevent", "лечить / to treat", "заражаться / to get infected"],
+      "choices": [
+        { "ru": "предотвращать / to prevent", "en": "to prevent" },
+        { "ru": "лечить / to treat", "en": "to treat" },
+        { "ru": "заражаться / to get infected", "en": "to get infected" }
+      ],
       "answer": 0
     },
     {
@@ -67,10 +71,10 @@
       "type": "match",
       "prompt": { "ru": "Сопоставь слово с переводом", "en": "Match the word with its translation" },
       "pairs": [
-        ["riskfaktor", "фактор риска / risk factor"],
-        ["rekommendation", "рекомендация / recommendation"],
-        ["hälsosam", "здоровый / healthy"],
-        ["undvika", "избегать / to avoid"]
+        ["riskfaktor", { "ru": "фактор риска / risk factor", "en": "risk factor" }],
+        ["rekommendation", { "ru": "рекомендация / recommendation", "en": "recommendation" }],
+        ["hälsosam", { "ru": "здоровый / healthy", "en": "healthy" }],
+        ["undvika", { "ru": "избегать / to avoid", "en": "to avoid" }]
       ]
     },
     {
@@ -85,7 +89,11 @@
       "id": "mc-4",
       "type": "mc",
       "prompt": { "ru": "Что значит «hälsosamma vanor»?", "en": "What does \"hälsosamma vanor\" mean?" },
-      "choices": ["здоровые привычки / healthy habits", "плохие привычки / bad habits", "медицинские анализы / medical tests"],
+      "choices": [
+        { "ru": "здоровые привычки / healthy habits", "en": "healthy habits" },
+        { "ru": "плохие привычки / bad habits", "en": "bad habits" },
+        { "ru": "медицинские анализы / medical tests", "en": "medical tests" }
+      ],
       "answer": 0
     }
   ]

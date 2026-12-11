@@ -30,10 +30,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь животных с переводом", "en": "Match the animals with their translation" },
       "pairs": [
-        ["hund", "собака"],
-        ["katt", "кошка"],
-        ["häst", "лошадь"],
-        ["fisk", "рыба"]
+        ["hund", { "ru": "собака", "en": "dog" }],
+        ["katt", { "ru": "кошка", "en": "cat" }],
+        ["häst", { "ru": "лошадь", "en": "horse" }],
+        ["fisk", { "ru": "рыба", "en": "fish" }]
       ]
     },
     {
@@ -58,9 +58,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag har ett ___. (домашнее животное)" },
+      "prompt": { "sv": "Jag har ett ___." },
       "answer": ["husdjur"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "домашнее животное", "en": "pet" }
     },
     {
       "id": "mc-1",

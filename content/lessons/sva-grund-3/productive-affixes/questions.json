@@ -8,7 +8,11 @@
       "id": "mc-1",
       "type": "mc",
       "prompt": { "ru": "От какого слова образован «konstnär»?", "en": "What word is \"konstnär\" formed from?" },
-      "choices": ["konst (существительное)", "konsta (несуществующий глагол)", "konstig (прилагательное)"],
+      "choices": [
+        { "ru": "konst (существительное)", "en": "konst (noun)" },
+        { "ru": "konsta (несуществующий глагол)", "en": "konsta (non-existent verb)" },
+        { "ru": "konstig (прилагательное)", "en": "konstig (adjective)" }
+      ],
       "answer": 0
     },
     {
@@ -29,31 +33,33 @@
       "type": "true-false",
       "prompt": { "ru": "-når/-är — такая же продуктивная модель, как -are, и новое слово по ней легко образовать самому.", "en": "-når/-är is just as productive a pattern as -are, and you can easily coin a new word with it yourself." },
       "answer": false,
-      "explanation": { "ru": "-når/-är — закрытая группа; такие слова нужно запоминать готовыми.", "en": "-når/-är is a closed group; such words have to be memorised ready-made." }
+      "explanation": { "ru": "-når/-är — закрытая группа; такие слова нужно запоминать готовыми.", "en": "-når/-är is a closed group; such words have to be memorized ready-made." }
     },
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "miljon → en ___ (человек с миллионом)" },
+      "prompt": { "sv": "miljon → en ___" },
       "answer": ["miljonär"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "человек с миллионом", "en": "a person with a million" }
     },
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "simma → en ___ (тот, кто плавает)" },
+      "prompt": { "sv": "simma → en ___" },
       "answer": ["simmare"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "тот, кто плавает", "en": "one who swims" }
     },
     {
       "id": "match-1",
       "type": "match",
       "prompt": { "ru": "Сопоставь основу с образованным от неё словом", "en": "Match the base word with what's formed from it" },
       "pairs": [
-        ["springa", "springare"],
-        ["sälja", "säljare"],
-        ["tull", "tullnär"],
-        ["revolution", "revolutionär"]
+        ["springa", { "ru": "springare", "en": "springare" }],
+        ["sälja", { "ru": "säljare", "en": "säljare" }],
+        ["tull", { "ru": "tullnär", "en": "tullnär" }],
+        ["revolution", { "ru": "revolutionär", "en": "revolutionär" }]
       ]
     },
     {
@@ -87,9 +93,10 @@
     {
       "id": "gap-3",
       "type": "gap",
-      "prompt": { "sv": "konst → en ___ (человек искусства)" },
+      "prompt": { "sv": "konst → en ___" },
       "answer": ["konstnär"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "человек искусства", "en": "a person of art" }
     }
   ]
 }

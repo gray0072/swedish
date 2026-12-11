@@ -47,10 +47,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слово с переводом", "en": "Match the word with its translation" },
       "pairs": [
-        ["förening", "клуб"],
-        ["tränare", "тренер"],
-        ["medlemsavgift", "членский взнос"],
-        ["omklädningsrum", "раздевалка"]
+        ["förening", { "ru": "клуб", "en": "club" }],
+        ["tränare", { "ru": "тренер", "en": "coach" }],
+        ["medlemsavgift", { "ru": "членский взнос", "en": "membership fee" }],
+        ["omklädningsrum", { "ru": "раздевалка", "en": "locker room" }]
       ]
     },
     {
@@ -72,9 +72,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Vi byter om i ___. (раздевалка)" },
+      "prompt": { "sv": "Vi byter om i ___." },
       "answer": ["omklädningsrummet"],
-      "acceptAlso": ["omklädningsrum"]
+      "acceptAlso": ["omklädningsrum"],
+      "hint": { "ru": "раздевалка", "en": "locker room" }
     }
   ]
 }

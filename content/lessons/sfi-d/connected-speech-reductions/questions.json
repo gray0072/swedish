@@ -25,9 +25,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "___ kommer imorgon. (они, устная форма)" },
+      "prompt": { "sv": "___ kommer imorgon." },
       "answer": ["Dom"],
-      "acceptAlso": ["dom"]
+      "acceptAlso": ["dom"],
+      "hint": { "ru": "они, устная форма", "en": "they, spoken form" }
     },
     {
       "id": "order-1",
@@ -43,10 +44,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь устную форму с письменной", "en": "Match the spoken form with the written one" },
       "pairs": [
-        ["dom", "de/dem"],
-        ["å", "och"],
-        ["ja", "jag"],
-        ["sen", "sedan"]
+        ["dom", { "ru": "de/dem", "en": "de/dem" }],
+        ["å", { "ru": "och", "en": "och" }],
+        ["ja", { "ru": "jag", "en": "jag" }],
+        ["sen", { "ru": "sedan", "en": "then" }]
       ]
     },
     {

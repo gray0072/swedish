@@ -25,7 +25,7 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Vad ___ den? (стоит)" },
+      "prompt": { "sv": "Vad ___ den?" },
       "answer": ["kostar"],
       "acceptAlso": [],
       "hint": { "ru": "стоит", "en": "costs" }
@@ -34,7 +34,7 @@
       "id": "gap-2",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "Han bor på ___ våningen. (второй)" },
+      "prompt": { "sv": "Han bor på ___ våningen." },
       "answer": ["andra"],
       "acceptAlso": [],
       "hint": { "ru": "второй", "en": "second" }
@@ -45,12 +45,12 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь количественное и порядковое числительное", "en": "Match the cardinal and ordinal number" },
       "pairs": [
-        ["ett", "första"],
-        ["två", "andra"],
-        ["tre", "tredje"],
-        ["fyra", "fjärde"],
-        ["fem", "femte"],
-        ["tio", "tionde"]
+        ["ett", { "ru": "första", "en": "första" }],
+        ["två", { "ru": "andra", "en": "andra" }],
+        ["tre", { "ru": "tredje", "en": "tredje" }],
+        ["fyra", { "ru": "fjärde", "en": "fjärde" }],
+        ["fem", { "ru": "femte", "en": "femte" }],
+        ["tio", { "ru": "tionde", "en": "tionde" }]
       ]
     },
     {

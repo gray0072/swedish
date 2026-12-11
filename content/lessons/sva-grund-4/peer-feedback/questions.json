@@ -10,7 +10,7 @@
       "prompt": { "ru": "С чего лучше всего начать обратную связь на текст?", "en": "What's the best way to start feedback on a text?" },
       "choices": [
         { "ru": "С чего-то позитивного", "en": "With something positive" },
-        { "ru": "Сразу со списка ошибок", "en": "Straight with a list of mistakes" }
+        { "ru": "Сразу со списка ошибок", "en": "Straight away with a list of mistakes" }
       ],
       "answer": 0
     },
@@ -25,7 +25,11 @@
       "id": "mc-3",
       "type": "mc",
       "prompt": { "ru": "Что значит «tydliggöra»?", "en": "What does \"tydliggöra\" mean?" },
-      "choices": ["прояснять / to clarify", "сокращать / to shorten", "критиковать / to criticize"],
+      "choices": [
+        { "ru": "прояснять / to clarify", "en": "to clarify" },
+        { "ru": "сокращать / to shorten", "en": "to shorten" },
+        { "ru": "критиковать / to criticize", "en": "to criticize" }
+      ],
       "answer": 0
     },
     {
@@ -84,10 +88,10 @@
       "type": "match",
       "prompt": { "ru": "Сопоставь слово с переводом", "en": "Match the word with its translation" },
       "pairs": [
-        ["styrka", "сильная сторона / strength"],
-        ["förbättringsförslag", "предложение по улучшению / suggestion for improvement"],
-        ["formulering", "формулировка / phrasing"],
-        ["konkret", "конкретный / concrete"]
+        ["styrka", { "ru": "сильная сторона / strength", "en": "strength" }],
+        ["förbättringsförslag", { "ru": "предложение по улучшению / suggestion for improvement", "en": "suggestion for improvement" }],
+        ["formulering", { "ru": "формулировка / phrasing", "en": "phrasing" }],
+        ["konkret", { "ru": "конкретный / concrete", "en": "concrete" }]
       ]
     },
     {

@@ -15,7 +15,11 @@
       "id": "mc-2",
       "type": "mc",
       "prompt": { "ru": "Что значит «en nedgång»?", "en": "What does \"en nedgång\" mean?" },
-      "choices": ["спад, падение / a decline", "пик / a peak", "среднее значение / an average"],
+      "choices": [
+        { "ru": "спад, падение / a decline", "en": "a decline" },
+        { "ru": "пик / a peak", "en": "a peak" },
+        { "ru": "среднее значение / an average", "en": "an average" }
+      ],
       "answer": 0
     },
     {
@@ -44,10 +48,10 @@
       "type": "match",
       "prompt": { "ru": "Сопоставь слово с переводом", "en": "Match the word with its translation" },
       "pairs": [
-        ["topp", "пик / peak"],
-        ["nedgång", "спад / decline"],
-        ["en tredjedel", "треть / a third"],
-        ["jämfört med", "по сравнению с / compared with" ]
+        ["topp", { "ru": "пик / peak", "en": "peak" }],
+        ["nedgång", { "ru": "спад / decline", "en": "decline" }],
+        ["en tredjedel", { "ru": "треть / a third", "en": "a third" }],
+        ["jämfört med", { "ru": "по сравнению с / compared with", "en": "compared with" }]
       ]
     },
     {

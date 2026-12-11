@@ -28,10 +28,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь месяц с временем года", "en": "Match the month with its season" },
       "pairs": [
-        ["januari", "vinter"],
-        ["april", "vår"],
-        ["juli", "sommar"],
-        ["oktober", "höst"]
+        ["januari", { "ru": "vinter", "en": "vinter" }],
+        ["april", { "ru": "vår", "en": "vår" }],
+        ["juli", { "ru": "sommar", "en": "sommar" }],
+        ["oktober", { "ru": "höst", "en": "höst" }]
       ]
     },
     {
@@ -60,17 +60,19 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag börjar SFI ___ januari. (предлог / preposition)" },
+      "prompt": { "sv": "Jag börjar SFI ___ januari." },
       "answer": ["i"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "предлог", "en": "preposition" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "___ sommaren badar vi i sjön. (предлог / preposition)" },
+      "prompt": { "sv": "___ sommaren badar vi i sjön." },
       "answer": ["På"],
-      "acceptAlso": ["på"]
+      "acceptAlso": ["på"],
+      "hint": { "ru": "предлог", "en": "preposition" }
     },
     {
       "id": "mc-1",

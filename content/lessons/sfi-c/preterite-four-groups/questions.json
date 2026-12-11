@@ -60,11 +60,11 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь инфинитив с претеритом", "en": "Match the infinitive with its preterite" },
       "pairs": [
-        ["arbeta", "arbetade"],
-        ["ringa", "ringde"],
-        ["bo", "bodde"],
-        ["skriva", "skrev"],
-        ["äta", "åt"]
+        ["arbeta", { "ru": "arbetade", "en": "arbetade" }],
+        ["ringa", { "ru": "ringde", "en": "ringde" }],
+        ["bo", { "ru": "bodde", "en": "bodde" }],
+        ["skriva", { "ru": "skrev", "en": "skrev" }],
+        ["äta", { "ru": "åt", "en": "åt" }]
       ]
     },
     {

@@ -30,10 +30,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь союзы и фразы с переводом", "en": "Match the conjunctions and phrases with their translation" },
       "pairs": [
-        ["eftersom", "так как"],
-        ["enligt mig", "по-моему"],
-        ["hålla med", "соглашаться"],
-        ["till exempel", "например"]
+        ["eftersom", { "ru": "так как", "en": "since" }],
+        ["enligt mig", { "ru": "по-моему", "en": "in my opinion" }],
+        ["hålla med", { "ru": "соглашаться", "en": "to agree" }],
+        ["till exempel", { "ru": "например", "en": "for example" }]
       ]
     },
     {
@@ -64,9 +64,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag tycker att bussarna ofta är sena, ___ det är för få bussar. (так как)" },
+      "prompt": { "sv": "Jag tycker att bussarna ofta är sena, ___ det är för få bussar." },
       "answer": ["eftersom"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "так как", "en": "because" }
     },
     {
       "id": "mc-1",

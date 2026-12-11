@@ -19,7 +19,12 @@
       "id": "mc-2",
       "type": "mc",
       "prompt": { "ru": "Что такое återbäring?", "en": "What is återbäring?" },
-      "choices": ["возврат налога / tax refund", "доплата налога / back tax", "налоговый вычет / deduction", "налоговая таблица / tax table"],
+      "choices": [
+        { "ru": "возврат налога / tax refund", "en": "tax refund" },
+        { "ru": "доплата налога / back tax", "en": "back tax" },
+        { "ru": "налоговый вычет / deduction", "en": "deduction" },
+        { "ru": "налоговая таблица / tax table", "en": "tax table" }
+      ],
       "answer": 0
     },
     {
@@ -54,10 +59,10 @@
       "type": "match",
       "prompt": { "ru": "Сопоставь термин с его значением", "en": "Match the term with its meaning" },
       "pairs": [
-        ["avdrag", "налоговый вычет / a deduction"],
-        ["återbäring", "возврат налога / a tax refund"],
-        ["kvarskatt", "доплата налога / back tax"],
-        ["slutskattebesked", "итоговое уведомление / the final tax statement"]
+        ["avdrag", { "ru": "налоговый вычет / a deduction", "en": "deduction" }],
+        ["återbäring", { "ru": "возврат налога / a tax refund", "en": "tax refund" }],
+        ["kvarskatt", { "ru": "доплата налога / back tax", "en": "back tax" }],
+        ["slutskattebesked", { "ru": "итоговое уведомление / the final tax statement", "en": "final tax statement" }]
       ]
     },
     {

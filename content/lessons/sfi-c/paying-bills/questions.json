@@ -27,10 +27,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["hyra", "аренда"],
-        ["elräkning", "счёт за электричество"],
-        ["förfallodag", "срок оплаты"],
-        ["faktura", "квитанция"]
+        ["hyra", { "ru": "аренда", "en": "rent" }],
+        ["elräkning", { "ru": "счёт за электричество", "en": "electricity bill" }],
+        ["förfallodag", { "ru": "срок оплаты", "en": "due date" }],
+        ["faktura", { "ru": "квитанция", "en": "invoice" }]
       ]
     },
     {
@@ -55,9 +55,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag måste ___ elräkningen innan förfallodagen. (заплатить)" },
+      "prompt": { "sv": "Jag måste ___ elräkningen innan förfallodagen." },
       "answer": ["betala"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "заплатить", "en": "pay" }
     },
     {
       "id": "mc-1",

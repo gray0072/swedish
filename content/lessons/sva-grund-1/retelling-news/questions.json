@@ -31,10 +31,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь слово с переводом", "en": "Match the word with its translation" },
       "pairs": [
-        ["nyhet", "новость"],
-        ["meddelande", "объявление"],
-        ["varning", "предупреждение"],
-        ["högtalare", "громкоговоритель"]
+        ["nyhet", { "ru": "новость", "en": "news item" }],
+        ["meddelande", { "ru": "объявление", "en": "announcement" }],
+        ["varning", { "ru": "предупреждение", "en": "warning" }],
+        ["högtalare", { "ru": "громкоговоритель", "en": "loudspeaker" }]
       ]
     },
     {
@@ -59,17 +59,19 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "___ nyheterna blir det snö imorgon. (согласно)" },
+      "prompt": { "sv": "___ nyheterna blir det snö imorgon." },
       "answer": ["Enligt"],
-      "acceptAlso": ["enligt"]
+      "acceptAlso": ["enligt"],
+      "hint": { "ru": "согласно", "en": "according to" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "De ___ att spår tre är stängt idag. (сообщили)" },
+      "prompt": { "sv": "De ___ att spår tre är stängt idag." },
       "answer": ["meddelade"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "сообщили", "en": "announced" }
     },
     {
       "id": "mc-1",

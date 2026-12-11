@@ -31,10 +31,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["lösenord", "пароль"],
-        ["användarnamn", "имя пользователя"],
-        ["app", "приложение"],
-        ["notis", "уведомление"]
+        ["lösenord", { "ru": "пароль", "en": "password" }],
+        ["användarnamn", { "ru": "имя пользователя", "en": "username" }],
+        ["app", { "ru": "приложение", "en": "app" }],
+        ["notis", { "ru": "уведомление", "en": "notification" }]
       ]
     },
     {
@@ -59,17 +59,19 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag har glömt mitt ___. (пароль)" },
+      "prompt": { "sv": "Jag har glömt mitt ___." },
       "answer": ["lösenord"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "пароль", "en": "password" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "___ QR-koden med kameran. (Отсканируй)" },
+      "prompt": { "sv": "___ QR-koden med kameran." },
       "answer": ["Skanna"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "Отсканируй", "en": "Scan" }
     },
     {
       "id": "mc-1",

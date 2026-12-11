@@ -54,22 +54,17 @@
       "tokens": ["Hon", "pratade", "lugnt."],
       "answer": [0, 1, 2]
     },
-    {
-      "id": "gap-1",
-      "type": "gap",
-      "prompt": { "sv": "Kom ___! (сюда, движение)" },
-      "answer": ["hit"]
-    },
+    { "id": "gap-1", "type": "gap", "prompt": { "sv": "Kom ___!" }, "answer": ["hit"], "hint": { "ru": "сюда, движение", "en": "to here, motion" } },
     {
       "id": "match-1",
       "type": "match",
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь наречие движения с наречием местоположения", "en": "Match the movement adverb with its location counterpart" },
       "pairs": [
-        ["hem", "hemma"],
-        ["ut", "ute"],
-        ["in", "inne"],
-        ["upp", "uppe"]
+        ["hem", { "ru": "hemma", "en": "hemma" }],
+        ["ut", { "ru": "ute", "en": "ute" }],
+        ["in", { "ru": "inne", "en": "inne" }],
+        ["upp", { "ru": "uppe", "en": "uppe" }]
       ]
     }
   ]

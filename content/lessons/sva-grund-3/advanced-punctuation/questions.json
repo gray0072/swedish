@@ -68,10 +68,10 @@
       "type": "match",
       "prompt": { "ru": "Сопоставь знак с его функцией", "en": "Match the mark with its function" },
       "pairs": [
-        ["kolon", "вводит список или объяснение"],
-        ["tankstreck", "выделяет вставку или обозначает диапазон"],
-        ["bindestreck", "соединяет части сложного слова"],
-        ["citattecken", "оформляет прямую речь"]
+        ["kolon", { "ru": "вводит список или объяснение", "en": "introduces a list or an explanation" }],
+        ["tankstreck", { "ru": "выделяет вставку или обозначает диапазон", "en": "sets off an insertion or marks a range" }],
+        ["bindestreck", { "ru": "соединяет части сложного слова", "en": "joins the parts of a compound word" }],
+        ["citattecken", { "ru": "оформляет прямую речь", "en": "marks direct speech" }]
       ]
     },
     {

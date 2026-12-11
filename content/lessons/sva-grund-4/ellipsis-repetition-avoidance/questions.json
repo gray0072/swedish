@@ -10,31 +10,60 @@
       "type": "mc",
       "difficulty": 1,
       "prompt": { "ru": "Что такое эллипсис в тексте?", "en": "What is ellipsis in a text?" },
-      "choices": ["Замена повторяющегося слова синонимом или местоимением", "Пропуск части предложения, понятной из контекста", "Ошибка, из-за которой в предложении не хватает слов", "Добавление связки, которая соединяет два предложения"],
+      "choices": [
+        { "ru": "Замена повторяющегося слова синонимом или местоимением", "en": "Replacing a repeated word with a synonym or a pronoun" },
+        { "ru": "Пропуск части предложения, понятной из контекста", "en": "Omitting part of a sentence that is clear from context" },
+        { "ru": "Ошибка, из-за которой в предложении не хватает слов", "en": "A mistake that leaves a sentence without enough words" },
+        { "ru": "Добавление связки, которая соединяет два предложения", "en": "Adding a link word that joins two sentences" }
+      ],
       "answer": 1
     },
     {
       "id": "mc-2",
       "type": "mc",
       "difficulty": 2,
-      "prompt": { "ru": "«Hon läste boken och tyckte om den.» — что пропущено перед «tyckte»?", "en": "\"Hon läste boken och tyckte om den.\" — what is omitted before \"tyckte\"?" },
-      "choices": ["Глагол «läste»", "Подлежащее «hon»", "Объект «boken»", "Союз «och»"],
+      "prompt": {
+        "ru": "«Hon läste boken och tyckte om den.» — что пропущено перед «tyckte»?",
+        "en": "\"Hon läste boken och tyckte om den.\" — what is omitted before \"tyckte\"?"
+      },
+      "choices": [
+        { "ru": "Глагол «läste»", "en": "The verb \"läste\"" },
+        { "ru": "Подлежащее «hon»", "en": "The subject \"hon\"" },
+        { "ru": "Объект «boken»", "en": "The object \"boken\"" },
+        { "ru": "Союз «och»", "en": "The conjunction \"och\"" }
+      ],
       "answer": 1
     },
     {
       "id": "mc-3",
       "type": "mc",
       "difficulty": 2,
-      "prompt": { "ru": "«Han är längre än hon.» — какое слово пропущено по сравнению с «Han är längre än vad hon är»?", "en": "\"Han är längre än hon.\" — which word is missing compared with \"Han är längre än vad hon är\"?" },
-      "choices": ["Подлежащее «hon»", "Глагол «är» после «hon»", "Прилагательное «längre»", "Союз «än»"],
+      "prompt": {
+        "ru": "«Han är längre än hon.» — какое слово пропущено по сравнению с «Han är längre än vad hon är»?",
+        "en": "\"Han är längre än hon.\" — which word is missing compared with \"Han är längre än vad hon är\"?"
+      },
+      "choices": [
+        { "ru": "Подлежащее «hon»", "en": "The subject \"hon\"" },
+        { "ru": "Глагол «är» после «hon»", "en": "The verb \"är\" after \"hon\"" },
+        { "ru": "Прилагательное «längre»", "en": "The adjective \"längre\"" },
+        { "ru": "Союз «än»", "en": "The conjunction \"än\"" }
+      ],
       "answer": 1
     },
     {
       "id": "mc-4",
       "type": "mc",
       "difficulty": 2,
-      "prompt": { "ru": "Что обычно пропускается в коротком ответе на диалоговый вопрос?", "en": "What is typically dropped in a short dialogue answer?" },
-      "choices": ["Только подлежащее и вспомогательный глагол", "Почти всё предложение, кроме новой информации", "Только глагол вместе с дополнениями", "Ничего: ответ должен быть полным предложением"],
+      "prompt": {
+        "ru": "Что обычно пропускается в коротком ответе на диалоговый вопрос?",
+        "en": "What is typically dropped in a short dialogue answer?"
+      },
+      "choices": [
+        { "ru": "Только подлежащее и вспомогательный глагол", "en": "Only the subject and the auxiliary verb" },
+        { "ru": "Почти всё предложение, кроме новой информации", "en": "Almost the whole sentence except the new information" },
+        { "ru": "Только глагол вместе с дополнениями", "en": "Only the verb together with its complements" },
+        { "ru": "Ничего: ответ должен быть полным предложением", "en": "Nothing: the answer must be a full sentence" }
+      ],
       "answer": 1
     },
     {
@@ -63,8 +92,9 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "Har du läst boken? Nej, inte ___. (ещё нет)" },
-      "answer": ["än"]
+      "prompt": { "sv": "Har du läst boken? Nej, inte ___." },
+      "answer": ["än"],
+      "hint": { "ru": "ещё нет", "en": "not yet" }
     },
     {
       "id": "order-1",
@@ -80,9 +110,9 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь паттерн эллипсиса с примером", "en": "Match the ellipsis pattern with its example" },
       "pairs": [
-        ["gemensamt subjekt", "Hon läste boken och tyckte om den."],
-        ["gemensamt verb", "Han är längre än hon."],
-        ["kort svar", "Vill du ha kaffe? Ja, gärna."]
+        ["gemensamt subjekt", { "ru": "Hon läste boken och tyckte om den.", "en": "Hon läste boken och tyckte om den." }],
+        ["gemensamt verb", { "ru": "Han är längre än hon.", "en": "Han är längre än hon." }],
+        ["kort svar", { "ru": "Vill du ha kaffe? Ja, gärna.", "en": "Vill du ha kaffe? Ja, gärna." }]
       ]
     }
   ]

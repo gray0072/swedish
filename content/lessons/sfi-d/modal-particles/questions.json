@@ -25,9 +25,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Det är ___ söndag idag. (же)" },
+      "prompt": { "sv": "Det är ___ söndag idag." },
       "answer": ["ju"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "же", "en": "after all" }
     },
     {
       "id": "order-1",
@@ -43,10 +44,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь частицу с переводом", "en": "Match the particle with its translation" },
       "pairs": [
-        ["ju", "же, ведь"],
-        ["nog", "наверное"],
-        ["väl", "не так ли"],
-        ["faktiskt", "на самом деле"]
+        ["ju", { "ru": "же, ведь", "en": "after all, you know" }],
+        ["nog", { "ru": "наверное", "en": "probably" }],
+        ["väl", { "ru": "не так ли", "en": "isn't that so" }],
+        ["faktiskt", { "ru": "на самом деле", "en": "in fact, actually" }]
       ]
     },
     {

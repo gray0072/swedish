@@ -42,10 +42,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слово с переводом", "en": "Match the word with its translation" },
       "pairs": [
-        ["tvättstuga", "прачечная"],
-        ["trapphus", "подъезд"],
-        ["sopsortering", "сортировка мусора"],
-        ["tystnad", "тишина"]
+        ["tvättstuga", { "ru": "прачечная", "en": "laundry room" }],
+        ["trapphus", { "ru": "подъезд", "en": "stairwell" }],
+        ["sopsortering", { "ru": "сортировка мусора", "en": "waste sorting" }],
+        ["tystnad", { "ru": "тишина", "en": "quiet" }]
       ]
     },
     {
@@ -67,9 +67,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Vi ___ plast, papper och glas. (сортируем)" },
+      "prompt": { "sv": "Vi ___ plast, papper och glas." },
       "answer": ["sorterar"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "сортируем", "en": "we sort" }
     }
   ]
 }

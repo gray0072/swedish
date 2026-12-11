@@ -41,25 +41,26 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "___ ska komma senast klockan nio. (personen, нейтральный регистр)" },
+      "prompt": { "sv": "___ ska komma senast klockan nio." },
       "answer": ["Personen"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "personen, нейтральный регистр", "en": "personen, neutral register" }
     },
     {
       "id": "match-1",
       "type": "match",
       "prompt": { "ru": "Сопоставь слово с его регистром", "en": "Match the word with its register" },
       "pairs": [
-        ["vederbörande", "формальный"],
-        ["personen", "нейтральный"],
-        ["typen", "разговорный"],
-        ["erhålla", "формальный"]
+        ["vederbörande", { "ru": "формальный", "en": "formal" }],
+        ["personen", { "ru": "нейтральный", "en": "neutral" }],
+        ["typen", { "ru": "разговорный", "en": "colloquial" }],
+        ["erhålla", { "ru": "формальный", "en": "formal" }]
       ]
     },
     {
       "id": "mc-4",
       "type": "mc",
-      "prompt": { "ru": "Какой регистр подходит для заявления в организацию?", "en": "Which register fits an application to an organisation?" },
+      "prompt": { "ru": "Какой регистр подходит для заявления в организацию?", "en": "Which register fits an application to an organization?" },
       "choices": [
         { "ru": "Нейтральный, местами чуть формальный", "en": "Neutral, sometimes leaning slightly formal" },
         { "ru": "Полностью разговорный со сленгом", "en": "Fully colloquial with slang" },
@@ -89,9 +90,10 @@
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "Han ska ___ innan nio. (dyka upp, разговорный)" },
+      "prompt": { "sv": "Han ska ___ innan nio." },
       "answer": ["dyka upp"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "dyka upp, разговорный", "en": "dyka upp, colloquial" }
     }
   ]
 }

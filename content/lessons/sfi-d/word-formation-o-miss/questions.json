@@ -19,16 +19,22 @@
       "type": "mc",
       "difficulty": 2,
       "prompt": { "ru": "Что значит «missförstå»?", "en": "What does \"missförstå\" mean?" },
-      "choices": ["Неправильно понять", "Правильно понять", "Забыть", "Согласиться"],
+      "choices": [
+        { "ru": "Неправильно понять", "en": "To misunderstand" },
+        { "ru": "Правильно понять", "en": "To understand correctly" },
+        { "ru": "Забыть", "en": "To forget" },
+        { "ru": "Согласиться", "en": "To agree" }
+      ],
       "answer": 0
     },
     {
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Det är ___ att hinna dit i tid. (невозможно)" },
+      "prompt": { "sv": "Det är ___ att hinna dit i tid." },
       "answer": ["omöjligt"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "невозможно", "en": "impossible" }
     },
     {
       "id": "order-1",
@@ -44,10 +50,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слово с переводом", "en": "Match the word with its translation" },
       "pairs": [
-        ["omöjlig", "невозможный"],
-        ["otrevlig", "неприятный"],
-        ["ovanlig", "необычный"],
-        ["misstag", "ошибка"]
+        ["omöjlig", { "ru": "невозможный", "en": "impossible" }],
+        ["otrevlig", { "ru": "неприятный", "en": "unpleasant" }],
+        ["ovanlig", { "ru": "необычный", "en": "unusual" }],
+        ["misstag", { "ru": "ошибка", "en": "mistake" }]
       ]
     },
     {

@@ -143,10 +143,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь глагол с оттенком его значения", "en": "Match the verb with its shade of meaning" },
       "pairs": [
-        ["påstå", "skeptical claim"],
-        ["hävda", "confident assertion"],
-        ["tycka", "subjective opinion"],
-        ["mena", "argue/mean"]
+        ["påstå", { "ru": "skeptical claim", "en": "skeptical claim" }],
+        ["hävda", { "ru": "confident assertion", "en": "confident assertion" }],
+        ["tycka", { "ru": "subjective opinion", "en": "subjective opinion" }],
+        ["mena", { "ru": "argue/mean", "en": "argue/mean" }]
       ]
     }
   ]

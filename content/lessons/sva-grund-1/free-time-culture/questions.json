@@ -31,10 +31,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь слово с переводом", "en": "Match the word with its translation" },
       "pairs": [
-        ["film", "фильм"],
-        ["bok", "книга"],
-        ["bibliotek", "библиотека"],
-        ["biograf", "кинотеатр"]
+        ["film", { "ru": "фильм", "en": "movie, film" }],
+        ["bok", { "ru": "книга", "en": "book" }],
+        ["bibliotek", { "ru": "библиотека", "en": "library" }],
+        ["biograf", { "ru": "кинотеатр", "en": "movie theater" }]
       ]
     },
     {
@@ -59,17 +59,19 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag såg en film som ___ om en familj i Sverige. (была о)" },
+      "prompt": { "sv": "Jag såg en film som ___ om en familj i Sverige." },
       "answer": ["handlade"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "была о", "en": "was about" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "Jag ___ en bok på biblioteket. (взял/взяла)" },
+      "prompt": { "sv": "Jag ___ en bok på biblioteket." },
       "answer": ["lånade"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "взял/взяла", "en": "borrowed" }
     },
     {
       "id": "mc-1",

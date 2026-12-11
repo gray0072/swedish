@@ -60,11 +60,11 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь союз с переводом", "en": "Match the conjunction with its meaning" },
       "pairs": [
-        ["och", "и"],
-        ["men", "но"],
-        ["eller", "или"],
-        ["för", "потому что"],
-        ["så", "поэтому"]
+        ["och", { "ru": "и", "en": "and" }],
+        ["men", { "ru": "но", "en": "but" }],
+        ["eller", { "ru": "или", "en": "or" }],
+        ["för", { "ru": "потому что", "en": "because" }],
+        ["så", { "ru": "поэтому", "en": "so" }]
       ]
     },
     {

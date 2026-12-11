@@ -25,16 +25,16 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "___ hus är stort. (его)" },
+      "prompt": { "sv": "___ hus är stort." },
       "answer": ["Hans"],
       "acceptAlso": ["hans"],
-      "hint": { "ru": "не меняется по роду", "en": "does not change by gender" }
+      "hint": { "ru": "не меняется по роду (его)", "en": "does not change by gender (his)" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "___ barn är glada. (их)" },
+      "prompt": { "sv": "___ barn är glada." },
       "answer": ["Deras"],
       "acceptAlso": ["deras"],
       "hint": { "ru": "их", "en": "their" }
@@ -63,10 +63,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь местоимение с переводом", "en": "Match the pronoun with its meaning" },
       "pairs": [
-        ["hans", "его"],
-        ["hennes", "её"],
-        ["deras", "их"],
-        ["vår", "наш"]
+        ["hans", { "ru": "его", "en": "his" }],
+        ["hennes", { "ru": "её", "en": "her" }],
+        ["deras", { "ru": "их", "en": "their" }],
+        ["vår", { "ru": "наш", "en": "our" }]
       ]
     },
     {

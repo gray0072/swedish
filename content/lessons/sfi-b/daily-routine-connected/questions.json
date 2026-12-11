@@ -37,10 +37,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слова-связки с переводом", "en": "Match the connectors with their translation" },
       "pairs": [
-        ["sedan", "потом"],
-        ["innan", "перед тем как"],
-        ["medan", "пока"],
-        ["till slut", "в конце концов"]
+        ["sedan", { "ru": "потом", "en": "then, afterwards" }],
+        ["innan", { "ru": "перед тем как", "en": "before" }],
+        ["medan", { "ru": "пока", "en": "while" }],
+        ["till slut", { "ru": "в конце концов", "en": "in the end" }]
       ]
     },
     {
@@ -65,7 +65,7 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag duschar ___ jag äter frukost. (перед тем как)" },
+      "prompt": { "sv": "Jag duschar ___ jag äter frukost." },
       "answer": ["innan"],
       "acceptAlso": ["Innan"],
       "hint": { "ru": "перед тем как", "en": "before" }

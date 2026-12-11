@@ -47,10 +47,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слово с переводом", "en": "Match the word with its translation" },
       "pairs": [
-        ["personnummer", "личный номер"],
-        ["id-kort", "удостоверение личности"],
-        ["pass", "паспорт"],
-        ["medborgarskap", "гражданство"]
+        ["personnummer", { "ru": "личный номер", "en": "personal identity number" }],
+        ["id-kort", { "ru": "удостоверение личности", "en": "ID card" }],
+        ["pass", { "ru": "паспорт", "en": "passport" }],
+        ["medborgarskap", { "ru": "гражданство", "en": "citizenship" }]
       ]
     },
     {
@@ -72,9 +72,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Du måste ___ din identitet med pass eller id-kort. (подтвердить)" },
+      "prompt": { "sv": "Du måste ___ din identitet med pass eller id-kort." },
       "answer": ["styrka"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "подтвердить", "en": "verify" }
     }
   ]
 }

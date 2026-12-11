@@ -8,7 +8,11 @@
       "id": "mc-1",
       "type": "mc",
       "prompt": { "ru": "Что происходит с безработицей во время «högkonjunktur»?", "en": "What happens to unemployment during a \"högkonjunktur\"?" },
-      "choices": ["она обычно снижается / it usually falls", "она обычно растёт / it usually rises", "она не меняется / it doesn't change"],
+      "choices": [
+        { "ru": "она обычно снижается / it usually falls", "en": "it usually falls" },
+        { "ru": "она обычно растёт / it usually rises", "en": "it usually rises" },
+        { "ru": "она не меняется / it doesn't change", "en": "it doesn't change" }
+      ],
       "answer": 0
     },
     {
@@ -25,8 +29,15 @@
     {
       "id": "mc-3",
       "type": "mc",
-      "prompt": { "ru": "Что обычно происходит с köpkraft, когда инфляция высокая?", "en": "What usually happens to purchasing power when inflation is high?" },
-      "choices": ["Она снижается / it decreases", "Она увеличивается / it increases", "Она удваивается / it doubles"],
+      "prompt": {
+        "ru": "Что обычно происходит с köpkraft, когда инфляция высокая?",
+        "en": "What usually happens to purchasing power when inflation is high?"
+      },
+      "choices": [
+        { "ru": "Она снижается / it decreases", "en": "it decreases" },
+        { "ru": "Она увеличивается / it increases", "en": "it increases" },
+        { "ru": "Она удваивается / it doubles", "en": "it doubles" }
+      ],
       "answer": 0
     },
     {
@@ -74,10 +85,10 @@
       "type": "match",
       "prompt": { "ru": "Сопоставь слово с переводом", "en": "Match the word with its translation" },
       "pairs": [
-        ["konjunktur", "конъюнктура, экономический цикл / the business cycle"],
-        ["branschtrend", "отраслевой тренд / industry trend"],
-        ["levnadskostnad", "стоимость жизни / cost of living"],
-        ["prognos", "прогноз / forecast"]
+        ["konjunktur", { "ru": "конъюнктура, экономический цикл / the business cycle", "en": "the business cycle" }],
+        ["branschtrend", { "ru": "отраслевой тренд / industry trend", "en": "industry trend" }],
+        ["levnadskostnad", { "ru": "стоимость жизни / cost of living", "en": "cost of living" }],
+        ["prognos", { "ru": "прогноз / forecast", "en": "forecast" }]
       ]
     },
     {

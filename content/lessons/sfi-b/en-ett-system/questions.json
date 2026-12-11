@@ -9,30 +9,34 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "en bil -> ___ (определённая форма)" },
+      "prompt": { "sv": "en bil -> ___" },
       "answer": ["bilen"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "определённая форма", "en": "definite form" }
     },
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "ett hus -> ___ (определённая форма)" },
+      "prompt": { "sv": "ett hus -> ___" },
       "answer": ["huset"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "определённая форма", "en": "definite form" }
     },
     {
       "id": "gap-3",
       "type": "gap",
-      "prompt": { "sv": "en flicka -> ___ (определённая форма)" },
+      "prompt": { "sv": "en flicka -> ___" },
       "answer": ["flickan"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "определённая форма", "en": "definite form" }
     },
     {
       "id": "gap-4",
       "type": "gap",
-      "prompt": { "sv": "ett äpple -> ___ (определённая форма)" },
+      "prompt": { "sv": "ett äpple -> ___" },
       "answer": ["äpplet"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "определённая форма", "en": "definite form" }
     },
     {
       "id": "tf-1",
@@ -78,10 +82,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь неопределённую и определённую форму", "en": "Match the indefinite and definite forms" },
       "pairs": [
-        ["en katt", "katten"],
-        ["ett barn", "barnet"],
-        ["en dag", "dagen"],
-        ["ett bord", "bordet"]
+        ["en katt", { "ru": "katten", "en": "katten" }],
+        ["ett barn", { "ru": "barnet", "en": "barnet" }],
+        ["en dag", { "ru": "dagen", "en": "dagen" }],
+        ["ett bord", { "ru": "bordet", "en": "bordet" }]
       ]
     }
   ]

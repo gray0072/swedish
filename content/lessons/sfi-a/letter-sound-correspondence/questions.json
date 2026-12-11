@@ -9,16 +9,18 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "Klockan är ___. (сейчас семь часов)" },
+      "prompt": { "sv": "Klockan är ___." },
       "answer": ["sju"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "сейчас семь часов", "en": "it is seven o'clock now" }
     },
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "Jag ___ bröd. (покупаю)" },
+      "prompt": { "sv": "Jag ___ bröd." },
       "answer": ["köper"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "покупаю", "en": "buy" }
     },
     {
       "id": "tf-1",
@@ -38,7 +40,12 @@
       "type": "mc",
       "difficulty": 2,
       "prompt": { "ru": "Какой звук слышен в начале слова «stjärna»?", "en": "Which sound do you hear at the start of \"stjärna\"?" },
-      "choices": ["Звук sj", "Звук tj", "Обычное «к»", "Обычное «г»"],
+      "choices": [
+        { "ru": "Звук sj", "en": "The sj-sound" },
+        { "ru": "Звук tj", "en": "The tj-sound" },
+        { "ru": "Обычное «к»", "en": "A regular \"k\"" },
+        { "ru": "Обычное «г»", "en": "A regular \"g\"" }
+      ],
       "answer": 0
     },
     {
@@ -46,7 +53,12 @@
       "type": "mc",
       "difficulty": 2,
       "prompt": { "ru": "Как звучит первая буква в слове «Göteborg»?", "en": "How does the first letter of \"Göteborg\" sound?" },
-      "choices": ["Как «г»", "Как «й»", "Как «х»", "Как «в»"],
+      "choices": [
+        { "ru": "Как «г»", "en": "Like \"g\"" },
+        { "ru": "Как «й»", "en": "Like \"y\"" },
+        { "ru": "Как «х»", "en": "Like \"h\"" },
+        { "ru": "Как «в»", "en": "Like \"v\"" }
+      ],
       "answer": 1
     },
     {
@@ -63,10 +75,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слово со звуком, с которого оно начинается", "en": "Match the word with the sound it starts with" },
       "pairs": [
-        ["sju", "звук sj"],
-        ["tjej", "звук tj"],
-        ["kök", "звук tj"],
-        ["ge", "звук й"]
+        ["sju", { "ru": "звук sj", "en": "sj-sound" }],
+        ["tjej", { "ru": "звук tj", "en": "tj-sound" }],
+        ["kök", { "ru": "звук tj", "en": "tj-sound" }],
+        ["ge", { "ru": "звук й", "en": "y-sound" }]
       ]
     }
   ]

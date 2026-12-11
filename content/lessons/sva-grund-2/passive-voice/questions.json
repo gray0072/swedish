@@ -34,32 +34,37 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "Den här boken ___ av en känd författare. (общее утверждение, -s-пассив, skriva)" },
-      "answer": ["skrivs"]
+      "prompt": { "sv": "Den här boken ___ av en känd författare." },
+      "answer": ["skrivs"],
+      "hint": { "ru": "общее утверждение, -s-пассив, skriva", "en": "general statement, s-passive, skriva" }
     },
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "Dörren ___ klockan arton igår. (bli-пассив, stänga, однократное событие)" },
-      "answer": ["blev stängd"]
+      "prompt": { "sv": "Dörren ___ klockan arton igår." },
+      "answer": ["blev stängd"],
+      "hint": { "ru": "bli-пассив, stänga, однократное событие", "en": "bli-passive, stänga, one-off event" }
     },
     {
       "id": "gap-3",
       "type": "gap",
-      "prompt": { "sv": "Boken ___ redan. (vara-пассив, skriva, результат)" },
-      "answer": ["är skriven"]
+      "prompt": { "sv": "Boken ___ redan." },
+      "answer": ["är skriven"],
+      "hint": { "ru": "vara-пассив, skriva, результат", "en": "vara-passive, skriva, result" }
     },
     {
       "id": "gap-4",
       "type": "gap",
-      "prompt": { "sv": "Huset ___ nu. (vara-пассив, bygga, ett-слово, состояние)" },
-      "answer": ["är byggt"]
+      "prompt": { "sv": "Huset ___ nu." },
+      "answer": ["är byggt"],
+      "hint": { "ru": "vara-пассив, bygga, ett-слово, состояние", "en": "vara-passive, bygga, ett-word, state" }
     },
     {
       "id": "gap-5",
       "type": "gap",
-      "prompt": { "sv": "Husen ___ förra året. (bli-пассив, bygga, множ. число, однократное событие)" },
-      "answer": ["blev byggda"]
+      "prompt": { "sv": "Husen ___ förra året." },
+      "answer": ["blev byggda"],
+      "hint": { "ru": "bli-пассив, bygga, множ. число, однократное событие", "en": "bli-passive, bygga, plural, one-off event" }
     },
     {
       "id": "tf-1",
@@ -113,9 +118,15 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь стратегию пассива с примером", "en": "Match the passive strategy with its example" },
       "pairs": [
-        ["-s (обычное действие)", "Butiken stängs klockan arton."],
-        ["bli (однократное событие)", "Butiken blev stängd igår."],
-        ["vara (состояние)", "Butiken är stängd nu."]
+        [
+          { "ru": "-s (обычное действие)", "en": "-s (ordinary action)" },
+          { "ru": "Butiken stängs klockan arton.", "en": "Butiken stängs klockan arton." }
+        ],
+        [
+          { "ru": "bli (однократное событие)", "en": "bli (one-off event)" },
+          { "ru": "Butiken blev stängd igår.", "en": "Butiken blev stängd igår." }
+        ],
+        [{ "ru": "vara (состояние)", "en": "vara (state)" }, { "ru": "Butiken är stängd nu.", "en": "Butiken är stängd nu." }]
       ]
     }
   ]

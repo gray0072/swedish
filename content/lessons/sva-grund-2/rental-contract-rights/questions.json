@@ -31,10 +31,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь понятия с переводом", "en": "Match the terms with their translation" },
       "pairs": [
-        ["hyresvärd", "арендодатель"],
-        ["hyresgäst", "наниматель"],
-        ["besittningsskydd", "защита от выселения"],
-        ["vräkning", "выселение"]
+        ["hyresvärd", { "ru": "арендодатель", "en": "landlord" }],
+        ["hyresgäst", { "ru": "наниматель", "en": "tenant" }],
+        ["besittningsskydd", { "ru": "защита от выселения", "en": "security of tenure" }],
+        ["vräkning", { "ru": "выселение", "en": "eviction" }]
       ]
     },
     {
@@ -43,10 +43,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь понятия с переводом", "en": "Match the terms with their translation" },
       "pairs": [
-        ["underhållsskyldighet", "обязанность по содержанию"],
-        ["ordningsregel", "правило проживания"],
-        ["hyresgästförening", "союз нанимателей"],
-        ["skälig hyra", "разумная арендная плата"]
+        ["underhållsskyldighet", { "ru": "обязанность по содержанию", "en": "duty to maintain" }],
+        ["ordningsregel", { "ru": "правило проживания", "en": "house rule" }],
+        ["hyresgästförening", { "ru": "союз нанимателей", "en": "tenants' association" }],
+        ["skälig hyra", { "ru": "разумная арендная плата", "en": "reasonable rent" }]
       ]
     },
     {
@@ -78,25 +78,28 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Grannarna anmälde upprepade ___. (нарушения спокойствия)" },
+      "prompt": { "sv": "Grannarna anmälde upprepade ___." },
       "answer": ["störningar"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "нарушения спокойствия", "en": "disturbances" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Du har rätt att betala en ___ hyra. (разумную)" },
+      "prompt": { "sv": "Du har rätt att betala en ___ hyra." },
       "answer": ["skälig"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "разумную", "en": "reasonable" }
     },
     {
       "id": "gap-3",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Anmäl felet så bokar hyresvärden en ___. (ремонт)" },
+      "prompt": { "sv": "Anmäl felet så bokar hyresvärden en ___." },
       "answer": ["reparation"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "ремонт", "en": "repair" }
     },
     {
       "id": "mc-1",
@@ -104,7 +107,7 @@
       "difficulty": 2,
       "prompt": {
         "ru": "Твой сосед много лет не платит за квартиру. Что может сделать арендодатель?",
-        "en": "Your neighbour hasn't paid rent for months. What can the landlord do?"
+        "en": "Your neighbor hasn't paid rent for months. What can the landlord do?"
       },
       "choices": ["Kräva förverkande av kontraktet", "Höja grannens lön", "Byta bostadsrätt mot hyresrätt", "Ringa Hyresnämnden för att fira"],
       "answer": 0

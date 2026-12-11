@@ -39,10 +39,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["ögonkontakt", "зрительный контакт"],
-        ["tempo", "темп"],
-        ["paus", "пауза"],
-        ["publikkontakt", "контакт с аудиторией"]
+        ["ögonkontakt", { "ru": "зрительный контакт", "en": "eye contact" }],
+        ["tempo", { "ru": "темп", "en": "pace" }],
+        ["paus", { "ru": "пауза", "en": "pause" }],
+        ["publikkontakt", { "ru": "контакт с аудиторией", "en": "audience rapport, contact with the audience" }]
       ]
     },
     {
@@ -51,10 +51,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["engagera", "вовлекать"],
-        ["improvisera", "импровизировать"],
-        ["avrunda", "завершать (презентацию)"],
-        ["retorisk fråga", "риторический вопрос"]
+        ["engagera", { "ru": "вовлекать", "en": "to engage" }],
+        ["improvisera", { "ru": "импровизировать", "en": "to improvise" }],
+        ["avrunda", { "ru": "завершать (презентацию)", "en": "to wrap up (a presentation)" }],
+        ["retorisk fråga", { "ru": "риторический вопрос", "en": "rhetorical question" }]
       ]
     },
     {
@@ -83,7 +83,7 @@
       "answer": false,
       "explanation": {
         "ru": "Наоборот, короткая пауза перед важным моментом помогает подчеркнуть мысль.",
-        "en": "On the contrary, a short pause before an important point helps to emphasise it."
+        "en": "On the contrary, a short pause before an important point helps to emphasize it."
       }
     },
     {
@@ -101,25 +101,28 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag försöker ___ istället för att bara läsa mina anteckningar. (поддерживать зрительный контакт)" },
+      "prompt": { "sv": "Jag försöker ___ istället för att bara läsa mina anteckningar." },
       "answer": ["hålla ögonkontakt"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "поддерживать зрительный контакт", "en": "to maintain eye contact" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "___ presentationen med en kort sammanfattning. (заверши, подведи итог)" },
+      "prompt": { "sv": "___ presentationen med en kort sammanfattning." },
       "answer": ["Avrunda"],
-      "acceptAlso": ["avrunda"]
+      "acceptAlso": ["avrunda"],
+      "hint": { "ru": "заверши, подведи итог", "en": "finish, sum up" }
     },
     {
       "id": "gap-3",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Det är en bra fråga som jag inte har ett enkelt svar ___. (на который)" },
+      "prompt": { "sv": "Det är en bra fråga som jag inte har ett enkelt svar ___." },
       "answer": ["på"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "на который", "en": "to which" }
     },
     {
       "id": "mc-1",
@@ -151,7 +154,12 @@
         "ru": "Зачем нужен риторический вопрос в начале презентации?",
         "en": "Why use a rhetorical question at the start of a presentation?"
       },
-      "choices": ["чтобы вовлечь аудиторию и заставить её задуматься", "чтобы проверить, внимательно ли слушает аудитория", "чтобы заполнить время и не готовить основную часть", "чтобы заранее услышать ответы слушателей"],
+      "choices": [
+        { "ru": "чтобы вовлечь аудиторию и заставить её задуматься", "en": "to engage the audience and make it think" },
+        { "ru": "чтобы проверить, внимательно ли слушает аудитория", "en": "to check whether the audience is listening carefully" },
+        { "ru": "чтобы заполнить время и не готовить основную часть", "en": "to fill time and not prepare the main part" },
+        { "ru": "чтобы заранее услышать ответы слушателей", "en": "to hear the listeners' answers in advance" }
+      ],
       "answer": 0
     }
   ]

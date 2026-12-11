@@ -8,63 +8,95 @@
       "id": "mc-1",
       "type": "mc",
       "difficulty": 1,
-      "prompt": { "ru": "«Om jag har tid ringer jag dig» — какой это тип условия?", "en": "\"Om jag har tid ringer jag dig\" — which type of conditional is this?" },
-      "choices": ["Реальное", "Ирреальное о настоящем", "Ирреальное о прошлом"],
+      "prompt": {
+        "ru": "«Om jag har tid ringer jag dig» — какой это тип условия?",
+        "en": "\"Om jag har tid ringer jag dig\" — which type of conditional is this?"
+      },
+      "choices": [
+        { "ru": "Реальное", "en": "Real" },
+        { "ru": "Ирреальное о настоящем", "en": "Unreal, present" },
+        { "ru": "Ирреальное о прошлом", "en": "Unreal, past" }
+      ],
       "answer": 0
     },
     {
       "id": "mc-2",
       "type": "mc",
       "difficulty": 2,
-      "prompt": { "ru": "«Om jag hade tid skulle jag ringa dig» — какой это тип условия?", "en": "\"Om jag hade tid skulle jag ringa dig\" — which type of conditional is this?" },
-      "choices": ["Реальное", "Ирреальное о настоящем", "Ирреальное о прошлом"],
+      "prompt": {
+        "ru": "«Om jag hade tid skulle jag ringa dig» — какой это тип условия?",
+        "en": "\"Om jag hade tid skulle jag ringa dig\" — which type of conditional is this?"
+      },
+      "choices": [
+        { "ru": "Реальное", "en": "Real" },
+        { "ru": "Ирреальное о настоящем", "en": "Unreal, present" },
+        { "ru": "Ирреальное о прошлом", "en": "Unreal, past" }
+      ],
       "answer": 1
     },
     {
       "id": "mc-3",
       "type": "mc",
       "difficulty": 2,
-      "prompt": { "ru": "«Om jag hade haft tid skulle jag ha ringt dig» — какой это тип условия?", "en": "\"Om jag hade haft tid skulle jag ha ringt dig\" — which type of conditional is this?" },
-      "choices": ["Реальное", "Ирреальное о настоящем", "Ирреальное о прошлом"],
+      "prompt": {
+        "ru": "«Om jag hade haft tid skulle jag ha ringt dig» — какой это тип условия?",
+        "en": "\"Om jag hade haft tid skulle jag ha ringt dig\" — which type of conditional is this?"
+      },
+      "choices": [
+        { "ru": "Реальное", "en": "Real" },
+        { "ru": "Ирреальное о настоящем", "en": "Unreal, present" },
+        { "ru": "Ирреальное о прошлом", "en": "Unreal, past" }
+      ],
       "answer": 2
     },
     {
       "id": "mc-4",
       "type": "mc",
       "difficulty": 2,
-      "prompt": { "ru": "Что берёт на себя роль союза «om», если его убрать?", "en": "What takes over the role of the conjunction \"om\" when it is dropped?" },
-      "choices": ["Инверсия глагола и подлежащего", "Двоеточие после первой части", "Союз «att» перед глаголом"],
+      "prompt": {
+        "ru": "Что берёт на себя роль союза «om», если его убрать?",
+        "en": "What takes over the role of the conjunction \"om\" when it is dropped?"
+      },
+      "choices": [
+        { "ru": "Инверсия глагола и подлежащего", "en": "Inversion of the verb and the subject" },
+        { "ru": "Двоеточие после первой части", "en": "A colon after the first part" },
+        { "ru": "Союз «att» перед глаголом", "en": "The conjunction \"att\" before the verb" }
+      ],
       "answer": 0
     },
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "Om jag hade haft tid, ___ jag ha ringt dig. (главная часть, ирреальное о прошлом)" },
-      "answer": ["skulle"]
+      "prompt": { "sv": "Om jag hade haft tid, ___ jag ha ringt dig." },
+      "answer": ["skulle"],
+      "hint": { "ru": "главная часть, ирреальное о прошлом", "en": "main clause, unreal past" }
     },
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "___ jag haft tid, skulle jag ha ringt dig. (без om, инверсия)" },
-      "answer": ["Hade"]
+      "prompt": { "sv": "___ jag haft tid, skulle jag ha ringt dig." },
+      "answer": ["Hade"],
+      "hint": { "ru": "без om, инверсия", "en": "without om, inversion" }
     },
     {
       "id": "gap-3",
       "type": "gap",
-      "prompt": { "sv": "___ jag dig, skulle jag tacka nej. (архаичная форма от vara)" },
-      "answer": ["Vore"]
+      "prompt": { "sv": "___ jag dig, skulle jag tacka nej." },
+      "answer": ["Vore"],
+      "hint": { "ru": "архаичная форма от vara", "en": "archaic form of vara" }
     },
     {
       "id": "gap-4",
       "type": "gap",
-      "prompt": { "sv": "Uppstår fel, ___ support. (реальное условие, без om, императив)" },
-      "answer": ["kontakta"]
+      "prompt": { "sv": "Uppstår fel, ___ support." },
+      "answer": ["kontakta"],
+      "hint": { "ru": "реальное условие, без om, императив", "en": "real condition, without om, imperative" }
     },
     {
       "id": "tf-1",
       "type": "true-false",
       "difficulty": 2,
-      "prompt": { "ru": "В ирреальном условии о настоящем придаточное стоит в претерите.", "en": "In the unreal-present conditional, the subordinate clause is in the past tense." },
+      "prompt": { "ru": "В ирреальном условии о настоящем придаточное стоит в претерите.", "en": "In the unreal-present conditional, the subordinate clause is in the preterite." },
       "answer": true
     },
     {
@@ -103,9 +135,9 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь тип условия с формой придаточного", "en": "Match the conditional type with the form of its subordinate clause" },
       "pairs": [
-        ["Реальное / Real", "презенс / present"],
-        ["Ирреальное о настоящем / Unreal, present", "претерит / past tense"],
-        ["Ирреальное о прошлом / Unreal, past", "плюсквамперфект / pluperfect"]
+        [{ "ru": "Реальное / Real", "en": "Real" }, { "ru": "презенс / present", "en": "present" }],
+        [{ "ru": "Ирреальное о настоящем / Unreal, present", "en": "Unreal, present" }, { "ru": "претерит / past tense", "en": "preterite" }],
+        [{ "ru": "Ирреальное о прошлом / Unreal, past", "en": "Unreal, past" }, { "ru": "плюсквамперфект / pluperfect", "en": "pluperfect" }]
       ]
     }
   ]

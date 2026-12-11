@@ -31,10 +31,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["arbetsgivare", "работодатель"],
-        ["arbetstagare", "работник"],
-        ["bransch", "отрасль"],
-        ["rekrytering", "наём"]
+        ["arbetsgivare", { "ru": "работодатель", "en": "employer" }],
+        ["arbetstagare", { "ru": "работник", "en": "employee" }],
+        ["bransch", { "ru": "отрасль", "en": "industry" }],
+        ["rekrytering", { "ru": "наём", "en": "recruitment" }]
       ]
     },
     {
@@ -43,10 +43,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["kvalifikation", "квалификация"],
-        ["kompetens", "компетенция, навыки"],
-        ["erfarenhet", "опыт"],
-        ["konkurrens", "конкуренция"]
+        ["kvalifikation", { "ru": "квалификация", "en": "qualification" }],
+        ["kompetens", { "ru": "компетенция, навыки", "en": "competence, skills" }],
+        ["erfarenhet", { "ru": "опыт", "en": "experience" }],
+        ["konkurrens", { "ru": "конкуренция", "en": "competition" }]
       ]
     },
     {
@@ -82,25 +82,28 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag läste en ___ på nätet igår. (объявление о вакансии)" },
+      "prompt": { "sv": "Jag läste en ___ på nätet igår." },
       "answer": ["jobbannons"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "объявление о вакансии", "en": "job ad" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Det är hård ___ om de lediga jobben. (конкуренция)" },
+      "prompt": { "sv": "Det är hård ___ om de lediga jobben." },
       "answer": ["konkurrens"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "конкуренция", "en": "competition" }
     },
     {
       "id": "gap-3",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "Företaget vill ___ fler ingenjörer. (нанять)" },
+      "prompt": { "sv": "Företaget vill ___ fler ingenjörer." },
       "answer": ["anställa"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "нанять", "en": "hire" }
     },
     {
       "id": "mc-1",

@@ -19,10 +19,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["föräldramöte", "родительское собрание"],
-        ["lärare", "учитель"],
-        ["rektor", "директор школы"],
-        ["betyg", "оценка"]
+        ["föräldramöte", { "ru": "родительское собрание", "en": "parents' meeting" }],
+        ["lärare", { "ru": "учитель", "en": "teacher" }],
+        ["rektor", { "ru": "директор школы", "en": "principal" }],
+        ["betyg", { "ru": "оценка", "en": "grade" }]
       ]
     },
     {
@@ -53,9 +53,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag måste ___ frånvaro för mitt barn idag. (сообщить)" },
+      "prompt": { "sv": "Jag måste ___ frånvaro för mitt barn idag." },
       "answer": ["anmäla"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "сообщить", "en": "report" }
     },
     {
       "id": "mc-1",

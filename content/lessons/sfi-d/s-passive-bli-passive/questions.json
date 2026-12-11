@@ -10,24 +10,38 @@
       "type": "mc",
       "difficulty": 1,
       "prompt": { "ru": "Какой пассив подходит для одного конкретного завершённого события?", "en": "Which passive fits a single, completed event?" },
-      "choices": ["Bli-пассив", "S-пассив", "Оба одинаково", "Ни один"],
+      "choices": [
+        { "ru": "Bli-пассив", "en": "Bli-passive" },
+        { "ru": "S-пассив", "en": "S-passive" },
+        { "ru": "Оба одинаково", "en": "Both equally" },
+        { "ru": "Ни один", "en": "Neither" }
+      ],
       "answer": 0
     },
     {
       "id": "mc-2",
       "type": "mc",
       "difficulty": 2,
-      "prompt": { "ru": "«Магазин открывается в десять каждый день» — какой пассив здесь уместен?", "en": "\"The shop opens at ten every day\" — which passive fits here?" },
-      "choices": ["Öppnas (s-пассив)", "Blev öppnad (bli-пассив)", "Har öppnat", "Ska öppna"],
+      "prompt": {
+        "ru": "«Магазин открывается в десять каждый день» — какой пассив здесь уместен?",
+        "en": "\"The shop opens at ten every day\" — which passive fits here?"
+      },
+      "choices": [
+        { "ru": "Öppnas (s-пассив)", "en": "Öppnas (s-passive)" },
+        { "ru": "Blev öppnad (bli-пассив)", "en": "Blev öppnad (bli-passive)" },
+        "Har öppnat",
+        "Ska öppna"
+      ],
       "answer": 0
     },
     {
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Hon ___ vald till ordförande igår. (bli, претерит)" },
+      "prompt": { "sv": "Hon ___ vald till ordförande igår." },
       "answer": ["blev"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "bli, претерит", "en": "bli, past tense" }
     },
     {
       "id": "order-1",
@@ -43,10 +57,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь форму с переводом", "en": "Match the form with its translation" },
       "pairs": [
-        ["öppnas", "открывается"],
-        ["stängas", "закрывается"],
-        ["renoveras", "ремонтируется"],
-        ["serveras", "подаётся"]
+        ["öppnas", { "ru": "открывается", "en": "opens, is opened" }],
+        ["stängas", { "ru": "закрывается", "en": "closes, is closed" }],
+        ["renoveras", { "ru": "ремонтируется", "en": "is being renovated" }],
+        ["serveras", { "ru": "подаётся", "en": "is served" }]
       ]
     },
     {

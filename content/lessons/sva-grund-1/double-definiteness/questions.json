@@ -36,22 +36,27 @@
       "id": "gap-4",
       "type": "gap",
       "difficulty": 3,
-      "prompt": { "sv": "Min stora ___ (stad, неопр. ед.ч.) är fin." },
+      "prompt": { "sv": "Min stora ___ är fin." },
       "answer": ["stad"],
       "acceptAlso": [],
       "explanation": {
         "ru": "После притяжательного местоимения существительное остаётся в неопределённой форме: не «staden».",
         "en": "After a possessive the noun stays in its indefinite form: not \"staden\"."
-      }
+      },
+      "hint": { "ru": "stad, неопр. ед.ч.", "en": "stad, indefinite singular" }
     },
     {
       "id": "gap-5",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Den gamla ___ (bil, опр. ед.ч.) är blå." },
+      "prompt": { "sv": "Den gamla ___ är blå." },
       "answer": ["bilen"],
       "acceptAlso": [],
-      "explanation": { "ru": "Существительное всё равно получает своё определённое окончание.", "en": "The noun still takes its own definite ending." }
+      "explanation": {
+        "ru": "Существительное всё равно получает своё определённое окончание.",
+        "en": "The noun still takes its own definite ending."
+      },
+      "hint": { "ru": "bil, опр. ед.ч.", "en": "bil, definite singular" }
     },
     {
       "id": "mc-1",
@@ -117,9 +122,9 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь род/число с артиклем", "en": "Match the gender/number with its article" },
       "pairs": [
-        ["en", "den"],
-        ["ett", "det"],
-        ["мн. число / plural", "de"]
+        ["en", { "ru": "den", "en": "den" }],
+        ["ett", { "ru": "det", "en": "det" }],
+        [{ "ru": "мн. число / plural", "en": "plural" }, { "ru": "de", "en": "de" }]
       ]
     },
     {

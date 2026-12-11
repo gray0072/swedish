@@ -47,10 +47,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слово с переводом", "en": "Match the word with its translation" },
       "pairs": [
-        ["deklaration", "налоговая декларация"],
-        ["avdrag", "вычет"],
-        ["inkomst", "доход"],
-        ["skatteåterbäring", "возврат налога"]
+        ["deklaration", { "ru": "налоговая декларация", "en": "tax declaration" }],
+        ["avdrag", { "ru": "вычет", "en": "deduction" }],
+        ["inkomst", { "ru": "доход", "en": "income" }],
+        ["skatteåterbäring", { "ru": "возврат налога", "en": "tax refund" }]
       ]
     },
     {
@@ -72,9 +72,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Sista ___ att deklarera är i maj. (день)" },
+      "prompt": { "sv": "Sista ___ att deklarera är i maj." },
       "answer": ["dag"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "день", "en": "day" }
     }
   ]
 }

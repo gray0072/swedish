@@ -208,7 +208,9 @@ The pool is **handwritten items + auto-generated items**. A 25-word vocab list e
     { "type": "article",         "from": "vocab", "filter": { "pos": "noun" } },
     { "type": "plural",          "from": "vocab", "filter": { "pos": "noun" } },
     { "type": "verb-form",       "from": "vocab", "filter": { "pos": "verb" },
-      "targets": ["present", "past", "supine"] }
+      "targets": ["present", "past", "supine"] },
+    { "type": "adjective-form",  "from": "vocab", "filter": { "pos": "adj" },
+      "targets": ["neuter", "plural"], "count": 4 }
   ],
   "items": [
     {
@@ -227,7 +229,7 @@ The pool is **handwritten items + auto-generated items**. A 25-word vocab list e
       "prompt": { "sv": "___ morgon! Hur mår du?" },
       "answer": ["God"],
       "acceptAlso": ["god"],
-      "hint": { "ru": "Пожелание перед словом «утро»." }
+      "hint": { "ru": "Пожелание перед словом «утро».", "en": "A greeting that goes before \"morning\"." }
     },
     {
       "id": "order-1",
@@ -239,11 +241,11 @@ The pool is **handwritten items + auto-generated items**. A 25-word vocab list e
     {
       "id": "match-1",
       "type": "match",
-      "prompt": { "ru": "Сопоставь приветствия с переводом." },
+      "prompt": { "ru": "Сопоставь приветствия с переводом.", "en": "Match the greetings with their translation." },
       "pairs": [
-        ["Hej då", "Пока"],
-        ["Vi ses", "Увидимся"],
-        ["God natt", "Спокойной ночи"]
+        ["Hej då", { "ru": "Пока", "en": "Bye" }],
+        ["Vi ses", { "ru": "Увидимся", "en": "See you" }],
+        ["God natt", { "ru": "Спокойной ночи", "en": "Good night" }]
       ]
     },
     {
@@ -291,12 +293,33 @@ namespaces it as `<level>/<slug>/<local>` (`sfi-a/greetings/mc-1`), and generate
 get `<level>/<slug>/gen-<kind>-<vocab id>`. That full id is the only form the SRS deck and the
 save file see, so two lessons can never share a question id.
 
+**Which fields are Swedish and which follow the interface language.** The app has two interface
+languages (`en`, `ru`), and a question must be solvable in either.
+
+- **Swedish-only fields hold pure Swedish:** `prompt.sv` of a gap (`"Staden ___ jag bor är liten."`),
+  `answer`, `acceptAlso`, `audioText`, plain-string `choices` and `tokens`, and the left side of a match pair.
+  No Cyrillic in them — `npm run validate` fails on it.
+- **A grammar or meaning hint of a gap goes into `hint`** (`{ ru, en }`), never into `prompt.sv`
+  (`"hint": { "ru": "где", "en": "where" }`, `"hint": { "ru": "gammal, сравнит.", "en": "gammal, comparative" }`).
+  The hint is shown under the input in the interface language.
+- **Everything that is a translation is a `{ ru, en }` object:** a match pair's right side
+  (`["bil", { "ru": "машина", "en": "car" }]`; a pair that matches a description to a Swedish phrase puts the
+  object on the left), a translated option of `mc`/`listen` (`{ "ru": "…", "en": "…" }` next to plain Swedish
+  strings), an `order` token that is a label rather than Swedish. The renderer picks the interface language
+  and falls back to `ru` when `en` is missing.
+- **Backward compatibility.** The schema still parses the old forms — a pair `[sv, "русский текст"]` — so a
+  lesson not migrated yet, or a run saved in `sessionStorage` before the change, keeps working (the plain
+  string is shown as it is in both languages). The validator is stricter: a pair side that is a plain string
+  with Cyrillic, or any `ru` text of a hint, option, token or pair without an `en` counterpart, is an error,
+  and so are two right-hand sides that read the same in English but differ in Russian (or the other way
+  round, since grading compares by the Russian text). English in these fields is American.
+
 ## 5.6 Question types (v1)
 
 | Type | Interaction | Notes |
 |---|---|---|
 | `mc` | Single choice, 4 options | Keyboard `1`–`N` picks an option |
-| `multi` | Multiple correct choices | Partial credit allowed |
+| `multi` | Multiple correct choices | Partial credit allowed. **Not implemented** — `questionSchema` has no such type (listed in `TODO.md`) |
 | `type-answer` | Free text input | Normalised: trim, case-insensitive, `å ä ö` required, punctuation of every kind (typographic quotes and dashes included) ignored; a one-edit slip in a word of 5+ letters (or a missing å ä ö) that is not another real word shows "Almost — check the spelling", the correct spelling, and counts as correct with reduced XP (§6.5). An on-screen å ä ö row sits under the input |
 | `gap` | Fill the blank in a sentence | Supports multiple blanks |
 | `order` | Drag/click word chips into order | Critical for Swedish V2 word order |
@@ -307,6 +330,10 @@ save file see, so two lessons can never share a question id.
 | `verb-form` | Produce the present / past / supine / passive / imperative | Generated from verbs, by lesson scope (§5.5) |
 | `adjective-form` | Produce the neuter / plural / comparative / superlative | Generated from adjectives |
 | `true-false` | Statement validity | Cheap to author |
+
+`article`, `plural`, `verb-form` and `adjective-form` are generator kinds (§5.5), not stored question
+types: the questions they make are ordinary `mc` / `type-answer` ones. A `verb-form` generator without
+`targets` asks `present` `past` `supine`, an `adjective-form` one `neuter` `plural`.
 
 Every type implements one interface so the runner stays generic:
 

@@ -41,10 +41,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слово с переводом", "en": "Match the word with its translation" },
       "pairs": [
-        ["läxa", "домашнее задание"],
-        ["betyg", "оценка"],
-        ["mobbning", "буллинг"],
-        ["frånvaro", "отсутствие"]
+        ["läxa", { "ru": "домашнее задание", "en": "homework" }],
+        ["betyg", { "ru": "оценка", "en": "grade" }],
+        ["mobbning", { "ru": "буллинг", "en": "bullying" }],
+        ["frånvaro", { "ru": "отсутствие", "en": "absence" }]
       ]
     },
     {
@@ -66,9 +66,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag ___ tid med läraren för att prata om läxorna. (записался(лась))" },
+      "prompt": { "sv": "Jag ___ tid med läraren för att prata om läxorna." },
       "answer": ["bokade"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "записался(лась)", "en": "booked" }
     }
   ]
 }

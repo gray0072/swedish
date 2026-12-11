@@ -64,14 +64,16 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "Med hållbar utveckling ___ en utveckling som tillgodoser dagens behov utan att äventyra kommande generationers. (пассив от «mena»)" },
-      "answer": ["menas"]
+      "prompt": { "sv": "Med hållbar utveckling ___ en utveckling som tillgodoser dagens behov utan att äventyra kommande generationers." },
+      "answer": ["menas"],
+      "hint": { "ru": "пассив от «mena»", "en": "passive of \"mena\"" }
     },
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "Ett argument kan ___ som ett påstående som stöds av skäl. (пассив от «definiera»)" },
-      "answer": ["definieras"]
+      "prompt": { "sv": "Ett argument kan ___ som ett påstående som stöds av skäl." },
+      "answer": ["definieras"],
+      "hint": { "ru": "пассив от «definiera»", "en": "passive of \"definiera\"" }
     },
     {
       "id": "order-1",
@@ -87,9 +89,12 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь конструкцию с её функцией", "en": "Match the pattern with its function" },
       "pairs": [
-        ["X innebär att...", "объясняет, что подразумевает X / explains what X entails"],
-        ["Med X menas...", "формальное, пассивное определение / formal, passive-flavoured definition"],
-        ["X kan definieras som...", "формальное определение / a formal definition"]
+        ["X innebär att...", { "ru": "объясняет, что подразумевает X / explains what X entails", "en": "explains what X entails" }],
+        [
+          "Med X menas...",
+          { "ru": "формальное, пассивное определение / formal, passive-flavoured definition", "en": "formal, passive-flavored definition" }
+        ],
+        ["X kan definieras som...", { "ru": "формальное определение / a formal definition", "en": "a formal definition" }]
       ]
     }
   ]

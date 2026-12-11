@@ -10,7 +10,11 @@
       "type": "mc",
       "difficulty": 1,
       "prompt": { "ru": "Какое слово заполняет место подлежащего в «Det regnar»?", "en": "Which word fills the subject slot in \"Det regnar\"?" },
-      "choices": ["man", "det", "-s-пассив"],
+      "choices": [
+        "man",
+        "det",
+        { "ru": "-s-пассив", "en": "-s-passive" }
+      ],
       "answer": 1
     },
     {
@@ -41,27 +45,37 @@
       "id": "mc-4",
       "type": "mc",
       "difficulty": 2,
-      "prompt": { "ru": "Какая конструкция полностью убирает деятеля из фокуса, не намекая даже на «людей вообще»?", "en": "Which construction removes the agent from focus entirely, without even hinting at \"people in general\"?" },
-      "choices": ["man", "-s-пассив", "det (погода)"],
+      "prompt": {
+        "ru": "Какая конструкция полностью убирает деятеля из фокуса, не намекая даже на «людей вообще»?",
+        "en": "Which construction removes the agent from focus entirely, without even hinting at \"people in general\"?"
+      },
+      "choices": [
+        "man",
+        { "ru": "-s-пассив", "en": "-s-passive" },
+        { "ru": "det (погода)", "en": "det (weather)" }
+      ],
       "answer": 1
     },
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "___ finns inget kaffe kvar. (формальное подлежащее)" },
-      "answer": ["Det"]
+      "prompt": { "sv": "___ finns inget kaffe kvar." },
+      "answer": ["Det"],
+      "hint": { "ru": "формальное подлежащее", "en": "formal subject" }
     },
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "___ ska inte prata med munnen full. (обобщённое подлежащее)" },
-      "answer": ["Man"]
+      "prompt": { "sv": "___ ska inte prata med munnen full." },
+      "answer": ["Man"],
+      "hint": { "ru": "обобщённое подлежащее", "en": "generic subject" }
     },
     {
       "id": "gap-3",
       "type": "gap",
-      "prompt": { "sv": "___ dansas mycket på svenska fester. (формальное подлежащее + -s-пассив)" },
-      "answer": ["Det"]
+      "prompt": { "sv": "___ dansas mycket på svenska fester." },
+      "answer": ["Det"],
+      "hint": { "ru": "формальное подлежащее + -s-пассив", "en": "formal subject + -s-passive" }
     },
     {
       "id": "tf-1",
@@ -108,9 +122,12 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь конструкцию с её типичным применением", "en": "Match the construction with its typical use" },
       "pairs": [
-        ["det", "погода и существование / weather and existence"],
-        ["man", "обобщённый совет или правило / a generic piece of advice or rule"],
-        ["-s-пассив", "официальный текст, деятель не важен / official text, agent doesn't matter"]
+        ["det", { "ru": "погода и существование / weather and existence", "en": "weather and existence" }],
+        ["man", { "ru": "обобщённый совет или правило / a generic piece of advice or rule", "en": "a generic piece of advice or rule" }],
+        [
+          { "ru": "-s-пассив", "en": "-s-passive" },
+          { "ru": "официальный текст, деятель не важен / official text, agent doesn't matter", "en": "official text, agent doesn't matter" }
+        ]
       ]
     }
   ]

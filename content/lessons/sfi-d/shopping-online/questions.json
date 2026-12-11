@@ -42,10 +42,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слово с переводом", "en": "Match the word with its translation" },
       "pairs": [
-        ["beställning", "заказ"],
-        ["leverans", "доставка"],
-        ["paket", "посылка"],
-        ["fraktkostnad", "стоимость доставки"]
+        ["beställning", { "ru": "заказ", "en": "order" }],
+        ["leverans", { "ru": "доставка", "en": "delivery" }],
+        ["paket", { "ru": "посылка", "en": "package" }],
+        ["fraktkostnad", { "ru": "стоимость доставки", "en": "shipping cost" }]
       ]
     },
     {
@@ -67,9 +67,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag ___ en tröja på nätet igår. (заказал(а))" },
+      "prompt": { "sv": "Jag ___ en tröja på nätet igår." },
       "answer": ["beställde"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "заказал(а)", "en": "ordered" }
     }
   ]
 }

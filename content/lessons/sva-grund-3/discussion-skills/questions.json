@@ -70,17 +70,21 @@
       "type": "match",
       "prompt": { "ru": "Сопоставь фразу с её функцией", "en": "Match the phrase with its function" },
       "pairs": [
-        ["får jag lägga till något?", "вступление / joining in"],
-        ["jag ser det lite annorlunda", "возражение / objecting"],
-        ["jag håller med om att", "согласие / agreeing"],
-        ["om jag ska sammanfatta", "подведение итога / summing up"]
+        ["får jag lägga till något?", { "ru": "вступление / joining in", "en": "joining in" }],
+        ["jag ser det lite annorlunda", { "ru": "возражение / objecting", "en": "objecting" }],
+        ["jag håller med om att", { "ru": "согласие / agreeing", "en": "agreeing" }],
+        ["om jag ska sammanfatta", { "ru": "подведение итога / summing up", "en": "summing up" }]
       ]
     },
     {
       "id": "mc-4",
       "type": "mc",
       "prompt": { "ru": "Что означает «komma överens»?", "en": "What does \"komma överens\" mean?" },
-      "choices": ["прийти к согласию / to come to an agreement", "перебить / to interrupt", "добавить что-то / to add something"],
+      "choices": [
+        { "ru": "прийти к согласию / to come to an agreement", "en": "to reach agreement" },
+        { "ru": "перебить / to interrupt", "en": "to interrupt" },
+        { "ru": "добавить что-то / to add something", "en": "to add something" }
+      ],
       "answer": 0
     }
   ]

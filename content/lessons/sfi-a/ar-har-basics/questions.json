@@ -9,16 +9,18 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "Jag ___ trött. (я устал/устала)" },
+      "prompt": { "sv": "Jag ___ trött." },
       "answer": ["är"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "я устал/устала", "en": "I am tired" }
     },
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "Jag ___ två barn. (у меня есть)" },
+      "prompt": { "sv": "Jag ___ två barn." },
       "answer": ["har"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "у меня есть", "en": "I have" }
     },
     {
       "id": "tf-1",
@@ -46,7 +48,12 @@
       "type": "mc",
       "difficulty": 1,
       "prompt": { "ru": "Что означает «Jag har två barn»?", "en": "What does \"Jag har två barn\" mean?" },
-      "choices": ["У меня двое детей", "Мне два года", "У меня два дома", "Я живу два года"],
+      "choices": [
+        { "ru": "У меня двое детей", "en": "I have two children" },
+        { "ru": "Мне два года", "en": "I am two years old" },
+        { "ru": "У меня два дома", "en": "I have two houses" },
+        { "ru": "Я живу два года", "en": "I live for two years" }
+      ],
       "answer": 0
     },
     {
@@ -63,10 +70,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь фразу с переводом", "en": "Match the phrase with its translation" },
       "pairs": [
-        ["jag är trött", "я устал"],
-        ["jag har en bil", "у меня есть машина"],
-        ["har du barn?", "у тебя есть дети?"],
-        ["jag är från Sverige", "я из Швеции"]
+        ["jag är trött", { "ru": "я устал", "en": "I am tired" }],
+        ["jag har en bil", { "ru": "у меня есть машина", "en": "I have a car" }],
+        ["har du barn?", { "ru": "у тебя есть дети?", "en": "do you have children?" }],
+        ["jag är från Sverige", { "ru": "я из Швеции", "en": "I am from Sweden" }]
       ]
     }
   ]

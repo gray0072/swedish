@@ -16,7 +16,7 @@
       "id": "mc-2",
       "type": "mc",
       "difficulty": 2,
-      "prompt": { "ru": "Какая пара союзов усиливает второе качество как неожиданное дополнение?", "en": "Which pair of conjunctions emphasises the second quality as an extra, somewhat surprising addition?" },
+      "prompt": { "ru": "Какая пара союзов усиливает второе качество как неожиданное дополнение?", "en": "Which pair of conjunctions emphasizes the second quality as an extra, somewhat surprising addition?" },
       "choices": ["inte bara … utan också", "både … och", "varken … eller", "antingen … eller"],
       "answer": 0
     },
@@ -58,10 +58,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь парный союз с переводом", "en": "Match the paired conjunction with its translation" },
       "pairs": [
-        ["både … och", "both … and"],
-        ["varken … eller", "neither … nor"],
-        ["inte bara … utan också", "not only … but also"],
-        ["antingen … eller", "either … or"]
+        ["både … och", { "ru": "both … and", "en": "both … and" }],
+        ["varken … eller", { "ru": "neither … nor", "en": "neither … nor" }],
+        ["inte bara … utan också", { "ru": "not only … but also", "en": "not only … but also" }],
+        ["antingen … eller", { "ru": "either … or", "en": "either … or" }]
       ]
     },
     {

@@ -10,46 +10,83 @@
       "type": "mc",
       "difficulty": 1,
       "prompt": { "ru": "Для какой аудитории пишется научно-популярный текст?", "en": "Who is the audience for popular-science text?" },
-      "choices": ["Для юристов и чиновников, пишущих отчёты", "Для широкой публики без специальных знаний", "Для учёных, которые рецензируют статьи", "Для студентов, пишущих дипломную работу"],
+      "choices": [
+        { "ru": "Для юристов и чиновников, пишущих отчёты", "en": "For lawyers and officials who write reports" },
+        { "ru": "Для широкой публики без специальных знаний", "en": "For the general public without specialist knowledge" },
+        { "ru": "Для учёных, которые рецензируют статьи", "en": "For scientists who review articles" },
+        { "ru": "Для студентов, пишущих дипломную работу", "en": "For students writing a thesis" }
+      ],
       "answer": 1
     },
     {
       "id": "mc-2",
       "type": "mc",
       "difficulty": 2,
-      "prompt": { "ru": "«Forskare har sett att havsnivån stiger snabbare än väntat» — какая черта научпопа здесь видна?", "en": "\"Forskare har sett att havsnivån stiger snabbare än väntat\" — what popular-science trait is visible here?" },
-      "choices": ["Деятель («forskare») назван, использован глагол действия", "Деятель полностью скрыт", "Предложение максимально номинализировано", "Использован -s-пассив без агента"],
+      "prompt": {
+        "ru": "«Forskare har sett att havsnivån stiger snabbare än väntat» — какая черта научпопа здесь видна?",
+        "en": "\"Forskare har sett att havsnivån stiger snabbare än väntat\" — what popular-science trait is visible here?"
+      },
+      "choices": [
+        { "ru": "Деятель («forskare») назван, использован глагол действия", "en": "The actor (\"forskare\") is named, action verb used" },
+        { "ru": "Деятель полностью скрыт", "en": "The actor is completely hidden" },
+        { "ru": "Предложение максимально номинализировано", "en": "The sentence is maximally nominalized" },
+        { "ru": "Использован -s-пассив без агента", "en": "An -s-passive without an agent is used" }
+      ],
       "answer": 0
     },
     {
       "id": "mc-3",
       "type": "mc",
       "difficulty": 2,
-      "prompt": { "ru": "«Havsnivåhöjningen medför en ökad översvämningsrisk... vilket ska beaktas vid bygglovsprövning» — какой это стиль?", "en": "\"Havsnivåhöjningen medför en ökad översvämningsrisk... vilket ska beaktas vid bygglovsprövning\" — what style is this?" },
-      "choices": ["Лёгкий научно-популярный, для школьников", "Максимально номинализированный, ведомственный", "Разговорный, как в чате с друзьями", "Художественный, с образными метафорами"],
+      "prompt": {
+        "ru": "«Havsnivåhöjningen medför en ökad översvämningsrisk... vilket ska beaktas vid bygglovsprövning» — какой это стиль?",
+        "en": "\"Havsnivåhöjningen medför en ökad översvämningsrisk... vilket ska beaktas vid bygglovsprövning\" — what style is this?"
+      },
+      "choices": [
+        { "ru": "Лёгкий научно-популярный, для школьников", "en": "Light popular science, for schoolchildren" },
+        { "ru": "Максимально номинализированный, ведомственный", "en": "Maximally nominalized, official" },
+        { "ru": "Разговорный, как в чате с друзьями", "en": "Colloquial, like a chat with friends" },
+        { "ru": "Художественный, с образными метафорами", "en": "Literary, with figurative metaphors" }
+      ],
       "answer": 1
     },
     {
       "id": "mc-4",
       "type": "mc",
       "difficulty": 2,
-      "prompt": { "ru": "Чем предложения ведомственного текста отличаются от научпопа по длине и абстрактности?", "en": "How do official-text sentences differ from popular science in length and abstraction?" },
-      "choices": ["Они короче и конкретнее", "Они длиннее и более абстрактны", "Они одинаковы", "Ведомственный текст вообще не использует полные предложения"],
+      "prompt": {
+        "ru": "Чем предложения ведомственного текста отличаются от научпопа по длине и абстрактности?",
+        "en": "How do official-text sentences differ from popular science in length and abstraction?"
+      },
+      "choices": [
+        { "ru": "Они короче и конкретнее", "en": "They are shorter and more concrete" },
+        { "ru": "Они длиннее и более абстрактны", "en": "They are longer and more abstract" },
+        { "ru": "Они одинаковы", "en": "They are the same" },
+        { "ru": "Ведомственный текст вообще не использует полные предложения", "en": "Official text does not use full sentences at all" }
+      ],
       "answer": 1
     },
     {
       "id": "mc-5",
       "type": "mc",
       "difficulty": 3,
-      "prompt": { "ru": "Что делает ведомственный текст с действием «учитывать» в примере про bygglov?", "en": "What does the official text do to the action \"to take into account\" in the bygglov example?" },
-      "choices": ["Оставляет его глаголом с явным подлежащим", "Превращает в безличный пассив: ska beaktas", "Убирает полностью", "Заменяет причастным оборотом"],
+      "prompt": {
+        "ru": "Что делает ведомственный текст с действием «учитывать» в примере про bygglov?",
+        "en": "What does the official text do to the action \"to take into account\" in the bygglov example?"
+      },
+      "choices": [
+        { "ru": "Оставляет его глаголом с явным подлежащим", "en": "Leaves it as a verb with an explicit subject" },
+        { "ru": "Превращает в безличный пассив: ska beaktas", "en": "Turns it into an impersonal passive: ska beaktas" },
+        { "ru": "Убирает полностью", "en": "Removes it entirely" },
+        { "ru": "Заменяет причастным оборотом", "en": "Replaces it with a participial phrase" }
+      ],
       "answer": 1
     },
     {
       "id": "tf-1",
       "type": "true-false",
       "difficulty": 1,
-      "prompt": { "ru": "Научпоп обычно смешивает умеренную номинализацию с глаголами и конкретными примерами.", "en": "Popular science usually mixes moderate nominalisation with verbs and concrete examples." },
+      "prompt": { "ru": "Научпоп обычно смешивает умеренную номинализацию с глаголами и конкретными примерами.", "en": "Popular science usually mixes moderate nominalization with verbs and concrete examples." },
       "answer": true
     },
     {
@@ -58,7 +95,7 @@
       "difficulty": 2,
       "prompt": { "ru": "Ведомственный текст обычно называет конкретного человека, который выполняет действие.", "en": "Official text usually names the specific person who performs the action." },
       "answer": false,
-      "explanation": { "ru": "Наоборот: деятель почти всегда скрыт за номинализацией или безличным пассивом.", "en": "The opposite: the agent is almost always hidden behind a nominalisation or an impersonal passive." }
+      "explanation": { "ru": "Наоборот: деятель почти всегда скрыт за номинализацией или безличным пассивом.", "en": "The opposite: the agent is almost always hidden behind a nominalization or an impersonal passive." }
     },
     {
       "id": "tf-3",
@@ -70,20 +107,23 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "Studien visar att luftföroreningar ___ risken för hjärt-kärlsjukdomar. (глагол «повышать»)" },
-      "answer": ["ökar"]
+      "prompt": { "sv": "Studien visar att luftföroreningar ___ risken för hjärt-kärlsjukdomar." },
+      "answer": ["ökar"],
+      "hint": { "ru": "глагол «повышать»", "en": "verb \"to increase\"" }
     },
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "Exponering för luftföroreningar ___ en riskfaktor. (глагол «представлять собой»)" },
-      "answer": ["utgör"]
+      "prompt": { "sv": "Exponering för luftföroreningar ___ en riskfaktor." },
+      "answer": ["utgör"],
+      "hint": { "ru": "глагол «представлять собой»", "en": "verb \"to constitute\"" }
     },
     {
       "id": "gap-3",
       "type": "gap",
-      "prompt": { "sv": "Detta ska ___ vid bygglovsprövning. (пассивный инфинитив от beakta)" },
-      "answer": ["beaktas"]
+      "prompt": { "sv": "Detta ska ___ vid bygglovsprövning." },
+      "answer": ["beaktas"],
+      "hint": { "ru": "пассивный инфинитив от beakta", "en": "passive infinitive of beakta" }
     },
     {
       "id": "order-1",
@@ -99,8 +139,14 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь черту стиля с жанром", "en": "Match the stylistic trait with its genre" },
       "pairs": [
-        ["деятель назван, предложения короче / agent named, shorter sentences", "научпоп / popular science"],
-        ["деятель скрыт, максимальная номинализация / agent hidden, maximal nominalisation", "ведомственный текст / official text"]
+        [
+          { "ru": "деятель назван, предложения короче / agent named, shorter sentences", "en": "agent named, shorter sentences" },
+          { "ru": "научпоп / popular science", "en": "popular science" }
+        ],
+        [
+          { "ru": "деятель скрыт, максимальная номинализация / agent hidden, maximal nominalisation", "en": "agent hidden, maximal nominalization" },
+          { "ru": "ведомственный текст / official text", "en": "official text" }
+        ]
       ]
     }
   ]

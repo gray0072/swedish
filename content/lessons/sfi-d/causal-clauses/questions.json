@@ -25,9 +25,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Tåget var försenat ___ snön. (из-за)" },
+      "prompt": { "sv": "Tåget var försenat ___ snön." },
       "answer": ["på grund av"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "из-за", "en": "because of" }
     },
     {
       "id": "order-1",
@@ -43,10 +44,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слово с переводом", "en": "Match the word with its translation" },
       "pairs": [
-        ["orsak", "причина"],
-        ["försenad", "задержавшийся"],
-        ["bero på", "быть вызванным"],
-        ["därför", "поэтому"]
+        ["orsak", { "ru": "причина", "en": "cause, reason" }],
+        ["försenad", { "ru": "задержавшийся", "en": "delayed" }],
+        ["bero på", { "ru": "быть вызванным", "en": "to be due to" }],
+        ["därför", { "ru": "поэтому", "en": "therefore" }]
       ]
     },
     {

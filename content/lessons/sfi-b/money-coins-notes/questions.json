@@ -31,10 +31,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["mynt", "монета"],
-        ["sedel", "купюра"],
-        ["plånbok", "кошелёк"],
-        ["rabatt", "скидка"]
+        ["mynt", { "ru": "монета", "en": "coin" }],
+        ["sedel", { "ru": "купюра", "en": "banknote" }],
+        ["plånbok", { "ru": "кошелёк", "en": "wallet" }],
+        ["rabatt", { "ru": "скидка", "en": "discount" }]
       ]
     },
     {
@@ -69,21 +69,23 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "Kan jag betala ___? (наличными / in cash)" },
+      "prompt": { "sv": "Kan jag betala ___?" },
       "answer": ["kontant"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "наличными", "en": "in cash" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag vill ___ pengar av min bror. (занять / to borrow)" },
+      "prompt": { "sv": "Jag vill ___ pengar av min bror." },
       "answer": ["låna"],
       "acceptAlso": [],
       "explanation": {
         "ru": "«Låna av» кого-то значит занять у кого-то; «låna till» кому-то значит одолжить кому-то.",
         "en": "\"Låna av\" someone means to borrow from them; \"låna till\" someone means to lend to them."
-      }
+      },
+      "hint": { "ru": "занять", "en": "to borrow" }
     },
     {
       "id": "mc-1",

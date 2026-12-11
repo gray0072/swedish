@@ -56,12 +56,15 @@
       "id": "match-1",
       "type": "match",
       "difficulty": 2,
-      "prompt": { "ru": "Сопоставь слово с его редуцированным произношением в речи", "en": "Match the word with its reduced pronunciation in speech" },
+      "prompt": {
+        "ru": "Сопоставь слово с его редуцированным произношением в речи",
+        "en": "Match the word with its reduced pronunciation in speech"
+      },
       "pairs": [
-        ["och", "å"],
-        ["det/de", "dom/de"],
-        ["har (после подлежащего)", "'ar"],
-        ["sedan", "sen"]
+        ["och", { "ru": "å", "en": "å" }],
+        ["det/de", { "ru": "dom/de", "en": "dom/de" }],
+        [{ "ru": "har (после подлежащего)", "en": "har (after the subject)" }, { "ru": "'ar", "en": "'ar" }],
+        ["sedan", { "ru": "sen", "en": "sen" }]
       ]
     },
     {

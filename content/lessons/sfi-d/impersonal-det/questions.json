@@ -48,10 +48,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь фразу с переводом", "en": "Match the phrase with its translation" },
       "pairs": [
-        ["det regnar", "идёт дождь"],
-        ["det snöar", "идёт снег"],
-        ["det sägs att", "говорят, что"],
-        ["det verkar som", "похоже, что"]
+        ["det regnar", { "ru": "идёт дождь", "en": "it's raining" }],
+        ["det snöar", { "ru": "идёт снег", "en": "it's snowing" }],
+        ["det sägs att", { "ru": "говорят, что", "en": "it's said that" }],
+        ["det verkar som", { "ru": "похоже, что", "en": "it seems that" }]
       ]
     },
     {

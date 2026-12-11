@@ -25,16 +25,18 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "___ heter Ali. (ты)" },
+      "prompt": { "sv": "___ heter Ali." },
       "answer": ["Du"],
-      "acceptAlso": ["du"]
+      "acceptAlso": ["du"],
+      "hint": { "ru": "ты", "en": "you" }
     },
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "Han ___ i Stockholm. (работает)" },
+      "prompt": { "sv": "Han ___ i Stockholm." },
       "answer": ["jobbar"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "работает", "en": "works" }
     },
     {
       "id": "mc-1",
@@ -42,10 +44,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Какой порядок слов в шведском простом предложении?", "en": "What is the word order in a simple Swedish sentence?" },
       "choices": [
-        "кто → слово-действие → всё остальное",
-        "слово-действие → кто → всё остальное",
-        "всё остальное → кто → слово-действие",
-        "порядок совсем свободный"
+        { "ru": "кто → слово-действие → всё остальное", "en": "who → action word → the rest" },
+        { "ru": "слово-действие → кто → всё остальное", "en": "action word → who → the rest" },
+        { "ru": "всё остальное → кто → слово-действие", "en": "the rest → who → action word" },
+        { "ru": "порядок совсем свободный", "en": "the order is completely free" }
       ],
       "answer": 0
     },
@@ -76,10 +78,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь начало и продолжение предложения", "en": "Match the start and the end of the sentence" },
       "pairs": [
-        ["Jag bor", "i Malmö"],
-        ["Du heter", "Ali"],
-        ["Vi talar", "svenska"],
-        ["Han dricker", "kaffe"]
+        ["Jag bor", { "ru": "i Malmö", "en": "i Malmö" }],
+        ["Du heter", { "ru": "Ali", "en": "Ali" }],
+        ["Vi talar", { "ru": "svenska", "en": "svenska" }],
+        ["Han dricker", { "ru": "kaffe", "en": "kaffe" }]
       ]
     }
   ]

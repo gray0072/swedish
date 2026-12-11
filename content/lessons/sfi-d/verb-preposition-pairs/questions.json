@@ -25,9 +25,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Kursen ___ av tio lektioner. (состоит)" },
+      "prompt": { "sv": "Kursen ___ av tio lektioner." },
       "answer": ["består"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "состоит", "en": "consists" }
     },
     {
       "id": "order-1",
@@ -43,10 +44,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь глагол с предлогом", "en": "Match the verb with its preposition" },
       "pairs": [
-        ["tänka", "på"],
-        ["bestå", "av"],
-        ["handla", "om"],
-        ["leta", "efter"]
+        ["tänka", { "ru": "på", "en": "på" }],
+        ["bestå", { "ru": "av", "en": "av" }],
+        ["handla", { "ru": "om", "en": "om" }],
+        ["leta", { "ru": "efter", "en": "efter" }]
       ]
     },
     {

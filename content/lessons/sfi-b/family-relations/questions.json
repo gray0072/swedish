@@ -30,10 +30,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь родственников с переводом", "en": "Match the family words with their translation" },
       "pairs": [
-        ["svärmor", "свекровь / тёща"],
-        ["fästman", "жених"],
-        ["sambo", "сожитель"],
-        ["tvilling", "близнец"]
+        ["svärmor", { "ru": "свекровь / тёща", "en": "mother-in-law" }],
+        ["fästman", { "ru": "жених", "en": "fiancé" }],
+        ["sambo", { "ru": "сожитель", "en": "live-in partner" }],
+        ["tvilling", { "ru": "близнец", "en": "twin" }]
       ]
     },
     {
@@ -58,9 +58,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Min ___ kommer på middag ikväll. (свекровь)" },
+      "prompt": { "sv": "Min ___ kommer på middag ikväll." },
       "answer": ["svärmor"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "свекровь", "en": "mother-in-law" }
     },
     {
       "id": "mc-1",
@@ -77,11 +78,13 @@
       "id": "mc-2",
       "type": "mc",
       "difficulty": 1,
-      "prompt": {
-        "ru": "Подруга говорит: «Jag är gravid!» Что она сообщает?",
-        "en": "A friend says: \"Jag är gravid!\" What is she telling you?"
-      },
-      "choices": ["Она беременна", "Она вышла замуж", "Она развелась", "Она обручилась"],
+      "prompt": { "ru": "Подруга говорит: «Jag är gravid!» Что она сообщает?", "en": "A friend says: \"Jag är gravid!\" What is she telling you?" },
+      "choices": [
+        { "ru": "Она беременна", "en": "She is pregnant" },
+        { "ru": "Она вышла замуж", "en": "She got married" },
+        { "ru": "Она развелась", "en": "She got divorced" },
+        { "ru": "Она обручилась", "en": "She got engaged" }
+      ],
       "answer": 0
     }
   ]

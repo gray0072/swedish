@@ -57,19 +57,23 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "Han sa att han ___ läst boken. (плюсквамперфект вместо перфекта)" },
-      "answer": ["hade"]
+      "prompt": { "sv": "Han sa att han ___ läst boken." },
+      "answer": ["hade"],
+      "hint": { "ru": "плюсквамперфект вместо перфекта", "en": "pluperfect instead of perfect" }
     },
     {
       "id": "match-1",
       "type": "match",
       "difficulty": 2,
-      "prompt": { "ru": "Сопоставь форму прямой речи с формой в косвенной речи (после прошедшего сообщающего глагола)", "en": "Match the direct-speech form with its reported-speech form (after a past reporting verb)" },
+      "prompt": {
+        "ru": "Сопоставь форму прямой речи с формой в косвенной речи (после прошедшего сообщающего глагола)",
+        "en": "Match the direct-speech form with its reported-speech form (after a past reporting verb)"
+      },
       "pairs": [
-        ["är", "var"],
-        ["ska", "skulle"],
-        ["har läst", "hade läst"],
-        ["igår", "dagen innan"]
+        ["är", { "ru": "var", "en": "var" }],
+        ["ska", { "ru": "skulle", "en": "skulle" }],
+        ["har läst", { "ru": "hade läst", "en": "hade läst" }],
+        ["igår", { "ru": "dagen innan", "en": "dagen innan" }]
       ]
     }
   ]

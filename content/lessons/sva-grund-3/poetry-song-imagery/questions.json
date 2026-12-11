@@ -27,7 +27,11 @@
       "id": "mc-3",
       "type": "mc",
       "prompt": { "ru": "Что такое refräng?", "en": "What is a refräng?" },
-      "choices": ["часть песни, которая повторяется / a part of a song that repeats", "рифма в конце строки / a rhyme at the end of a line", "образный язык / figurative language"],
+      "choices": [
+        { "ru": "часть песни, которая повторяется / a part of a song that repeats", "en": "a part of a song that repeats" },
+        { "ru": "рифма в конце строки / a rhyme at the end of a line", "en": "a rhyme at the end of a line" },
+        { "ru": "образный язык / figurative language", "en": "figurative language" }
+      ],
       "answer": 0
     },
     {
@@ -71,17 +75,21 @@
       "type": "match",
       "prompt": { "ru": "Сопоставь термин со значением", "en": "Match the term with its meaning" },
       "pairs": [
-        ["dikt", "стихотворение / poem"],
-        ["rim", "рифма / rhyme"],
-        ["metafor", "метафора / metaphor"],
-        ["refräng", "припев / refrain"]
+        ["dikt", { "ru": "стихотворение / poem", "en": "poem" }],
+        ["rim", { "ru": "рифма / rhyme", "en": "rhyme" }],
+        ["metafor", { "ru": "метафора / metaphor", "en": "metaphor" }],
+        ["refräng", { "ru": "припев / refrain", "en": "refrain" }]
       ]
     },
     {
       "id": "mc-4",
       "type": "mc",
       "prompt": { "ru": "Что значит «tolka» в контексте стихов?", "en": "What does \"tolka\" mean in the context of poems?" },
-      "choices": ["интерпретировать / to interpret", "рифмовать / to rhyme", "публиковать / to publish"],
+      "choices": [
+        { "ru": "интерпретировать / to interpret", "en": "to interpret" },
+        { "ru": "рифмовать / to rhyme", "en": "to rhyme" },
+        { "ru": "публиковать / to publish", "en": "to publish" }
+      ],
       "answer": 0
     }
   ]

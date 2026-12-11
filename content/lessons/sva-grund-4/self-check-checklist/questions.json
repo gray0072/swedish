@@ -58,14 +58,16 @@
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "Jag såg en bil. ___ var röd. (правильная определённая форма от bil)" },
-      "answer": ["Bilen"]
+      "prompt": { "sv": "Jag såg en bil. ___ var röd." },
+      "answer": ["Bilen"],
+      "hint": { "ru": "правильная определённая форма от bil", "en": "the correct definite form of bil" }
     },
     {
       "id": "gap-3",
       "type": "gap",
-      "prompt": { "sv": "det stora ___ (определённая форма от hus)" },
-      "answer": ["huset"]
+      "prompt": { "sv": "det stora ___" },
+      "answer": ["huset"],
+      "hint": { "ru": "определённая форма от hus", "en": "definite form of hus" }
     },
     {
       "id": "tf-1",
@@ -110,10 +112,19 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь пункт чек-листа с тем, что он проверяет", "en": "Match the checklist item with what it checks" },
       "pairs": [
-        ["V2", "личный глагол на втором месте / finite verb in second position"],
-        ["Genus", "согласованный род существительного / consistent noun gender"],
-        ["Dubbel bestämdhet", "определённая форма и артикль, и существительного / definite article and definite noun form together"],
-        ["Sin vs hans/hennes", "совпадает ли обладатель с подлежащим / whether the owner matches the subject"]
+        ["V2", { "ru": "личный глагол на втором месте / finite verb in second position", "en": "finite verb in second position" }],
+        ["Genus", { "ru": "согласованный род существительного / consistent noun gender", "en": "consistent noun gender" }],
+        [
+          "Dubbel bestämdhet",
+          {
+            "ru": "определённая форма и артикль, и существительного / definite article and definite noun form together",
+            "en": "definite article and definite noun form together"
+          }
+        ],
+        [
+          "Sin vs hans/hennes",
+          { "ru": "совпадает ли обладатель с подлежащим / whether the owner matches the subject", "en": "whether the owner matches the subject" }
+        ]
       ]
     }
   ]

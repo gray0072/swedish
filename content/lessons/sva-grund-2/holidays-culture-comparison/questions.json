@@ -43,10 +43,10 @@
       "type": "match",
       "prompt": { "ru": "Сопоставь фразу с переводом", "en": "Match the phrase with its translation" },
       "pairs": [
-        ["skillnad", "отличие / difference"],
-        ["likhet", "сходство / similarity"],
-        ["generellt sett", "в целом / generally speaking"],
-        ["vara van vid", "быть привычным к / to be used to"]
+        ["skillnad", { "ru": "отличие / difference", "en": "difference" }],
+        ["likhet", { "ru": "сходство / similarity", "en": "similarity" }],
+        ["generellt sett", { "ru": "в целом / generally speaking", "en": "generally speaking" }],
+        ["vara van vid", { "ru": "быть привычным к / to be used to", "en": "to be used to" }]
       ]
     },
     {

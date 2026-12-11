@@ -30,9 +30,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag ___ vilja boka ett bord. (хотел(а) бы)" },
+      "prompt": { "sv": "Jag ___ vilja boka ett bord." },
       "answer": ["skulle"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "хотел(а) бы", "en": "would like" }
     },
     {
       "id": "order-1",
@@ -48,10 +49,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь фразу с переводом", "en": "Match the phrase with its translation" },
       "pairs": [
-        ["skulle vilja", "хотел(а) бы"],
-        ["skulle kunna", "мог(ла) бы"],
-        ["gärna", "охотно"],
-        ["önska", "желать"]
+        ["skulle vilja", { "ru": "хотел(а) бы", "en": "would like to" }],
+        ["skulle kunna", { "ru": "мог(ла) бы", "en": "could, would be able to" }],
+        ["gärna", { "ru": "охотно", "en": "gladly" }],
+        ["önska", { "ru": "желать", "en": "to wish" }]
       ]
     },
     {

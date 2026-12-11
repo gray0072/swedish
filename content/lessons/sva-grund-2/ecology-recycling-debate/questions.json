@@ -31,10 +31,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["återvinning", "переработка"],
-        ["källsortering", "сортировка мусора"],
-        ["pant", "залог"],
-        ["kompost", "компост"]
+        ["återvinning", { "ru": "переработка", "en": "recycling" }],
+        ["källsortering", { "ru": "сортировка мусора", "en": "waste sorting" }],
+        ["pant", { "ru": "залог", "en": "deposit" }],
+        ["kompost", { "ru": "компост", "en": "compost" }]
       ]
     },
     {
@@ -43,10 +43,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь фразы с переводом", "en": "Match the phrases with their translation" },
       "pairs": [
-        ["å ena sidan", "с одной стороны"],
-        ["å andra sidan", "с другой стороны"],
-        ["men samtidigt", "но в то же время"],
-        ["man skulle kunna invända att", "можно было бы возразить, что"]
+        ["å ena sidan", { "ru": "с одной стороны", "en": "on the one hand" }],
+        ["å andra sidan", { "ru": "с другой стороны", "en": "on the other hand" }],
+        ["men samtidigt", { "ru": "но в то же время", "en": "but at the same time" }],
+        ["man skulle kunna invända att", { "ru": "можно было бы возразить, что", "en": "one could object that" }]
       ]
     },
     {
@@ -78,9 +78,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Å ena sidan är källsortering bra för miljön, men ___ tar det tid att göra rätt. (с другой стороны)" },
+      "prompt": { "sv": "Å ena sidan är källsortering bra för miljön, men ___ tar det tid att göra rätt." },
       "answer": ["å andra sidan"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "с другой стороны", "en": "on the other hand" }
     },
     {
       "id": "mc-1",

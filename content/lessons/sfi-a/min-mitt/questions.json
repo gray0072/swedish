@@ -9,23 +9,26 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "___ mamma heter Eva. (моя)" },
+      "prompt": { "sv": "___ mamma heter Eva." },
       "answer": ["Min", "min"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "моя", "en": "my" }
     },
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "___ barn sover. (мой)" },
+      "prompt": { "sv": "___ barn sover." },
       "answer": ["Mitt", "mitt"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "мой", "en": "my" }
     },
     {
       "id": "gap-3",
       "type": "gap",
-      "prompt": { "sv": "___ böcker är nya. (мои)" },
+      "prompt": { "sv": "___ böcker är nya." },
       "answer": ["Mina", "mina"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "мои", "en": "my" }
     },
     {
       "id": "mc-1",
@@ -65,10 +68,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь слово с правильной формой «мой»", "en": "Match the word with the correct form of \"my\"" },
       "pairs": [
-        ["bil (en)", "min"],
-        ["hus (ett)", "mitt"],
-        ["böcker (pl)", "mina"],
-        ["bok (en)", "min"]
+        ["bil (en)", { "ru": "min", "en": "min" }],
+        ["hus (ett)", { "ru": "mitt", "en": "mitt" }],
+        ["böcker (pl)", { "ru": "mina", "en": "mina" }],
+        ["bok (en)", { "ru": "min", "en": "min" }]
       ]
     },
     {

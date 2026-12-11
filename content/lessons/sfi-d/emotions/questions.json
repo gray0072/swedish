@@ -31,10 +31,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь чувство с переводом", "en": "Match the emotion with its translation" },
       "pairs": [
-        ["glad", "радостный"],
-        ["ledsen", "грустный"],
-        ["arg", "злой"],
-        ["rädd", "испуганный"]
+        ["glad", { "ru": "радостный", "en": "happy" }],
+        ["ledsen", { "ru": "грустный", "en": "sad" }],
+        ["arg", { "ru": "злой", "en": "angry" }],
+        ["rädd", { "ru": "испуганный", "en": "scared, afraid" }]
       ]
     },
     {
@@ -59,9 +59,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Hon blev väldigt ___ av nyheten. (удивлённый)" },
+      "prompt": { "sv": "Hon blev väldigt ___ av nyheten." },
       "answer": ["förvånad"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "удивлённый", "en": "surprised" }
     },
     {
       "id": "mc-1",

@@ -59,10 +59,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь начало предложения с продолжением", "en": "Match the sentence opening with its continuation" },
       "pairs": [
-        ["På morgonen", "äter jag frukost."],
-        ["I Sverige", "talar man svenska."],
-        ["På vintern", "är det kallt och mörkt."],
-        ["I affären", "köper jag mjölk."]
+        ["På morgonen", { "ru": "äter jag frukost.", "en": "äter jag frukost." }],
+        ["I Sverige", { "ru": "talar man svenska.", "en": "talar man svenska." }],
+        ["På vintern", { "ru": "är det kallt och mörkt.", "en": "är det kallt och mörkt." }],
+        ["I affären", { "ru": "köper jag mjölk.", "en": "köper jag mjölk." }]
       ]
     },
     {

@@ -30,10 +30,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["fakta", "факт"],
-        ["åsikt", "мнение"],
-        ["bevis", "доказательство"],
-        ["påstående", "утверждение"]
+        ["fakta", { "ru": "факт", "en": "fact" }],
+        ["åsikt", { "ru": "мнение", "en": "opinion" }],
+        ["bevis", { "ru": "доказательство", "en": "evidence, proof" }],
+        ["påstående", { "ru": "утверждение", "en": "claim, statement" }]
       ]
     },
     {
@@ -42,10 +42,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["objektiv", "объективный"],
-        ["subjektiv", "субъективный"],
-        ["dra en slutsats", "делать вывод"],
-        ["styrka ett påstående", "подтвердить утверждение"]
+        ["objektiv", { "ru": "объективный", "en": "objective" }],
+        ["subjektiv", { "ru": "субъективный", "en": "subjective" }],
+        ["dra en slutsats", { "ru": "делать вывод", "en": "to draw a conclusion" }],
+        ["styrka ett påstående", { "ru": "подтвердить утверждение", "en": "to substantiate a claim" }]
       ]
     },
     {
@@ -67,7 +67,7 @@
       "answer": false,
       "explanation": {
         "ru": "«Uppenbarligen» часто выражает личную оценку автора, а не доказанный факт.",
-        "en": "\"Uppenbarligen\" often expresses the author's own judgement rather than a proven fact."
+        "en": "\"Uppenbarligen\" often expresses the author's own judgment rather than a proven fact."
       }
     },
     {
@@ -92,25 +92,28 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Kan du ___ det påståendet med en källa? (подтвердить)" },
+      "prompt": { "sv": "Kan du ___ det påståendet med en källa?" },
       "answer": ["styrka"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "подтвердить", "en": "substantiate" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Det finns inga ___ för det påståendet. (доказательства)" },
+      "prompt": { "sv": "Det finns inga ___ för det påståendet." },
       "answer": ["bevis"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "доказательства", "en": "evidence" }
     },
     {
       "id": "gap-3",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "Det här är bara min ___, inte ett faktum. (мнение)" },
+      "prompt": { "sv": "Det här är bara min ___, inte ett faktum." },
       "answer": ["åsikt"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "мнение", "en": "opinion" }
     },
     {
       "id": "mc-1",

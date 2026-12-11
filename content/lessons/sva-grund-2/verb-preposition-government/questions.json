@@ -62,10 +62,10 @@
       "type": "match",
       "prompt": { "ru": "Сопоставь глагол с предлогом", "en": "Match the verb with its preposition" },
       "pairs": [
-        ["tänka", "på"],
-        ["prata", "om"],
-        ["vänja sig", "vid"],
-        ["oroa sig", "för"]
+        ["tänka", { "ru": "på", "en": "på" }],
+        ["prata", { "ru": "om", "en": "om" }],
+        ["vänja sig", { "ru": "vid", "en": "vid" }],
+        ["oroa sig", { "ru": "för", "en": "för" }]
       ]
     },
     {

@@ -28,10 +28,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь часть тела с фразой «болит»", "en": "Match the body part with its \"it hurts\" phrase" },
       "pairs": [
-        ["huvud", "Jag har ont i huvudet."],
-        ["mage", "Jag har ont i magen."],
-        ["hals", "Jag har ont i halsen."],
-        ["rygg", "Jag har ont i ryggen."]
+        ["huvud", { "ru": "Jag har ont i huvudet.", "en": "Jag har ont i huvudet." }],
+        ["mage", { "ru": "Jag har ont i magen.", "en": "Jag har ont i magen." }],
+        ["hals", { "ru": "Jag har ont i halsen.", "en": "Jag har ont i halsen." }],
+        ["rygg", { "ru": "Jag har ont i ryggen.", "en": "Jag har ont i ryggen." }]
       ]
     },
     {

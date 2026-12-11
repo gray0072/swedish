@@ -25,19 +25,19 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Ett ___ hus. (большой)" },
+      "prompt": { "sv": "Ett ___ hus." },
       "answer": ["stort"],
       "acceptAlso": [],
-      "hint": { "ru": "stor + t с ett-словом", "en": "stor + t with an ett-word" }
+      "hint": { "ru": "stor + t с ett-словом (большой)", "en": "stor + t with an ett-word (big)" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "En ___ bil. (новый)" },
+      "prompt": { "sv": "En ___ bil." },
       "answer": ["ny"],
       "acceptAlso": [],
-      "hint": { "ru": "с en-словом — базовая форма", "en": "base form with an en-word" }
+      "hint": { "ru": "с en-словом — базовая форма (новый)", "en": "base form with an en-word (new)" }
     },
     {
       "id": "tf-1",
@@ -63,10 +63,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь базовую форму с ett-формой", "en": "Match the base form with its ett-form" },
       "pairs": [
-        ["stor", "stort"],
-        ["fin", "fint"],
-        ["ny", "nytt"],
-        ["gammal", "gammalt"]
+        ["stor", { "ru": "stort", "en": "stort" }],
+        ["fin", { "ru": "fint", "en": "fint" }],
+        ["ny", { "ru": "nytt", "en": "nytt" }],
+        ["gammal", { "ru": "gammalt", "en": "gammalt" }]
       ]
     },
     {

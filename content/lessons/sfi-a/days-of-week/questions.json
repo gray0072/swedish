@@ -22,10 +22,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь дни недели с переводом", "en": "Match the days with their translation" },
       "pairs": [
-        ["torsdag", "четверг"],
-        ["fredag", "пятница"],
-        ["lördag", "суббота"],
-        ["söndag", "воскресенье"]
+        ["torsdag", { "ru": "четверг", "en": "Thursday" }],
+        ["fredag", { "ru": "пятница", "en": "Friday" }],
+        ["lördag", { "ru": "суббота", "en": "Saturday" }],
+        ["söndag", { "ru": "воскресенье", "en": "Sunday" }]
       ]
     },
     {
@@ -49,9 +49,10 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "Vi ses på ___! (в пятницу)" },
+      "prompt": { "sv": "Vi ses på ___!" },
       "answer": ["fredag"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "в пятницу", "en": "on Friday" }
     },
     {
       "id": "mc-1",

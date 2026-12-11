@@ -25,7 +25,7 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag tror att hon ___ trött. (не... является/не устала)" },
+      "prompt": { "sv": "Jag tror att hon ___ trött." },
       "answer": ["inte är"],
       "acceptAlso": [],
       "hint": { "ru": "в придаточном inte стоит перед глаголом", "en": "in a subordinate clause inte goes before the verb" }
@@ -34,7 +34,7 @@
       "id": "gap-2",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "Jag vet ___. (не)" },
+      "prompt": { "sv": "Jag vet ___." },
       "answer": ["inte"],
       "acceptAlso": [],
       "hint": { "ru": "главное предложение: inte после глагола", "en": "main clause: inte after the verb" }
@@ -61,12 +61,15 @@
       "id": "match-1",
       "type": "match",
       "difficulty": 2,
-      "prompt": { "ru": "Сопоставь главные предложения с их придаточными продолжениями", "en": "Match the main clauses with their subordinate continuations" },
+      "prompt": {
+        "ru": "Сопоставь главные предложения с их придаточными продолжениями",
+        "en": "Match the main clauses with their subordinate continuations"
+      },
       "pairs": [
-        ["Anna säger", "att hon inte är hungrig"],
-        ["Erik och Sara tror", "att de inte hinner"],
-        ["Jag hoppas", "att jag inte blir sjuk"],
-        ["Vi vet", "att vi inte har tid"]
+        ["Anna säger", { "ru": "att hon inte är hungrig", "en": "att hon inte är hungrig" }],
+        ["Erik och Sara tror", { "ru": "att de inte hinner", "en": "att de inte hinner" }],
+        ["Jag hoppas", { "ru": "att jag inte blir sjuk", "en": "att jag inte blir sjuk" }],
+        ["Vi vet", { "ru": "att vi inte har tid", "en": "att vi inte har tid" }]
       ]
     },
     {

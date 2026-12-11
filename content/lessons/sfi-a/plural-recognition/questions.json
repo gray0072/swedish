@@ -58,10 +58,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь единственное число со множественным", "en": "Match the singular with its plural" },
       "pairs": [
-        ["bil", "bilar"],
-        ["hus", "hus"],
-        ["barn", "barn"],
-        ["bok", "böcker"]
+        ["bil", { "ru": "bilar", "en": "bilar" }],
+        ["hus", { "ru": "hus", "en": "hus" }],
+        ["barn", { "ru": "barn", "en": "barn" }],
+        ["bok", { "ru": "böcker", "en": "böcker" }]
       ]
     },
     {

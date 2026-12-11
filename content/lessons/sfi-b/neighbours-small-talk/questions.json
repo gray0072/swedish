@@ -31,10 +31,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь слова о доме и подъезде с переводом", "en": "Match the stairwell words with their translation" },
       "pairs": [
-        ["hiss", "лифт"],
-        ["portkod", "код от подъезда"],
-        ["brevlåda", "почтовый ящик"],
-        ["sopnedkast", "мусоропровод"]
+        ["hiss", { "ru": "лифт", "en": "elevator" }],
+        ["portkod", { "ru": "код от подъезда", "en": "door code, entry code" }],
+        ["brevlåda", { "ru": "почтовый ящик", "en": "mailbox" }],
+        ["sopnedkast", { "ru": "мусоропровод", "en": "trash chute" }]
       ]
     },
     {
@@ -63,17 +63,19 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Kan jag ___ lite socker? (одолжить)" },
+      "prompt": { "sv": "Kan jag ___ lite socker?" },
       "answer": ["låna"],
-      "acceptAlso": ["Låna"]
+      "acceptAlso": ["Låna"],
+      "hint": { "ru": "одолжить", "en": "borrow" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "Var snäll och var ___ efter klockan tio. (тихим/тихой)" },
+      "prompt": { "sv": "Var snäll och var ___ efter klockan tio." },
       "answer": ["tyst"],
-      "acceptAlso": ["Tyst"]
+      "acceptAlso": ["Tyst"],
+      "hint": { "ru": "тихим/тихой", "en": "quiet" }
     },
     {
       "id": "mc-1",

@@ -90,10 +90,10 @@
       "difficulty": 3,
       "prompt": { "ru": "Кто нужен в этой ситуации?", "en": "Which service does each situation need?" },
       "pairs": [
-        ["Det brinner!", "brandkår"],
-        ["Jag är sjuk.", "ambulans"],
-        ["Jag har tappat min telefon.", "polis"],
-        ["Jag behöver medicin.", "apotek"]
+        ["Det brinner!", { "ru": "brandkår", "en": "brandkår" }],
+        ["Jag är sjuk.", { "ru": "ambulans", "en": "ambulans" }],
+        ["Jag har tappat min telefon.", { "ru": "polis", "en": "polis" }],
+        ["Jag behöver medicin.", { "ru": "apotek", "en": "apotek" }]
       ]
     },
     {

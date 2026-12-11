@@ -17,25 +17,49 @@
       "id": "mc-2",
       "type": "mc",
       "difficulty": 1,
-      "prompt": { "ru": "Какое слово пишется с большой буквы?", "en": "Which word is capitalised?" },
-      "choices": ["svensk (прилагательное)", "svenska (язык)", "Sverige (страна)", "måndag (день недели)"],
+      "prompt": { "ru": "Какое слово пишется с большой буквы?", "en": "Which word is capitalized?" },
+      "choices": [
+        { "ru": "svensk (прилагательное)", "en": "svensk (adjective)" },
+        { "ru": "svenska (язык)", "en": "svenska (language)" },
+        { "ru": "Sverige (страна)", "en": "Sverige (country)" },
+        { "ru": "måndag (день недели)", "en": "måndag (day of the week)" }
+      ],
       "answer": 2,
-      "explanation": { "ru": "Sverige — имя собственное (название страны), поэтому с большой буквы. Остальные — нет.", "en": "Sverige is a proper noun (a country's name), so it's capitalised. The others are not." }
+      "explanation": {
+        "ru": "Sverige — имя собственное (название страны), поэтому с большой буквы. Остальные — нет.",
+        "en": "Sverige is a proper noun (a country's name), so it's capitalized. The others are not."
+      }
     },
     {
       "id": "mc-3",
       "type": "mc",
       "difficulty": 2,
-      "prompt": { "ru": "Нужна ли запятая перед «att» в «Jag tror att hon kommer»?", "en": "Is a comma needed before \"att\" in \"Jag tror att hon kommer\"?" },
-      "choices": ["Да, придаточное всегда отделяется запятой", "Нет, перед att запятая обычно не нужна", "Да, как и перед русским «что»", "Только если придаточное очень длинное"],
+      "prompt": {
+        "ru": "Нужна ли запятая перед «att» в «Jag tror att hon kommer»?",
+        "en": "Is a comma needed before \"att\" in \"Jag tror att hon kommer\"?"
+      },
+      "choices": [
+        { "ru": "Да, придаточное всегда отделяется запятой", "en": "Yes, a subordinate clause is always set off by a comma" },
+        { "ru": "Нет, перед att запятая обычно не нужна", "en": "No, a comma is usually not needed before att" },
+        { "ru": "Да, как и перед русским «что»", "en": "Yes, as before the Russian equivalent of \"that\"" },
+        { "ru": "Только если придаточное очень длинное", "en": "Only if the subordinate clause is very long" }
+      ],
       "answer": 1
     },
     {
       "id": "mc-4",
       "type": "mc",
       "difficulty": 2,
-      "prompt": { "ru": "Сколько мыслей должно быть в одном абзаце короткого текста?", "en": "How many ideas should one paragraph of a short text contain?" },
-      "choices": ["Столько, сколько поместится", "Одна", "Минимум три", "Абзацы не нужны вовсе"],
+      "prompt": {
+        "ru": "Сколько мыслей должно быть в одном абзаце короткого текста?",
+        "en": "How many ideas should one paragraph of a short text contain?"
+      },
+      "choices": [
+        { "ru": "Столько, сколько поместится", "en": "As many as will fit" },
+        { "ru": "Одна", "en": "One" },
+        { "ru": "Минимум три", "en": "At least three" },
+        { "ru": "Абзацы не нужны вовсе", "en": "Paragraphs are not needed at all" }
+      ],
       "answer": 1
     },
     {
@@ -61,7 +85,7 @@
     {
       "id": "tf-4",
       "type": "true-false",
-      "prompt": { "ru": "Название страны Sverige пишется с большой буквы.", "en": "The country name Sverige is capitalised." },
+      "prompt": { "ru": "Название страны Sverige пишется с большой буквы.", "en": "The country name Sverige is capitalized." },
       "answer": true
     },
     {
@@ -74,12 +98,15 @@
       "id": "match-1",
       "type": "match",
       "difficulty": 2,
-      "prompt": { "ru": "Сопоставь слово с правильным написанием (большая/маленькая буква)", "en": "Match the word with its correct spelling (capital/lowercase)" },
+      "prompt": {
+        "ru": "Сопоставь слово с правильным написанием (большая/маленькая буква)",
+        "en": "Match the word with its correct spelling (capital/lowercase)"
+      },
       "pairs": [
-        ["Sverige", "большая буква / capital"],
-        ["svensk", "маленькая буква / lowercase"],
-        ["måndag", "маленькая буква / lowercase"],
-        ["svenska", "маленькая буква / lowercase"]
+        ["Sverige", { "ru": "большая буква / capital", "en": "capital" }],
+        ["svensk", { "ru": "маленькая буква / lowercase", "en": "lowercase" }],
+        ["måndag", { "ru": "маленькая буква / lowercase", "en": "lowercase" }],
+        ["svenska", { "ru": "маленькая буква / lowercase", "en": "lowercase" }]
       ]
     },
     {

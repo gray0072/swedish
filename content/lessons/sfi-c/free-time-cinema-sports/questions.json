@@ -19,10 +19,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["bio", "кино"],
-        ["teater", "театр"],
-        ["förening", "клуб"],
-        ["biljett", "билет"]
+        ["bio", { "ru": "кино", "en": "cinema" }],
+        ["teater", { "ru": "театр", "en": "theater" }],
+        ["förening", { "ru": "клуб", "en": "club" }],
+        ["biljett", { "ru": "билет", "en": "ticket" }]
       ]
     },
     {
@@ -53,9 +53,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Vi ___ biljetter till bion online. (забронировали)" },
+      "prompt": { "sv": "Vi ___ biljetter till bion online." },
       "answer": ["bokade"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "забронировали", "en": "we booked" }
     },
     {
       "id": "mc-1",

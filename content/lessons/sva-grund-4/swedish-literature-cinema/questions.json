@@ -37,7 +37,11 @@
       "id": "mc-4",
       "type": "mc",
       "prompt": { "ru": "Что значит «deckare»?", "en": "What does \"deckare\" mean?" },
-      "choices": ["детектив (жанр)", "классика", "экранизация"],
+      "choices": [
+        { "ru": "детектив (жанр)", "en": "detective story" },
+        { "ru": "классика", "en": "a classic" },
+        { "ru": "экранизация", "en": "film adaptation" }
+      ],
       "answer": 0
     },
     {
@@ -81,17 +85,21 @@
       "type": "match",
       "prompt": { "ru": "Сопоставь слово с переводом", "en": "Match the word with its translation" },
       "pairs": [
-        ["nobelpristagare", "нобелевский лауреат / Nobel laureate"],
-        ["regissör", "режиссёр / director"],
-        ["deckare", "детектив / crime novel"],
-        ["publik", "публика / audience"]
+        ["nobelpristagare", { "ru": "нобелевский лауреат / Nobel laureate", "en": "Nobel laureate" }],
+        ["regissör", { "ru": "режиссёр / director", "en": "director" }],
+        ["deckare", { "ru": "детектив / crime novel", "en": "crime novel" }],
+        ["publik", { "ru": "публика / audience", "en": "audience" }]
       ]
     },
     {
       "id": "mc-5",
       "type": "mc",
       "prompt": { "ru": "Что значит «prisbelönt»?", "en": "What does \"prisbelönt\" mean?" },
-      "choices": ["удостоенный премии", "недооценённый", "запрещённый"],
+      "choices": [
+        { "ru": "удостоенный премии", "en": "prize-winning" },
+        { "ru": "недооценённый", "en": "underrated" },
+        { "ru": "запрещённый", "en": "banned" }
+      ],
       "answer": 0
     }
   ]

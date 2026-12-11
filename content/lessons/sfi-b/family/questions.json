@@ -29,10 +29,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["mamma", "мама"],
-        ["pappa", "папа"],
-        ["syster", "сестра"],
-        ["bror", "брат"]
+        ["mamma", { "ru": "мама", "en": "mom" }],
+        ["pappa", { "ru": "папа", "en": "dad" }],
+        ["syster", { "ru": "сестра", "en": "sister" }],
+        ["bror", { "ru": "брат", "en": "brother" }]
       ]
     },
     {
@@ -60,9 +60,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag har ___ syster och en bror. (одна)" },
+      "prompt": { "sv": "Jag har ___ syster och en bror." },
       "answer": ["en"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "одна", "en": "one" }
     },
     {
       "id": "mc-1",

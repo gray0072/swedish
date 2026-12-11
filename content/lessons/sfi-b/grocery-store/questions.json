@@ -31,10 +31,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слова из магазина с переводом", "en": "Match the grocery-store words with their translation" },
       "pairs": [
-        ["kassa", "касса"],
-        ["kvitto", "чек"],
-        ["korg", "корзина"],
-        ["rabatt", "скидка"]
+        ["kassa", { "ru": "касса", "en": "checkout, cash register" }],
+        ["kvitto", { "ru": "чек", "en": "receipt" }],
+        ["korg", { "ru": "корзина", "en": "basket" }],
+        ["rabatt", { "ru": "скидка", "en": "discount" }]
       ]
     },
     {
@@ -59,17 +59,19 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "___ bananerna innan du betalar. (взвесь)" },
+      "prompt": { "sv": "___ bananerna innan du betalar." },
       "answer": ["Väg"],
-      "acceptAlso": ["väg"]
+      "acceptAlso": ["väg"],
+      "hint": { "ru": "взвесь", "en": "weigh" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "Glöm inte att ta med en ___ till mataffären. (пакет)" },
+      "prompt": { "sv": "Glöm inte att ta med en ___ till mataffären." },
       "answer": ["påse"],
-      "acceptAlso": ["en påse"]
+      "acceptAlso": ["en påse"],
+      "hint": { "ru": "пакет", "en": "bag" }
     },
     {
       "id": "mc-1",

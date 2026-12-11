@@ -24,24 +24,60 @@
       "id": "mc-3",
       "type": "mc",
       "difficulty": 2,
-      "prompt": { "ru": "«Mannen som inte bor här längre har flyttat» — какой это тип придаточного?", "en": "\"Mannen som inte bor här längre har flyttat\" — what type of clause is this?" },
-      "choices": ["Условное", "Относительное", "Причины", "Изъяснительное"],
+      "prompt": {
+        "ru": "«Mannen som inte bor här längre har flyttat» — какой это тип придаточного?",
+        "en": "\"Mannen som inte bor här längre har flyttat\" — what type of clause is this?"
+      },
+      "choices": [
+        { "ru": "Условное", "en": "Conditional" },
+        { "ru": "Относительное", "en": "Relative" },
+        { "ru": "Причины", "en": "Causal" },
+        { "ru": "Изъяснительное", "en": "Object" }
+      ],
       "answer": 1
     },
     {
       "id": "mc-4",
       "type": "mc",
       "difficulty": 2,
-      "prompt": { "ru": "В придаточном «eftersom hon inte mådde bra» где стоит «inte»?", "en": "In the clause \"eftersom hon inte mådde bra\", where is \"inte\"?" },
-      "choices": ["После финитного глагола mådde", "Перед финитным глаголом mådde", "В самом начале придаточного", "После bra"],
+      "prompt": {
+        "ru": "В придаточном «eftersom hon inte mådde bra» где стоит «inte»?",
+        "en": "In the clause \"eftersom hon inte mådde bra\", where is \"inte\"?"
+      },
+      "choices": [
+        { "ru": "После финитного глагола mådde", "en": "After the finite verb mådde" },
+        { "ru": "Перед финитным глаголом mådde", "en": "Before the finite verb mådde" },
+        { "ru": "В самом начале придаточного", "en": "At the very start of the subordinate clause" },
+        { "ru": "После bra", "en": "After bra" }
+      ],
       "answer": 1
     },
     {
       "id": "mc-5",
       "type": "mc",
       "difficulty": 3,
-      "prompt": { "ru": "«Om du inte kommer i tid, väntar vi inte» — почему во второй части «väntar vi», а не «vi väntar»?", "en": "\"Om du inte kommer i tid, väntar vi inte\" — why is it \"väntar vi\" and not \"vi väntar\" in the second part?" },
-      "choices": ["Потому что вторая часть — тоже придаточное, и там порядок BIFF", "Потому что придаточное заняло fundament, и по V2 глагол идёт вторым", "Потому что отрицание «inte» требует инверсии в любом предложении", "Потому что «väntar» — вспомогательный глагол, а они всегда первые"],
+      "prompt": {
+        "ru": "«Om du inte kommer i tid, väntar vi inte» — почему во второй части «väntar vi», а не «vi väntar»?",
+        "en": "\"Om du inte kommer i tid, väntar vi inte\" — why is it \"väntar vi\" and not \"vi väntar\" in the second part?"
+      },
+      "choices": [
+        {
+          "ru": "Потому что вторая часть — тоже придаточное, и там порядок BIFF",
+          "en": "Because the second part is also a subordinate clause, and it has BIFF order"
+        },
+        {
+          "ru": "Потому что придаточное заняло fundament, и по V2 глагол идёт вторым",
+          "en": "Because the subordinate clause took the fundament, and by V2 the verb comes second"
+        },
+        {
+          "ru": "Потому что отрицание «inte» требует инверсии в любом предложении",
+          "en": "Because the negation \"inte\" requires inversion in any sentence"
+        },
+        {
+          "ru": "Потому что «väntar» — вспомогательный глагол, а они всегда первые",
+          "en": "Because \"väntar\" is an auxiliary verb, and they always come first"
+        }
+      ],
       "answer": 1
     },
     {
@@ -49,7 +85,18 @@
       "type": "mc",
       "difficulty": 2,
       "prompt": { "ru": "Что различает шесть типов придаточных из этого урока?", "en": "What distinguishes the six clause types in this lesson?" },
-      "choices": ["Порядок слов внутри придаточного", "Значение и союз, а порядок слов один и тот же (BIFF)", "Только тип придаточного определяет наличие подлежащего", "Ничего, все шесть — это одно и то же придаточное"],
+      "choices": [
+        { "ru": "Порядок слов внутри придаточного", "en": "The word order inside the subordinate clause" },
+        {
+          "ru": "Значение и союз, а порядок слов один и тот же (BIFF)",
+          "en": "The meaning and the conjunction, while the word order is the same (BIFF)"
+        },
+        {
+          "ru": "Только тип придаточного определяет наличие подлежащего",
+          "en": "Only the type of subordinate clause determines whether there is a subject"
+        },
+        { "ru": "Ничего, все шесть — это одно и то же придаточное", "en": "Nothing, all six are the same subordinate clause" }
+      ],
       "answer": 1
     },
     {
@@ -77,26 +124,30 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "Hon stannade hemma ___ hon inte mådde bra. (придаточное причины)" },
-      "answer": ["eftersom", "därför att"]
+      "prompt": { "sv": "Hon stannade hemma ___ hon inte mådde bra." },
+      "answer": ["eftersom", "därför att"],
+      "hint": { "ru": "придаточное причины", "en": "causal clause" }
     },
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "Han gick ut ___ det regnade. (уступительное придаточное)" },
-      "answer": ["fastän", "även om"]
+      "prompt": { "sv": "Han gick ut ___ det regnade." },
+      "answer": ["fastän", "även om"],
+      "hint": { "ru": "уступительное придаточное", "en": "concessive clause" }
     },
     {
       "id": "gap-3",
       "type": "gap",
-      "prompt": { "sv": "Vi väntade ___ han kom. (придаточное «пока не»)" },
-      "answer": ["tills"]
+      "prompt": { "sv": "Vi väntade ___ han kom." },
+      "answer": ["tills"],
+      "hint": { "ru": "придаточное «пока не»", "en": "\"until\" clause" }
     },
     {
       "id": "gap-4",
       "type": "gap",
-      "prompt": { "sv": "Kvinnan ___ bil stals bor granne med oss. (относительное притяжательное)" },
-      "answer": ["vars"]
+      "prompt": { "sv": "Kvinnan ___ bil stals bor granne med oss." },
+      "answer": ["vars"],
+      "hint": { "ru": "относительное притяжательное", "en": "possessive relative" }
     },
     {
       "id": "order-1",
@@ -112,11 +163,11 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь союз с типом придаточного", "en": "Match the conjunction with the clause type" },
       "pairs": [
-        ["att", "изъяснительное / object clause"],
-        ["fastän", "уступительное / concessive clause"],
-        ["eftersom", "причины / causal clause"],
-        ["om", "условное / conditional clause"],
-        ["när", "временное / temporal clause"]
+        ["att", { "ru": "изъяснительное / object clause", "en": "object clause" }],
+        ["fastän", { "ru": "уступительное / concessive clause", "en": "concessive clause" }],
+        ["eftersom", { "ru": "причины / causal clause", "en": "causal clause" }],
+        ["om", { "ru": "условное / conditional clause", "en": "conditional clause" }],
+        ["när", { "ru": "временное / temporal clause", "en": "temporal clause" }]
       ]
     }
   ]

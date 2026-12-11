@@ -144,9 +144,9 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь обычное предложение с его клефт-версией", "en": "Match the plain sentence with its cleft version" },
       "pairs": [
-        ["Anna lagar mat.", "Det är Anna som lagar mat."],
-        ["Erik läser tidningen.", "Det är tidningen som Erik läser."],
-        ["Vi bor i Malmö.", "Det är i Malmö som vi bor."]
+        ["Anna lagar mat.", { "ru": "Det är Anna som lagar mat.", "en": "Det är Anna som lagar mat." }],
+        ["Erik läser tidningen.", { "ru": "Det är tidningen som Erik läser.", "en": "Det är tidningen som Erik läser." }],
+        ["Vi bor i Malmö.", { "ru": "Det är i Malmö som vi bor.", "en": "Det är i Malmö som vi bor." }]
       ]
     }
   ]

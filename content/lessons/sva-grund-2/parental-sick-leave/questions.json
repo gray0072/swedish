@@ -30,10 +30,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["föräldrapenning", "родительское пособие"],
-        ["sjukpenning", "пособие по болезни"],
-        ["semesterdag", "день отпуска"],
-        ["läkarintyg", "справка от врача"]
+        ["föräldrapenning", { "ru": "родительское пособие", "en": "parental benefit" }],
+        ["sjukpenning", { "ru": "пособие по болезни", "en": "sickness benefit" }],
+        ["semesterdag", { "ru": "день отпуска", "en": "vacation day" }],
+        ["läkarintyg", { "ru": "справка от врача", "en": "medical certificate" }]
       ]
     },
     {
@@ -42,10 +42,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["karensdag", "карентный день"],
-        ["sjuklön", "оплата больничного от работодателя"],
-        ["semesterersättning", "отпускная компенсация"],
-        ["arbetsförmåga", "трудоспособность"]
+        ["karensdag", { "ru": "карентный день", "en": "waiting day" }],
+        ["sjuklön", { "ru": "оплата больничного от работодателя", "en": "sick pay (from the employer)" }],
+        ["semesterersättning", { "ru": "отпускная компенсация", "en": "vacation pay, vacation compensation" }],
+        ["arbetsförmåga", { "ru": "трудоспособность", "en": "work capacity" }]
       ]
     },
     {
@@ -85,25 +85,28 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Efter dag åtta måste du visa ett ___. (справку от врача)" },
+      "prompt": { "sv": "Efter dag åtta måste du visa ett ___." },
       "answer": ["läkarintyg"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "справку от врача", "en": "doctor's note" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag ansökte om föräldrapenning hos ___. (Кассы социального страхования)" },
+      "prompt": { "sv": "Jag ansökte om föräldrapenning hos ___." },
       "answer": ["Försäkringskassan"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "Кассы социального страхования", "en": "the Social Insurance Agency" }
     },
     {
       "id": "gap-3",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "Du får ___ om du slutar innan du tagit ut all semester. (отпускную компенсацию)" },
+      "prompt": { "sv": "Du får ___ om du slutar innan du tagit ut all semester." },
       "answer": ["semesterersättning"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "отпускную компенсацию", "en": "vacation compensation" }
     },
     {
       "id": "mc-1",

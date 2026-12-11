@@ -9,8 +9,16 @@
       "id": "mc-1",
       "type": "mc",
       "difficulty": 1,
-      "prompt": { "ru": "Как обычно читается сочинённая (samordning) цепочка фактов?", "en": "How does a coordinated (samordning) chain of facts typically read?" },
-      "choices": ["Как иерархия с одной главной мыслью", "Как ряд равноправных, аддитивных фактов", "Как вопрос", "Как пассивная конструкция"],
+      "prompt": {
+        "ru": "Как обычно читается сочинённая (samordning) цепочка фактов?",
+        "en": "How does a coordinated (samordning) chain of facts typically read?"
+      },
+      "choices": [
+        { "ru": "Как иерархия с одной главной мыслью", "en": "Like a hierarchy with one main idea" },
+        { "ru": "Как ряд равноправных, аддитивных фактов", "en": "Like a series of equal, additive facts" },
+        { "ru": "Как вопрос", "en": "Like a question" },
+        { "ru": "Как пассивная конструкция", "en": "Like a passive construction" }
+      ],
       "answer": 1
     },
     {
@@ -25,16 +33,38 @@
       "id": "mc-3",
       "type": "mc",
       "difficulty": 2,
-      "prompt": { "ru": "Какой риск связан со слишком длинным, сильно подчинённым периодом?", "en": "What risk comes with an overlong, heavily subordinated period?" },
-      "choices": ["Текст становится грамматически неверным", "Читаемость снижается — читателю трудно уследить за мыслью", "Предложение автоматически превращается в вопрос", "Такой риск отсутствует"],
+      "prompt": {
+        "ru": "Какой риск связан со слишком длинным, сильно подчинённым периодом?",
+        "en": "What risk comes with an overlong, heavily subordinated period?"
+      },
+      "choices": [
+        { "ru": "Текст становится грамматически неверным", "en": "The text becomes grammatically incorrect" },
+        {
+          "ru": "Читаемость снижается — читателю трудно уследить за мыслью",
+          "en": "Readability drops: the reader has trouble following the thought"
+        },
+        { "ru": "Предложение автоматически превращается в вопрос", "en": "The sentence automatically turns into a question" },
+        { "ru": "Такой риск отсутствует", "en": "There is no such risk" }
+      ],
       "answer": 1
     },
     {
       "id": "mc-4",
       "type": "mc",
       "difficulty": 2,
-      "prompt": { "ru": "Что делает подчинение (underordning) с содержанием предложения по сравнению с сочинением?", "en": "What does subordination (underordning) do to the content of a sentence compared with coordination?" },
-      "choices": ["Меняет только порядок слов, смысл остаётся тем же", "Создаёт иерархию: одна мысль на фоне, другая выдвинута вперёд", "Ставит все мысли в один ряд, как равноправные", "Убирает часть фактов, чтобы текст стал короче"],
+      "prompt": {
+        "ru": "Что делает подчинение (underordning) с содержанием предложения по сравнению с сочинением?",
+        "en": "What does subordination (underordning) do to the content of a sentence compared with coordination?"
+      },
+      "choices": [
+        { "ru": "Меняет только порядок слов, смысл остаётся тем же", "en": "Changes only the word order, the meaning stays the same" },
+        {
+          "ru": "Создаёт иерархию: одна мысль на фоне, другая выдвинута вперёд",
+          "en": "Creates a hierarchy: one idea in the background, another brought forward"
+        },
+        { "ru": "Ставит все мысли в один ряд, как равноправные", "en": "Puts all ideas in one row, as equals" },
+        { "ru": "Убирает часть фактов, чтобы текст стал короче", "en": "Removes some facts to make the text shorter" }
+      ],
       "answer": 1
     },
     {
@@ -62,8 +92,9 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "___ det regnade gick vi ut. (несмотря на то что)" },
-      "answer": ["Trots att"]
+      "prompt": { "sv": "___ det regnade gick vi ut." },
+      "answer": ["Trots att"],
+      "hint": { "ru": "несмотря на то что", "en": "despite the fact that" }
     },
     {
       "id": "order-1",
@@ -79,11 +110,11 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь союз/слово с его функцией", "en": "Match the connector with its function" },
       "pairs": [
-        ["och", "сочинение, добавление / coordination, addition"],
-        ["men", "сочинение, противопоставление / coordination, contrast"],
-        ["så", "сочинение, следствие / coordination, result"],
-        ["eftersom", "подчинение, причина / subordination, reason"],
-        ["trots att", "подчинение, уступка / subordination, concession"]
+        ["och", { "ru": "сочинение, добавление / coordination, addition", "en": "coordination, addition" }],
+        ["men", { "ru": "сочинение, противопоставление / coordination, contrast", "en": "coordination, contrast" }],
+        ["så", { "ru": "сочинение, следствие / coordination, result", "en": "coordination, result" }],
+        ["eftersom", { "ru": "подчинение, причина / subordination, reason", "en": "subordination, reason" }],
+        ["trots att", { "ru": "подчинение, уступка / subordination, concession", "en": "subordination, concession" }]
       ]
     }
   ]

@@ -31,10 +31,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь слово с переводом", "en": "Match the word with its translation" },
       "pairs": [
-        ["skog", "лес"],
-        ["sjö", "озеро"],
-        ["bär", "ягода"],
-        ["svamp", "гриб"]
+        ["skog", { "ru": "лес", "en": "forest" }],
+        ["sjö", { "ru": "озеро", "en": "lake" }],
+        ["bär", { "ru": "ягода", "en": "berry" }],
+        ["svamp", { "ru": "гриб", "en": "mushroom" }]
       ]
     },
     {
@@ -59,17 +59,19 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Man ska ___ naturen och andra människor. (уважать)" },
+      "prompt": { "sv": "Man ska ___ naturen och andra människor." },
       "answer": ["respektera"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "уважать", "en": "respect" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "___ aldrig ner i naturen. (не мусори)" },
+      "prompt": { "sv": "___ aldrig ner i naturen." },
       "answer": ["Skräpa"],
-      "acceptAlso": ["skräpa"]
+      "acceptAlso": ["skräpa"],
+      "hint": { "ru": "не мусори", "en": "don't litter" }
     },
     {
       "id": "mc-1",

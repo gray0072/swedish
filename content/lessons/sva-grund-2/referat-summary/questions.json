@@ -27,10 +27,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь глагол с переводом", "en": "Match the verb with its translation" },
       "pairs": [
-        ["mena", "считать"],
-        ["hävda", "утверждать"],
-        ["framhålla", "подчёркивать"],
-        ["framgå", "явствовать"]
+        ["mena", { "ru": "считать", "en": "to consider" }],
+        ["hävda", { "ru": "утверждать", "en": "to claim, to assert" }],
+        ["framhålla", { "ru": "подчёркивать", "en": "to emphasize" }],
+        ["framgå", { "ru": "явствовать", "en": "to be evident" }]
       ]
     },
     {
@@ -39,10 +39,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь фразу-связку с переводом", "en": "Match the connecting phrase with its translation" },
       "pairs": [
-        ["enligt texten", "согласно тексту"],
-        ["det framgår att...", "из этого следует, что..."],
-        ["sammanfattningsvis", "в заключение"],
-        ["artikeln handlar om...", "статья о..."]
+        ["enligt texten", { "ru": "согласно тексту", "en": "according to the text" }],
+        ["det framgår att...", { "ru": "из этого следует, что...", "en": "it is evident that..." }],
+        ["sammanfattningsvis", { "ru": "в заключение", "en": "in conclusion, finally" }],
+        ["artikeln handlar om...", { "ru": "статья о...", "en": "the article is about..." }]
       ]
     },
     {
@@ -83,17 +83,19 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "___ texten är arbetslösheten hög bland unga. (согласно)" },
+      "prompt": { "sv": "___ texten är arbetslösheten hög bland unga." },
       "answer": ["Enligt"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "согласно", "en": "according to" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Hon ___ att problemet är större än man tror. (утверждает)" },
+      "prompt": { "sv": "Hon ___ att problemet är större än man tror." },
       "answer": ["hävdar"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "утверждает", "en": "claims" }
     },
     {
       "id": "mc-1",

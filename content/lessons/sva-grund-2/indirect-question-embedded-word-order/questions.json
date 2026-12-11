@@ -9,15 +9,27 @@
       "type": "mc",
       "difficulty": 2,
       "prompt": { "ru": "Какой порядок слов используется в косвенном вопросе?", "en": "Which word order is used in an indirect question?" },
-      "choices": ["Порядок придаточного предложения", "Обычный порядок прямого вопроса", "Свободный порядок"],
+      "choices": [
+        { "ru": "Порядок придаточного предложения", "en": "Subordinate clause word order" },
+        { "ru": "Обычный порядок прямого вопроса", "en": "The usual word order of a direct question" },
+        { "ru": "Свободный порядок", "en": "Free word order" }
+      ],
       "answer": 0
     },
     {
       "id": "mc-2",
       "type": "mc",
       "difficulty": 2,
-      "prompt": { "ru": "Как выглядит косвенный вопрос без вопросительного слова?", "en": "What does an indirect yes/no question look like without a question word?" },
-      "choices": ["с союзом om", "с союзом att", "с союзом men", "с союзом så"],
+      "prompt": {
+        "ru": "Как выглядит косвенный вопрос без вопросительного слова?",
+        "en": "What does an indirect yes/no question look like without a question word?"
+      },
+      "choices": [
+        { "ru": "с союзом om", "en": "with the conjunction om" },
+        { "ru": "с союзом att", "en": "with the conjunction att" },
+        { "ru": "с союзом men", "en": "with the conjunction men" },
+        { "ru": "с союзом så", "en": "with the conjunction så" }
+      ],
       "answer": 0
     },
     {
@@ -61,8 +73,9 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "Hon frågade vad klockan ___. (var, инверсия отсутствует)" },
-      "answer": ["var"]
+      "prompt": { "sv": "Hon frågade vad klockan ___." },
+      "answer": ["var"],
+      "hint": { "ru": "var, инверсия отсутствует", "en": "var, no inversion" }
     },
     {
       "id": "match-1",
@@ -70,10 +83,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь прямой вопрос с косвенным", "en": "Match the direct question with the indirect one" },
       "pairs": [
-        ["Var bor du?", "Jag undrar var du bor."],
-        ["Vad heter hon?", "Vet du vad hon heter?"],
-        ["Kommer han?", "Jag vet inte om han kommer."],
-        ["Vem ringde?", "Ingen vet vem som ringde."]
+        ["Var bor du?", { "ru": "Jag undrar var du bor.", "en": "Jag undrar var du bor." }],
+        ["Vad heter hon?", { "ru": "Vet du vad hon heter?", "en": "Vet du vad hon heter?" }],
+        ["Kommer han?", { "ru": "Jag vet inte om han kommer.", "en": "Jag vet inte om han kommer." }],
+        ["Vem ringde?", { "ru": "Ingen vet vem som ringde.", "en": "Ingen vet vem som ringde." }]
       ]
     }
   ]

@@ -31,11 +31,13 @@
       "id": "mc-3",
       "type": "mc",
       "difficulty": 2,
-      "prompt": {
-        "ru": "Слово «motsats» значит...",
-        "en": "The word \"motsats\" means..."
-      },
-      "choices": ["синоним, слово-близнец", "антоним, противоположность", "произношение, транскрипция", "написание, орфография"],
+      "prompt": { "ru": "Слово «motsats» значит...", "en": "The word \"motsats\" means..." },
+      "choices": [
+        { "ru": "синоним, слово-близнец", "en": "synonym, a word with the same meaning" },
+        { "ru": "антоним, противоположность", "en": "antonym, opposite" },
+        { "ru": "произношение, транскрипция", "en": "pronunciation, transcription" },
+        { "ru": "написание, орфография", "en": "spelling" }
+      ],
       "answer": 1
     },
     {
@@ -80,17 +82,19 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "Vad ___ ordet \"lagom\"? (значит)" },
+      "prompt": { "sv": "Vad ___ ordet \"lagom\"?" },
       "answer": ["betyder"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "значит", "en": "means" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Hur ___ verbet \"vara\"? (спрягается)" },
+      "prompt": { "sv": "Hur ___ verbet \"vara\"?" },
       "answer": ["böjs"],
-      "acceptAlso": ["böjer"]
+      "acceptAlso": ["böjer"],
+      "hint": { "ru": "спрягается", "en": "is conjugated" }
     },
     {
       "id": "match-1",
@@ -98,10 +102,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь словарный термин с переводом", "en": "Match the dictionary term with its translation" },
       "pairs": [
-        ["uppslagsord", "заглавное слово"],
-        ["betydelse", "значение"],
-        ["synonym", "синоним"],
-        ["böjning", "словоизменение"]
+        ["uppslagsord", { "ru": "заглавное слово", "en": "headword" }],
+        ["betydelse", { "ru": "значение", "en": "meaning" }],
+        ["synonym", { "ru": "синоним", "en": "synonym" }],
+        ["böjning", { "ru": "словоизменение", "en": "inflection" }]
       ]
     },
     {

@@ -22,10 +22,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь фразы со временем", "en": "Match the phrases with the time" },
       "pairs": [
-        ["halv nio", "8:30"],
-        ["kvart över åtta", "8:15"],
-        ["kvart i nio", "8:45"],
-        ["fem över åtta", "8:05"]
+        ["halv nio", { "ru": "8:30", "en": "8:30" }],
+        ["kvart över åtta", { "ru": "8:15", "en": "8:15" }],
+        ["kvart i nio", { "ru": "8:45", "en": "8:45" }],
+        ["fem över åtta", { "ru": "8:05", "en": "8:05" }]
       ]
     },
     {
@@ -50,9 +50,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Klockan är ___ över åtta. (пять минут после восьми = 8:05)" },
+      "prompt": { "sv": "Klockan är ___ över åtta." },
       "answer": ["fem"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "пять минут после восьми = 8:05", "en": "five minutes past eight = 8:05" }
     },
     {
       "id": "mc-1",

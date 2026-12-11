@@ -35,26 +35,30 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "Boken skrevs ___ Astrid Lindgren. (агентивный предлог)" },
-      "answer": ["av"]
+      "prompt": { "sv": "Boken skrevs ___ Astrid Lindgren." },
+      "answer": ["av"],
+      "hint": { "ru": "агентивный предлог", "en": "agentive preposition" }
     },
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "Fönstret krossades ___ en fotboll. (важно, чем разбили)" },
-      "answer": ["av"]
+      "prompt": { "sv": "Fönstret krossades ___ en fotboll." },
+      "answer": ["av"],
+      "hint": { "ru": "важно, чем разбили", "en": "what broke it is what matters" }
     },
     {
       "id": "gap-3",
       "type": "gap",
-      "prompt": { "sv": "Huset byggdes ___ min farfar. (важно, кто именно строил)" },
-      "answer": ["av"]
+      "prompt": { "sv": "Huset byggdes ___ min farfar." },
+      "answer": ["av"],
+      "hint": { "ru": "важно, кто именно строил", "en": "who exactly built it is what matters" }
     },
     {
       "id": "gap-4",
       "type": "gap",
-      "prompt": { "sv": "Brevet blev skrivet ___ chefen. (bli-пассив + деятель)" },
-      "answer": ["av"]
+      "prompt": { "sv": "Brevet blev skrivet ___ chefen." },
+      "answer": ["av"],
+      "hint": { "ru": "bli-пассив + деятель", "en": "bli-passive + agent" }
     },
     {
       "id": "tf-1",
@@ -107,9 +111,15 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь ситуацию с примером", "en": "Match the situation with its example" },
       "pairs": [
-        ["Деятель назван, потому что важен", "Boken skrevs av Astrid Lindgren."],
-        ["Деятель неизвестен", "Bilen blev stulen i natt."],
-        ["Деятель неважен/очевиден", "Middagen serveras klockan sju."]
+        [
+          { "ru": "Деятель назван, потому что важен", "en": "Agent named because it matters" },
+          { "ru": "Boken skrevs av Astrid Lindgren.", "en": "Boken skrevs av Astrid Lindgren." }
+        ],
+        [{ "ru": "Деятель неизвестен", "en": "Agent unknown" }, { "ru": "Bilen blev stulen i natt.", "en": "Bilen blev stulen i natt." }],
+        [
+          { "ru": "Деятель неважен/очевиден", "en": "Agent unimportant/obvious" },
+          { "ru": "Middagen serveras klockan sju.", "en": "Middagen serveras klockan sju." }
+        ]
       ]
     }
   ]

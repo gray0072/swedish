@@ -30,7 +30,12 @@
       "type": "order",
       "difficulty": 2,
       "prompt": { "ru": "Восстанови порядок структуры текста", "en": "Restore the order of the text structure" },
-      "tokens": ["Тезис", "Аргумент 1", "Аргумент 2", "Вывод"],
+      "tokens": [
+        { "ru": "Тезис", "en": "Thesis" },
+        { "ru": "Аргумент 1", "en": "Argument 1" },
+        { "ru": "Аргумент 2", "en": "Argument 2" },
+        { "ru": "Вывод", "en": "Conclusion" }
+      ],
       "answer": [0, 1, 2, 3]
     },
     {
@@ -45,17 +50,24 @@
       "type": "match",
       "prompt": { "ru": "Сопоставь часть текста с её функцией", "en": "Match the text part with its function" },
       "pairs": [
-        ["jag anser att", "тезис / thesis"],
-        ["för det första", "первый аргумент / first argument"],
-        ["visserligen... men...", "уступка / a concession"],
-        ["sammanfattningsvis", "вывод / conclusion"]
+        ["jag anser att", { "ru": "тезис / thesis", "en": "thesis" }],
+        ["för det första", { "ru": "первый аргумент / first argument", "en": "first argument" }],
+        ["visserligen... men...", { "ru": "уступка / a concession", "en": "a concession" }],
+        ["sammanfattningsvis", { "ru": "вывод / conclusion", "en": "conclusion" }]
       ]
     },
     {
       "id": "mc-3",
       "type": "mc",
-      "prompt": { "ru": "Сколько аргументов минимум обычно приводят в коротком аргументативном тексте?", "en": "How many arguments does a short argumentative text typically include at minimum?" },
-      "choices": ["Два", "Пять", "Ноль"],
+      "prompt": {
+        "ru": "Сколько аргументов минимум обычно приводят в коротком аргументативном тексте?",
+        "en": "How many arguments does a short argumentative text typically include at minimum?"
+      },
+      "choices": [
+        { "ru": "Два", "en": "Two" },
+        { "ru": "Пять", "en": "Five" },
+        { "ru": "Ноль", "en": "Zero" }
+      ],
       "answer": 0
     },
     {
@@ -76,7 +88,11 @@
       "id": "mc-4",
       "type": "mc",
       "prompt": { "ru": "Что означает «väga tyngre»?", "en": "What does \"väga tyngre\" mean?" },
-      "choices": ["перевешивать по значимости / to outweigh", "весить меньше / to weigh less", "закончиться / to end"],
+      "choices": [
+        { "ru": "перевешивать по значимости / to outweigh", "en": "to outweigh" },
+        { "ru": "весить меньше / to weigh less", "en": "to weigh less" },
+        { "ru": "закончиться / to end", "en": "to end" }
+      ],
       "answer": 0
     }
   ]

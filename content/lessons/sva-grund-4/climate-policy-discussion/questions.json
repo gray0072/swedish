@@ -37,7 +37,11 @@
       "id": "mc-4",
       "type": "mc",
       "prompt": { "ru": "Что значит «på lång sikt»?", "en": "What does \"på lång sikt\" mean?" },
-      "choices": ["в долгосрочной перспективе", "в краткосрочной перспективе", "прямо сейчас"],
+      "choices": [
+        { "ru": "в долгосрочной перспективе", "en": "in the long term" },
+        { "ru": "в краткосрочной перспективе", "en": "in the short term" },
+        { "ru": "прямо сейчас", "en": "right now" }
+      ],
       "answer": 0
     },
     {
@@ -81,17 +85,21 @@
       "type": "match",
       "prompt": { "ru": "Сопоставь термин с переводом", "en": "Match the term with its translation" },
       "pairs": [
-        ["styrmedel", "инструмент политики / policy tool"],
-        ["utsläppsminskning", "снижение выбросов / emissions reduction"],
-        ["subvention", "субсидия / subsidy"],
-        ["reglering", "регулирование / regulation"]
+        ["styrmedel", { "ru": "инструмент политики / policy tool", "en": "policy tool" }],
+        ["utsläppsminskning", { "ru": "снижение выбросов / emissions reduction", "en": "emissions reduction" }],
+        ["subvention", { "ru": "субсидия / subsidy", "en": "subsidy" }],
+        ["reglering", { "ru": "регулирование / regulation", "en": "regulation" }]
       ]
     },
     {
       "id": "mc-5",
       "type": "mc",
       "prompt": { "ru": "Что значит «syfta till att...»?", "en": "What does \"syfta till att...\" mean?" },
-      "choices": ["быть направленным на то, чтобы...", "быть следствием того, что...", "ссылаться на то, что..."],
+      "choices": [
+        { "ru": "быть направленным на то, чтобы...", "en": "to aim to..." },
+        { "ru": "быть следствием того, что...", "en": "to be the result of the fact that..." },
+        { "ru": "ссылаться на то, что...", "en": "to refer to the fact that..." }
+      ],
       "answer": 0
     }
   ]

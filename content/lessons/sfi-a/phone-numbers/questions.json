@@ -28,10 +28,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слова с их значением", "en": "Match the words with their meaning" },
       "pairs": [
-        ["riktnummer", "08"],
-        ["landsnummer", "+46"],
-        ["bindestreck", "-"],
-        ["plus", "+"]
+        ["riktnummer", { "ru": "08", "en": "08" }],
+        ["landsnummer", { "ru": "+46", "en": "+46" }],
+        ["bindestreck", { "ru": "-", "en": "-" }],
+        ["plus", { "ru": "+", "en": "+" }]
       ]
     },
     {
@@ -56,17 +56,19 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Kan du ___ numret? (повторить / repeat)" },
+      "prompt": { "sv": "Kan du ___ numret?" },
       "answer": ["upprepa"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "повторить", "en": "repeat" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Kan du säga det ___? (медленнее / more slowly)" },
+      "prompt": { "sv": "Kan du säga det ___?" },
       "answer": ["långsammare"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "медленнее", "en": "more slowly" }
     },
     {
       "id": "mc-1",

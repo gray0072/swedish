@@ -51,10 +51,10 @@
       "type": "match",
       "prompt": { "ru": "Сопоставь термин с его значением", "en": "Match the term with its meaning" },
       "pairs": [
-        ["remiss", "направление к специалисту / a referral"],
-        ["frikort", "карта бесплатного обслуживания / a free care card"],
-        ["väntetid", "время ожидания / waiting time"],
-        ["patientavgift", "пациентский сбор / patient fee"]
+        ["remiss", { "ru": "направление к специалисту / a referral", "en": "referral" }],
+        ["frikort", { "ru": "карта бесплатного обслуживания / a free care card", "en": "free care card" }],
+        ["väntetid", { "ru": "время ожидания / waiting time", "en": "waiting time" }],
+        ["patientavgift", { "ru": "пациентский сбор / patient fee", "en": "patient fee" }]
       ]
     },
     {

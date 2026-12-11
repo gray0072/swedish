@@ -26,9 +26,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Den ___ hunden heter Bruno. (маленькая, опред. форма)" },
+      "prompt": { "sv": "Den ___ hunden heter Bruno." },
       "answer": ["lilla"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "маленькая, опред. форма", "en": "little, definite form" }
     },
     {
       "id": "order-1",
@@ -44,10 +45,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь форму с контекстом", "en": "Match the form with its context" },
       "pairs": [
-        ["liten", "en-слово, неопред."],
-        ["litet", "ett-слово, неопред."],
-        ["lilla", "опред. форма"],
-        ["små", "множ. число"]
+        ["liten", { "ru": "en-слово, неопред.", "en": "en-word, indefinite form" }],
+        ["litet", { "ru": "ett-слово, неопред.", "en": "ett-word, indefinite form" }],
+        ["lilla", { "ru": "опред. форма", "en": "definite form" }],
+        ["små", { "ru": "множ. число", "en": "plural" }]
       ]
     },
     {

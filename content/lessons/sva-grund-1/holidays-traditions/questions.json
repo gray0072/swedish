@@ -31,10 +31,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь праздник с переводом", "en": "Match the holiday with its translation" },
       "pairs": [
-        ["midsommar", "Мидсоммар"],
-        ["jul", "Рождество"],
-        ["påsk", "Пасха"],
-        ["valborg", "Вальборг"]
+        ["midsommar", { "ru": "Мидсоммар", "en": "Midsummer" }],
+        ["jul", { "ru": "Рождество", "en": "Christmas" }],
+        ["påsk", { "ru": "Пасха", "en": "Easter" }],
+        ["valborg", { "ru": "Вальборг", "en": "Valborg" }]
       ]
     },
     {
@@ -43,10 +43,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь предмет праздника с переводом", "en": "Match the holiday item with its translation" },
       "pairs": [
-        ["julgran", "рождественская ёлка"],
-        ["påskägg", "пасхальное яйцо"],
-        ["midsommarstång", "майский шест"],
-        ["brasa", "костёр"]
+        ["julgran", { "ru": "рождественская ёлка", "en": "Christmas tree" }],
+        ["påskägg", { "ru": "пасхальное яйцо", "en": "Easter egg" }],
+        ["midsommarstång", { "ru": "майский шест", "en": "maypole" }],
+        ["brasa", { "ru": "костёр", "en": "bonfire" }]
       ]
     },
     {
@@ -71,17 +71,19 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Man dansar kring ___ på midsommar. (майский шест)" },
+      "prompt": { "sv": "Man dansar kring ___ på midsommar." },
       "answer": ["midsommarstången"],
-      "acceptAlso": ["en midsommarstång", "midsommarstång"]
+      "acceptAlso": ["en midsommarstång", "midsommarstång"],
+      "hint": { "ru": "майский шест", "en": "maypole" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "Vi ___ nyår med fyrverkerier. (отмечаем)" },
+      "prompt": { "sv": "Vi ___ nyår med fyrverkerier." },
       "answer": ["firar"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "отмечаем", "en": "celebrate" }
     },
     {
       "id": "mc-1",

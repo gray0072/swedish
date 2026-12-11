@@ -119,10 +119,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь часть речи с примером", "en": "Match the part of speech with its example" },
       "pairs": [
-        ["substantiv", "hund"],
-        ["verb", "springa"],
-        ["adjektiv", "snabb"],
-        ["pronomen", "hon"]
+        ["substantiv", { "ru": "hund", "en": "hund" }],
+        ["verb", { "ru": "springa", "en": "springa" }],
+        ["adjektiv", { "ru": "snabb", "en": "snabb" }],
+        ["pronomen", { "ru": "hon", "en": "hon" }]
       ]
     },
     {

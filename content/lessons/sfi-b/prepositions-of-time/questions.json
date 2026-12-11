@@ -25,7 +25,7 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Provet är ___ en vecka. (через)" },
+      "prompt": { "sv": "Provet är ___ en vecka." },
       "answer": ["om"],
       "acceptAlso": [],
       "hint": { "ru": "через", "en": "in (from now)" }
@@ -34,7 +34,7 @@
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Vi ska resa ___ sommar. (этим)" },
+      "prompt": { "sv": "Vi ska resa ___ sommar." },
       "answer": ["i"],
       "acceptAlso": [],
       "hint": { "ru": "этим летом", "en": "this summer" }
@@ -45,11 +45,11 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь выражение времени с переводом", "en": "Match the time expression with its meaning" },
       "pairs": [
-        ["klockan sju", "в семь часов"],
-        ["på måndag", "в ближайший понедельник"],
-        ["i sommar", "этим летом"],
-        ["om sommaren", "каждое лето"],
-        ["om en vecka", "через неделю"]
+        ["klockan sju", { "ru": "в семь часов", "en": "at seven o'clock" }],
+        ["på måndag", { "ru": "в ближайший понедельник", "en": "this coming Monday" }],
+        ["i sommar", { "ru": "этим летом", "en": "this summer" }],
+        ["om sommaren", { "ru": "каждое лето", "en": "every summer" }],
+        ["om en vecka", { "ru": "через неделю", "en": "in a week (from now)" }]
       ]
     },
     {

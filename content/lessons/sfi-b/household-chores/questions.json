@@ -31,10 +31,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь бытовую технику и предметы с переводом", "en": "Match the household appliances and items with their translation" },
       "pairs": [
-        ["dammsugare", "пылесос"],
-        ["tvättmaskin", "стиральная машина"],
-        ["diskmaskin", "посудомоечная машина"],
-        ["trasa", "тряпка"]
+        ["dammsugare", { "ru": "пылесос", "en": "vacuum cleaner" }],
+        ["tvättmaskin", { "ru": "стиральная машина", "en": "washing machine" }],
+        ["diskmaskin", { "ru": "посудомоечная машина", "en": "dishwasher" }],
+        ["trasa", { "ru": "тряпка", "en": "rag, cloth" }]
       ]
     },
     {
@@ -59,17 +59,19 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "___ sängen innan du går till skolan. (заправь)" },
+      "prompt": { "sv": "___ sängen innan du går till skolan." },
       "answer": ["Bädda"],
-      "acceptAlso": ["bädda"]
+      "acceptAlso": ["bädda"],
+      "hint": { "ru": "заправь", "en": "make" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Glöm inte att ___ soporna ikväll. (выбросить)" },
+      "prompt": { "sv": "Glöm inte att ___ soporna ikväll." },
       "answer": ["slänga"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "выбросить", "en": "throw out" }
     },
     {
       "id": "mc-1",

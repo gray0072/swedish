@@ -64,16 +64,18 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "___ hälften av de tillfrågade svarade ja. (приблизительно)" },
+      "prompt": { "sv": "___ hälften av de tillfrågade svarade ja." },
       "answer": ["Ungefär"],
-      "acceptAlso": ["ungefär"]
+      "acceptAlso": ["ungefär"],
+      "hint": { "ru": "приблизительно", "en": "approximately" }
     },
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "___ tio procent av rösterna gick till partiet. (чуть меньше)" },
+      "prompt": { "sv": "___ tio procent av rösterna gick till partiet." },
       "answer": ["Knappt"],
-      "acceptAlso": ["knappt"]
+      "acceptAlso": ["knappt"],
+      "hint": { "ru": "чуть меньше", "en": "slightly less" }
     },
     {
       "id": "order-1",
@@ -89,9 +91,9 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слово с его регистром точности", "en": "Match the word with its register of precision" },
       "pairs": [
-        ["exakt", "точный регистр / exact register"],
-        ["ungefär", "приблизительный регистр / approximate register"],
-        ["en betydande andel", "расплывчатый регистр / hedged, vague register"]
+        ["exakt", { "ru": "точный регистр / exact register", "en": "exact register" }],
+        ["ungefär", { "ru": "приблизительный регистр / approximate register", "en": "approximate register" }],
+        ["en betydande andel", { "ru": "расплывчатый регистр / hedged, vague register", "en": "hedged, vague register" }]
       ]
     }
   ]

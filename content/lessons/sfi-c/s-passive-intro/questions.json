@@ -25,19 +25,19 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Här ___ svenska. (говорят, без указания кто)" },
+      "prompt": { "sv": "Här ___ svenska." },
       "answer": ["talas"],
       "acceptAlso": ["Talas"],
-      "hint": { "ru": "verb + s", "en": "verb + s" }
+      "hint": { "ru": "verb + s (говорят, без указания кто)", "en": "verb + s (they speak, without saying who)" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Biljetter ___ vid ingången. (продаются)" },
+      "prompt": { "sv": "Biljetter ___ vid ingången." },
       "answer": ["säljs"],
       "acceptAlso": ["Säljs"],
-      "hint": { "ru": "sälja + s", "en": "sälja + s" }
+      "hint": { "ru": "sälja + s (продаются)", "en": "sälja + s (are sold)" }
     },
     {
       "id": "order-1",
@@ -53,10 +53,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь вывеску с её смыслом", "en": "Match the sign with its meaning" },
       "pairs": [
-        ["Rökning förbjuds.", "Smoking is forbidden."],
-        ["Här talas svenska.", "Swedish is spoken here."],
-        ["Personal sökes.", "Staff wanted."],
-        ["Frukost serveras klockan sju.", "Breakfast is served at seven."]
+        ["Rökning förbjuds.", { "ru": "Smoking is forbidden.", "en": "Smoking is forbidden." }],
+        ["Här talas svenska.", { "ru": "Swedish is spoken here.", "en": "Swedish is spoken here." }],
+        ["Personal sökes.", { "ru": "Staff wanted.", "en": "Staff wanted." }],
+        ["Frukost serveras klockan sju.", { "ru": "Breakfast is served at seven.", "en": "Breakfast is served at seven." }]
       ]
     },
     {

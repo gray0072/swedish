@@ -26,17 +26,19 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "Det ___ är en bok. (книга рядом)" },
+      "prompt": { "sv": "Det ___ är en bok." },
       "answer": ["här"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "книга рядом", "en": "book nearby" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "Det ___ är en bil. (машина вон там)" },
+      "prompt": { "sv": "Det ___ är en bil." },
       "answer": ["där"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "машина вон там", "en": "car over there" }
     },
     {
       "id": "mc-1",
@@ -68,10 +70,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь предмет с правильным предложением", "en": "Match the thing with the right sentence" },
       "pairs": [
-        ["en bok (рядом)", "Det här är en bok."],
-        ["en bil (вон там)", "Det där är en bil."],
-        ["ett hus (вон там)", "Det där är ett hus."],
-        ["böcker (рядом)", "Det här är böcker."]
+        [{ "ru": "en bok (рядом)", "en": "en bok (near)" }, { "ru": "Det här är en bok.", "en": "Det här är en bok." }],
+        [{ "ru": "en bil (вон там)", "en": "en bil (over there)" }, { "ru": "Det där är en bil.", "en": "Det där är en bil." }],
+        [{ "ru": "ett hus (вон там)", "en": "ett hus (over there)" }, { "ru": "Det där är ett hus.", "en": "Det där är ett hus." }],
+        [{ "ru": "böcker (рядом)", "en": "böcker (near)" }, { "ru": "Det här är böcker.", "en": "Det här är böcker." }]
       ]
     }
   ]

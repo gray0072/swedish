@@ -47,10 +47,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь фразу с переводом", "en": "Match the phrase with its translation" },
       "pairs": [
-        ["hyresvärd", "арендодатель"],
-        ["bifoga", "прилагать"],
-        ["ämne", "тема"],
-        ["återkomma", "ответить снова"]
+        ["hyresvärd", { "ru": "арендодатель", "en": "landlord" }],
+        ["bifoga", { "ru": "прилагать", "en": "to attach" }],
+        ["ämne", { "ru": "тема", "en": "subject" }],
+        ["återkomma", { "ru": "ответить снова", "en": "to get back (to someone)" }]
       ]
     },
     {
@@ -72,9 +72,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag ___ ett läkarintyg till mejlet. (прилагаю)" },
+      "prompt": { "sv": "Jag ___ ett läkarintyg till mejlet." },
       "answer": ["bifogar"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "прилагаю", "en": "I'm attaching" }
     }
   ]
 }

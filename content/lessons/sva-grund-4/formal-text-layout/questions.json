@@ -11,9 +11,9 @@
       "difficulty": 1,
       "prompt": { "ru": "Как оформляется заголовок по шведской типографской норме?", "en": "How is a heading formatted per Swedish typographic convention?" },
       "choices": [
-        { "ru": "Без точки в конце, заглавная буква только у первого слова", "en": "No full stop at the end, only the first word capitalised" },
+        { "ru": "Без точки в конце, заглавная буква только у первого слова", "en": "No period at the end, only the first word capitalized" },
         { "ru": "Всегда полностью заглавными буквами", "en": "Always in full capitals" },
-        { "ru": "С точкой в конце, как обычное предложение", "en": "With a full stop at the end, like an ordinary sentence" }
+        { "ru": "С точкой в конце, как обычное предложение", "en": "With a period at the end, like an ordinary sentence" }
       ],
       "answer": 0
     },
@@ -56,28 +56,30 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "1.1 ___ – предыстория (заголовок подраздела)" },
-      "answer": ["Bakgrund"]
+      "prompt": { "sv": "1.1 ___" },
+      "answer": ["Bakgrund"],
+      "hint": { "ru": "предыстория (заголовок подраздела)", "en": "background (subsection heading)" }
     },
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "___ resultatet efter ett år. (оценить, императив от utvärdera)" },
-      "answer": ["Utvärdera"]
+      "prompt": { "sv": "___ resultatet efter ett år." },
+      "answer": ["Utvärdera"],
+      "hint": { "ru": "оценить, императив от utvärdera", "en": "evaluate, imperative of utvärdera" }
     },
     {
       "id": "tf-1",
       "type": "true-false",
       "difficulty": 2,
-      "prompt": { "ru": "Заголовок в формальном шведском тексте обычно заканчивается точкой.", "en": "A heading in formal Swedish text usually ends with a full stop." },
+      "prompt": { "ru": "Заголовок в формальном шведском тексте обычно заканчивается точкой.", "en": "A heading in formal Swedish text usually ends with a period." },
       "answer": false,
-      "explanation": { "ru": "Заголовки пишутся без точки в конце.", "en": "Headings are written without a full stop at the end." }
+      "explanation": { "ru": "Заголовки пишутся без точки в конце.", "en": "Headings are written without a period at the end." }
     },
     {
       "id": "tf-2",
       "type": "true-false",
       "difficulty": 2,
-      "prompt": { "ru": "Каждый пункт списка, если это самостоятельное предложение, начинается с заглавной буквы и заканчивается точкой.", "en": "Each list item, if it is a complete sentence, starts with a capital letter and ends with a full stop." },
+      "prompt": { "ru": "Каждый пункт списка, если это самостоятельное предложение, начинается с заглавной буквы и заканчивается точкой.", "en": "Each list item, if it is a complete sentence, starts with a capital letter and ends with a period." },
       "answer": true
     },
     {
@@ -109,10 +111,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь термин с его значением", "en": "Match the term with its meaning" },
       "pairs": [
-        ["rubrik", "заголовок / heading"],
-        ["indrag", "отступ / indentation"],
-        ["blankrad", "пустая строка / blank line"],
-        ["punktlista", "маркированный список / bulleted list"]
+        ["rubrik", { "ru": "заголовок / heading", "en": "heading" }],
+        ["indrag", { "ru": "отступ / indentation", "en": "indentation" }],
+        ["blankrad", { "ru": "пустая строка / blank line", "en": "blank line" }],
+        ["punktlista", { "ru": "маркированный список / bulleted list", "en": "bulleted list" }]
       ]
     },
     {

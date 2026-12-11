@@ -69,10 +69,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь фразу и её перевод", "en": "Match the phrase with its translation" },
       "pairs": [
-        ["Den stora staden.", "The big city."],
-        ["Det gamla huset.", "The old house."],
-        ["De nya bilarna.", "The new cars."],
-        ["Den vackra staden.", "The beautiful city."]
+        ["Den stora staden.", { "ru": "The big city.", "en": "The big city." }],
+        ["Det gamla huset.", { "ru": "The old house.", "en": "The old house." }],
+        ["De nya bilarna.", { "ru": "The new cars.", "en": "The new cars." }],
+        ["Den vackra staden.", { "ru": "The beautiful city.", "en": "The beautiful city." }]
       ]
     }
   ]

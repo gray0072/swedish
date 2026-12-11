@@ -33,7 +33,7 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "___ bok är det? (чья)" },
+      "prompt": { "sv": "___ bok är det?" },
       "answer": ["Vems"],
       "acceptAlso": ["vems"],
       "hint": { "ru": "чей/чья", "en": "whose" }
@@ -42,10 +42,10 @@
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "___ bilar har ni? (сколько, мн. число)" },
+      "prompt": { "sv": "___ bilar har ni?" },
       "answer": ["Hur många"],
       "acceptAlso": ["hur många"],
-      "hint": { "ru": "с исчисляемыми во мн. числе", "en": "with countable plural nouns" }
+      "hint": { "ru": "с исчисляемыми во мн. числе (сколько, мн. число)", "en": "with countable plural nouns (how many, plural)" }
     },
     {
       "id": "order-1",
@@ -61,10 +61,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь вопросительное слово с существительным", "en": "Match the question word with the noun" },
       "pairs": [
-        ["vilken", "bil (en)"],
-        ["vilket", "hus (ett)"],
-        ["vilka", "bilar (мн.)"],
-        ["hur mycket", "mjölk (неисч.)"]
+        ["vilken", { "ru": "bil (en)", "en": "bil (en)" }],
+        ["vilket", { "ru": "hus (ett)", "en": "hus (ett)" }],
+        ["vilka", { "ru": "bilar (мн.)", "en": "bilar (pl)" }],
+        ["hur mycket", { "ru": "mjölk (неисч.)", "en": "mjölk (uncountable)" }]
       ]
     },
     {

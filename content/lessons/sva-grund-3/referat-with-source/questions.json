@@ -69,17 +69,21 @@
       "type": "match",
       "prompt": { "ru": "Сопоставь фразу с её функцией", "en": "Match the phrase with its function" },
       "pairs": [
-        ["i en artikel publicerad i", "полная ссылка / full reference"],
-        ["enligt [namn]", "короткая ссылка / short reference"],
-        ["källan uppger att", "передача содержания / reporting content"],
-        ["ange en källa", "указывать источник / citing a source"]
+        ["i en artikel publicerad i", { "ru": "полная ссылка / full reference", "en": "full reference" }],
+        ["enligt [namn]", { "ru": "короткая ссылка / short reference", "en": "short reference" }],
+        ["källan uppger att", { "ru": "передача содержания / reporting content", "en": "reporting content" }],
+        ["ange en källa", { "ru": "указывать источник / citing a source", "en": "citing a source" }]
       ]
     },
     {
       "id": "mc-4",
       "type": "mc",
       "prompt": { "ru": "Что означает «datum»?", "en": "What does \"datum\" mean?" },
-      "choices": ["дата / date", "газета / newspaper", "источник / source"],
+      "choices": [
+        { "ru": "дата / date", "en": "date" },
+        { "ru": "газета / newspaper", "en": "newspaper" },
+        { "ru": "источник / source", "en": "source" }
+      ],
       "answer": 0
     }
   ]

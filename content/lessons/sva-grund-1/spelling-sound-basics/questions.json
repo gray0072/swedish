@@ -69,8 +69,9 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "Hunden si___ mjölken genom en duk. (процеживать, долгий гласный – одна согласная)" },
-      "answer": ["lar"]
+      "prompt": { "sv": "Hunden si___ mjölken genom en duk." },
+      "answer": ["lar"],
+      "hint": { "ru": "процеживать, долгий гласный – одна согласная", "en": "to strain, long vowel – one consonant" }
     },
     {
       "id": "match-1",
@@ -78,10 +79,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слово с типом гласного/согласной", "en": "Match the word with its vowel/consonant type" },
       "pairs": [
-        ["vit", "lång vokal, en konsonant"],
-        ["matt", "kort vokal, dubbel konsonant"],
-        ["mat", "lång vokal, en konsonant"],
-        ["sitta", "kort vokal, dubbel konsonant"]
+        ["vit", { "ru": "lång vokal, en konsonant", "en": "lång vokal, en konsonant" }],
+        ["matt", { "ru": "kort vokal, dubbel konsonant", "en": "kort vokal, dubbel konsonant" }],
+        ["mat", { "ru": "lång vokal, en konsonant", "en": "lång vokal, en konsonant" }],
+        ["sitta", { "ru": "kort vokal, dubbel konsonant", "en": "kort vokal, dubbel konsonant" }]
       ]
     }
   ]

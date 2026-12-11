@@ -31,10 +31,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слова о внешности с переводом", "en": "Match the appearance words with their translation" },
       "pairs": [
-        ["skägg", "борода"],
-        ["mustasch", "усы"],
-        ["glasögon", "очки"],
-        ["leende", "улыбка"]
+        ["skägg", { "ru": "борода", "en": "beard" }],
+        ["mustasch", { "ru": "усы", "en": "mustache" }],
+        ["glasögon", { "ru": "очки", "en": "glasses" }],
+        ["leende", { "ru": "улыбка", "en": "smile" }]
       ]
     },
     {
@@ -63,17 +63,19 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Hon har ___ hår. (кудрявые)" },
+      "prompt": { "sv": "Hon har ___ hår." },
       "answer": ["lockigt"],
-      "acceptAlso": ["Lockigt"]
+      "acceptAlso": ["Lockigt"],
+      "hint": { "ru": "кудрявые", "en": "curly" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Mannen har ett grått ___. (борода)" },
+      "prompt": { "sv": "Mannen har ett grått ___." },
       "answer": ["skägg"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "борода", "en": "beard" }
     },
     {
       "id": "mc-1",

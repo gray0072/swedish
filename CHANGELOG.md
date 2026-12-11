@@ -1223,3 +1223,50 @@ SFI kurs A → B → C → D  →  SVA grund delkurs 1 → 2 → 3 → 4  →  S
   answer in `verb-collocations-extended`, English-only options in `compound-words` and a gloss on only
   the right option in `insurance-home-travel`; "klocka" and "larmklocka" are linked as `synonyms`.
   Content load time measured in Chrome: about 0.6 s at the previous commit, 0.7 s now.
+
+---
+
+## 2026-12-11 — Match pairs and gap hints in the interface language
+
+With the English interface the right-hand column of "Match the pairs" was Russian, and about 530 fill-in-the-blank
+sentences carried a Russian hint inside the Swedish text (`Staden ___ jag bor är liten. (где)`); the 683 translated
+options of handwritten multiple-choice questions were plain Russian strings. None of it could be solved in English.
+
+- **Schema.** A match pair is `[left, right]`, each a plain string or a `{ ru, en }` object (`matchPairSchema`,
+  `resolvePairNative`, `pairNativeKey` in `src/content/schema.ts`). Normally `["bil", { "ru": "машина", "en": "car" }]`;
+  a pair that matches a description to a Swedish phrase has the object on the left. The old `[sv, "русский"]`
+  tuple still parses, so partly migrated content and a run saved in `sessionStorage` before the change load and
+  play (the Russian string is shown as it is). `order` tokens may be `{ ru, en }` too (one essay-structure
+  question labels its tokens). Grading compares a pair's right side by its Russian text, so en/ett pairs stay
+  interchangeable in both languages; the one-pair hint and the answer preview follow the interface language.
+- **Gap hints.** `prompt.sv` is pure Swedish with `___`; the grammar or meaning hint moved to the existing
+  `hint: { ru, en }` field, which is shown under the input (`Staden ___ jag bor är liten.` + "where";
+  `___ ligger på bordet.` + "äpple, definite plural"). A gap that already had a hint keeps it; the extracted
+  text is appended in brackets only where it adds something (when it merely repeated the hint, such as "стоит
+  (стоит)", the old hint stays). Two hints with a stray ")" (`sva-grund-1/indefinite-pronouns`), 33 hints
+  with an English gloss inside the Russian text (`очень / very`) and a gap whose question had been cut into
+  the hint (`sva-grund-4/kallkritik-assessment`) were repaired on the way.
+- **Validator.** `npm run validate` now fails on Cyrillic in Swedish-only fields (`prompt.sv`, `hint.sv`,
+  answers, `audioText`, plain-string options and tokens, both sides of a pair when they are plain strings),
+  on a pair side that is still a plain string, on any `ru` hint, option, token or pair without an `en`, and
+  on two pair sides that read the same in English but differ in Russian, or the same in Russian but differ
+  in English (`src/content/questionLanguage.ts`). It stays free of warnings.
+- **Content migrated** (a one-off script kept outside the repo; Swedish and Russian text unchanged — only the
+  hints were cut out of `sv`, checked by a before/after comparison of all 3 956 handwritten questions):
+  1 723 pairs (`sfi-a` 188, `sfi-b` 221, `sfi-c` 207, `sfi-d` 200, `sva-grund-1` 216, `-2` 237, `-3` 229,
+  `-4` 225) in 396 lessons, 531 gap hints (48, 68, 53, 48, 78, 60, 83, 93), 683 translated options (36, 8, 36,
+  18, 54, 34, 114, 383), 51 pair left sides that were Russian descriptions, 4 order tokens. English was
+  reused from the lesson's (or the course's) vocabulary `translations.en` / `quizGloss` where the Swedish and
+  Russian texts match: 607 pairs and 29 options; the other 2 260 distinct texts were translated in four parallel
+  batches (course folders) in the style of the vocabulary's English. Because English option lengths now count
+  for the "longest right option" warning, 16 English options were reworded to keep it at zero.
+- **English review.** Four reviewers each read a share of the new English (about 2 500 strings across all eight
+  courses) against the Swedish and Russian text and fixed what was wrong: a few wrong glosses (`medan` as
+  "bye", `bilaga` as "app", `remiss` as "direction"), ambiguous pair sides (`alltså`/`därför`), calques of
+  Russian grammar words, "preterite" and "-s-passive" made uniform, and American spelling and vocabulary
+  throughout the quiz files (labor, neighbor, organization, elevator, apartment, vacation, cell phone, period).
+  The `vocab.json` and `lesson.json` files of the courses still carry some British spellings.
+- **Tests.** `tests/question-language.test.ts`: both shapes parse and grade alike, the renderer shows the
+  right column and the hint in English or Russian, a pre-change snapshot with old pairs loads and renders, and
+  the validator catches Cyrillic in `sv` and a missing `en`. Smoke-tested in Chrome on `sfi-a/greetings`,
+  `sfi-a/alphabet`, `sfi-b/present-tense` and `sva-grund-3/advanced-punctuation` in both interface languages.

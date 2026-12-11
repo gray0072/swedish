@@ -51,10 +51,10 @@
       "type": "match",
       "prompt": { "ru": "Сопоставь слово с переводом", "en": "Match the word with its translation" },
       "pairs": [
-        ["reklamation", "рекламация / a claim"],
-        ["ersättning", "компенсация / compensation"],
-        ["kvitto", "чек / a receipt"],
-        ["frist", "срок / a deadline"]
+        ["reklamation", { "ru": "рекламация / a claim", "en": "claim" }],
+        ["ersättning", { "ru": "компенсация / compensation", "en": "compensation" }],
+        ["kvitto", { "ru": "чек / a receipt", "en": "receipt" }],
+        ["frist", { "ru": "срок / a deadline", "en": "deadline" }]
       ]
     },
     {

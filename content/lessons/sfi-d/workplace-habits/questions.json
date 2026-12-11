@@ -46,10 +46,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слово с переводом", "en": "Match the word with its translation" },
       "pairs": [
-        ["fika", "перерыв на кофе"],
-        ["punktlighet", "пунктуальность"],
-        ["konsensus", "консенсус"],
-        ["självständig", "самостоятельный"]
+        ["fika", { "ru": "перерыв на кофе", "en": "coffee break" }],
+        ["punktlighet", { "ru": "пунктуальность", "en": "punctuality" }],
+        ["konsensus", { "ru": "консенсус", "en": "consensus" }],
+        ["självständig", { "ru": "самостоятельный", "en": "independent" }]
       ]
     },
     {
@@ -71,9 +71,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Det är okej att ___ om hjälp. (просить)" },
+      "prompt": { "sv": "Det är okej att ___ om hjälp." },
       "answer": ["be"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "просить", "en": "ask" }
     }
   ]
 }

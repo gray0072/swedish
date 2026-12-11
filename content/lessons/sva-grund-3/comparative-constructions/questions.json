@@ -9,24 +9,45 @@
       "id": "mc-1",
       "type": "mc",
       "difficulty": 2,
-      "prompt": { "ru": "«Ju mer du övar, desto bättre blir du» — в какой половине подлежащее стоит перед глаголом (без инверсии)?", "en": "\"Ju mer du övar, desto bättre blir du\" — in which half does the subject come before the verb (no inversion)?" },
-      "choices": ["В ju-части", "В desto-части", "В обеих"],
+      "prompt": {
+        "ru": "«Ju mer du övar, desto bättre blir du» — в какой половине подлежащее стоит перед глаголом (без инверсии)?",
+        "en": "\"Ju mer du övar, desto bättre blir du\" — in which half does the subject come before the verb (no inversion)?"
+      },
+      "choices": [
+        { "ru": "В ju-части", "en": "In the ju-part" },
+        { "ru": "В desto-части", "en": "In the desto-part" },
+        { "ru": "В обеих", "en": "In both" }
+      ],
       "answer": 0
     },
     {
       "id": "mc-2",
       "type": "mc",
       "difficulty": 2,
-      "prompt": { "ru": "«Ju mer du övar, desto bättre blir du» — в какой половине глагол стоит перед подлежащим (V2-инверсия)?", "en": "\"Ju mer du övar, desto bättre blir du\" — in which half does the verb come before the subject (V2 inversion)?" },
-      "choices": ["В ju-части", "В desto-части", "Ни в одной"],
+      "prompt": {
+        "ru": "«Ju mer du övar, desto bättre blir du» — в какой половине глагол стоит перед подлежащим (V2-инверсия)?",
+        "en": "\"Ju mer du övar, desto bättre blir du\" — in which half does the verb come before the subject (V2 inversion)?"
+      },
+      "choices": [
+        { "ru": "В ju-части", "en": "In the ju-part" },
+        { "ru": "В desto-части", "en": "In the desto-part" },
+        { "ru": "Ни в одной", "en": "In neither" }
+      ],
       "answer": 1
     },
     {
       "id": "mc-3",
       "type": "mc",
       "difficulty": 1,
-      "prompt": { "ru": "Какая конструкция выражает равенство («такой же ... как»)?", "en": "Which construction expresses equality (\"as ... as\")?" },
-      "choices": ["ju … desto", "lika … som", "сравнительная степень + än"],
+      "prompt": {
+        "ru": "Какая конструкция выражает равенство («такой же ... как»)?",
+        "en": "Which construction expresses equality (\"as ... as\")?"
+      },
+      "choices": [
+        "ju … desto",
+        "lika … som",
+        { "ru": "сравнительная степень + än", "en": "comparative + än" }
+      ],
       "answer": 1
     },
     {
@@ -40,26 +61,30 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "___ mer du övar, desto bättre blir du. (первая часть конструкции)" },
-      "answer": ["Ju"]
+      "prompt": { "sv": "___ mer du övar, desto bättre blir du." },
+      "answer": ["Ju"],
+      "hint": { "ru": "первая часть конструкции", "en": "first part of the construction" }
     },
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "Ju mer du övar, ___ bättre blir du. (вторая часть конструкции)" },
-      "answer": ["desto"]
+      "prompt": { "sv": "Ju mer du övar, ___ bättre blir du." },
+      "answer": ["desto"],
+      "hint": { "ru": "вторая часть конструкции", "en": "second part of the construction" }
     },
     {
       "id": "gap-3",
       "type": "gap",
-      "prompt": { "sv": "Hon är lika stark ___ sin syster. (равенство)" },
-      "answer": ["som"]
+      "prompt": { "sv": "Hon är lika stark ___ sin syster." },
+      "answer": ["som"],
+      "hint": { "ru": "равенство", "en": "equality" }
     },
     {
       "id": "gap-4",
       "type": "gap",
-      "prompt": { "sv": "Hon är starkare ___ sin bror. (неравенство, сравнительная степень)" },
-      "answer": ["än"]
+      "prompt": { "sv": "Hon är starkare ___ sin bror." },
+      "answer": ["än"],
+      "hint": { "ru": "неравенство, сравнительная степень", "en": "inequality, comparative" }
     },
     {
       "id": "tf-1",
@@ -87,7 +112,7 @@
       "id": "order-1",
       "type": "order",
       "difficulty": 3,
-      "prompt": { "ru": "Собери предложение: «Чем больше ты тренируешься, тем лучше становишься.»", "en": "Build the sentence: \"The more you practise, the better you get.\"" },
+      "prompt": { "ru": "Собери предложение: «Чем больше ты тренируешься, тем лучше становишься.»", "en": "Build the sentence: \"The more you practice, the better you get.\"" },
       "tokens": ["Ju", "mer", "du", "övar,", "desto", "bättre", "blir", "du"],
       "answer": [0, 1, 2, 3, 4, 5, 6, 7]
     },
@@ -105,9 +130,9 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь конструкцию с её значением", "en": "Match the construction with its meaning" },
       "pairs": [
-        ["ju … desto", "пропорциональный рост / proportional increase"],
-        ["lika … som", "равенство / equality"],
-        ["сравнительная степень + än", "неравенство / inequality"]
+        ["ju … desto", { "ru": "пропорциональный рост / proportional increase", "en": "proportional increase" }],
+        ["lika … som", { "ru": "равенство / equality", "en": "equality" }],
+        [{ "ru": "сравнительная степень + än", "en": "comparative + än" }, { "ru": "неравенство / inequality", "en": "inequality" }]
       ]
     }
   ]

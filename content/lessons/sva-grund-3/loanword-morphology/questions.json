@@ -34,31 +34,33 @@
       "type": "true-false",
       "prompt": { "ru": "«Museum → museer» подчиняется общему правилу без исключений.", "en": "\"Museum → museer\" follows the general rule without exception." },
       "answer": false,
-      "explanation": { "ru": "Это неправильное слово: -um отпадает, добавляется -er — нужно запомнить отдельно.", "en": "It's an irregular word: -um drops and -er is added — it has to be memorised individually." }
+      "explanation": { "ru": "Это неправильное слово: -um отпадает, добавляется -er — нужно запомнить отдельно.", "en": "It's an irregular word: -um drops and -er is added — it has to be memorized individually." }
     },
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "Vi besökte flera ___ i går. (museum, мн.ч.)" },
+      "prompt": { "sv": "Vi besökte flera ___ i går." },
       "answer": ["museer"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "museum, мн.ч.", "en": "museums" }
     },
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "ett faktum → ___ (факты, мн.ч.)" },
+      "prompt": { "sv": "ett faktum → ___" },
       "answer": ["fakta"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "факты, мн.ч.", "en": "facts" }
     },
     {
       "id": "match-1",
       "type": "match",
       "prompt": { "ru": "Сопоставь слово в единственном числе с формой множественного", "en": "Match the singular word with its plural form" },
       "pairs": [
-        ["trend", "trender"],
-        ["pizza", "pizzor"],
-        ["konto", "konton"],
-        ["drama", "dramer"]
+        ["trend", { "ru": "trender", "en": "trender" }],
+        ["pizza", { "ru": "pizzor", "en": "pizzor" }],
+        ["konto", { "ru": "konton", "en": "konton" }],
+        ["drama", { "ru": "dramer", "en": "dramer" }]
       ]
     },
     {
@@ -97,7 +99,11 @@
       "id": "mc-5",
       "type": "mc",
       "prompt": { "ru": "Определённая форма множественного числа «faktum»...", "en": "The definite plural form of \"faktum\" is..." },
-      "choices": ["fakta (форма не меняется)", "faktumen (с окончанием -en)", "faktumerna (с окончанием -erna)"],
+      "choices": [
+        { "ru": "fakta (форма не меняется)", "en": "fakta (form doesn't change)" },
+        { "ru": "faktumen (с окончанием -en)", "en": "faktumen (with the ending -en)" },
+        { "ru": "faktumerna (с окончанием -erna)", "en": "faktumerna (with the ending -erna)" }
+      ],
       "answer": 0
     }
   ]

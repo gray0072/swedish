@@ -31,10 +31,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["hemförsäkring", "страхование жилья"],
-        ["olycksfallsförsäkring", "страхование от несчастных случаев"],
-        ["skadeanmälan", "заявление о страховом случае"],
-        ["självrisk", "франшиза"]
+        ["hemförsäkring", { "ru": "страхование жилья", "en": "home insurance" }],
+        ["olycksfallsförsäkring", { "ru": "страхование от несчастных случаев", "en": "accident insurance" }],
+        ["skadeanmälan", { "ru": "заявление о страховом случае", "en": "insurance claim" }],
+        ["självrisk", { "ru": "франшиза", "en": "deductible" }]
       ]
     },
     {
@@ -43,10 +43,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["ersättning", "компенсация"],
-        ["försäkringsvillkor", "условия страхования"],
-        ["premie", "страховая премия"],
-        ["försäkringsbolag", "страховая компания"]
+        ["ersättning", { "ru": "компенсация", "en": "compensation" }],
+        ["försäkringsvillkor", { "ru": "условия страхования", "en": "insurance terms" }],
+        ["premie", { "ru": "страховая премия", "en": "insurance premium" }],
+        ["försäkringsbolag", { "ru": "страховая компания", "en": "insurance company" }]
       ]
     },
     {
@@ -89,25 +89,28 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Försäkringen ___ inte vattenskador i det här fallet. (не покрывает)" },
+      "prompt": { "sv": "Försäkringen ___ inte vattenskador i det här fallet." },
       "answer": ["täcker"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "не покрывает", "en": "does not cover" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag ___ en hemförsäkring när jag flyttade in. (оформил(а))" },
+      "prompt": { "sv": "Jag ___ en hemförsäkring när jag flyttade in." },
       "answer": ["tecknade"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "оформил(а)", "en": "took out" }
     },
     {
       "id": "gap-3",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "___ är 1500 kronor för den här skadan. (франшиза)" },
+      "prompt": { "sv": "___ är 1500 kronor för den här skadan." },
       "answer": ["Självrisken"],
-      "acceptAlso": ["självrisken"]
+      "acceptAlso": ["självrisken"],
+      "hint": { "ru": "франшиза", "en": "deductible" }
     },
     {
       "id": "mc-1",

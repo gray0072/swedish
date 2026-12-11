@@ -25,16 +25,18 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "Jag talar svenska ___ inte engelska. (но)" },
+      "prompt": { "sv": "Jag talar svenska ___ inte engelska." },
       "answer": ["men"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "но", "en": "but" }
     },
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "Vill du ha kaffe ___ te? (или)" },
+      "prompt": { "sv": "Vill du ha kaffe ___ te?" },
       "answer": ["eller"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "или", "en": "or" }
     },
     {
       "id": "mc-1",
@@ -71,9 +73,9 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь слово-клей с переводом", "en": "Match the glue word with its translation" },
       "pairs": [
-        ["och", "и"],
-        ["men", "но"],
-        ["eller", "или"]
+        ["och", { "ru": "и", "en": "and" }],
+        ["men", { "ru": "но", "en": "but" }],
+        ["eller", { "ru": "или", "en": "or" }]
       ]
     }
   ]

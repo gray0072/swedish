@@ -76,10 +76,10 @@
       "type": "match",
       "prompt": { "ru": "Сопоставь идиому с её буквальным переводом", "en": "Match the idiom with its literal translation" },
       "pairs": [
-        ["ha en skruv lös", "иметь развинченный шуруп"],
-        ["kasta pärlor för svin", "бросать жемчуг свиньям"],
-        ["det är ingen ko på isen", "на льду нет коровы"],
-        ["glida in på en räkmacka", "въехать на бутерброде с креветками"]
+        ["ha en skruv lös", { "ru": "иметь развинченный шуруп", "en": "to have a screw loose" }],
+        ["kasta pärlor för svin", { "ru": "бросать жемчуг свиньям", "en": "to cast pearls before swine" }],
+        ["det är ingen ko på isen", { "ru": "на льду нет коровы", "en": "there is no cow on the ice" }],
+        ["glida in på en räkmacka", { "ru": "въехать на бутерброде с креветками", "en": "to slide in on a shrimp sandwich" }]
       ]
     },
     {

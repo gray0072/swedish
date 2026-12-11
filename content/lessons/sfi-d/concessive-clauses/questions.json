@@ -25,9 +25,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Hon log ___ hon var trött. (несмотря на то что)" },
+      "prompt": { "sv": "Hon log ___ hon var trött." },
       "answer": ["trots att"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "несмотря на то что", "en": "despite the fact that" }
     },
     {
       "id": "order-1",
@@ -43,10 +44,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слово с переводом", "en": "Match the word with its translation" },
       "pairs": [
-        ["ändå", "всё равно"],
-        ["visserligen", "правда, конечно"],
-        ["trots", "несмотря на"],
-        ["även om", "даже если"]
+        ["ändå", { "ru": "всё равно", "en": "all the same" }],
+        ["visserligen", { "ru": "правда, конечно", "en": "admittedly" }],
+        ["trots", { "ru": "несмотря на", "en": "despite, in spite of" }],
+        ["även om", { "ru": "даже если", "en": "even if" }]
       ]
     },
     {

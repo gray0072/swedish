@@ -54,10 +54,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слово и его значение", "en": "Match the word with its meaning" },
       "pairs": [
-        ["bankomat", "банкомат"],
-        ["kontonummer", "номер счёта"],
-        ["växelkurs", "обменный курс"],
-        ["kod", "пин-код"]
+        ["bankomat", { "ru": "банкомат", "en": "ATM, cash machine" }],
+        ["kontonummer", { "ru": "номер счёта", "en": "account number" }],
+        ["växelkurs", { "ru": "обменный курс", "en": "exchange rate" }],
+        ["kod", { "ru": "пин-код", "en": "PIN code" }]
       ]
     },
     {

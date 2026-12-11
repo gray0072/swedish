@@ -31,10 +31,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь праздники с переводом", "en": "Match the holidays with their translation" },
       "pairs": [
-        ["jul", "Рождество"],
-        ["midsommar", "Мидсоммар"],
-        ["påsk", "Пасха"],
-        ["nyår", "Новый год"]
+        ["jul", { "ru": "Рождество", "en": "Christmas" }],
+        ["midsommar", { "ru": "Мидсоммар", "en": "Midsummer" }],
+        ["påsk", { "ru": "Пасха", "en": "Easter" }],
+        ["nyår", { "ru": "Новый год", "en": "New Year" }]
       ]
     },
     {
@@ -59,9 +59,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Vi tänder ___ på tårtan. (свечи)" },
+      "prompt": { "sv": "Vi tänder ___ på tårtan." },
       "answer": ["ljus"],
-      "acceptAlso": ["Ljus"]
+      "acceptAlso": ["Ljus"],
+      "hint": { "ru": "свечи", "en": "candles" }
     },
     {
       "id": "mc-1",

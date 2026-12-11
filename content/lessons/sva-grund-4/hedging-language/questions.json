@@ -10,23 +10,44 @@
       "type": "mc",
       "difficulty": 1,
       "prompt": { "ru": "Что такое хеджирование в тексте?", "en": "What is hedging in a text?" },
-      "choices": ["Способ полностью отказаться от своего утверждения", "Способ смягчить утверждение, не отказываясь от него", "Приём, который делает утверждение более категоричным", "Ссылка на источник, подтверждающая утверждение"],
+      "choices": [
+        { "ru": "Способ полностью отказаться от своего утверждения", "en": "A way to withdraw a statement completely" },
+        { "ru": "Способ смягчить утверждение, не отказываясь от него", "en": "A way to soften a statement without withdrawing it" },
+        { "ru": "Приём, который делает утверждение более категоричным", "en": "A device that makes a statement more categorical" },
+        { "ru": "Ссылка на источник, подтверждающая утверждение", "en": "A reference to a source that confirms a statement" }
+      ],
       "answer": 1
     },
     {
       "id": "mc-2",
       "type": "mc",
       "difficulty": 2,
-      "prompt": { "ru": "«Torkan tycks ha ökat antalet skogsbränder» — что выражает «tycks»?", "en": "\"Torkan tycks ha ökat antalet skogsbränder\" — what does \"tycks\" express?" },
-      "choices": ["Полную уверенность, основанную на фактах", "Похоже, по наблюдениям — не полную уверенность", "Чистое предположение без всяких оснований", "Только прошедшее время, без оценки автора"],
+      "prompt": {
+        "ru": "«Torkan tycks ha ökat antalet skogsbränder» — что выражает «tycks»?",
+        "en": "\"Torkan tycks ha ökat antalet skogsbränder\" — what does \"tycks\" express?"
+      },
+      "choices": [
+        { "ru": "Полную уверенность, основанную на фактах", "en": "Full certainty based on facts" },
+        { "ru": "Похоже, по наблюдениям — не полную уверенность", "en": "It seems, based on observation, not full certainty" },
+        { "ru": "Чистое предположение без всяких оснований", "en": "A pure guess with no grounds at all" },
+        { "ru": "Только прошедшее время, без оценки автора", "en": "Only the past tense, with no judgment by the author" }
+      ],
       "answer": 1
     },
     {
       "id": "mc-3",
       "type": "mc",
       "difficulty": 2,
-      "prompt": { "ru": "Чем «Klimatförändringarna orsakar fler skogsbränder» отличается от «Klimatförändringarna tycks bidra till fler skogsbränder»?", "en": "How does \"Klimatförändringarna orsakar fler skogsbränder\" differ from \"Klimatförändringarna tycks bidra till fler skogsbränder\"?" },
-      "choices": ["Ничем: «tycks» — просто более длинный синоним", "Первое — категоричное утверждение, второе — осторожное", "Второе относится к прошлому, первое — к будущему", "Первое — пассивная конструкция, второе — активная"],
+      "prompt": {
+        "ru": "Чем «Klimatförändringarna orsakar fler skogsbränder» отличается от «Klimatförändringarna tycks bidra till fler skogsbränder»?",
+        "en": "How does \"Klimatförändringarna orsakar fler skogsbränder\" differ from \"Klimatförändringarna tycks bidra till fler skogsbränder\"?"
+      },
+      "choices": [
+        { "ru": "Ничем: «tycks» — просто более длинный синоним", "en": "No difference: \"tycks\" is just a longer synonym" },
+        { "ru": "Первое — категоричное утверждение, второе — осторожное", "en": "The first is a categorical statement, the second a cautious one" },
+        { "ru": "Второе относится к прошлому, первое — к будущему", "en": "The second refers to the past, the first to the future" },
+        { "ru": "Первое — пассивная конструкция, второе — активная", "en": "The first is a passive construction, the second an active one" }
+      ],
       "answer": 1
     },
     {
@@ -34,7 +55,12 @@
       "type": "mc",
       "difficulty": 2,
       "prompt": { "ru": "Где хеджирование типично уместно?", "en": "Where is hedging typically appropriate?" },
-      "choices": ["В боевых лозунгах и рекламных слоганах", "В научных статьях и аналитической журналистике", "В коротких сообщениях другу и чатах", "В поздравительных открытках и тостах"],
+      "choices": [
+        { "ru": "В боевых лозунгах и рекламных слоганах", "en": "In campaign slogans and advertising slogans" },
+        { "ru": "В научных статьях и аналитической журналистике", "en": "In scientific articles and analytical journalism" },
+        { "ru": "В коротких сообщениях другу и чатах", "en": "In short messages to a friend and in chats" },
+        { "ru": "В поздравительных открытках и тостах", "en": "In greeting cards and toasts" }
+      ],
       "answer": 1
     },
     {
@@ -42,7 +68,12 @@
       "type": "mc",
       "difficulty": 3,
       "prompt": { "ru": "«Förefaller» ближе по регистру к...", "en": "\"Förefaller\" is closest in register to..." },
-      "choices": ["Разговорному слову «liksom»", "Книжному, формальному стилю", "Сленгу и жаргону соцсетей", "Повелительному наклонению"],
+      "choices": [
+        { "ru": "Разговорному слову «liksom»", "en": "The colloquial word \"liksom\"" },
+        { "ru": "Книжному, формальному стилю", "en": "A formal, written style" },
+        { "ru": "Сленгу и жаргону соцсетей", "en": "Slang and social-media jargon" },
+        { "ru": "Повелительному наклонению", "en": "The imperative" }
+      ],
       "answer": 1
     },
     {
@@ -71,20 +102,23 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "Det ___ tänkas att torkan har bidragit till fler bränder. (хедж «можно предположить»)" },
-      "answer": ["kan"]
+      "prompt": { "sv": "Det ___ tänkas att torkan har bidragit till fler bränder." },
+      "answer": ["kan"],
+      "hint": { "ru": "хедж «можно предположить»", "en": "hedge, \"one may assume\"" }
     },
     {
       "id": "gap-2",
       "type": "gap",
-      "prompt": { "sv": "Torkan ___ ha ökat antalet skogsbränder. (хедж, настоящее время от tyckas)" },
-      "answer": ["tycks"]
+      "prompt": { "sv": "Torkan ___ ha ökat antalet skogsbränder." },
+      "answer": ["tycks"],
+      "hint": { "ru": "хедж, настоящее время от tyckas", "en": "hedge, present tense of tyckas" }
     },
     {
       "id": "gap-3",
       "type": "gap",
-      "prompt": { "sv": "Sambandet ___ vara starkt. (хедж, настоящее время от förefalla)" },
-      "answer": ["förefaller"]
+      "prompt": { "sv": "Sambandet ___ vara starkt." },
+      "answer": ["förefaller"],
+      "hint": { "ru": "хедж, настоящее время от förefalla", "en": "hedge, present tense of förefalla" }
     },
     {
       "id": "order-1",
@@ -100,9 +134,9 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь хедж с его оттенком значения", "en": "Match the hedge with its shade of meaning" },
       "pairs": [
-        ["kan tänkas", "вполне возможно, что / it's conceivable that"],
-        ["tycks", "похоже, судя по наблюдениям / seems, based on observation"],
-        ["förefaller", "по-видимому, книжно / appears, formal"]
+        ["kan tänkas", { "ru": "вполне возможно, что / it's conceivable that", "en": "it's conceivable that" }],
+        ["tycks", { "ru": "похоже, судя по наблюдениям / seems, based on observation", "en": "seems, based on observation" }],
+        ["förefaller", { "ru": "по-видимому, книжно / appears, formal", "en": "apparently, formal" }]
       ]
     }
   ]

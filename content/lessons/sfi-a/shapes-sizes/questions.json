@@ -20,10 +20,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь фигуры с переводом", "en": "Match the shapes with their translation" },
       "pairs": [
-        ["cirkel", "круг"],
-        ["kvadrat", "квадрат"],
-        ["triangel", "треугольник"],
-        ["rektangel", "прямоугольник"]
+        ["cirkel", { "ru": "круг", "en": "circle" }],
+        ["kvadrat", { "ru": "квадрат", "en": "square" }],
+        ["triangel", { "ru": "треугольник", "en": "triangle" }],
+        ["rektangel", { "ru": "прямоугольник", "en": "rectangle" }]
       ]
     },
     {
@@ -48,17 +48,19 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag har en ___ bil. (маленькую / small)" },
+      "prompt": { "sv": "Jag har en ___ bil." },
       "answer": ["liten"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "маленькую", "en": "small" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Vi bor i ett ___ hus. (большом / big)" },
+      "prompt": { "sv": "Vi bor i ett ___ hus." },
       "answer": ["stort"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "большом", "en": "big" }
     },
     {
       "id": "mc-1",

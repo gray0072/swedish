@@ -54,10 +54,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь слово и его значение", "en": "Match the word with its meaning" },
       "pairs": [
-        ["mobilabonnemang", "мобильная подписка"],
-        ["kontantkort", "предоплаченная карта"],
-        ["bredband", "широкополосный интернет"],
-        ["surfplatta", "планшет"]
+        ["mobilabonnemang", { "ru": "мобильная подписка", "en": "cell phone subscription" }],
+        ["kontantkort", { "ru": "предоплаченная карта", "en": "prepaid card" }],
+        ["bredband", { "ru": "широкополосный интернет", "en": "broadband" }],
+        ["surfplatta", { "ru": "планшет", "en": "tablet" }]
       ]
     },
     {

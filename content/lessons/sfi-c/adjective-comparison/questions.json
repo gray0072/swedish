@@ -25,19 +25,19 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Det här är ___ än det gamla. (лучше)" },
+      "prompt": { "sv": "Det här är ___ än det gamla." },
       "answer": ["bättre"],
       "acceptAlso": [],
-      "hint": { "ru": "неправильная форма от bra", "en": "irregular form of bra" }
+      "hint": { "ru": "неправильная форма от bra (лучше)", "en": "irregular form of bra (better)" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Hon har ___ böcker än jag. (больше, о счётных)" },
+      "prompt": { "sv": "Hon har ___ böcker än jag." },
       "answer": ["fler"],
       "acceptAlso": [],
-      "hint": { "ru": "неправильная форма от många", "en": "irregular form of många" }
+      "hint": { "ru": "неправильная форма от många (больше, о счётных)", "en": "irregular form of många (more, for countable nouns)" }
     },
     {
       "id": "tf-1",
@@ -63,10 +63,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь прилагательное с его сравнительной степенью", "en": "Match the adjective with its comparative form" },
       "pairs": [
-        ["bra", "bättre"],
-        ["dålig", "sämre"],
-        ["liten", "mindre"],
-        ["gammal", "äldre"]
+        ["bra", { "ru": "bättre", "en": "bättre" }],
+        ["dålig", { "ru": "sämre", "en": "sämre" }],
+        ["liten", { "ru": "mindre", "en": "mindre" }],
+        ["gammal", { "ru": "äldre", "en": "äldre" }]
       ]
     },
     {

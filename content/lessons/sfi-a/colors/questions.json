@@ -20,10 +20,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь цвета с переводом", "en": "Match the colors with their translation" },
       "pairs": [
-        ["röd", "красный"],
-        ["blå", "синий"],
-        ["grön", "зелёный"],
-        ["gul", "жёлтый"]
+        ["röd", { "ru": "красный", "en": "red" }],
+        ["blå", { "ru": "синий", "en": "blue" }],
+        ["grön", { "ru": "зелёный", "en": "green" }],
+        ["gul", { "ru": "жёлтый", "en": "yellow" }]
       ]
     },
     {
@@ -47,9 +47,10 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "Gräset är ___. (зелёное)" },
+      "prompt": { "sv": "Gräset är ___." },
       "answer": ["grönt"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "зелёное", "en": "green" }
     },
     {
       "id": "mc-1",

@@ -46,10 +46,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слово с переводом", "en": "Match the word with its translation" },
       "pairs": [
-        ["schema", "график"],
-        ["rast", "перерыв"],
-        ["övertid", "сверхурочные"],
-        ["kollega", "коллега"]
+        ["schema", { "ru": "график", "en": "schedule" }],
+        ["rast", { "ru": "перерыв", "en": "break" }],
+        ["övertid", { "ru": "сверхурочные", "en": "overtime" }],
+        ["kollega", { "ru": "коллега", "en": "colleague" }]
       ]
     },
     {
@@ -71,9 +71,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag ___ mig till chefen på morgonen. (сообщил(а) о болезни)" },
+      "prompt": { "sv": "Jag ___ mig till chefen på morgonen." },
       "answer": ["sjukanmälde"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "сообщил(а) о болезни", "en": "reported sick" }
     }
   ]
 }

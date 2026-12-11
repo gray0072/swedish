@@ -182,10 +182,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь оборот со значением", "en": "Match the construction with its meaning" },
       "pairs": [
-        ["för att (+ infinitiv)", "чтобы"],
-        ["utan att", "не делая"],
-        ["genom att", "путём того что"],
-        ["istället för att", "вместо того чтобы"]
+        ["för att (+ infinitiv)", { "ru": "чтобы", "en": "in order to" }],
+        ["utan att", { "ru": "не делая", "en": "without doing" }],
+        ["genom att", { "ru": "путём того что", "en": "by (doing)" }],
+        ["istället för att", { "ru": "вместо того чтобы", "en": "instead of doing" }]
       ]
     }
   ]

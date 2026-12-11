@@ -31,10 +31,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слова из ресторана с переводом", "en": "Match the restaurant words with their translation" },
       "pairs": [
-        ["nota", "счёт"],
-        ["dricks", "чаевые"],
-        ["gäst", "гость"],
-        ["kvitto", "чек"]
+        ["nota", { "ru": "счёт", "en": "bill" }],
+        ["dricks", { "ru": "чаевые", "en": "tip" }],
+        ["gäst", { "ru": "гость", "en": "guest" }],
+        ["kvitto", { "ru": "чек", "en": "receipt" }]
       ]
     },
     {
@@ -63,9 +63,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "Kan jag få ___, tack? (счёт)" },
+      "prompt": { "sv": "Kan jag få ___, tack?" },
       "answer": ["notan"],
-      "acceptAlso": ["räkningen"]
+      "acceptAlso": ["räkningen"],
+      "hint": { "ru": "счёт", "en": "bill" }
     },
     {
       "id": "mc-1",

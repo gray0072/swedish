@@ -27,7 +27,11 @@
       "id": "mc-3",
       "type": "mc",
       "prompt": { "ru": "Что описывает «miljöbeskrivning»?", "en": "What does a \"miljöbeskrivning\" describe?" },
-      "choices": ["место и обстановку действия / the setting and surroundings", "внутренний конфликт героя / the character's inner conflict", "структуру глав / the chapter structure"],
+      "choices": [
+        { "ru": "место и обстановку действия / the setting and surroundings", "en": "the setting and surroundings" },
+        { "ru": "внутренний конфликт героя / the character's inner conflict", "en": "the character's inner conflict" },
+        { "ru": "структуру глав / the chapter structure", "en": "the chapter structure" }
+      ],
       "answer": 0
     },
     {
@@ -70,17 +74,21 @@
       "type": "match",
       "prompt": { "ru": "Сопоставь термин со значением", "en": "Match the term with its meaning" },
       "pairs": [
-        ["konflikt", "конфликт / conflict"],
-        ["tema", "тема / theme"],
-        ["upplösning", "развязка / resolution"],
-        ["dialog", "диалог / dialogue"]
+        ["konflikt", { "ru": "конфликт / conflict", "en": "conflict" }],
+        ["tema", { "ru": "тема / theme", "en": "theme" }],
+        ["upplösning", { "ru": "развязка / resolution", "en": "resolution" }],
+        ["dialog", { "ru": "диалог / dialogue", "en": "dialogue" }]
       ]
     },
     {
       "id": "mc-4",
       "type": "mc",
       "prompt": { "ru": "Что означает «allvetande berättare»?", "en": "What does \"allvetande berättare\" mean?" },
-      "choices": ["всезнающий рассказчик / omniscient narrator", "рассказчик от первого лица / first-person narrator", "главный персонаж / main character"],
+      "choices": [
+        { "ru": "всезнающий рассказчик / omniscient narrator", "en": "omniscient narrator" },
+        { "ru": "рассказчик от первого лица / first-person narrator", "en": "first-person narrator" },
+        { "ru": "главный персонаж / main character", "en": "main character" }
+      ],
       "answer": 0
     }
   ]

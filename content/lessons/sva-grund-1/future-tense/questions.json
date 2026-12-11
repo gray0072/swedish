@@ -36,9 +36,10 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "Jag ___ resa till Spanien i sommar. (личное решение, ska)" },
+      "prompt": { "sv": "Jag ___ resa till Spanien i sommar." },
       "answer": ["ska"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "личное решение, ska", "en": "personal decision, ska" }
     },
     {
       "id": "gap-2",
@@ -90,9 +91,9 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь форму с оттенком смысла", "en": "Match the form with its nuance" },
       "pairs": [
-        ["ska", "решение / обещание"],
-        ["kommer att", "прогноз"],
-        ["презенс", "расписание"]
+        ["ska", { "ru": "решение / обещание", "en": "decision / promise" }],
+        ["kommer att", { "ru": "прогноз", "en": "forecast" }],
+        [{ "ru": "презенс", "en": "present tense" }, { "ru": "расписание", "en": "schedule" }]
       ]
     }
   ]

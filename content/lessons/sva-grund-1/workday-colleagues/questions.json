@@ -23,10 +23,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["kollega", "коллега"],
-        ["möte", "встреча"],
-        ["rast", "перерыв"],
-        ["deadline", "дедлайн"]
+        ["kollega", { "ru": "коллега", "en": "colleague" }],
+        ["möte", { "ru": "встреча", "en": "meeting" }],
+        ["rast", { "ru": "перерыв", "en": "break" }],
+        ["deadline", { "ru": "дедлайн", "en": "deadline" }]
       ]
     },
     {
@@ -47,9 +47,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Kan vi ___ pass på torsdag? (поменяться)" },
+      "prompt": { "sv": "Kan vi ___ pass på torsdag?" },
       "answer": ["byta"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "поменяться", "en": "swap" }
     },
     {
       "id": "mc-1",

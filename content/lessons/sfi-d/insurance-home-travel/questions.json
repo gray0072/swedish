@@ -46,10 +46,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слово с переводом", "en": "Match the word with its translation" },
       "pairs": [
-        ["hemförsäkring", "страховка жилья"],
-        ["stöld", "кража"],
-        ["skada", "ущерб"],
-        ["ersättning", "компенсация"]
+        ["hemförsäkring", { "ru": "страховка жилья", "en": "home insurance" }],
+        ["stöld", { "ru": "кража", "en": "theft" }],
+        ["skada", { "ru": "ущерб", "en": "damage" }],
+        ["ersättning", { "ru": "компенсация", "en": "compensation" }]
       ]
     },
     {
@@ -71,9 +71,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag ___ skadan i appen. (заявил(а))" },
+      "prompt": { "sv": "Jag ___ skadan i appen." },
       "answer": ["anmälde"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "заявил(а)", "en": "reported" }
     }
   ]
 }

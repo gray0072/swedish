@@ -23,10 +23,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь симптомы с переводом", "en": "Match the symptoms with their translation" },
       "pairs": [
-        ["huvudvärk", "головная боль"],
-        ["feber", "температура"],
-        ["hosta", "кашель"],
-        ["ont", "боль"]
+        ["huvudvärk", { "ru": "головная боль", "en": "headache" }],
+        ["feber", { "ru": "температура", "en": "fever" }],
+        ["hosta", { "ru": "кашель", "en": "cough" }],
+        ["ont", { "ru": "боль", "en": "pain" }]
       ]
     },
     {
@@ -47,9 +47,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag vill boka en ___ hos läkaren. (приём/время)" },
+      "prompt": { "sv": "Jag vill boka en ___ hos läkaren." },
       "answer": ["tid"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "приём/время", "en": "appointment / time" }
     },
     {
       "id": "mc-1",

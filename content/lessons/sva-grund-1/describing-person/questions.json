@@ -23,10 +23,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["lång", "высокий"],
-        ["snäll", "добрый"],
-        ["blyg", "застенчивый"],
-        ["pålitlig", "надёжный"]
+        ["lång", { "ru": "высокий", "en": "tall" }],
+        ["snäll", { "ru": "добрый", "en": "kind" }],
+        ["blyg", { "ru": "застенчивый", "en": "shy" }],
+        ["pålitlig", { "ru": "надёжный", "en": "reliable" }]
       ]
     },
     {
@@ -47,9 +47,10 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Han är väldigt ___. Man kan lita på honom. (надёжный)" },
+      "prompt": { "sv": "Han är väldigt ___. Man kan lita på honom." },
       "answer": ["pålitlig"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "надёжный", "en": "reliable" }
     },
     {
       "id": "mc-1",

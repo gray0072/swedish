@@ -127,10 +127,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь сложное слово с его составом", "en": "Match the compound with its components" },
       "pairs": [
-        ["bilnyckel", "bil + nyckel"],
-        ["sjukhus", "sjuk + hus"],
-        ["barnvagn", "barn + vagn"],
-        ["regeringsbeslut", "regering + s + beslut"]
+        ["bilnyckel", { "ru": "bil + nyckel", "en": "bil + nyckel" }],
+        ["sjukhus", { "ru": "sjuk + hus", "en": "sjuk + hus" }],
+        ["barnvagn", { "ru": "barn + vagn", "en": "barn + vagn" }],
+        ["regeringsbeslut", { "ru": "regering + s + beslut", "en": "regering + s + beslut" }]
       ]
     },
     {

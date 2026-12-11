@@ -80,17 +80,19 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Förlåt, jag förstod inte ___. Kan du säga det på ett annat sätt? (совсем)" },
+      "prompt": { "sv": "Förlåt, jag förstod inte ___. Kan du säga det på ett annat sätt?" },
       "answer": ["riktigt"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "совсем", "en": "quite" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Vad ___ du med det? (имеешь в виду)" },
+      "prompt": { "sv": "Vad ___ du med det?" },
       "answer": ["menar"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "имеешь в виду", "en": "mean" }
     },
     {
       "id": "match-1",
@@ -98,10 +100,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь стратегическую фразу с переводом", "en": "Match the strategy phrase with its translation" },
       "pairs": [
-        ["Jag kommer inte på ordet", "Не могу вспомнить слово"],
-        ["Med andra ord", "Другими словами"],
-        ["Vad menar du med det?", "Что ты имеешь в виду?"],
-        ["Kan du säga det på ett annat sätt?", "Можешь сказать по-другому?"]
+        ["Jag kommer inte på ordet", { "ru": "Не могу вспомнить слово", "en": "I can't think of the word" }],
+        ["Med andra ord", { "ru": "Другими словами", "en": "In other words" }],
+        ["Vad menar du med det?", { "ru": "Что ты имеешь в виду?", "en": "What do you mean by that?" }],
+        ["Kan du säga det på ett annat sätt?", { "ru": "Можешь сказать по-другому?", "en": "Can you say it another way?" }]
       ]
     },
     {

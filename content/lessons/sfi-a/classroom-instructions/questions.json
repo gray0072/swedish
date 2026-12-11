@@ -28,10 +28,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь инфинитив и команду учителя", "en": "Match the infinitive with the teacher's command" },
       "pairs": [
-        ["lyssna", "Lyssna!"],
-        ["läsa", "Läs!"],
-        ["skriva", "Skriv!"],
-        ["öppna", "Öppna!"]
+        ["lyssna", { "ru": "Lyssna!", "en": "Lyssna!" }],
+        ["läsa", { "ru": "Läs!", "en": "Läs!" }],
+        ["skriva", { "ru": "Skriv!", "en": "Skriv!" }],
+        ["öppna", { "ru": "Öppna!", "en": "Öppna!" }]
       ]
     },
     {

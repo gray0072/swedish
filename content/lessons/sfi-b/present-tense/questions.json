@@ -45,10 +45,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь глагол с переводом", "en": "Match the verb with its translation" },
       "pairs": [
-        ["äta", "есть, кушать"],
-        ["dricka", "пить"],
-        ["sova", "спать"],
-        ["skriva", "писать"]
+        ["äta", { "ru": "есть, кушать", "en": "to eat" }],
+        ["dricka", { "ru": "пить", "en": "to drink" }],
+        ["sova", { "ru": "спать", "en": "to sleep" }],
+        ["skriva", { "ru": "писать", "en": "to write" }]
       ]
     },
     {

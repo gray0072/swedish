@@ -31,10 +31,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["arbetsmiljö", "рабочая среда"],
-        ["skyddsombud", "уполномоченный по охране труда"],
-        ["konflikt", "конфликт"],
-        ["medling", "посредничество"]
+        ["arbetsmiljö", { "ru": "рабочая среда", "en": "work environment" }],
+        ["skyddsombud", { "ru": "уполномоченный по охране труда", "en": "safety representative" }],
+        ["konflikt", { "ru": "конфликт", "en": "conflict" }],
+        ["medling", { "ru": "посредничество", "en": "mediation" }]
       ]
     },
     {
@@ -43,10 +43,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["mobbning", "травля"],
-        ["trakasserier", "домогательства"],
-        ["utredning", "расследование"],
-        ["rehabilitering", "реабилитация"]
+        ["mobbning", { "ru": "травля", "en": "bullying" }],
+        ["trakasserier", { "ru": "домогательства", "en": "harassment" }],
+        ["utredning", { "ru": "расследование", "en": "investigation" }],
+        ["rehabilitering", { "ru": "реабилитация", "en": "rehabilitation" }]
       ]
     },
     {
@@ -89,25 +89,28 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag ___ händelsen till skyddsombudet. (сообщил(а))" },
+      "prompt": { "sv": "Jag ___ händelsen till skyddsombudet." },
       "answer": ["anmälde"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "сообщил(а)", "en": "reported" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Hon anmälde ___ från en kollega. (домогательства)" },
+      "prompt": { "sv": "Hon anmälde ___ från en kollega." },
       "answer": ["trakasserier"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "домогательства", "en": "harassment" }
     },
     {
       "id": "gap-3",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "En ___ uppstod mellan två avdelningar. (конфликт)" },
+      "prompt": { "sv": "En ___ uppstod mellan två avdelningar." },
       "answer": ["konflikt"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "конфликт", "en": "conflict" }
     },
     {
       "id": "mc-1",

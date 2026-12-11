@@ -27,10 +27,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["avsändare", "отправитель"],
-        ["mottagare", "получатель"],
-        ["frimärke", "почтовая марка"],
-        ["porto", "стоимость доставки"]
+        ["avsändare", { "ru": "отправитель", "en": "sender" }],
+        ["mottagare", { "ru": "получатель", "en": "recipient" }],
+        ["frimärke", { "ru": "почтовая марка", "en": "postage stamp" }],
+        ["porto", { "ru": "стоимость доставки", "en": "shipping cost" }]
       ]
     },
     {
@@ -61,17 +61,19 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Jag ska ___ ut ett paket på postombudet. (забрать)" },
+      "prompt": { "sv": "Jag ska ___ ut ett paket på postombudet." },
       "answer": ["hämta"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "забрать", "en": "pick up" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "Portot beror på paketets ___. (вес)" },
+      "prompt": { "sv": "Portot beror på paketets ___." },
       "answer": ["vikt"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "вес", "en": "weight" }
     },
     {
       "id": "mc-1",

@@ -22,10 +22,10 @@
       "difficulty": 2,
       "prompt": { "ru": "Сопоставь продукты с переводом", "en": "Match the food words with their translation" },
       "pairs": [
-        ["bröd", "хлеб"],
-        ["ost", "сыр"],
-        ["fisk", "рыба"],
-        ["kött", "мясо"]
+        ["bröd", { "ru": "хлеб", "en": "bread" }],
+        ["ost", { "ru": "сыр", "en": "cheese" }],
+        ["fisk", { "ru": "рыба", "en": "fish" }],
+        ["kött", { "ru": "мясо", "en": "meat" }]
       ]
     },
     {
@@ -52,9 +52,10 @@
     {
       "id": "gap-1",
       "type": "gap",
-      "prompt": { "sv": "Jag vill ha en kopp ___. (кофе)" },
+      "prompt": { "sv": "Jag vill ha en kopp ___." },
       "answer": ["kaffe"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "кофе", "en": "coffee" }
     },
     {
       "id": "mc-1",

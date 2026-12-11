@@ -28,10 +28,10 @@
       "difficulty": 1,
       "prompt": { "ru": "Сопоставь слова с переводом", "en": "Match the words with their translation" },
       "pairs": [
-        ["ett kvitto", "чек"],
-        ["en påse", "пакет"],
-        ["kontant", "наличными"],
-        ["rea", "распродажа"]
+        ["ett kvitto", { "ru": "чек", "en": "receipt" }],
+        ["en påse", { "ru": "пакет", "en": "bag" }],
+        ["kontant", { "ru": "наличными", "en": "in cash" }],
+        ["rea", { "ru": "распродажа", "en": "sale" }]
       ]
     },
     {
@@ -60,17 +60,19 @@
       "id": "gap-1",
       "type": "gap",
       "difficulty": 1,
-      "prompt": { "sv": "Kan jag betala med ___? (картой / by card)" },
+      "prompt": { "sv": "Kan jag betala med ___?" },
       "answer": ["kort"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "картой", "en": "by card" }
     },
     {
       "id": "gap-2",
       "type": "gap",
       "difficulty": 2,
-      "prompt": { "sv": "Tack, det var ___. (это всё / that's all)" },
+      "prompt": { "sv": "Tack, det var ___." },
       "answer": ["allt"],
-      "acceptAlso": []
+      "acceptAlso": [],
+      "hint": { "ru": "это всё", "en": "that's all" }
     },
     {
       "id": "mc-1",
