@@ -49,6 +49,11 @@ export function speakableSwedish(text: string): string {
     .trim();
 }
 
+/**
+ * Speaks Swedish as feedback to something the learner did — picking an option, tapping a word
+ * token. It is **not** a listen: only `listenSwedish` (a press of a play button) and
+ * `speakDialogue` count towards the "listener" achievement, so clicking answers cannot earn it.
+ */
 export function speakSwedish(text: string, rate?: number): void {
   if (typeof window === 'undefined' || !window.speechSynthesis) return;
   window.speechSynthesis.cancel();
@@ -58,6 +63,12 @@ export function speakSwedish(text: string, rate?: number): void {
   const voice = resolveVoice();
   if (voice) utterance.voice = voice;
   window.speechSynthesis.speak(utterance);
+}
+
+/** A press of a listen / play button: speaks, and counts as one listen for the achievements. */
+export function listenSwedish(text: string, rate?: number): void {
+  if (typeof window === 'undefined' || !window.speechSynthesis) return;
+  speakSwedish(text, rate);
   useAppStore.getState().countAchievementEvent('audioPlays');
 }
 

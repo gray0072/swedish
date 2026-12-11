@@ -7,6 +7,7 @@ import { useCloudSync } from '@/store/useCloudSync';
 import { useCloudSyncStatusStore } from '@/store/cloudSyncStatus';
 import { useApplyUpdateWhenIdle } from '@/lib/appUpdate';
 import { useDueReviewCount } from '@/store/progress';
+import { usePerks } from '@/store/city';
 import { useLanguage, useSettings } from '@/store/settings';
 import DalaHorse from '@/components/ui/DalaHorse';
 import AchievementToasts from '@/components/ui/AchievementToasts';
@@ -110,6 +111,7 @@ export default function AppShell() {
   const t = useT();
   const { pathname } = useLocation();
   const claimDailyIncome = useAppStore((s) => s.claimDailyIncome);
+  const dailyIncomePerk = Math.round(usePerks().dailyIncome);
   // Runs the actual sync effect once at the app root, independent of route changes.
   // SettingsPage shows status/controls via useCloudSyncStatus(), not this hook.
   useCloudSync();
@@ -124,11 +126,13 @@ export default function AppShell() {
   // or review does (appStore.recordAttempt / ReviewPage), so a fresh learner sees no streak.
   useEffect(() => {
     if (!initialSyncDone) return;
-    // Pays the dailyIncome perk on the first visit of the day (SPEC §8.4). Idempotent, so
-    // it is safe to run on every mount — the store stamps the date and pays only once.
+    // Pays the dailyIncome perk on the first visit of the day (SPEC §8.4). Idempotent: the store
+    // stamps the date when it pays, and pays only once a day. A day with no income building pays
+    // nothing and stamps nothing, so building one later the same day re-runs this (the perk total
+    // is a dependency) and pays then.
     claimDailyIncome();
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [initialSyncDone]);
+  }, [initialSyncDone, dailyIncomePerk]);
 
   return (
     <div className="min-h-screen">

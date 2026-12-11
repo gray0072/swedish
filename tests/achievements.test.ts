@@ -141,12 +141,24 @@ describe('achievement metrics', () => {
   });
 });
 
+const run = (lessonId: string) => ({ lessonId, rewarded: true, failedBefore: false, lagom: false });
+
 describe('achievement events', () => {
   it('counts days, comebacks and spent freezes on a new day', () => {
-    const streak = { current: 5, longest: 5, lastActiveDate: '2026-03-01', freezesAvailable: 1 };
+    // 8 missed days, 8 freezes: a freeze covers each, so the streak is saved.
+    const streak = { current: 5, longest: 5, lastActiveDate: '2026-03-01', freezesAvailable: 8 };
     const a = onNewDay(freshAchievementState(), streak, '2026-03-10');
     expect(a.counters).toEqual({ daysActive: 1, comebacks: 1, freezesUsed: 1 });
     expect(onNewDay(a, { ...streak, lastActiveDate: '2026-03-10' }, '2026-03-10')).toBe(a);
+  });
+
+  it('does not count a freeze that could not save the streak', () => {
+    // One freeze, eight missed days: the streak is lost, nothing was saved.
+    const streak = { current: 5, longest: 5, lastActiveDate: '2026-03-01', freezesAvailable: 1 };
+    expect(onNewDay(freshAchievementState(), streak, '2026-03-10').counters).toEqual({ daysActive: 1, comebacks: 1 });
+    // One freeze, one missed day: saved.
+    const one = { ...streak, lastActiveDate: '2026-03-08' };
+    expect(onNewDay(freshAchievementState(), one, '2026-03-10').counters).toEqual({ daysActive: 1, freezesUsed: 1 });
   });
 
   it('keeps the best combo after the run breaks', () => {
@@ -158,9 +170,9 @@ describe('achievement events', () => {
 
   it('counts lessons per local day and the time of day', () => {
     const night = new Date(2026, 2, 3, 2, 0);
-    let a = onLessonPassed(freshAchievementState(), night, { failedBefore: true, lagom: false });
-    a = onLessonPassed(a, new Date(2026, 2, 3, 15, 30), { failedBefore: false, lagom: true });
-    a = onLessonPassed(a, new Date(2026, 2, 4, 10, 0), { failedBefore: false, lagom: false });
+    let a = onLessonPassed(freshAchievementState(), night, { ...run('l1'), failedBefore: true });
+    a = onLessonPassed(a, new Date(2026, 2, 3, 15, 30), { ...run('l2'), lagom: true });
+    a = onLessonPassed(a, new Date(2026, 2, 4, 10, 0), run('l3'));
     expect(a.counters).toMatchObject({
       bestDay: 2,
       stubbornPasses: 1,
@@ -169,6 +181,38 @@ describe('achievement events', () => {
       fikaSessions: 1,
     });
     expect(a.day.lessons).toBe(1);
+  });
+
+  it('counts Marathon in distinct lessons, not repeats of one', () => {
+    const now = new Date(2026, 2, 3, 12, 0);
+    let a = freshAchievementState();
+    for (let i = 0; i < 3; i++) a = onLessonPassed(a, now, run('same'));
+    expect(a.counters.bestDay).toBe(1);
+    expect(a.day).toEqual({ date: '2026-03-03', lessons: 1, ids: ['same'] });
+    a = onLessonPassed(a, now, run('other'));
+    a = onLessonPassed(a, now, run('third'));
+    expect(a.counters.bestDay).toBe(3);
+  });
+
+  it('does not count a passed run that was not paid', () => {
+    const now = new Date(2026, 2, 3, 12, 0);
+    const a = onLessonPassed(freshAchievementState(), now, { ...run('unpaid'), rewarded: false });
+    expect(a.counters.bestDay ?? 0).toBe(0);
+    expect(a.day.ids).toEqual([]);
+  });
+
+  it('restarts a day saved by an older version, which had no lesson ids', () => {
+    const now = new Date(2026, 2, 3, 12, 0);
+    const old = { ...freshAchievementState(), counters: { bestDay: 2 }, day: { date: '2026-03-03', lessons: 2 } };
+    const a = onLessonPassed(old, now, run('x'));
+    expect(a.day).toEqual({ date: '2026-03-03', lessons: 1, ids: ['x'] });
+    expect(a.counters.bestDay).toBe(2); // a stored high-water mark is never lowered
+  });
+
+  it('merges the distinct lessons of one day across devices', () => {
+    const day = (ids: string[]) => ({ ...freshSave(), achievements: { ...freshAchievementState(), day: { date: '2026-03-03', lessons: ids.length, ids } } });
+    const merged = mergeSaves(day(['a', 'b']), day(['b', 'c'])).achievements.day;
+    expect(merged).toEqual({ date: '2026-03-03', lessons: 3, ids: ['a', 'b', 'c'] });
   });
 
   it('recognises Swedish holidays, midsommarafton included', () => {

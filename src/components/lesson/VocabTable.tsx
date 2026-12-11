@@ -3,7 +3,7 @@ import { resolveLocalized, type StudyLanguage } from '@/content/schema';
 import { wordForms } from '@/content/forms';
 import AudioButton from './AudioButton';
 import SwedishText from './SwedishText';
-import { speakSwedish } from '@/lib/tts';
+import { listenSwedish } from '@/lib/tts';
 import { useT } from '@/i18n';
 
 function GenderTag({ gender }: { gender: 'en' | 'ett' | null | undefined }) {
@@ -64,7 +64,7 @@ export default function VocabTable({ items, lang }: { items: VocabItem[]; lang: 
                 {t('lesson.vocab.example')}:{' '}
                 <button
                   type="button"
-                  onClick={() => speakSwedish(item.example!.sv)}
+                  onClick={() => listenSwedish(item.example!.sv)}
                   title={t('audio.listen', { text: item.example.sv })}
                   className="sv-word text-left italic underline decoration-dotted decoration-granite/40 underline-offset-2 hover:text-falu dark:decoration-birch/30 dark:hover:text-gold"
                 >

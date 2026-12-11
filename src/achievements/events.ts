@@ -1,5 +1,6 @@
 import type { AchievementCounter, AchievementState, SaveFile } from '@/store/persist';
 import { localDateStr } from '@/store/persist';
+import { stepStreak } from '@/store/streak';
 
 /**
  * Event counters for achievements (SPEC §8.6) — pure updates of `save.achievements`, called
@@ -52,8 +53,9 @@ export function onNewDay(a: AchievementState, before: SaveFile['streak'], today:
   if (before.lastActiveDate) {
     const gap = daysBetween(before.lastActiveDate, today);
     if (gap >= 7) next = bump(next, 'comebacks');
-    // Mirrors applyStreak: a missed day with a freeze in stock spends the freeze.
-    if (gap > 1 && before.freezesAvailable > 0) next = bump(next, 'freezesUsed');
+    // Counts a streak a freeze actually saved: it takes one freeze per missed day, so a gap the
+    // freezes in stock cannot cover is a reset, not a save (the same rule `applyStreak` plays).
+    if (stepStreak(before, today, 0).freezesUsed > 0) next = bump(next, 'freezesUsed');
   }
   return next;
 }
@@ -73,6 +75,10 @@ export function onStudySession(a: AchievementState, now: Date): AchievementState
 }
 
 export interface PassedRun {
+  /** The lesson being passed — Marathon counts each lesson once per day. */
+  lessonId: string;
+  /** The run was paid (inside the lesson's daily rewarded-run cap), not a repeat for nothing. */
+  rewarded: boolean;
   /** The lesson had been attempted before and never passed. */
   failedBefore: boolean;
   /** The score landed exactly on the pass mark. */
@@ -81,9 +87,13 @@ export interface PassedRun {
 
 export function onLessonPassed(a: AchievementState, now: Date, run: PassedRun): AchievementState {
   const date = localDateStr(now);
-  const lessons = a.day.date === date ? a.day.lessons + 1 : 1;
-  let next: AchievementState = { ...a, day: { date, lessons } };
-  next = raise(next, 'bestDay', lessons);
+  // Marathon (`bestDay`) counts distinct lessons that were paid for today. Repeating one lesson
+  // three times is grinding, not a marathon — and the third paid run does not even pay. A day
+  // stored by an older version has no ids; its count is not trusted and the day restarts.
+  const ids = a.day.date === date ? (a.day.ids ?? []) : [];
+  const counted = run.rewarded && !ids.includes(run.lessonId) ? [...ids, run.lessonId] : ids;
+  let next: AchievementState = { ...a, day: { date, lessons: counted.length, ids: counted } };
+  next = raise(next, 'bestDay', counted.length);
   if (run.failedBefore) next = bump(next, 'stubbornPasses');
   if (run.lagom) next = bump(next, 'lagomPasses');
   return onStudySession(next, now);

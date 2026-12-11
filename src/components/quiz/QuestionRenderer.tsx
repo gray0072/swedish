@@ -5,7 +5,7 @@ import SwedishText from '@/components/lesson/SwedishText';
 import { useLanguage } from '@/store/settings';
 import { useT } from '@/i18n';
 import { shuffleDisplay } from '@/lib/shuffle';
-import { speakSwedish } from '@/lib/tts';
+import { listenSwedish, speakSwedish } from '@/lib/tts';
 import type { Answer } from '@/quiz/grading';
 import { Volume2 } from 'lucide-react';
 
@@ -187,7 +187,7 @@ export default function QuestionRenderer({
         <div className="mb-4 flex items-center gap-3">
           <button
             type="button"
-            onClick={() => speakSwedish(question.audioText)}
+            onClick={() => listenSwedish(question.audioText)}
             className="btn-primary"
           >
             <Volume2 size={16} aria-hidden="true" />

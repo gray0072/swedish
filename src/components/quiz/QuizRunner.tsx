@@ -22,7 +22,7 @@ import { applyStreak } from '@/store/streak';
 import { todayStr } from '@/store/persist';
 import { buildHint, hasHint, type Hint } from '@/quiz/hints';
 import { buildSnapshot, loadQuizRun, saveQuizRun, sessionOf } from '@/quiz/runStorage';
-import { playCorrect } from '@/lib/sound';
+import { playCorrect, playIncorrect } from '@/lib/sound';
 import { stopSpeaking } from '@/lib/tts';
 import ProgressBar from '@/components/ui/ProgressBar';
 import QuestionRenderer from './QuestionRenderer';
@@ -171,6 +171,7 @@ export default function QuizRunner({
     setFeedback(result);
     setPhase('feedback');
     if (result.correct) playCorrect();
+    else playIncorrect();
 
     const offerRetry = !result.correct && retriesLeft > 0 && !isRetryAttempt;
     if (offerRetry) {

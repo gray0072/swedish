@@ -66,6 +66,7 @@ function demoSave() {
     historyRead: [],
     dialoguesRead: [],
     dailyIncomeClaimedOn: null,
+    dailyIncomePaid: 0,
     settings: { theme: 'light', sound: true, ttsRate: 0.95, ttsVoice: null, cityMotion: 'full' },
   };
 }

@@ -21,16 +21,23 @@ import { achievementTierCoins, REWARDS } from '@/city/economy';
 import { getActivePerks } from '@/city/perks';
 import { mergeSaves } from './cloudSync';
 import { pruneUnknownIds } from './pruneSave';
-import { applyStreak } from './streak';
+import { stepStreak, streakEventsOf, type StreakStep } from './streak';
+import { emitStreakEvents } from './streakEvents';
 import { getLesson } from '@/content/registry';
 import { deepEqual } from '@/lib/deepEqual';
 import { countEvent, onAnswer, onLessonPassed, onNewDay, onReviewSession } from '@/achievements/events';
 
 /** The day's first activity moves the streak and the achievement day counters together. */
-function startDay(s: SaveFile, today: string): Pick<SaveFile, 'streak' | 'achievements'> {
+function startDay(
+  s: SaveFile,
+  today: string,
+): { patch: Pick<SaveFile, 'streak' | 'achievements'>; step: StreakStep; extraFreezes: number } {
+  const extraFreezes = perksOf(s).streakFreeze;
+  const step = stepStreak(s.streak, today, extraFreezes);
   return {
-    streak: applyStreak(s.streak, today, perksOf(s).streakFreeze),
-    achievements: onNewDay(s.achievements, s.streak, today),
+    patch: { streak: step.streak, achievements: onNewDay(s.achievements, s.streak, today) },
+    step,
+    extraFreezes,
   };
 }
 
@@ -107,6 +114,7 @@ export function toSaveFile(state: AppState): SaveFile {
     historyRead,
     dialoguesRead,
     dailyIncomeClaimedOn,
+    dailyIncomePaid,
     achievements,
     settings,
     resetAt,
@@ -123,6 +131,7 @@ export function toSaveFile(state: AppState): SaveFile {
     historyRead,
     dialoguesRead,
     dailyIncomeClaimedOn,
+    dailyIncomePaid,
     achievements,
     settings,
     resetAt,
@@ -178,7 +187,9 @@ export const useAppStore = create<AppState>()(
       setLanguage: (lang) => set({ language: lang }),
 
       touchDailyActivity: () => {
-        set((s) => startDay(s, todayStr()));
+        const { patch, step, extraFreezes } = startDay(get(), todayStr());
+        set(patch);
+        emitStreakEvents(streakEventsOf(step, extraFreezes));
       },
 
       // Called once when the app shell mounts. Idempotent within a day, so re-opening the
@@ -188,14 +199,13 @@ export const useAppStore = create<AppState>()(
         const today = todayStr();
         if (s.dailyIncomeClaimedOn === today) return 0;
         const amount = Math.round(perksOf(s).dailyIncome);
-        if (amount <= 0) {
-          // Still stamp the date: with no income buildings there is nothing to pay, and
-          // leaving it null would re-run this check on every navigation.
-          set({ dailyIncomeClaimedOn: today });
-          return 0;
-        }
+        // Nothing to pay means nothing is claimed: stamping the day anyway would block an income
+        // building built later today from paying, and let the wallet say "collected" with no coins.
+        // The caller re-runs this when the income perk changes (AppShell), so it costs nothing.
+        if (amount <= 0) return 0;
         set({
           dailyIncomeClaimedOn: today,
+          dailyIncomePaid: amount,
           wallet: { ...s.wallet, coins: s.wallet.coins + amount },
         });
         return amount;
@@ -241,6 +251,7 @@ export const useAppStore = create<AppState>()(
         const today = todayStr();
         const eligible = get().isRewardEligible(lessonId);
         const finalReward: RewardResult = eligible ? reward : { ...reward, xp: 0, coins: 0 };
+        const started: { current: ReturnType<typeof startDay> | null } = { current: null };
 
         set((s) => {
           const prev: LessonProgress = s.lessons[lessonId] ?? {
@@ -253,10 +264,12 @@ export const useAppStore = create<AppState>()(
             lastRunQuestionIds: [],
           };
           const runsToday = prev.rewardedRunsDate === today ? prev.rewardedRunsToday : 0;
-          const day = startDay(s, today);
+          const day = (started.current = startDay(s, today)).patch;
           const passScore = getLesson(lessonId)?.meta.quiz.passScore;
           const achievements = reward.passed
             ? onLessonPassed(day.achievements, new Date(), {
+                lessonId,
+                rewarded: eligible,
                 failedBefore: prev.attempts > 0 && !prev.passed,
                 lagom: reward.score === passScore && reward.score < reward.total,
               })
@@ -286,6 +299,9 @@ export const useAppStore = create<AppState>()(
           };
         });
 
+        if (started.current) {
+          emitStreakEvents(streakEventsOf(started.current.step, started.current.extraFreezes));
+        }
         return finalReward;
       },
 

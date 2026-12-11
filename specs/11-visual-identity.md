@@ -120,6 +120,7 @@ it came from before the learner has read anything on screen.
 | Correct answer, in a lesson quiz or a review | A rising fifth, ~250 ms |
 | Lesson passed | An A major arpeggio landing on a held top note |
 | Lesson passed with a perfect run | The same, plus one note above it — the audible twin of the aurora sweep |
+| **Wrong answer**, in a lesson quiz or a review | One soft, low, level note (a fifth, D4 over A3, ~200 ms, peak gain 0.05) |
 | Lesson ended without a pass, review deck cleared | An open fifth: warm, unresolved, no verdict |
 | **New building constructed** | A low strike, then a D major chord blooming upward — heavier and slower than anything in the quiz, because this is the one moment where something becomes permanent |
 | **Building upgraded a level** | The same D major, three quick steps up: short and light, because upgrades get bought in runs |
@@ -127,10 +128,11 @@ it came from before the learner has read anything on screen.
 A purchase that fails — the coins ran out between render and click, or the building is already
 at its maximum — makes no sound at all. A sound is a receipt, not a button click.
 
-**There is deliberately no sound for a wrong answer.** A wrong answer only means the item comes
-back sooner (§6.4); scoring it with a buzzer would contradict the whole tone of the app. For the
-same reason the not-passed chime never falls in pitch — a descending phrase is what a buzzer
-sounds like.
+**A wrong answer gets only a quiet acknowledgement, never a buzzer.** A wrong answer just means
+the item comes back sooner (§6.4), so the sound (`playIncorrect`) is a single soft low note that
+holds its pitch — half the level of the correct-answer chime, there so a mistake is not met with
+silence. For the same reason the not-passed chime never falls in pitch — a descending phrase is
+what a buzzer sounds like. Like every sound here it is silent when the sound setting is off.
 
 ## 11.8 Voice
 

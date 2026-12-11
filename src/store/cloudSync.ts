@@ -182,10 +182,19 @@ function mergeAchievements(a: AchievementState, b: AchievementState): Achievemen
   for (const [key, value] of Object.entries(b.counters) as Array<[AchievementCounter, number]>) {
     counters[key] = Math.max(counters[key] ?? 0, value);
   }
-  const day =
-    a.day.date !== b.day.date
-      ? a.day.date > b.day.date ? a.day : b.day
-      : { date: a.day.date, lessons: Math.max(a.day.lessons, b.day.lessons) };
+  let day: AchievementState['day'];
+  if (a.day.date !== b.day.date) {
+    day = a.day.date > b.day.date ? a.day : b.day;
+  } else {
+    // The same day on both devices: the lessons either one passed, each counted once.
+    const ids = Array.from(new Set([...(a.day.ids ?? []), ...(b.day.ids ?? [])]));
+    // Once either side knows the ids, `lessons` is their count; a count with no ids behind it
+    // (an older version, which also counted repeats) is not trusted next to them.
+    day =
+      a.day.ids || b.day.ids
+        ? { date: a.day.date, lessons: ids.length, ids }
+        : { date: a.day.date, lessons: Math.max(a.day.lessons, b.day.lessons) };
+  }
   return {
     unlocked,
     counters,
@@ -206,6 +215,20 @@ function mergeWallet(a: SaveFile['wallet'], b: SaveFile['wallet']): SaveFile['wa
   const earned = Math.max(a.coins + a.coinsSpent, b.coins + b.coinsSpent);
   const coinsSpent = Math.max(a.coinsSpent, b.coinsSpent);
   return { xp: Math.max(a.xp, b.xp), coins: earned - coinsSpent, coinsSpent };
+}
+
+/** The later claim day wins, with what was paid on it; on the same day the larger payout stays. */
+function mergeDailyIncome(
+  local: SaveFile,
+  remote: SaveFile,
+): Pick<SaveFile, 'dailyIncomeClaimedOn' | 'dailyIncomePaid'> {
+  const l = local.dailyIncomeClaimedOn ?? '';
+  const r = remote.dailyIncomeClaimedOn ?? '';
+  if (l === r) {
+    return { dailyIncomeClaimedOn: local.dailyIncomeClaimedOn, dailyIncomePaid: Math.max(local.dailyIncomePaid ?? 0, remote.dailyIncomePaid ?? 0) };
+  }
+  const winner = l > r ? local : remote;
+  return { dailyIncomeClaimedOn: winner.dailyIncomeClaimedOn, dailyIncomePaid: winner.dailyIncomePaid ?? 0 };
 }
 
 export function mergeSaves(local: SaveFile, remote: SaveFile): SaveFile {
@@ -235,10 +258,7 @@ export function mergeSaves(local: SaveFile, remote: SaveFile): SaveFile {
     city: { buildings },
     historyRead: Array.from(new Set([...local.historyRead, ...remote.historyRead])),
     dialoguesRead: Array.from(new Set([...local.dialoguesRead, ...remote.dialoguesRead])),
-    dailyIncomeClaimedOn:
-      (local.dailyIncomeClaimedOn ?? '') >= (remote.dailyIncomeClaimedOn ?? '')
-        ? local.dailyIncomeClaimedOn
-        : remote.dailyIncomeClaimedOn,
+    ...mergeDailyIncome(local, remote),
     achievements: mergeAchievements(local.achievements, remote.achievements),
     settings: preferRemoteSettings ? remote.settings : local.settings,
   };

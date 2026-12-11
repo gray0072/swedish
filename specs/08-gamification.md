@@ -9,9 +9,16 @@
 - **Coins (kronor)** — spent on buildings. Earned from quizzes, reviews, streaks, achievements.
 - **Streak** — consecutive active days. Grants an XP multiplier. A **streak freeze** (earned
   weekly, stored, max 2) auto-consumes on a missed day instead of resetting the streak.
+  **A freeze covers exactly one missed day**: a gap of N missed days takes N freezes and the streak
+  goes on; with fewer freezes than missed days the streak starts over at 1 and the freezes in
+  stock are gone too (`stepStreak` in `src/store/streak.ts`; the cloud merge and the streak chip
+  play the same rule). The weekly grant comes on every 7th consecutive day, while there is room to
+  store it. The app **says so**: finishing a quiz or a review that used freezes, lost the streak
+  (a streak of 2+ days) or earned a freeze shows a toast (the same toast as achievements), and the
+  freeze count in the wallet bar carries an info button explaining what a freeze is.
   A day counts as active only when a lesson quiz or a review is **finished** — opening the app
   does not, so a learner who has done nothing has no streak, no "days active" and no progress on
-  the streak achievements, and the streak chip stays hidden at 0. A streak that lapsed with no freeze to carry it reads 0 on
+  the streak achievements, and the streak chip stays hidden at 0. A streak that lapsed with too few freezes to cover every missed day reads 0 on
   the chip and Stats before the next finished quiz restarts it, and the quiz's streak bonus counts
   the day being finished.
 
@@ -116,12 +123,20 @@ Two rules govern this list:
 |---|---|---|
 | `xpMultiplier` | +N% XP from every quiz | `computeRewards()` |
 | `coinMultiplier` | +N% coins from every quiz | `computeRewards()` |
-| `dailyIncome` | +N kr on the first visit each day | `claimDailyIncome()`, called once by `AppShell` |
+| `dailyIncome` | +N kr on the first visit each day | `claimDailyIncome()`, called by `AppShell` |
 | `extraReviewSlots` | +N cards in one review session | `ReviewPage` session cap |
 | `reviewBonus` | +N kr for finishing a review session | `ReviewPage` payout |
 | `streakFreeze` | +N freezes can be *stored* (the weekly grant stays at 1) | `applyStreak()` |
 | `hintToken` | N free hints per quiz run | `QuizRunner` + `quiz/hints.ts` |
 | `retryToken` | N extra second tries per run, at half credit | `QuizRunner` retry budget |
+
+**Daily income is claimed only when it pays.** `claimDailyIncome()` stamps the day
+(`dailyIncomeClaimedOn`) and records the coins actually paid (`dailyIncomePaid`) only when the
+payout is above 0. With no income building nothing is stamped, so a building built later the same
+day pays at once (`AppShell` re-runs the claim when the perk total changes), still once per day.
+The wallet bar says "Daily income collected: +N kr" with the recorded amount — never today's perk
+total, never without a payout — and "waiting" before the first payout of the day; a save from
+before the amount was recorded shows neither.
 
 **Hints never answer the question, they narrow it** (`src/quiz/hints.ts`): a multiple-choice
 question loses half its distractors but never the last one; a typed answer reveals its first
@@ -182,12 +197,19 @@ learned, correct answers, lessons passed / flawless / grammar, courses finished,
 of the curriculum, longest streak, XP, eras, coins held and spent, buildings built and
 maxed, history cards and dialogues read. Only facts nothing else records are stored, as
 event counters in `save.achievements` (`src/achievements/events.ts`): active days, review
-sessions, best run of correct answers, most lessons in one day, comebacks after a week,
-streak freezes spent, lessons passed after an earlier fail, "lagom" passes on the exact pass
+sessions, best run of correct answers, most distinct lessons in one day, comebacks after a week,
+streak freezes that saved a streak, lessons passed after an earlier fail, "lagom" passes on the exact pass
 mark, sessions at night / early morning / fika time / on weekends, Swedish holidays studied
 on (nyårsdagen, våffeldagen, valborg, nationaldagen, midsommarafton, kanelbullens dag, Lucia,
 julafton), and audio plays. The **highest tier reached** is stored too, and never lowered:
 a broken streak or spent coins do not take a medal back, and each tier pays exactly once.
+
+**Two counters are deliberately narrow.** *Marathon* (`bestDay`) counts **distinct** lessons passed
+with a paid run on one day (`day.ids` in the save) — passing the same lesson three times is not a
+marathon, and the third run does not even pay. *The listener* (`audioPlays`) counts presses of a
+listen / play button (`listenSwedish`, the dialogue player), never the speech that answering
+triggers (a picked option, a word token, a match pair — `speakSwedish`) and never a listening
+question playing by itself when it appears; clicking through a run cannot earn it.
 
 **Rewards.** A tier pays one-time coins by its rank — 10, 25, 50, 100, 200, 300
 (`ACHIEVEMENT_TIER_COINS` in `src/city/economy.ts`), ~6 300 coins for all 118 tiers, about a

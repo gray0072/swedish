@@ -7,9 +7,10 @@ import { useAppStore } from '@/store/appStore';
  * JSON should not also carry megabytes of mp3 for four chimes. Everything here is a few
  * oscillators and an envelope — zero bytes of assets, works offline, instant.
  *
- * House rules (SPEC §11.7): sounds are short, quiet, mutable, and never punish. There is
- * deliberately no sound for a wrong answer — a wrong answer just means the item comes back
- * sooner, and scoring it with a buzzer would contradict the whole tone of the app.
+ * House rules (SPEC §11.7): sounds are short, quiet, mutable, and never punish. A wrong answer
+ * gets only a soft, low, level "mm" (`playIncorrect`) — never a buzzer and never a falling
+ * phrase, because a wrong answer just means the item comes back sooner. Every sound is silent
+ * when the sound setting is off.
  */
 
 type Voice = OscillatorType;
@@ -96,6 +97,18 @@ export function playCorrect(): void {
     { freq: A5, at: 0, len: 0.14, gain: 0.09 },
     { freq: E6, at: 0.07, len: 0.2, gain: 0.08 },
     { freq: E5, at: 0, len: 0.12, gain: 0.03, voice: 'triangle' },
+  ]);
+}
+
+/**
+ * A wrong answer: one soft, low, short note that holds its pitch. It only tells the learner the
+ * answer was registered — no buzzer, nothing that falls — and sits well below the correct-answer
+ * chime in both pitch and level (peak gain 0.05 against 0.09).
+ */
+export function playIncorrect(): void {
+  play([
+    { freq: D4, at: 0, len: 0.2, gain: 0.05, voice: 'triangle' },
+    { freq: A3, at: 0, len: 0.2, gain: 0.025 },
   ]);
 }
 

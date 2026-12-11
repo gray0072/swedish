@@ -49,7 +49,14 @@ describe('the streak a learner sees', () => {
     expect(visibleStreak({ ...base, lastActiveDate: null }, '2026-03-10')).toBe(0);
   });
 
-  it('keeps its length while a freeze would still carry it', () => {
-    expect(visibleStreak({ ...base, freezesAvailable: 1, lastActiveDate: '2026-03-05' }, '2026-03-10')).toBe(8);
+  it('keeps its length while the freezes would still cover every missed day', () => {
+    // Active on the 8th: only the 9th was missed, one freeze covers it.
+    expect(visibleStreak({ ...base, freezesAvailable: 1, lastActiveDate: '2026-03-08' }, '2026-03-10')).toBe(8);
+  });
+
+  it('reads 0 when there are fewer freezes than missed days', () => {
+    // Active on the 5th: four days missed, one freeze is not enough.
+    expect(visibleStreak({ ...base, freezesAvailable: 1, lastActiveDate: '2026-03-05' }, '2026-03-10')).toBe(0);
+    expect(visibleStreak({ ...base, freezesAvailable: 4, lastActiveDate: '2026-03-05' }, '2026-03-10')).toBe(8);
   });
 });

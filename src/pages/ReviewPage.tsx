@@ -11,7 +11,7 @@ import { grade, type Answer, type GradeResult } from '@/quiz/grading';
 import { prepareQuestion } from '@/quiz/engine';
 import { hashSeed, mulberry32 } from '@/quiz/prng';
 import { REWARDS } from '@/city/economy';
-import { playCorrect, playFanfare } from '@/lib/sound';
+import { playCorrect, playFanfare, playIncorrect } from '@/lib/sound';
 import type { Question } from '@/content/schema';
 import QuestionRenderer from '@/components/quiz/QuestionRenderer';
 import ProgressBar from '@/components/ui/ProgressBar';
@@ -85,6 +85,7 @@ export default function ReviewPage() {
     recordItemAnswer(question.id, result.correct);
     // Same reward moment as a lesson quiz, so it gets the same sound (SPEC §11.7).
     if (result.correct) playCorrect();
+    else playIncorrect();
   }
 
   function handleNext() {

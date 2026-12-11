@@ -1036,3 +1036,32 @@ SFI kurs A → B → C → D  →  SVA grund delkurs 1 → 2 → 3 → 4  →  S
   streak bonus counts the day being finished; the sticky "Take the test" no longer blocks clicks
   on the content behind it; a failed import leaves the existing backup alone; the review badge
   is read out by screen readers.
+
+## 2026-12-11 — Streak, freezes, daily income and achievement fixes
+
+- **A freeze covers one missed day.** A single freeze used to rescue a streak after any gap
+  (streak 20, ten missed days, one freeze: 21). Now N missed days take N freezes; with fewer the
+  streak starts over at 1 and the freezes in stock are spent with it. The streak chip, the cloud
+  merge and the "Ice guard" counter (now counting streaks a freeze actually saved) follow the
+  same rule (`stepStreak` in `src/store/streak.ts`). A stored date from the future no longer
+  resets the streak. `tests/streak-freezes.test.ts` covers gaps of 1, 2, 3 and 10 days with 0, 1,
+  2 and 5 freezes.
+- **Freezes are no longer silent.** Finishing a quiz or review that used freezes, lost a streak
+  of 2+ days or earned a freeze shows a toast (the achievement toast, with plural forms in
+  English and Russian), and the freeze count in the wallet bar has an info button and tooltip
+  explaining what a freeze is and the storage cap.
+- **Daily income says what was really paid.** The day is stamped only when the payout is above 0,
+  so a building built after the app was opened pays the same day (once), and the wallet bar shows
+  the recorded amount (`dailyIncomePaid`) instead of today's perk total — never "collected"
+  without coins. Old saves show no "collected" line until the next payout. The cloud merge
+  carries the amount with the later date. `tests/gamification-fixes.test.ts`.
+- **Marathon counts different lessons.** Passing one lesson three times no longer earns it:
+  `bestDay` counts distinct lessons with a paid pass in a day (`day.ids`; a day saved by the old
+  version restarts, an already stored best stays). The description now says "different".
+- **The listener counts listening.** Speech triggered by answering (a picked option, a word
+  token, a match pair) is no longer a listen, nor is a listening question playing on its own;
+  only play buttons and the dialogue player count (`listenSwedish`). The description now says
+  "Press a listen button". Medals already earned stay.
+- **A wrong answer has a sound.** One soft, low, level note (`playIncorrect`) in lesson quizzes
+  and reviews, at half the level of the correct chime and silent when sound is off; SPEC §11.7
+  no longer says there is none.

@@ -65,8 +65,12 @@ export interface AchievementState {
   holidays: string[];
   /** Consecutive correct answers right now, across lessons and reviews. */
   combo: number;
-  /** Lessons passed on `date` (local yyyy-mm-dd) — feeds the bestDay counter. */
-  day: { date: string; lessons: number };
+  /**
+   * Today's distinct, paid, passed lessons on `date` (local yyyy-mm-dd) — feeds the bestDay
+   * counter. `lessons` is `ids.length`; `ids` is absent in a save from before Marathon counted
+   * distinct lessons, and then counts as empty.
+   */
+  day: { date: string; lessons: number; ids?: string[] };
 }
 
 export function freshAchievementState(): AchievementState {
@@ -107,6 +111,12 @@ export interface SaveFile {
    * simply has no field, and is defaulted below rather than needing a version migration.
    */
   dailyIncomeClaimedOn: string | null;
+  /**
+   * Coins the daily income actually paid on `dailyIncomeClaimedOn`. The "collected" notice reads
+   * this, not today's perk total, so it never shows coins that were not paid. 0 for a save from
+   * before it was recorded (the notice then stays hidden). Optional for the same reason as above.
+   */
+  dailyIncomePaid: number;
   /** Optional in the parsed schema for the same reason as dailyIncomeClaimedOn. */
   achievements: AchievementState;
   settings: {
@@ -138,6 +148,7 @@ export function freshSave(): SaveFile {
     historyRead: [],
     dialoguesRead: [],
     dailyIncomeClaimedOn: null,
+    dailyIncomePaid: 0,
     achievements: freshAchievementState(),
     settings: { theme: 'system', sound: true, ttsRate: 0.95, ttsVoice: null, cityMotion: 'full' },
   };
@@ -170,6 +181,7 @@ export const saveFileSchema = z
     // Optional for the same reason as settings.ttsVoice below: saves from before the perk
     // was granted don't have it, and "never claimed" is the right reading.
     dailyIncomeClaimedOn: z.string().nullable().optional(),
+    dailyIncomePaid: z.number().optional(),
     // Optional: a save from before tiered achievements has none — the watcher then grants
     // every tier the save already qualifies for on first load.
     achievements: z
@@ -178,7 +190,7 @@ export const saveFileSchema = z
         counters: z.record(z.string(), z.number()),
         holidays: z.array(z.string()),
         combo: z.number(),
-        day: z.object({ date: z.string(), lessons: z.number() }),
+        day: z.object({ date: z.string(), lessons: z.number(), ids: z.array(z.string()).optional() }),
       })
       .optional(),
     settings: z.object({
@@ -220,6 +232,7 @@ export function migrateSave(raw: unknown): SaveFile {
   if (save.settings.cityMotion === undefined) save.settings.cityMotion = 'full';
   // Same for daily income: an older save has never been paid, so it gets paid today.
   if (save.dailyIncomeClaimedOn === undefined) save.dailyIncomeClaimedOn = null;
+  if (save.dailyIncomePaid === undefined) save.dailyIncomePaid = 0;
   if (save.dialoguesRead === undefined) save.dialoguesRead = [];
   if (save.wallet.coinsSpent === undefined) save.wallet.coinsSpent = 0;
   if (save.resetAt === undefined) save.resetAt = null;

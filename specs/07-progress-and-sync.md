@@ -33,7 +33,7 @@ interface SaveFile {
   achievements: {
     unlocked: Record<AchievementId, { tier: number; at: string }>; // highest tier ever reached
     counters: Partial<Record<AchievementCounter, number>>;         // events nothing else records
-    holidays: string[]; combo: number; day: { date: string; lessons: number };
+    holidays: string[]; combo: number; day: { date: string; lessons: number; ids?: string[] };
   };
   settings: { theme: 'system'|'light'|'dark'; tts: { voice?: string; rate: number }; sound: boolean };
 }
@@ -120,7 +120,7 @@ after a failure. One sync runs at a time.
 The daily income (`AppShell`) is paid only after the first sync of the session, or after it fails
 or takes longer than 8 s: paid on the stale copy of a device that sat idle, it would be paid
 twice across devices. The streak and the achievement day counters are not tied to opening the
-app at all: a day starts when a lesson quiz or a review is finished.
+app at all: a day starts when a lesson quiz or a review is finished. A day with no income building pays and stamps nothing, so a building built later the same day pays then.
 
 **Reset.** "Reset all progress" while signed in stamps `resetAt`; the merge discards whichever
 side has the older stamp, so the reset reaches the cloud and every other device instead of being
@@ -136,11 +136,11 @@ different one on a laptop before either syncs. Instead `mergeSaves()` merges fie
 | `items[id]` (SRS) | `box`/`dueAt`/`lastCorrect`/`lastSeenAt` from whichever side reviewed it more recently; `seen`/`correct`/`wrong` = max of both |
 | `city.buildings[id]` | Whichever side has the higher `level` wins outright — a building already bought further on one device is never downgraded |
 | `wallet` | `xp`, `coinsSpent` and coins earned (`coins + coinsSpent`) each take the `max` of both — they only grow; the balance is earned minus spent. Taking the `max` of the balance itself would undo every purchase, since each sync merges with the cloud copy from before it. Two independent gains made on both devices between syncs still aren't summed — only the larger is kept |
-| `streak` | Whole record, never field-by-field (it's a small date-driven state machine). The side with the older `lastActiveDate` is first played forward to the newer date, as if something had been finished on it, then the higher `current` wins together with its `freezesAvailable`; `longest` = max of both. Simply taking the newer date would lose the streak: a device that sat idle and then finished one lesson would always look newest with a streak reset to 1 |
+| `streak` | Whole record, never field-by-field (it's a small date-driven state machine). The side with the older `lastActiveDate` is first played forward to the newer date, as if something had been finished on it (one freeze per missed day — a gap the freezes cannot cover resets it), then the higher `current` wins together with its `freezesAvailable`; `longest` = max of both. Simply taking the newer date would lose the streak: a device that sat idle and then finished one lesson would always look newest with a streak reset to 1 |
 | `resetAt` | Not merged: the side with the older reset is discarded whole (see **Reset** above); settings and language stay local |
 | `historyRead` / `dialoguesRead` | Set union |
-| `dailyIncomeClaimedOn` | The later of the two dates, so a day already claimed on one device isn't paid out again |
-| `achievements` | `unlocked`: the higher tier wins (earlier date on a tie); `counters`: max per key; `holidays`: union; `day`: the later date; `combo`: local |
+| `dailyIncomeClaimedOn` / `dailyIncomePaid` | The later of the two dates, with the amount paid on it (the larger on the same day), so a day already claimed on one device isn't paid out again. The day is stamped only when something was paid |
+| `achievements` | `unlocked`: the higher tier wins (earlier date on a tie); `counters`: max per key; `holidays`: union; `day`: the later date (the same date: the union of the lesson ids); `combo`: local |
 | `settings`, `language` | Pulled from the cloud only the first time, when the local save is still untouched (`freshSave()` defaults) — otherwise the local device's own preference always wins, since theme/voice/etc. are per-device, not per-account |
 
 All counters merge with `max`, never sum — this keeps a repeated merge (e.g. syncing again
