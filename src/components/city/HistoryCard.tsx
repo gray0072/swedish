@@ -79,7 +79,7 @@ export default function HistoryCard({ card }: { card: HistoryCardData }) {
                 className="flex items-center gap-1 rounded-full bg-granite/10 py-0.5 pl-1 pr-2.5 text-xs dark:bg-white/10"
               >
                 <AudioButton text={w.sv} />
-                <span className="sv-word">{w.sv}</span>
+                <span className="sv-word" lang="sv">{w.sv}</span>
                 <span className="text-granite/70 dark:text-birch/50">— {resolveLocalized(w, lang)}</span>
               </li>
             ))}

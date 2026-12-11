@@ -1,4 +1,5 @@
 import { useT, type I18nKey } from '@/i18n';
+import { useDocumentTitle } from '@/lib/useDocumentTitle';
 import { useLanguage } from '@/store/settings';
 import { useAllLessonProgress, useWordsLearned } from '@/store/progress';
 import { useStreak } from '@/store/wallet';
@@ -88,6 +89,7 @@ function AchievementCard({ status }: { status: AchievementStatus }) {
 
 export default function StatsPage() {
   const t = useT();
+  useDocumentTitle(t('stats.title'));
   const lang = useLanguage();
   const wordsLearned = useWordsLearned();
   const lessons = useAllLessonProgress();

@@ -1,8 +1,9 @@
-import { useMemo, useState, type ReactNode } from 'react';
+import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import { Search } from 'lucide-react';
 import { useT } from '@/i18n';
 import { useLanguage } from '@/store/settings';
+import { useDocumentTitle } from '@/lib/useDocumentTitle';
 import { resolveLocalized, type StudyLanguage } from '@/content/schema';
 import { getWordBank, type WordBankRow, type WordBankSectionKey } from '@/content/registry';
 import AudioButton from '@/components/lesson/AudioButton';
@@ -18,8 +19,66 @@ function matchesQuery(row: WordBankRow, query: string): boolean {
   );
 }
 
-function Cell({ children, className = '' }: { children: ReactNode; className?: string }) {
-  return <td className={`whitespace-nowrap px-3 py-2 text-sm ${className}`}>{children}</td>;
+// The first column (the word) stays put while the paradigm columns scroll under it, so a form
+// is never separated from the word it belongs to. It needs an opaque background to cover what
+// slides beneath it, which is why the cards on this page are solid too.
+const STICKY_CELL =
+  'sticky left-0 z-10 border-r border-granite/10 bg-white dark:border-white/10 dark:bg-midnight-surface';
+
+function Cell({
+  children,
+  className = '',
+  sticky = false,
+  lang,
+}: {
+  children: ReactNode;
+  className?: string;
+  sticky?: boolean;
+  /** `sv` for a Swedish form, so a screen reader reads it with a Swedish voice. */
+  lang?: string;
+}) {
+  return (
+    <td lang={lang} className={`whitespace-nowrap px-3 py-2 text-sm ${sticky ? STICKY_CELL : ''} ${className}`}>
+      {children}
+    </td>
+  );
+}
+
+/**
+ * Horizontal scroller with an edge fade: the word table is far wider than a phone, and a bare
+ * clipped column gives no hint that there is more to the right. The fade shows only while
+ * something is still hidden on that side.
+ */
+function ScrollFade({ children }: { children: ReactNode }) {
+  const scroller = useRef<HTMLDivElement>(null);
+  const [moreRight, setMoreRight] = useState(false);
+
+  useEffect(() => {
+    const el = scroller.current;
+    if (!el) return;
+    const update = () => setMoreRight(el.scrollLeft + el.clientWidth < el.scrollWidth - 2);
+    update();
+    el.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
+    return () => {
+      el.removeEventListener('scroll', update);
+      window.removeEventListener('resize', update);
+    };
+  }, []);
+
+  return (
+    <div className="relative">
+      <div ref={scroller} className="overflow-x-auto">
+        {children}
+      </div>
+      {moreRight && (
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-y-0 right-0 w-10 bg-gradient-to-l from-white via-white/80 to-transparent dark:from-midnight-surface dark:via-midnight-surface/80"
+        />
+      )}
+    </div>
+  );
 }
 
 function Dash() {
@@ -102,12 +161,12 @@ function WordTable({
             ];
 
   return (
-    <div className="overflow-x-auto">
+    <ScrollFade>
       <table className="w-full min-w-[640px] border-collapse text-left">
         <thead>
           <tr className="border-b border-granite/15 text-xs font-semibold uppercase tracking-wide text-granite/70 dark:border-white/10 dark:text-birch/50">
-            {headers.map((h) => (
-              <th key={h} className="whitespace-nowrap px-3 py-2">
+            {headers.map((h, i) => (
+              <th key={h} className={'whitespace-nowrap px-3 py-2 ' + (i === 0 ? STICKY_CELL : '')}>
                 {h}
               </th>
             ))}
@@ -119,7 +178,7 @@ function WordTable({
           ))}
         </tbody>
       </table>
-    </div>
+    </ScrollFade>
   );
 }
 
@@ -139,13 +198,13 @@ function Row({
     const forms = row.vocab.forms && 'infinitive' in row.vocab.forms ? row.vocab.forms : null;
     return (
       <tr>
-        <Cell>
+        <Cell sticky>
           <SvHead row={row} />
         </Cell>
-        <Cell>{forms?.present ?? <Dash />}</Cell>
-        <Cell>{forms?.past ?? <Dash />}</Cell>
-        <Cell>{forms?.supine ?? <Dash />}</Cell>
-        <Cell>{forms?.imperative ?? <Dash />}</Cell>
+        <Cell lang="sv">{forms?.present ?? <Dash />}</Cell>
+        <Cell lang="sv">{forms?.past ?? <Dash />}</Cell>
+        <Cell lang="sv">{forms?.supine ?? <Dash />}</Cell>
+        <Cell lang="sv">{forms?.imperative ?? <Dash />}</Cell>
         <Cell>{row.vocab.verbGroup ?? <Dash />}</Cell>
         <Cell>{translation}</Cell>
         <Cell>
@@ -159,12 +218,12 @@ function Row({
     const forms = row.vocab.forms && 'indefSg' in row.vocab.forms ? row.vocab.forms : null;
     return (
       <tr>
-        <Cell>
+        <Cell sticky>
           <SvHead row={row} />
         </Cell>
-        <Cell>{forms?.defSg ?? <Dash />}</Cell>
-        <Cell>{forms?.indefPl ?? <Dash />}</Cell>
-        <Cell>{forms?.defPl ?? <Dash />}</Cell>
+        <Cell lang="sv">{forms?.defSg ?? <Dash />}</Cell>
+        <Cell lang="sv">{forms?.indefPl ?? <Dash />}</Cell>
+        <Cell lang="sv">{forms?.defPl ?? <Dash />}</Cell>
         <Cell>{translation}</Cell>
         <Cell>
           <LessonLink row={row} lang={lang} />
@@ -177,13 +236,13 @@ function Row({
     const forms = row.vocab.forms && 'positive' in row.vocab.forms ? row.vocab.forms : null;
     return (
       <tr>
-        <Cell>
+        <Cell sticky>
           <SvHead row={row} />
         </Cell>
-        <Cell>{forms?.neuter ?? <Dash />}</Cell>
-        <Cell>{forms?.plural ?? <Dash />}</Cell>
-        <Cell>{forms?.comparative ?? <Dash />}</Cell>
-        <Cell>{forms?.superlative ?? <Dash />}</Cell>
+        <Cell lang="sv">{forms?.neuter ?? <Dash />}</Cell>
+        <Cell lang="sv">{forms?.plural ?? <Dash />}</Cell>
+        <Cell lang="sv">{forms?.comparative ?? <Dash />}</Cell>
+        <Cell lang="sv">{forms?.superlative ?? <Dash />}</Cell>
         <Cell>{translation}</Cell>
         <Cell>
           <LessonLink row={row} lang={lang} />
@@ -194,12 +253,12 @@ function Row({
 
   return (
     <tr>
-      <Cell>
+      <Cell sticky>
         <SvHead row={row} />
       </Cell>
       <Cell>{t(`reference.words.posLabel.${row.vocab.pos}` as never)}</Cell>
       <Cell>{translation}</Cell>
-      <Cell className="max-w-xs truncate">{row.vocab.example?.sv ?? <Dash />}</Cell>
+      <Cell lang="sv" className="max-w-xs truncate">{row.vocab.example?.sv ?? <Dash />}</Cell>
       <Cell>
         <LessonLink row={row} lang={lang} />
       </Cell>
@@ -209,6 +268,7 @@ function Row({
 
 export default function ReferenceWordsPage() {
   const t = useT();
+  useDocumentTitle(`${t('reference.tab.words')} · ${t('reference.title')}`);
   const lang = useLanguage();
   const [section, setSection] = useState<WordBankSectionKey>('verbs');
   const [query, setQuery] = useState('');
@@ -241,7 +301,7 @@ export default function ReferenceWordsPage() {
             type="button"
             onClick={() => switchSection(key)}
             className={
-              'rounded-full px-3 py-1.5 text-sm font-medium transition-colors ' +
+              'min-h-10 rounded-full px-3 py-1.5 text-sm font-medium transition-colors ' +
               (section === key
                 ? 'bg-falu text-birch dark:bg-gold dark:text-midnight'
                 : 'bg-granite/10 text-granite hover:bg-granite/20 dark:bg-white/10 dark:text-birch/70')
@@ -277,7 +337,7 @@ export default function ReferenceWordsPage() {
             {t('reference.words.noResults', { query })}
           </p>
         ) : (
-          <div className="card !p-3">
+          <div className="card !bg-white !p-3 dark:!bg-midnight-surface">
             <WordTable section={section} rows={filteredRows} lang={lang} />
           </div>
         )
@@ -298,7 +358,7 @@ export default function ReferenceWordsPage() {
                     return next;
                   });
                 }}
-                className="card p-0"
+                className="card !bg-white p-0 dark:!bg-midnight-surface"
               >
                 <summary className="cursor-pointer px-4 py-3 text-sm font-semibold text-falu dark:text-gold">
                   {t('reference.words.band', { from: b.from, to: b.to })}

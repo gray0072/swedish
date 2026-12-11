@@ -67,7 +67,7 @@ export function LanguageMenu() {
         title={t('settings.language')}
         onClick={() => setOpen((o) => !o)}
         className={
-          'flex items-center gap-1.5 rounded-full border py-1 pl-1.5 pr-2 text-xs font-semibold uppercase tracking-wide transition-colors ' +
+          'flex min-h-10 items-center gap-1.5 rounded-full border py-1 pl-2 pr-2.5 text-xs font-semibold uppercase tracking-wide transition-colors ' +
           (open
             ? 'border-falu/50 bg-falu/5 text-falu dark:border-gold/50 dark:bg-gold/10 dark:text-gold'
             : 'border-granite/25 text-granite hover:border-granite/40 hover:bg-granite/5 dark:border-white/15 dark:text-birch/70 dark:hover:bg-white/5')
@@ -99,7 +99,7 @@ export function LanguageMenu() {
                 onClick={() => choose(code)}
                 onPointerEnter={() => setActive(i)}
                 className={
-                  'flex cursor-pointer items-center gap-3 rounded-lg px-3 py-2 text-sm ' +
+                  'flex min-h-11 cursor-pointer items-center gap-3 rounded-lg px-3 py-2 text-sm ' +
                   (i === active ? 'bg-granite/10 dark:bg-white/10 ' : '') +
                   (selected ? 'font-semibold text-falu dark:text-gold' : 'text-midnight dark:text-birch')
                 }

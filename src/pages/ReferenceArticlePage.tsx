@@ -6,6 +6,7 @@ import { resolveLocalized } from '@/content/schema';
 import { getReferenceArticle, getLessonsBySlug } from '@/content/registry';
 import { getLessonSlugsForArticle } from '@/content/referenceLinks';
 import TheoryView from '@/components/lesson/TheoryView';
+import { useDocumentTitle } from '@/lib/useDocumentTitle';
 import NotFoundPage from './NotFoundPage';
 
 export default function ReferenceArticlePage() {
@@ -13,8 +14,13 @@ export default function ReferenceArticlePage() {
   const t = useT();
   const lang = useLanguage();
   const article = getReferenceArticle(slug);
+  useDocumentTitle(article ? (lang === 'ru' && article.titleRu ? article.titleRu : article.titleEn) : undefined);
 
-  if (!article) return <NotFoundPage />;
+  if (!article) {
+    return (
+      <NotFoundPage message="notFound.summary" linkTo="/reference/summaries" linkLabel="notFound.toSummaries" />
+    );
+  }
 
   const body = lang === 'ru' && article.bodyRu ? article.bodyRu : article.bodyEn;
   // The lessons that drill this article's point (REFERENCE.md §6.4) — a grammar point
@@ -25,7 +31,7 @@ export default function ReferenceArticlePage() {
     <div className="space-y-4">
       <Link
         to="/reference/summaries"
-        className="text-sm text-granite hover:underline dark:text-birch/60"
+        className="tap-link text-sm text-granite hover:underline dark:text-birch/60"
       >
         ← {t('common.back')}
       </Link>

@@ -9,6 +9,7 @@ import { CheckCircle2, Clock } from 'lucide-react';
 import { displayTags } from '@/content/tags';
 import { KindBadge, TagChips } from '@/components/lesson/LessonBadges';
 import CourseIcon from '@/components/lesson/CourseIcon';
+import { useDocumentTitle } from '@/lib/useDocumentTitle';
 import NotFoundPage from './NotFoundPage';
 
 export default function LevelPage() {
@@ -22,6 +23,8 @@ export default function LevelPage() {
   const firstOpenRef = useRef<HTMLLIElement>(null);
   const firstOpenIndex = groups.findIndex((g) => !g.lessons.every((l) => progress[l.meta.id]?.passed));
 
+  useDocumentTitle(level ? resolveLocalized(level.title, lang) : undefined);
+
   // Opening a course lands on the first topic not yet passed. Runs once per course, not on
   // every progress change, so it never yanks the list while the learner is scrolling it.
   useEffect(() => {
@@ -29,11 +32,13 @@ export default function LevelPage() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [levelId]);
 
-  if (!level) return <NotFoundPage />;
+  if (!level) {
+    return <NotFoundPage message="notFound.course" linkTo="/tracks" linkLabel="home.browseTracks" />;
+  }
 
   return (
     <div className="space-y-4">
-      <Link to="/tracks" className="text-sm text-granite hover:underline dark:text-birch/60">
+      <Link to="/tracks" className="tap-link text-sm text-granite hover:underline dark:text-birch/60">
         ← {t('common.back')}
       </Link>
       <h1 className="flex items-center gap-3 text-2xl font-semibold">
@@ -59,7 +64,7 @@ export default function LevelPage() {
                     {resolveLocalized(first.meta.title, lang)}
                     {group.series && (
                       <span className="ml-2 text-xs font-normal text-granite dark:text-birch/50">
-                        · {group.lessons.length} {t('level.part')}
+                        · {group.lessons.length} {t('level.part', { count: group.lessons.length })}
                       </span>
                     )}
                   </p>

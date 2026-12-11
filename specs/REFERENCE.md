@@ -264,7 +264,12 @@ break, and a redirect nobody needs is a shim that outlives its reason.
 - **One screen, one job.** The article page is text, the word bank is a table, the dialogue is
   a transcript. Nothing is embedded inside anything else.
 - The word bank's table is the only horizontally scrollable element in the app, inside its own
-  container, per the mobile rules in SPEC §10.
+  container, per the mobile rules in SPEC §10. Its first column (the word) is sticky and a fade
+  on the right edge shows while columns are still hidden, so a form never loses its word and the
+  clipped edge reads as "scroll".
+- A link in an article's Markdown that starts with `/` is a route of the app
+  (`[everyday dialogues](/reference/dialogues)`); `TheoryView` renders it through the router.
+  Never link to a repository file such as `DIALOGUES.md` — the learner would see a file name.
 
 ### 6.4 Cross-links instead of duplication
 

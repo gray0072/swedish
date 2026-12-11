@@ -3,6 +3,7 @@ import { CheckCircle2, Cloud, CloudAlert, Loader2, LogOut, Volume2 } from 'lucid
 import { useT } from '@/i18n';
 import { useAppStore } from '@/store/appStore';
 import { useSettings } from '@/store/settings';
+import { useDocumentTitle } from '@/lib/useDocumentTitle';
 import { exportSaveToFile } from '@/store/persist';
 import { useCloudSyncStatus } from '@/store/cloudSyncStatus';
 import { listSwedishVoices, previewVoice } from '@/lib/tts';
@@ -45,6 +46,7 @@ function CloudStatusPill({ status }: { status: string }) {
 
 export default function SettingsPage() {
   const t = useT();
+  useDocumentTitle(t('settings.title'));
   const settings = useSettings();
   const setTheme = useAppStore((s) => s.setTheme);
   const setSound = useAppStore((s) => s.setSound);
@@ -122,10 +124,9 @@ export default function SettingsPage() {
         </div>
       </section>
 
-      <section className="card flex items-center justify-between">
-        <label className="text-sm font-semibold" htmlFor="sound-toggle">
-          {t('settings.sound')}
-        </label>
+      {/* The whole row is the label, so the tap target is the card and not the 20px box. */}
+      <label className="card flex min-h-14 cursor-pointer items-center justify-between gap-3 text-sm font-semibold">
+        {t('settings.sound')}
         <input
           id="sound-toggle"
           type="checkbox"
@@ -133,7 +134,7 @@ export default function SettingsPage() {
           onChange={(e) => setSound(e.target.checked)}
           className="h-5 w-5 accent-falu"
         />
-      </section>
+      </label>
 
       <section className="card space-y-2">
         <label className="text-sm font-semibold">{t('settings.cityMotion')}</label>
@@ -226,7 +227,7 @@ export default function SettingsPage() {
       </section>
 
       <section className="card">
-        <button className="w-full text-sm font-semibold text-lingon" onClick={handleReset}>
+        <button className="min-h-11 w-full text-sm font-semibold text-lingon" onClick={handleReset}>
           {t('settings.reset')}
         </button>
       </section>

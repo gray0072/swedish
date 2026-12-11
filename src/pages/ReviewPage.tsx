@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Flag, PartyPopper } from 'lucide-react';
 import { useT } from '@/i18n';
+import { useDocumentTitle } from '@/lib/useDocumentTitle';
 import { useAppStore } from '@/store/appStore';
 import { usePerks } from '@/store/city';
 import { isDue } from '@/srs/scheduler';
@@ -18,6 +19,7 @@ import DalaHorse from '@/components/ui/DalaHorse';
 
 export default function ReviewPage() {
   const t = useT();
+  useDocumentTitle(t('review.title'));
   const items = useAppStore((s) => s.items);
   const recordItemAnswer = useAppStore((s) => s.recordItemAnswer);
   const touchDailyActivity = useAppStore((s) => s.touchDailyActivity);

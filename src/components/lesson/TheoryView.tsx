@@ -1,5 +1,6 @@
 import { isValidElement } from 'react';
 import ReactMarkdown from 'react-markdown';
+import { Link } from 'react-router-dom';
 import remarkGfm from 'remark-gfm';
 import AudioButton from './AudioButton';
 import SwedishText from './SwedishText';
@@ -51,6 +52,16 @@ export default function TheoryView({ markdown }: { markdown: string }) {
             const child = Array.isArray(props.children) ? props.children[0] : props.children;
             if (isExampleCodeChild(child)) return <>{props.children}</>;
             return <pre {...props} />;
+          },
+          // A link that starts with "/" is a route of this app ("/reference/dialogues"), not a
+          // file or a site: it goes through the router, which owns the hash in the address.
+          a({ href, children, node: _node, ...rest }) {
+            if (href?.startsWith('/')) return <Link to={href}>{children}</Link>;
+            return (
+              <a href={href} {...rest}>
+                {children}
+              </a>
+            );
           },
           code(props) {
             const { className, children } = props;

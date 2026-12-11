@@ -245,7 +245,8 @@ export default function QuizRunner({
             </p>
             {!feedback.correct && !wasJustOfferedRetry && (
               <p className="mt-1 text-granite dark:text-birch/70">
-                {t('quiz.correctAnswerWas')}: {answerPreview(question, lang)}
+                {t('quiz.correctAnswerWas')}:{' '}
+                <span lang={answerIsSwedish(question) ? 'sv' : undefined}>{answerPreview(question, lang, t)}</span>
               </p>
             )}
             {question.explanation && (
@@ -310,7 +311,22 @@ export default function QuizRunner({
   );
 }
 
-function answerPreview(question: Question, lang: StudyLanguage): string {
+/** Typed, gap and order answers are Swedish; a multiple-choice answer is when its choice is a plain string. */
+function answerIsSwedish(question: Question): boolean {
+  switch (question.type) {
+    case 'type-answer':
+    case 'gap':
+    case 'order':
+      return true;
+    case 'mc':
+    case 'listen':
+      return typeof question.choices[question.answer] === 'string' && !/[Ѐ-ӿ]/.test(String(question.choices[question.answer]));
+    default:
+      return false;
+  }
+}
+
+function answerPreview(question: Question, lang: StudyLanguage, t: ReturnType<typeof useT>): string {
   switch (question.type) {
     case 'mc':
     case 'listen': {
@@ -321,7 +337,7 @@ function answerPreview(question: Question, lang: StudyLanguage): string {
     case 'gap':
       return question.answer[0];
     case 'true-false':
-      return question.answer ? 'True' : 'False';
+      return t(question.answer ? 'quiz.trueFalse.true' : 'quiz.trueFalse.false');
     case 'order':
       return question.answer.map((i) => question.tokens[i]).join(' ');
     case 'match':

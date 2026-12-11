@@ -2,8 +2,9 @@ import { Link, useLocation, useNavigate, useParams } from 'react-router-dom';
 import { useEffect, useRef, useState } from 'react';
 import { PartyPopper, RotateCcw } from 'lucide-react';
 import { useT } from '@/i18n';
+import { useDocumentTitle } from '@/lib/useDocumentTitle';
 import { useLanguage } from '@/store/settings';
-import { findNextOpenLesson, lessonPath } from '@/content/registry';
+import { findNextOpenLesson, getLesson, lessonPath } from '@/content/registry';
 import { useAllLessonProgress } from '@/store/progress';
 import { resolveLocalized } from '@/content/schema';
 import type { RewardResult } from '@/quiz/engine';
@@ -59,6 +60,10 @@ export default function ResultPage() {
   const navigate = useNavigate();
   const t = useT();
   const lang = useLanguage();
+  const lesson = getLesson(lessonId);
+  useDocumentTitle(
+    lesson ? `${t('result.title')}: ${resolveLocalized(lesson.meta.title, lang)}` : t('result.title'),
+  );
   const wallet = useWallet();
   const buildingLevels = useCityBuildingLevels();
   const lessonsProgress = useAllLessonProgress();
@@ -207,12 +212,14 @@ export default function ResultPage() {
         <AchievementReveal unlocks={unlocks} startAt={revealAt} onClose={() => setRevealAt(null)} />
       )}
 
-      <div className="flex flex-col gap-2 sm:flex-row sm:justify-center">
+      {/* Two columns from the tablet up: four buttons in one row of a 448px card squeezed two of
+          them onto two lines. Every button fills its cell, so the grid reads as one block. */}
+      <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
         {reward.score < reward.total && (
           <Link
             to={`/lesson/${levelId}/${slug}/quiz`}
             replace
-            className="flex items-center justify-center gap-1.5 rounded-xl border border-lingon/40 px-4 py-2 text-sm font-semibold text-lingon hover:bg-lingon/10"
+            className="btn border border-lingon/40 text-lingon hover:bg-lingon/10"
           >
             <RotateCcw size={16} aria-hidden="true" />
             {t('result.retry')}

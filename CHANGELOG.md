@@ -966,3 +966,33 @@ SFI kurs A → B → C → D  →  SVA grund delkurs 1 → 2 → 3 → 4  →  S
   so.
 - **An older app version no longer deletes newer progress from the cloud.** Ids unknown to the
   running content are still pruned from the store, but the copy pushed back keeps them.
+
+## 2026-12-11 — Small polish from a QA pass
+
+- **Counts agree with their nouns in both languages.** A string now carries its plural forms
+  (`{count|word|words}`, three forms in Russian) and `useT` picks one through `Intl.PluralRules`,
+  so "1дней подряд", "2 слов ждут повторения", "1 free hints" and "1 more streak freezes" are
+  gone, with a space between the number and the word. `tests/i18n.test.ts` checks that both
+  locales keep the same keys and placeholders. In Russian the currency is `крона / кроны / крон`
+  everywhere (it was a mix of `kr` and `крон`), and "Ales stenar" became «Камни Алес».
+- **Language and titles in the markup.** `<html lang>` follows the interface language, Swedish
+  words, examples, dialogue lines and gap prompts carry `lang="sv"`, the listen button's label is
+  in the interface language ("Listen: …" instead of "Lyssna: …"), and every page sets its own
+  `document.title` ("Page · Swedish").
+- **Bigger tap targets on a phone**: the home links, "Back", the logo, the language switch, the
+  Sound row (the whole row is a label), Quit in the quiz header, the 404 link and the listen
+  buttons (a 44 px invisible hit area around the small circle) are at least 40–44 px tall.
+- **Not-found states.** The 404 page has a heading; an unknown lesson, course, summary or
+  dialogue shows what is missing with a link to its list, and an unknown address under
+  `/reference` stays in the section.
+- **Wording.** The settings heading "Study language" is "Interface & translations language";
+  the quit dialog's body says what is lost instead of repeating its title; the reference article
+  "How Swedish works" links to the dialogues tab instead of showing the file name `DIALOGUES.md`
+  (a Markdown link that starts with `/` is a route of the app).
+- **Layout.** The reference tabs no longer wrap at 390 px; the word bank's wide table keeps its
+  first column in place and fades its right edge while more columns are hidden; the achievement
+  toast is opaque and sits at the top so it does not cover the quiz buttons, the city hint or
+  dialogue lines; the result screen's four buttons form a two-column grid; the disabled "Check"
+  button is legible in the dark theme.
+- Not done: the course names ("SFI kurs A (≈ pre-A1)") stay as they are — they are the official
+  Swedish course names and the level schema has no subtitle field to carry a translation.

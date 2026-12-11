@@ -71,12 +71,15 @@ export default function AchievementToasts() {
   if (!current) return null;
 
   return (
-    <div className="pointer-events-none fixed inset-x-0 bottom-4 z-50 flex justify-center px-4" role="status" aria-live="polite">
+    // At the top, not the bottom: the bottom of the screen is where the quiz's Check / Next
+    // button, the city hint and the dialogue lines sit, and a toast over them blocks the very
+    // thing the learner is doing. The card is opaque for the same reason — text showed through.
+    <div className="pointer-events-none fixed inset-x-0 top-3 z-50 flex justify-center px-4" role="status" aria-live="polite">
       <Link
         key={current.key}
         to="/stats"
         onClick={() => setQueue((q) => q.slice(1))}
-        className="card pointer-events-auto flex w-full max-w-sm animate-bounce-in items-center gap-3 !p-3 shadow-lg"
+        className="card pointer-events-auto flex w-full max-w-sm animate-bounce-in items-center gap-3 !border-granite/30 !bg-white !p-3 shadow-xl dark:!border-white/20 dark:!bg-midnight-surface"
       >
         {current.kind === 'one' ? (
           <AchievementMedal status={current.status} size={48} showRing={false} />

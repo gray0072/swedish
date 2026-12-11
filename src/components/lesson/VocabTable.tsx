@@ -32,7 +32,7 @@ function WordForms({ item }: { item: VocabItem }) {
               ·
             </span>
           )}
-          <span className="sv-word" title={t(form.labelKey)}>
+          <span className="sv-word" lang="sv" title={t(form.labelKey)}>
             {form.value}
           </span>
         </span>
@@ -65,7 +65,7 @@ export default function VocabTable({ items, lang }: { items: VocabItem[]; lang: 
                 <button
                   type="button"
                   onClick={() => speakSwedish(item.example!.sv)}
-                  title={`Lyssna: ${item.example.sv}`}
+                  title={t('audio.listen', { text: item.example.sv })}
                   className="sv-word text-left italic underline decoration-dotted decoration-granite/40 underline-offset-2 hover:text-falu dark:decoration-birch/30 dark:hover:text-gold"
                 >
                   <SwedishText text={item.example.sv} />

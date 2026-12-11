@@ -40,7 +40,7 @@ The grammar above is genuinely easier than Russian's case system. What actually 
 down is **vocabulary that looks deceptively close to English** (`en sopa` is not "soup",
 `glass` is ice cream) and the **listening gap**: spoken Swedish drops sounds, merges words and
 uses a singing intonation that written Swedish hides completely — see
-`pronunciation-and-spelling` and the everyday dialogues in [DIALOGUES.md](../../DIALOGUES.md)
+`pronunciation-and-spelling` and the [everyday dialogues](/reference/dialogues)
 for what it actually sounds like.
 
 ## One system, many articles

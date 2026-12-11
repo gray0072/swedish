@@ -2,10 +2,12 @@ import { Link } from 'react-router-dom';
 import { ScrollText } from 'lucide-react';
 import { useT } from '@/i18n';
 import { useLanguage } from '@/store/settings';
+import { useDocumentTitle } from '@/lib/useDocumentTitle';
 import { getReferenceArticlesGrouped } from '@/content/registry';
 
 export default function ReferenceSummariesPage() {
   const t = useT();
+  useDocumentTitle(`${t('reference.tab.summaries')} · ${t('reference.title')}`);
   const lang = useLanguage();
   const groups = getReferenceArticlesGrouped();
 

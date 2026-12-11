@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { RotateCcw } from 'lucide-react';
 import { useT } from '@/i18n';
+import { useDocumentTitle } from '@/lib/useDocumentTitle';
 import { SECONDARY_NAV } from '@/components/layout/secondaryNav';
 import { useDueReviewCount } from '@/store/progress';
 import WalletBar from '@/components/ui/WalletBar';
@@ -11,6 +12,7 @@ import CityGoalCard from '@/components/city/CityGoalCard';
 export default function HomePage() {
   const t = useT();
   const dueCount = useDueReviewCount();
+  useDocumentTitle(null);
 
   return (
     <div className="space-y-6">
@@ -34,7 +36,7 @@ export default function HomePage() {
           {dueCount > 0 ? (
             <>
               <p className="mt-1 text-lg font-semibold">
-                {dueCount} {t('home.dueReviews.count')}
+                {dueCount} {t('home.dueReviews.count', { count: dueCount })}
               </p>
               <span className="mt-1 inline-block text-sm font-semibold text-falu dark:text-gold">
                 {t('home.dueReviews.cta')} →
@@ -50,12 +52,12 @@ export default function HomePage() {
 
       {/* The way in to everything the header no longer carries (`secondaryNav.ts`), repeated
           here so it is reachable from the first screen and not only from Topics. */}
-      <div className="flex flex-wrap justify-center gap-x-4 gap-y-1 text-center text-sm font-semibold text-falu dark:text-gold">
-        <Link to="/tracks" className="hover:underline">
+      <div className="flex flex-wrap justify-center gap-x-4 text-center text-sm font-semibold text-falu dark:text-gold">
+        <Link to="/tracks" className="tap-link hover:underline">
           {t('home.browseTracks')} →
         </Link>
         {SECONDARY_NAV.map(({ to, key }) => (
-          <Link key={to} to={to} className="hover:underline">
+          <Link key={to} to={to} className="tap-link hover:underline">
             {t(key)} →
           </Link>
         ))}

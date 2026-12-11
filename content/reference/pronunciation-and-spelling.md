@@ -42,8 +42,8 @@ onto either sound.
 Swedish has **pitch accent**: many two-syllable words are distinguished only by which syllable
 carries a rising or falling tone (`anden` — the duck — versus `anden` — the spirit — are spelled
 identically). This is close to impossible to master from text; it is best absorbed by listening
-to whole sentences, which is exactly what the everyday dialogues in
-[DIALOGUES.md](../../DIALOGUES.md) are for.
+to whole sentences, which is exactly what the [everyday dialogues](/reference/dialogues)
+are for.
 
 ## Letters that lie
 

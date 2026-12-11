@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { MessagesSquare } from 'lucide-react';
 import { useT } from '@/i18n';
 import { useLanguage } from '@/store/settings';
+import { useDocumentTitle } from '@/lib/useDocumentTitle';
 import { resolveLocalized } from '@/content/schema';
 import { getDialoguesGrouped } from '@/content/registry';
 import { useAppStore } from '@/store/appStore';
@@ -12,6 +13,7 @@ import { useAppStore } from '@/store/appStore';
  */
 export default function ReferenceDialoguesPage() {
   const t = useT();
+  useDocumentTitle(`${t('reference.tab.dialogues')} · ${t('reference.title')}`);
   const lang = useLanguage();
   const groups = getDialoguesGrouped();
   const dialoguesRead = useAppStore((s) => s.dialoguesRead);

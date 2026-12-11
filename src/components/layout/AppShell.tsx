@@ -6,7 +6,7 @@ import { useAppStore } from '@/store/appStore';
 import { useCloudSync } from '@/store/useCloudSync';
 import { useCloudSyncStatusStore } from '@/store/cloudSyncStatus';
 import { useApplyUpdateWhenIdle } from '@/lib/appUpdate';
-import { useSettings } from '@/store/settings';
+import { useLanguage, useSettings } from '@/store/settings';
 import DalaHorse from '@/components/ui/DalaHorse';
 import AchievementToasts from '@/components/ui/AchievementToasts';
 import { DialogHost } from '@/components/ui/Dialog';
@@ -40,6 +40,14 @@ function useThemeEffect() {
   }, [theme]);
 }
 
+/** The document's `lang` follows the interface language, so assistive tech and the browser pick the right voice, hyphenation and quotes. Swedish passages carry their own `lang="sv"`. */
+function useDocumentLanguage() {
+  const lang = useLanguage();
+  useEffect(() => {
+    document.documentElement.lang = lang;
+  }, [lang]);
+}
+
 /**
  * The GitHub mark, inlined rather than taken from `lucide-react`: its brand icons are
  * deprecated upstream and due to be removed in v1.0. One path, `currentColor`, so it picks up
@@ -70,6 +78,7 @@ const navItems = [
 
 export default function AppShell() {
   useThemeEffect();
+  useDocumentLanguage();
   const t = useT();
   const { pathname } = useLocation();
   const touchDailyActivity = useAppStore((s) => s.touchDailyActivity);
@@ -98,7 +107,7 @@ export default function AppShell() {
       <div className="swedish-flag-rule" aria-hidden="true" />
       <header className="border-b border-granite/15 bg-birch/90 backdrop-blur dark:border-white/10 dark:bg-midnight/90">
         <div className="mx-auto flex max-w-5xl items-center justify-between gap-4 px-4 py-3">
-          <NavLink to="/" className="flex items-center gap-2 font-display text-xl font-semibold">
+          <NavLink to="/" className="flex min-h-11 items-center gap-2 font-display text-xl font-semibold">
             <Flag code="se" className="h-4" />
             {t('app.title' as never)}
           </NavLink>
@@ -128,7 +137,7 @@ export default function AppShell() {
               rel="noreferrer"
               aria-label={t('nav.repo')}
               title={t('nav.repo')}
-              className="rounded-lg p-2 text-granite transition-colors hover:bg-granite/10 hover:text-falu dark:text-birch/70 dark:hover:bg-white/10 dark:hover:text-gold"
+              className="flex h-11 w-11 items-center justify-center rounded-lg text-granite transition-colors hover:bg-granite/10 hover:text-falu dark:text-birch/70 dark:hover:bg-white/10 dark:hover:text-gold"
             >
               <GithubMark />
             </a>
@@ -141,7 +150,7 @@ export default function AppShell() {
               to={to}
               end={end}
               className={({ isActive }) =>
-                'flex flex-1 flex-col items-center gap-0.5 py-2 text-[11px] font-medium ' +
+                'flex min-h-12 flex-1 flex-col items-center justify-center gap-0.5 py-2 text-[11px] font-medium ' +
                 (isActive ? 'text-falu dark:text-gold' : 'text-granite dark:text-birch/60')
               }
             >

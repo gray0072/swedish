@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
-import type { Choice, Question } from '@/content/schema';
+import type { Choice, LocalizedString, Question, StudyLanguage } from '@/content/schema';
 import { resolveLocalized, resolveChoice } from '@/content/schema';
 import SwedishText from '@/components/lesson/SwedishText';
 import { useLanguage } from '@/store/settings';
@@ -48,6 +48,16 @@ const optionLetter = ['1', '2', '3', '4', '5', '6'];
 /** A plain-string choice is Swedish unless it is written in Cyrillic (translation choices). */
 function swedishChoiceText(choice: Choice): string | null {
   return typeof choice === 'string' && !/[Ѐ-ӿ]/.test(choice) ? choice : null;
+}
+
+/**
+ * A prompt is Swedish only when the question carries nothing but an `sv` text (a gap sentence
+ * like "Jag ___ trött."); a generated prompt is written in the interface language around a
+ * Swedish word and must not be claimed as Swedish as a whole.
+ */
+function PromptText({ prompt, lang }: { prompt: LocalizedString; lang: StudyLanguage }) {
+  const swedishOnly = prompt.sv !== undefined && prompt.ru === undefined && prompt.en === undefined;
+  return <SwedishText text={resolveLocalized(prompt, lang)} lang={swedishOnly ? 'sv' : false} />;
 }
 
 function McChoices({
@@ -101,7 +111,10 @@ function McChoices({
           <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-granite/10 text-[11px] font-bold dark:bg-white/10">
             {optionLetter[i]}
           </span>
-          <SwedishText text={resolveChoice(choice, lang)} />
+          <SwedishText
+            text={resolveChoice(choice, lang)}
+            lang={typeof choice === 'string' && swedishChoiceText(choice) !== null ? 'sv' : false}
+          />
         </button>
         );
       })}
@@ -149,7 +162,7 @@ export default function QuestionRenderer({
   if (question.type === 'mc') {
     return (
       <div>
-        <p className="mb-4 text-lg font-medium"><SwedishText text={resolveLocalized(question.prompt, lang)} /></p>
+        <p className="mb-4 text-lg font-medium"><PromptText prompt={question.prompt} lang={lang} /></p>
         <McChoices
           choices={question.choices}
           selected={mcChoice}
@@ -180,7 +193,7 @@ export default function QuestionRenderer({
             <Volume2 size={16} aria-hidden="true" />
             {t('lesson.play')}
           </button>
-          <p className="font-medium"><SwedishText text={resolveLocalized(question.prompt, lang)} /></p>
+          <p className="font-medium"><PromptText prompt={question.prompt} lang={lang} /></p>
         </div>
         <McChoices
           choices={question.choices}
@@ -202,7 +215,7 @@ export default function QuestionRenderer({
   if (question.type === 'type-answer' || question.type === 'gap') {
     return (
       <div>
-        <p className="mb-4 text-lg font-medium"><SwedishText text={resolveLocalized(question.prompt, lang)} /></p>
+        <p className="mb-4 text-lg font-medium"><PromptText prompt={question.prompt} lang={lang} /></p>
         <input
           type="text"
           value={text}
@@ -236,7 +249,7 @@ export default function QuestionRenderer({
   if (question.type === 'true-false') {
     return (
       <div>
-        <p className="mb-4 text-lg font-medium"><SwedishText text={resolveLocalized(question.prompt, lang)} /></p>
+        <p className="mb-4 text-lg font-medium"><PromptText prompt={question.prompt} lang={lang} /></p>
         <div className="flex gap-3">
           {[true, false].map((v) => (
             <button
@@ -266,7 +279,7 @@ export default function QuestionRenderer({
   if (question.type === 'order') {
     return (
       <div>
-        <p className="mb-4 text-lg font-medium"><SwedishText text={resolveLocalized(question.prompt, lang)} /></p>
+        <p className="mb-4 text-lg font-medium"><PromptText prompt={question.prompt} lang={lang} /></p>
         <div
           className={
             'mb-3 flex min-h-12 flex-wrap gap-2 rounded-xl border p-3 ' +
@@ -288,7 +301,7 @@ export default function QuestionRenderer({
               }}
               className="sv-word animate-pop-in rounded-lg bg-blue-flag/10 px-3 py-1.5 text-sm dark:bg-blue-flag/25"
             >
-              {question.tokens[tokenIdx]}
+              <span lang="sv">{question.tokens[tokenIdx]}</span>
             </button>
           ))}
         </div>
@@ -315,7 +328,7 @@ export default function QuestionRenderer({
                 (picked ? ' invisible' : '')
               }
             >
-              {token}
+              <span lang="sv">{token}</span>
             </button>
             );
           })}

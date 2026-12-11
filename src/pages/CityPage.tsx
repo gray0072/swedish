@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { Check } from 'lucide-react';
 import { useT } from '@/i18n';
+import { useDocumentTitle } from '@/lib/useDocumentTitle';
 import { useLanguage } from '@/store/settings';
 import { getBuilding, getBuildings, getBuildingsForEra, getEras, getHistoryCardsForEra } from '@/content/registry';
 import { resolveLocalized } from '@/content/schema';
@@ -19,6 +20,7 @@ import NextLessonCard from '@/components/lesson/NextLessonCard';
 
 export default function CityPage() {
   const t = useT();
+  useDocumentTitle(t('city.title'));
   const lang = useLanguage();
   const wallet = useWallet();
   const eras = getEras();

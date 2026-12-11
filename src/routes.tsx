@@ -42,6 +42,8 @@ export const routes: RouteObject[] = [
           { path: 'words', element: <ReferenceWordsPage /> },
           { path: 'dialogues', element: <ReferenceDialoguesPage /> },
           { path: 'dialogues/:slug', element: <ReferenceDialoguePage /> },
+          // An unknown address under /reference stays in the section and offers its way back.
+          { path: '*', element: <NotFoundPage linkTo="/reference/summaries" linkLabel="nav.reference" /> },
         ],
       },
       { path: '/stats', element: <StatsPage /> },

@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useT } from '@/i18n';
+import { useDocumentTitle } from '@/lib/useDocumentTitle';
 import { SECONDARY_NAV } from '@/components/layout/secondaryNav';
 import { useLanguage } from '@/store/settings';
 import { getTracks, getLessonsForLevel } from '@/content/registry';
@@ -11,6 +12,7 @@ import CourseIcon from '@/components/lesson/CourseIcon';
 
 export default function TracksPage() {
   const t = useT();
+  useDocumentTitle(t('nav.tracks'));
   const lang = useLanguage();
   const tracks = getTracks();
   const lessonsProgress = useAllLessonProgress();
@@ -41,12 +43,12 @@ export default function TracksPage() {
           (`secondaryNav.ts`). */}
       <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
         <h1 className="text-2xl font-semibold">{t('tracks.title')}</h1>
-        <nav className="flex flex-wrap items-center gap-x-4 gap-y-1">
+        <nav className="flex flex-wrap items-center gap-x-4">
           {SECONDARY_NAV.map(({ to, icon: Icon, key }) => (
             <Link
               key={to}
               to={to}
-              className="flex items-center gap-1.5 text-sm font-semibold text-falu hover:underline dark:text-gold"
+              className="tap-link gap-1.5 text-sm font-semibold text-falu hover:underline dark:text-gold"
             >
               <Icon size={15} aria-hidden="true" />
               {t(key)}
@@ -80,7 +82,7 @@ export default function TracksPage() {
                       <p className="font-semibold">{resolveLocalized(level.title, lang)}</p>
                       <p className="mt-0.5 text-xs text-granite dark:text-birch/60">
                         {passed > 0 ? `${passed} / ${lessons.length}` : lessons.length}{' '}
-                        {t('level.lessonsCount')}
+                        {t('level.lessonsCount', { count: lessons.length })}
                       </p>
                     </div>
                   </div>

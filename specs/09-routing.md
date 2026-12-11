@@ -17,4 +17,5 @@
 | `/reference/words` | Word bank — every vocabulary item, in all its forms |
 | `/reference/dialogues` and `/reference/dialogues/:slug` | Everyday dialogues |
 | `/stats` | Charts: words learned, accuracy, activity heatmap |
-| `/settings` | Language, theme, TTS, export/import, reset |
+| `/settings` | Interface and translations language, theme, TTS, export/import, reset |
+| `/404`, and any unknown address | Not found, with a link home (an unknown id under `/lesson`, `/tracks` or `/reference` is shown in place, with a link to its list) |

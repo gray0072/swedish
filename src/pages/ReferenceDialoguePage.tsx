@@ -8,6 +8,7 @@ import { useAppStore } from '@/store/appStore';
 import { REWARDS } from '@/city/economy';
 import { hasSwedishVoice, speakDialogue } from '@/lib/tts';
 import AudioButton from '@/components/lesson/AudioButton';
+import { useDocumentTitle } from '@/lib/useDocumentTitle';
 import NotFoundPage from './NotFoundPage';
 
 type Mode = 'read' | 'listen' | 'rolePlay';
@@ -26,6 +27,7 @@ export default function ReferenceDialoguePage() {
   const t = useT();
   const lang = useLanguage();
   const dialogue = getDialogue(slug);
+  useDocumentTitle(dialogue ? resolveLocalized(dialogue.title, lang) : undefined);
 
   const markDialogueRead = useAppStore((s) => s.markDialogueRead);
   const seedReviewItems = useAppStore((s) => s.seedReviewItems);
@@ -56,7 +58,9 @@ export default function ReferenceDialoguePage() {
   // Stop any playback when leaving the page or switching dialogues.
   useEffect(() => () => stopRef.current(), [dialogue?.id]);
 
-  if (!dialogue) return <NotFoundPage />;
+  if (!dialogue) {
+    return <NotFoundPage message="notFound.dialogue" linkTo="/reference/dialogues" linkLabel="dialogue.back" />;
+  }
 
   function roleStyle(roleId: string): string {
     return ROLE_STYLES[(roleIndexById.get(roleId) ?? 0) % ROLE_STYLES.length];
@@ -90,7 +94,7 @@ export default function ReferenceDialoguePage() {
     <div className="max-w-xl space-y-4">
       <Link
         to="/reference/dialogues"
-        className="text-sm text-granite hover:underline dark:text-birch/60"
+        className="tap-link text-sm text-granite hover:underline dark:text-birch/60"
       >
         ← {t('dialogue.back')}
       </Link>
@@ -165,7 +169,7 @@ export default function ReferenceDialoguePage() {
               }
             >
               <span className={'font-semibold ' + roleStyle(line.role)}>{roleName(line.role)}:</span>{' '}
-              <span className="sv-word">{line.sv}</span>
+              <span className="sv-word" lang="sv">{line.sv}</span>
             </div>
           ))}
         </div>
@@ -202,7 +206,7 @@ export default function ReferenceDialoguePage() {
                       {t('dialogue.rolePlay.tapToReveal')}
                     </button>
                   ) : (
-                    <span className="sv-word">{line.sv}</span>
+                    <span className="sv-word" lang="sv">{line.sv}</span>
                   )}
                 </div>
               );
@@ -222,7 +226,7 @@ export default function ReferenceDialoguePage() {
                 className="flex items-center gap-1 rounded-full bg-granite/10 py-0.5 pl-1 pr-2.5 text-xs dark:bg-white/10"
               >
                 <AudioButton text={phrase} />
-                <span className="sv-word">{phrase}</span>
+                <span className="sv-word" lang="sv">{phrase}</span>
               </li>
             ))}
           </ul>
@@ -260,7 +264,7 @@ function ReadLine({
       <div className="min-w-0 flex-1">
         <p className="text-sm">
           <span className={'font-semibold ' + roleClass}>{roleName}:</span>{' '}
-          <span className="sv-word">{line.sv}</span>
+          <span className="sv-word" lang="sv">{line.sv}</span>
         </p>
         {!hideTranslation && (
           <p className="mt-0.5 text-sm text-granite dark:text-birch/60">{translation}</p>

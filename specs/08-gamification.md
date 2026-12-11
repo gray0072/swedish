@@ -188,7 +188,9 @@ a broken streak or spent coins do not take a medal back, and each tier pays exac
 (`ACHIEVEMENT_TIER_COINS` in `src/city/economy.ts`), ~6 300 coins for all 118 tiers, about a
 tenth of the fully built city. `AchievementToasts` in the app shell claims every freshly
 reached tier as soon as the save qualifies and announces it with a toast and a bell sound;
-more than three at once (an old save meeting the feature) collapse into one summary.
+more than three at once (an old save meeting the feature) collapse into one summary. The toast
+is opaque and sits at the top of the screen, so it never covers the bottom controls (Check, Next,
+the city hint, dialogue lines).
 
 **The end of a lesson** claims its own unlocks synchronously, before the result screen opens,
 and celebrates them there instead of as toasts (`AchievementReveal`): 1.3 s after the result

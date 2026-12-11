@@ -11,6 +11,7 @@ import TheoryView from '@/components/lesson/TheoryView';
 import VocabTable from '@/components/lesson/VocabTable';
 import { displayTags } from '@/content/tags';
 import { KindBadge, TagChips } from '@/components/lesson/LessonBadges';
+import { useDocumentTitle } from '@/lib/useDocumentTitle';
 import NotFoundPage from './NotFoundPage';
 
 export default function LessonPage() {
@@ -21,19 +22,23 @@ export default function LessonPage() {
   const lesson = getLesson(lessonId);
   const progress = useLessonProgress(lessonId);
 
+  useDocumentTitle(lesson ? resolveLocalized(lesson.meta.title, lang) : undefined);
+
   // A lesson is read top-down: opening one from a scrolled course list starts at its title.
   useEffect(() => {
     window.scrollTo({ top: 0 });
   }, [lessonId]);
 
-  if (!lesson) return <NotFoundPage />;
+  if (!lesson) {
+    return <NotFoundPage message="notFound.lesson" linkTo="/tracks" linkLabel="home.browseTracks" />;
+  }
 
   const articleSlug =
     lesson.meta.kind === 'grammar' ? getArticleSlugForLessonSlug(lesson.meta.slug) : undefined;
 
   return (
     <div className="space-y-6">
-      <Link to="/tracks" className="text-sm text-granite hover:underline dark:text-birch/60">
+      <Link to="/tracks" className="tap-link text-sm text-granite hover:underline dark:text-birch/60">
         ← {t('common.back')}
       </Link>
 

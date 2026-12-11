@@ -34,13 +34,17 @@
     @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition duration-150 ease-out active:scale-[0.97] disabled:cursor-not-allowed disabled:opacity-40 disabled:active:scale-100;
   }
   .btn-primary {
-    @apply btn bg-falu text-birch hover:bg-falu/90;
+    @apply btn bg-falu text-birch hover:bg-falu/90 dark:disabled:bg-white/10 dark:disabled:text-birch/60 dark:disabled:opacity-100;
   }
   .btn-secondary {
     @apply btn border border-granite/30 bg-transparent text-midnight hover:bg-granite/10 dark:text-birch dark:hover:bg-white/10;
   }
   .btn-ghost {
     @apply btn text-granite hover:bg-granite/10 dark:text-birch/70 dark:hover:bg-white/10;
+  }
+  /* A text link or a small control gets a phone-sized hit area (44px) without looking bigger. */
+  .tap-link {
+    @apply inline-flex min-h-11 items-center sm:min-h-9;
   }
   .sv-word {
     @apply font-semibold;

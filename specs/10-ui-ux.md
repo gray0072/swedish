@@ -3,7 +3,10 @@
 > Part of the product spec — the table of contents is [SPEC.md](../SPEC.md).
 > A Russian version lives in [10-ui-ux_ru.md](10-ui-ux_ru.md) and must be kept in sync.
 
-- **Mobile-first.** Most study happens on a phone. Quiz answer targets ≥ 44 px.
+- **Mobile-first.** Most study happens on a phone. Quiz answer targets ≥ 44 px, and so is every
+  other control a thumb has to hit: text links, "Back", the logo, the language switch, a settings
+  row (the whole row is the label) and a listen button, whose circle stays small but gets an
+  invisible 44 px hit area. The shared `.tap-link` class gives a link that size.
 - **Dark mode** via Tailwind `class` strategy, defaulting to system preference.
 - **Language toggle in the header.** A single `RU / EN` switch sits in the top bar on every page.
   It controls **both** the interface language and the translation shown next to Swedish — there is
@@ -12,6 +15,20 @@
   before first paint so there is no flash of the wrong language.
   All UI strings go through `i18n`; no hardcoded text in components. Swedish is content only —
   there is no Swedish interface locale in v1.
+  A count in a string never hard-codes its noun: `{count|word|words}` picks the plural form
+  through `Intl.PluralRules` — two forms in English, one / few / many in Russian ("1 день",
+  "3 дня", "5 дней") — so `en.json` and `ru.json` keep identical keys and placeholders
+  (`tests/i18n.test.ts`). The currency reads `kr` in English and `крона / кроны / крон` in Russian.
+- **Language in the markup.** `<html lang>` follows the interface language, and Swedish text —
+  words, examples, dialogue lines, typed answers — is wrapped in `lang="sv"` (`SwedishText`),
+  so a screen reader switches voice. A quiz prompt written in the interface language around a
+  Swedish word is not marked; one that is only Swedish (a gap sentence) is.
+- **Page titles.** Every routed page sets `document.title` to "Page · Swedish"
+  (`useDocumentTitle`), and the home page to "Swedish".
+- **Not found.** An unknown lesson, course, summary or dialogue id renders a not-found state in
+  place — a heading, a sentence saying what is missing and a link to the list it belongs to
+  (topics, summaries, dialogues) — rather than a blank body. Any other unknown address redirects
+  to `/404`, whose page has the same heading and a link home.
 - **Level labelling honesty:** every track carries a `note` rendered above its levels, saying that
   the topic breakdown inside the courses is a pragmatic approximation, not the official
   Skolverket syllabus.

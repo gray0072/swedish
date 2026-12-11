@@ -43,28 +43,32 @@ export default function WalletBar({ heading = false }: { heading?: boolean }) {
         <div className="flex items-center gap-1.5">
           <Star size={15} className="text-gold" aria-hidden="true" />
           <Counter value={wallet.xp} />
+          {' '}
           <dt className="text-sm text-granite dark:text-birch/60">{t('wallet.xp')}</dt>
         </div>
 
         <div className="flex items-center gap-1.5">
           <span aria-hidden="true">🪙</span>
           <Counter value={wallet.coins} />
-          <dt className="text-sm text-granite dark:text-birch/60">{t('wallet.coins')}</dt>
+          {' '}
+          <dt className="text-sm text-granite dark:text-birch/60">{t('wallet.coins', { count: wallet.coins })}</dt>
         </div>
 
         {streak.current > 0 && (
           <Link to="/stats" className="flex items-center gap-1.5 hover:underline">
             <Flame size={15} className="text-falu dark:text-gold" aria-hidden="true" />
-            <dd className="text-sm font-semibold">{streak.current}</dd>
-            <dt className="text-sm text-granite dark:text-birch/60">{t('wallet.streak')}</dt>
+            <dd className="text-sm font-semibold">{streak.current}</dd>{' '}
+            <dt className="text-sm text-granite dark:text-birch/60">{t('wallet.streak', { count: streak.current })}</dt>
           </Link>
         )}
 
         {streak.freezesAvailable > 0 && (
           <div className="flex items-center gap-1.5">
             <Snowflake size={15} className="text-blue-flag dark:text-aurora" aria-hidden="true" />
-            <dd className="text-sm font-semibold">{streak.freezesAvailable}</dd>
-            <dt className="text-sm text-granite dark:text-birch/60">{t('wallet.freezes')}</dt>
+            <dd className="text-sm font-semibold">{streak.freezesAvailable}</dd>{' '}
+            <dt className="text-sm text-granite dark:text-birch/60">
+              {t('wallet.freezes', { count: streak.freezesAvailable })}
+            </dt>
           </div>
         )}
       </dl>
