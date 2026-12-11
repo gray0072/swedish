@@ -184,7 +184,14 @@ export const REWARDS = {
  * at `coinsPerXp`. Deliberately a round planning number, not a promise: perks, streaks and a
  * flawless run all pay more, a replay pays less.
  */
-export const TYPICAL_LESSON_COINS = Math.round(150 * REWARDS.coinsPerXp);
+export const TYPICAL_LESSON_XP = 150;
+export const TYPICAL_LESSON_COINS = Math.round(TYPICAL_LESSON_XP * REWARDS.coinsPerXp);
+
+/** Roughly how many lessons it takes to earn `xp` more — at least one for any shortfall. */
+export function lessonsToEarnXp(xp: number): number {
+  if (xp <= 0) return 0;
+  return Math.max(1, Math.ceil(xp / TYPICAL_LESSON_XP));
+}
 
 /** Roughly how many lessons it takes to earn `coins` more — at least one for any shortfall. */
 export function lessonsToEarn(coins: number): number {

@@ -1,5 +1,7 @@
+import { useMemo } from 'react';
 import { useAppStore } from './appStore';
 import { isDue } from '@/srs/scheduler';
+import { nextReviewOf, type NextReview } from '@/srs/stats';
 import type { ItemStat, SelectionContext } from '@/quiz/selection';
 
 export function useLessonProgress(lessonId: string) {
@@ -33,7 +35,8 @@ export function useDueReviewCount(): number {
   return Object.values(items).filter((i) => isDue(i.dueAt)).length;
 }
 
-export function useWordsLearned(): number {
+/** What the review deck holds now: nothing tracked, items due, or the earliest due time. */
+export function useNextReview(): NextReview {
   const items = useAppStore((s) => s.items);
-  return Object.values(items).filter((i) => i.box >= 2).length;
+  return useMemo(() => nextReviewOf(Object.values(items)), [items]);
 }

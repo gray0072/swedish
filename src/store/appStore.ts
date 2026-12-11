@@ -250,7 +250,10 @@ export const useAppStore = create<AppState>()(
       recordAttempt: (lessonId, reward, questionIds) => {
         const today = todayStr();
         const eligible = get().isRewardEligible(lessonId);
-        const finalReward: RewardResult = eligible ? reward : { ...reward, xp: 0, coins: 0 };
+        // Over the day's limit of paid runs nothing is paid; `capped` is for a run that would have paid.
+        const finalReward: RewardResult = eligible
+          ? reward
+          : { ...reward, xp: 0, coins: 0, capped: reward.passed };
         const started: { current: ReturnType<typeof startDay> | null } = { current: null };
 
         set((s) => {

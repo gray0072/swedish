@@ -135,14 +135,19 @@ export default function MapBuildingPanel({
             <span className="font-semibold tabular-nums">
               {formatNumber(Math.min(coins, cost))} / {formatNumber(cost)} 🪙
             </span>
-            <span>
+            <span id={`need-panel-${building.id}`}>
               {canAfford
                 ? t('city.panel.ready')
                 : `${t('city.panel.toGo', { coins: formatNumber(short) })} · ${fillCount(t('city.panel.lessons'), lessonsToEarn(short), lang)}`}
             </span>
           </p>
           <div className="flex flex-wrap gap-2">
-            <button className="btn-primary flex-1" disabled={!canAfford} onClick={build}>
+            <button
+              className="btn-primary flex-1"
+              disabled={!canAfford}
+              aria-describedby={canAfford ? undefined : `need-panel-${building.id}`}
+              onClick={build}
+            >
               {level === 0 ? t('city.build') : t('city.panel.upgradeTo', { level: level + 1 })} · {formatNumber(cost)} 🪙
             </button>
             {nextLesson && (

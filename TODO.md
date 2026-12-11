@@ -68,10 +68,6 @@ list stays current and short). The per-lesson topic list lives separately, in
   only has `mc`, `type-answer`, `gap`, `order`, `match`, `listen`, `true-false`. Either
   implement it (multiple choice with partial credit) or strike it from the SPEC — right
   now the document promises something the code does not have.
-- [ ] The rule "an era unlocks on XP **and** on the number of buildings from the previous
-  era" (SPEC §8.2) is not implemented in code — `useCurrentEra()` only looks at the XP
-  threshold (`src/store/city.ts`). A deliberate simplification, noted in SPEC §8.2, but
-  it is worth either finishing it or dropping the "and" from the SPEC.
 
 ## Polish / tech debt
 

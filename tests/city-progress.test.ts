@@ -1,5 +1,13 @@
 import { describe, expect, it } from 'vitest';
-import { findBuyableBuilding, findSavingGoal, pickInitialEra } from '@/city/progress';
+import {
+  eraLevelCounts,
+  eraUnlockProgress,
+  findBuyableBuilding,
+  findBuyableBuildings,
+  findSavingGoal,
+  pickDisplayEra,
+  pickInitialEra,
+} from '@/city/progress';
 import type { Building, Era } from '@/content/schema';
 
 const eras: Era[] = [
@@ -95,5 +103,33 @@ describe('findSavingGoal', () => {
 
   it('has nothing to suggest once everything open is affordable or built', () => {
     expect(findSavingGoal(eras, priced, {}, 0, 1_000)).toBeUndefined();
+  });
+});
+
+describe('the home card era', () => {
+  it('shows the current era while it still has something to build', () => {
+    expect(pickDisplayEra(eras, buildings, { a1: 2 }, 600)?.id).toBe('c');
+  });
+
+  it('falls back to the earliest unfinished era when the current one is complete', () => {
+    expect(pickDisplayEra(eras, buildings, { c1: 1 }, 600)?.id).toBe('a');
+  });
+
+  it('counts levels of one era only', () => {
+    expect(eraLevelCounts(eras[0], buildings, { a1: 1, b1: 1 })).toEqual({ built: 1, total: 2 });
+  });
+
+  it('a suggestion drawn from the displayed era never comes from another', () => {
+    const inEra = buildings.filter((b) => b.era === 'c');
+    // a1 (era a) is affordable too, but the card only looks at era c.
+    expect(findBuyableBuilding(eras, inEra, {}, 600, 10)?.id).toBe('c1');
+    expect(findBuyableBuildings(eras, buildings, {}, 600, 10).map((b) => b.id)).toEqual(['a1', 'b1', 'c1']);
+  });
+});
+
+describe('eraUnlockProgress', () => {
+  it('says how much XP is missing and how far along the bar is', () => {
+    expect(eraUnlockProgress(4_100, 8_000)).toEqual({ short: 3_900, share: 4_100 / 8_000 });
+    expect(eraUnlockProgress(9_000, 8_000)).toEqual({ short: 0, share: 1 });
   });
 });

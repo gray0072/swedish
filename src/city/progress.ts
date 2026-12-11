@@ -46,17 +46,69 @@ export function findBuyableBuilding(
   xp: number,
   coins: number,
 ): Building | undefined {
+  return findBuyableBuildings(eras, buildings, levels, xp, coins)[0];
+}
+
+/** Every building `findBuyableBuilding` would accept, in era order — "what can I buy now". */
+export function findBuyableBuildings(
+  eras: Era[],
+  buildings: Building[],
+  levels: Record<string, number>,
+  xp: number,
+  coins: number,
+): Building[] {
   const eraOrder = new Map(eras.map((era) => [era.id, era] as const));
   const ordered = buildings
     .filter((b) => eraOrder.has(b.era))
     .sort((a, b) => eraOrder.get(a.era)!.order - eraOrder.get(b.era)!.order);
-  return ordered.find((b) => {
+  return ordered.filter((b) => {
     const level = levels[b.id] ?? 0;
     if (xp < eraOrder.get(b.era)!.unlockXp) return false;
     if (level >= b.maxLevel) return false;
     if (b.requires.some((reqId) => (levels[reqId] ?? 0) < 1)) return false;
     return buildingCostAt(b, level) <= coins;
   });
+}
+
+/** Levels built / levels there are across one era — the count the map's chip shows. */
+export function eraLevelCounts(
+  era: Era,
+  buildings: Building[],
+  levels: Record<string, number>,
+): { built: number; total: number } {
+  let built = 0;
+  let total = 0;
+  for (const b of buildings) {
+    if (b.era !== era.id) continue;
+    total += b.maxLevel;
+    built += Math.min(levels[b.id] ?? 0, b.maxLevel);
+  }
+  return { built, total };
+}
+
+/**
+ * The era the home screen's city card talks about: the learner's current era (the highest one
+ * their XP opened), unless it is already finished — then the earliest unlocked era that still has
+ * something to build, the one the city page opens on. The card's name, its level counts and its
+ * suggested building all come from this one era, so they can never describe different places.
+ */
+export function pickDisplayEra(
+  eras: Era[],
+  buildings: Building[],
+  levels: Record<string, number>,
+  xp: number,
+): Era | undefined {
+  const ordered = [...eras].sort((a, b) => a.order - b.order);
+  const unlocked = ordered.filter((era) => xp >= era.unlockXp);
+  const current = unlocked[unlocked.length - 1];
+  if (current && !isEraComplete(current, buildings, levels)) return current;
+  return pickInitialEra(eras, buildings, levels, xp);
+}
+
+/** How far a wallet is from opening an era. `short` is 0 once it is open. */
+export function eraUnlockProgress(xp: number, unlockXp: number): { short: number; share: number } {
+  const short = Math.max(0, unlockXp - xp);
+  return { short, share: unlockXp > 0 ? Math.min(1, xp / unlockXp) : 1 };
 }
 
 /**

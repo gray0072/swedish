@@ -1065,3 +1065,44 @@ SFI kurs A → B → C → D  →  SVA grund delkurs 1 → 2 → 3 → 4  →  S
 - **A wrong answer has a sound.** One soft, low, level note (`playIncorrect`) in lesson quizzes
   and reviews, at half the level of the correct chime and silent when sound is off; SPEC §11.7
   no longer says there is none.
+
+## 2026-12-11 — Result, city, stats and review screens say what they mean
+
+- **The result screen after a failed run.** A neutral icon instead of the confetti one, the pass
+  mark ("Need 7/10 to pass", from the run's real threshold, scaled when listening was skipped),
+  "Try again" as the primary button ("Next lesson" is primary only after a pass), and for a lesson
+  already passed a "Practice run — your best is 8/10" instead of "Not passed yet". A zero or
+  reduced reward always says why: failed, repeat pass (30% XP) or the daily limit of paid passes.
+- **A reward you can check.** `computeRewardBreakdown` (`src/quiz/engine.ts`) returns the parts of
+  the formula and `RewardResult` carries them (plus `passScore`, `alreadyPassedBefore`, `capped`).
+  A collapsible "How was this calculated?" lists base XP, score, repeat, perfect run, city perks,
+  streak, the coin rate and coin perks, and a total that includes the coins the run's achievements
+  paid — the headline coins now match what finishing the run adds to the wallet. A score ending in .5 is explained (retry or
+  near-miss = half a point). A finished review shows its total the same way.
+- **One list of achievements.** `claimPendingAchievements` repeats until nothing new qualifies
+  (the coins of one tier could unlock another, which then arrived as a toast over the result),
+  and a medal that climbed twice returns once. The list on the result and review screens opens
+  with the count and coins ("3 new achievements · +30 🪙"), toasts wait from the moment it mounts,
+  and the ceremony's counter ("Achievement 1 of 3") moved above the medal.
+- **Several affordable buildings.** "You can now build: «Hut», «Campfire», «Rock carving» and 1
+  more →" instead of naming only the first.
+- **Home city card is about one era.** The card shows the current era (or the earliest unfinished
+  one when it is complete) with that era's "7/8 levels built", and "Ready to build" / "Next for
+  your city" now come from the same era (`pickDisplayEra`).
+- **Locked and disabled states in the city.** A locked era shows "3,900 XP to go (4,100 / 8,000)",
+  a progress bar and "about N lessons"; its building previews are dashed with a "Locked" badge
+  rather than dimmed. A disabled Build / Upgrade says "Need 32 more 🪙" in text and is linked to it
+  with `aria-describedby`; the "requires" line is no longer low-contrast. SPEC §8.2 no longer
+  claims a second unlock condition (buildings in the previous era): the code never had one, and
+  the era opens on XP alone.
+- **Stats and Review.** Stats adds words seen, accuracy, total XP, coins earned and the next review
+  time, and a caption defines "learned" (answered correctly twice in a row, box 2; `LEARNED_BOX`).
+  A review with nothing due says "All caught up. Next review in 5 h" like Home; only a deck with
+  nothing in it says to finish a lesson, and Home no longer tells a new learner they are "all
+  caught up". `tests/result-reward-breakdown.test.ts`, `tests/review-stats.test.ts`,
+  `tests/city-progress.test.ts`.
+- **Numbers follow the interface language.** `formatNumber` printed Russian spacing ("1 000") in
+  English too; it now uses "1,000" in English and "1 000" in Russian. The "Known mismatch" about
+  the era's second unlock condition is gone from `TODO.md` with the SPEC change. A result state
+  saved by an older build (no `breakdown`) returns to the lesson instead of crashing, and the
+  chained-unlock test now sets up a coin tier that only the first round's coins can reach.

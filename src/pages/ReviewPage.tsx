@@ -6,6 +6,10 @@ import { useDocumentTitle } from '@/lib/useDocumentTitle';
 import { useAppStore } from '@/store/appStore';
 import { usePerks } from '@/store/city';
 import { isDue } from '@/srs/scheduler';
+import { nextReviewOf } from '@/srs/stats';
+import { claimPendingAchievements, type AchievementUnlock } from '@/store/achievements';
+import EarnedAchievements from '@/components/ui/EarnedAchievements';
+import NextReviewText from '@/components/ui/NextReviewText';
 import { findAnyQuestionById } from '@/content/registry';
 import { grade, type Answer, type GradeResult } from '@/quiz/grading';
 import { prepareQuestion } from '@/quiz/engine';
@@ -48,16 +52,28 @@ export default function ReviewPage() {
   const [feedback, setFeedback] = useState<GradeResult | null>(null);
   const [done, setDone] = useState(false);
   const [resetTick, setResetTick] = useState(0);
+  // The achievements this session unlocked, claimed when it ends so the done screen can list them.
+  const [unlocks, setUnlocks] = useState<AchievementUnlock[]>([]);
+
+  const nextReview = nextReviewOf(Object.values(items));
 
   if (dueQuestions.length === 0) {
     return (
       <div className="mx-auto max-w-md space-y-3 text-center">
         <h1 className="text-2xl font-semibold">{t('review.title')}</h1>
         <DalaHorse className="mx-auto h-24 w-auto opacity-80" />
-        <p className="text-granite dark:text-birch/70">{t('review.empty')}</p>
+        <p className="text-granite dark:text-birch/70">
+          {nextReview.kind === 'none' ? t('review.empty') : <NextReviewText review={nextReview} />}
+        </p>
+        <Link to="/" className="btn-secondary">
+          {t('common.back')}
+        </Link>
       </div>
     );
   }
+
+  const sessionCoins = REWARDS.reviewSessionCoins + perks.reviewBonus;
+  const achievementCoins = unlocks.reduce((n, u) => n + u.coins, 0);
 
   if (done) {
     return (
@@ -65,9 +81,14 @@ export default function ReviewPage() {
         <PartyPopper className="mx-auto text-gold" size={40} aria-hidden="true" />
         <h1 className="text-xl font-semibold">{t('review.done.title')}</h1>
         <p className="text-sm text-granite dark:text-birch/70">{t('review.done.subtitle')}</p>
-        <p className="text-sm font-semibold text-falu dark:text-gold">
-          +{REWARDS.reviewSessionCoins + perks.reviewBonus} 🪙
-        </p>
+        {/* The wallet grows by the session's coins and by what its achievements paid: say the sum. */}
+        <p className="text-sm font-semibold text-falu dark:text-gold">+{sessionCoins + achievementCoins} 🪙</p>
+        {achievementCoins > 0 && (
+          <p className="text-xs text-granite dark:text-birch/60">
+            {t('review.done.split', { session: sessionCoins, bonus: achievementCoins })}
+          </p>
+        )}
+        <EarnedAchievements unlocks={unlocks} />
         <Link to="/" className="btn-primary">
           {t('common.back')}
         </Link>
@@ -91,8 +112,9 @@ export default function ReviewPage() {
   function handleNext() {
     if (isLast) {
       touchDailyActivity();
-      addCoins(REWARDS.reviewSessionCoins + perks.reviewBonus);
+      addCoins(sessionCoins);
       recordReviewSession();
+      setUnlocks(claimPendingAchievements());
       setDone(true);
       // Clearing the day's due deck is a finish line too, so it earns the fanfare.
       playFanfare();

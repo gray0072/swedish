@@ -1,8 +1,13 @@
 import { useT, type I18nKey } from '@/i18n';
 import { useDocumentTitle } from '@/lib/useDocumentTitle';
 import { useLanguage } from '@/store/settings';
-import { useAllLessonProgress, useWordsLearned } from '@/store/progress';
-import { useStreak } from '@/store/wallet';
+import { Link } from 'react-router-dom';
+import { useAppStore } from '@/store/appStore';
+import { useAllLessonProgress, useNextReview } from '@/store/progress';
+import { countLearned, countSeen, overallAccuracy } from '@/srs/stats';
+import { formatNumber } from '@/lib/format';
+import { useDueInText } from '@/components/ui/NextReviewText';
+import { useStreak, useWallet } from '@/store/wallet';
 import { visibleStreak } from '@/store/streak';
 import { todayStr } from '@/store/persist';
 import { useAchievementStatuses, type AchievementStatus } from '@/store/achievements';
@@ -93,7 +98,14 @@ export default function StatsPage() {
   const t = useT();
   useDocumentTitle(t('stats.title'));
   const lang = useLanguage();
-  const wordsLearned = useWordsLearned();
+  const items = useAppStore((st) => st.items);
+  const wallet = useWallet();
+  const nextReview = useNextReview();
+  const dueInText = useDueInText();
+  const itemList = Object.values(items);
+  const wordsLearned = countLearned(itemList);
+  const wordsSeen = countSeen(itemList);
+  const accuracy = overallAccuracy(itemList);
   const lessons = useAllLessonProgress();
   const streak = useStreak();
   const achievements = useAchievementStatuses();
@@ -101,10 +113,22 @@ export default function StatsPage() {
 
   const stats = [
     { label: t('stats.wordsLearned'), value: wordsLearned },
+    { label: t('stats.wordsSeen'), value: wordsSeen },
     { label: t('stats.lessonsPassed'), value: lessonsPassed },
+    { label: t('stats.accuracy'), value: accuracy === undefined ? '–' : `${Math.round(accuracy * 100)}%` },
+    { label: t('stats.totalXp'), value: formatNumber(wallet.xp) },
+    // Everything that ever came in: what is held plus what the city already took.
+    { label: t('stats.coinsEarned'), value: formatNumber(wallet.coins + wallet.coinsSpent) },
     { label: t('stats.streak'), value: visibleStreak(streak, todayStr()) },
     { label: t('stats.longestStreak'), value: streak.longest },
   ];
+
+  const nextReviewText =
+    nextReview.kind === 'none'
+      ? t('stats.nextReview.none')
+      : nextReview.kind === 'due'
+        ? t('stats.nextReview.now', { count: nextReview.count })
+        : dueInText(nextReview.in);
 
   const medals = achievements.filter((a) => a.tier > 0).length;
   const tiersReached = achievements.reduce((n, a) => n + a.tier, 0);
@@ -125,6 +149,11 @@ export default function StatsPage() {
           </div>
         ))}
       </div>
+      <p className="-mt-3 text-xs text-granite dark:text-birch/60">{t('stats.learnedHelp')}</p>
+      <Link to="/review" className="card card-hover flex items-center justify-between gap-3 !py-3 hover:border-falu/40">
+        <span className="text-sm text-granite dark:text-birch/70">{t('stats.nextReview')}</span>
+        <span className="font-semibold text-falu dark:text-gold">{nextReviewText}</span>
+      </Link>
 
       <section className="space-y-4">
         <div className="card space-y-3">

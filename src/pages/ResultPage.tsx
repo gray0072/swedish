@@ -1,6 +1,6 @@
 import { Link, useLocation, useNavigate, useParams } from 'react-router-dom';
-import { useEffect, useRef, useState } from 'react';
-import { PartyPopper, RotateCcw } from 'lucide-react';
+import { useEffect, useRef } from 'react';
+import { PartyPopper, RotateCcw, Target } from 'lucide-react';
 import { useT } from '@/i18n';
 import { useDocumentTitle } from '@/lib/useDocumentTitle';
 import { useLanguage } from '@/store/settings';
@@ -11,19 +11,16 @@ import type { RewardResult } from '@/quiz/engine';
 import { useWallet } from '@/store/wallet';
 import { useCityBuildingLevels } from '@/store/city';
 import { getBuildings, getEras } from '@/content/registry';
-import { findBuyableBuilding, findSavingGoal } from '@/city/progress';
-import { lessonsToEarn } from '@/city/economy';
+import { findBuyableBuildings, findSavingGoal } from '@/city/progress';
+import { lessonsToEarn, REWARDS } from '@/city/economy';
 import { fillCount } from '@/achievements/describe';
 import { formatNumber } from '@/lib/format';
 import { CoinProgress } from '@/components/city/MapBuildingPanel';
 import { playFanfare, playSessionEnd } from '@/lib/sound';
 import { useCountUp } from '@/lib/useCountUp';
-import { useAchievementStatuses, type AchievementUnlock } from '@/store/achievements';
-import AchievementMedal from '@/components/ui/AchievementMedal';
-import AchievementReveal from '@/components/ui/AchievementReveal';
-
-// The ceremony opens once the XP and coin count-up has had its moment.
-const REVEAL_DELAY_MS = 1300;
+import type { AchievementUnlock } from '@/store/achievements';
+import EarnedAchievements from '@/components/ui/EarnedAchievements';
+import RewardBreakdown from '@/components/quiz/RewardBreakdown';
 
 // Where the coins of a perfect run land, relative to the coin figure (SPEC §11.6, 1.2 s max).
 const COIN_THROWS = [
@@ -71,13 +68,15 @@ export default function ResultPage() {
   const celebrated = useRef(false);
 
   const navState = location.state as { reward?: RewardResult; unlocks?: AchievementUnlock[] } | null;
-  const reward = navState?.reward;
+  // A state saved by an older build has no `breakdown`: it is treated like no state at all.
+  const reward = navState?.reward?.breakdown ? navState.reward : undefined;
   const unlocks = navState?.unlocks ?? [];
-  const statuses = useAchievementStatuses();
-  // Index of the unlock the ceremony shows, or null while it is closed.
-  const [revealAt, setRevealAt] = useState<number | null>(null);
+  // Coins the achievements of this run paid: they are in the wallet by the time this opens, so
+  // the headline counts them — otherwise the wallet grows by more than the screen says.
+  const achievementCoins = unlocks.reduce((n, u) => n + u.coins, 0);
+  const totalCoins = (reward?.coins ?? 0) + achievementCoins;
   const shownXp = useCountUp(reward?.xp ?? 0, { from: 0, duration: 900 });
-  const shownCoins = useCountUp(reward?.coins ?? 0, { from: 0, duration: 900 });
+  const shownCoins = useCountUp(totalCoins, { from: 0, duration: 900 });
 
   useEffect(() => {
     if (!reward) {
@@ -93,26 +92,55 @@ export default function ResultPage() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  // Its own effect, without the celebrated guard: under StrictMode the first timer is
-  // cleared by the simulated unmount, and the second run has to be free to set it again.
-  useEffect(() => {
-    if (unlocks.length === 0) return;
-    const timer = window.setTimeout(() => setRevealAt(0), REVEAL_DELAY_MS);
-    return () => window.clearTimeout(timer);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
-
   if (!reward) return null;
 
   // The next lesson still to do, not merely the next one in order — after a retry of an old
   // lesson, "next" leads back to where the learner actually is.
   const nextLesson = findNextOpenLesson((id) => Boolean(lessonsProgress[id]?.passed), lessonId);
 
-  const affordable = findBuyableBuilding(getEras(), getBuildings(), buildingLevels, wallet.xp, wallet.coins);
+  const buyable = findBuyableBuildings(getEras(), getBuildings(), buildingLevels, wallet.xp, wallet.coins);
+  const affordable = buyable[0];
   const affordableIsUpgrade = Boolean(affordable && (buildingLevels[affordable.id] ?? 0) > 0);
+  // One building reads "You can now build «Hut»"; several name the first few and say how many
+  // more, and the link opens the city on the first — "Hut" alone would hide the other choices.
+  const NAMES_SHOWN = 3;
+  const buyableNames = buyable.slice(0, NAMES_SHOWN).map((b) => `«${resolveLocalized(b.name, lang)}»`).join(', ');
+  const buyableMore = Math.max(0, buyable.length - NAMES_SHOWN);
+  const buyableAllNew = buyable.every((b) => (buildingLevels[b.id] ?? 0) === 0);
   // Nothing to buy yet: show what this lesson's coins went towards instead, so every result
   // ends with the city one step closer, not with silence.
   const goal = affordable ? undefined : findSavingGoal(getEras(), getBuildings(), buildingLevels, wallet.xp, wallet.coins);
+
+  const passed = reward.passed;
+  // A failed run of a lesson that was passed before is practice, not a setback.
+  const practice = !passed && reward.alreadyPassedBefore;
+  const best = lessonsProgress[lessonId]?.bestScore ?? reward.score;
+  const fractional = !Number.isInteger(reward.score);
+  // Why the reward is what it is — always said when it is zero or cut.
+  const why = !passed
+    ? 'result.why.failed'
+    : reward.capped
+      ? 'result.why.capped'
+      : reward.alreadyPassedBefore
+        ? 'result.why.repeat'
+        : null;
+
+  const retryLink = (
+    <Link
+      key="retry"
+      to={`/lesson/${levelId}/${slug}/quiz`}
+      replace
+      className={passed ? 'btn border border-lingon/40 text-lingon hover:bg-lingon/10' : 'btn-primary'}
+    >
+      <RotateCcw size={16} aria-hidden="true" />
+      {t('result.retry')}
+    </Link>
+  );
+  const nextLink = nextLesson && (
+    <Link key="next" to={lessonPath(nextLesson)} className={passed ? 'btn-primary' : 'btn-secondary'}>
+      {t('result.nextLesson')}
+    </Link>
+  );
 
   return (
     <div className="mx-auto max-w-md space-y-6 text-center">
@@ -123,17 +151,25 @@ export default function ResultPage() {
       )}
 
       <div className="card">
-        <PartyPopper
-          className={reward.passed ? 'mx-auto animate-bounce-in text-gold' : 'mx-auto text-granite'}
-          size={40}
-          aria-hidden="true"
-        />
+        {passed ? (
+          <PartyPopper className="mx-auto animate-bounce-in text-gold" size={40} aria-hidden="true" />
+        ) : (
+          <Target className="mx-auto text-granite dark:text-birch/60" size={40} aria-hidden="true" />
+        )}
         <h1 className="mt-2 text-xl font-semibold">
-          {reward.passed ? t('result.passed') : t('result.failed')}
+          {passed ? t('result.passed') : practice ? t('result.practice') : t('result.failed')}
         </h1>
         <p className="mt-1 text-sm text-granite dark:text-birch/70">
           {t('result.score')}: {reward.score}/{reward.total}
         </p>
+        <p className="text-xs text-granite dark:text-birch/60">
+          {passed
+            ? t('result.passMark', { need: reward.passScore, total: reward.total })
+            : practice
+              ? `${t('result.needToPass', { need: reward.passScore, total: reward.total })} · ${t('result.best', { best, total: reward.total })}`
+              : t('result.needToPass', { need: reward.passScore, total: reward.total })}
+        </p>
+        {fractional && <p className="mt-1 text-xs text-granite dark:text-birch/60">{t('result.partialNote')}</p>}
 
         <div className="mt-4 flex justify-center gap-6">
           <div>
@@ -147,16 +183,34 @@ export default function ResultPage() {
           </div>
         </div>
 
-        {reward.passed && reward.xp === 0 && (
-          <p className="mt-3 text-xs text-granite dark:text-birch/50">{t('result.rewardCapped')}</p>
+        {achievementCoins > 0 && (
+          <p className="mt-2 text-xs text-granite dark:text-birch/60">
+            {t('result.coinsSplit', { lesson: reward.coins, bonus: achievementCoins })}
+          </p>
         )}
+
+        {why && (
+          <p className="mt-3 rounded-lg bg-granite/5 px-3 py-2 text-xs text-granite dark:bg-white/5 dark:text-birch/70" role="note">
+            {t(why, {
+              runs: REWARDS.dailyRewardedRunsPerLesson,
+              percent: Math.round(REWARDS.repeatXpMultiplier * 100),
+            })}
+          </p>
+        )}
+
+        <RewardBreakdown reward={reward} achievementCoins={achievementCoins} />
 
         {affordable && (
           <Link
             to={`/city?building=${affordable.id}`}
             className="mt-4 block rounded-lg bg-gold/15 px-3 py-2 text-sm font-semibold text-falu dark:text-gold"
           >
-            {t(affordableIsUpgrade ? 'result.canUpgrade' : 'result.canAfford')} «{resolveLocalized(affordable.name, lang)}» →
+            {buyable.length === 1
+              ? `${t(affordableIsUpgrade ? 'result.canUpgrade' : 'result.canAfford')} «${resolveLocalized(affordable.name, lang)}»`
+              : `${t(buyableAllNew ? 'result.canBuildMany' : 'result.canAffordMany')} ${buyableNames}${
+                  buyableMore > 0 ? ` ${t('result.andMore', { count: buyableMore })}` : ''
+                }`}{' '}
+            →
           </Link>
         )}
 
@@ -180,59 +234,18 @@ export default function ResultPage() {
         )}
       </div>
 
-      {unlocks.length > 0 && (
-        <div className="card animate-rise-in">
-          <p className="text-sm font-semibold">{t('result.achievements')}</p>
-          <div className="mt-3 flex flex-wrap justify-center gap-3">
-            {unlocks.map((u, i) => {
-              const status = statuses.find((s) => s.achievement.id === u.id);
-              if (!status) return null;
-              return (
-                <button
-                  key={u.id}
-                  onClick={() => setRevealAt(i)}
-                  title={resolveLocalized(status.achievement.name, lang)}
-                  className="flex w-20 flex-col items-center gap-1.5 rounded-xl p-1 transition-transform hover:scale-105"
-                >
-                  <AchievementMedal status={{ ...status, tier: u.to }} size={52} showRing={false} />
-                  <span className="line-clamp-2 text-[11px] leading-tight text-granite dark:text-birch/70">
-                    {resolveLocalized(status.achievement.name, lang)}
-                  </span>
-                </button>
-              );
-            })}
-          </div>
-          <p className="mt-2 text-xs font-semibold text-falu dark:text-gold">
-            +{unlocks.reduce((n, u) => n + u.coins, 0)} 🪙
-          </p>
-        </div>
-      )}
-
-      {revealAt !== null && (
-        <AchievementReveal unlocks={unlocks} startAt={revealAt} onClose={() => setRevealAt(null)} />
-      )}
+      <EarnedAchievements unlocks={unlocks} />
 
       {/* Two columns from the tablet up: four buttons in one row of a 448px card squeezed two of
-          them onto two lines. Every button fills its cell, so the grid reads as one block. */}
+          them onto two lines. Every button fills its cell, so the grid reads as one block.
+          The one primary button is the next step: Try again after a run that fell short,
+          Next lesson after a pass. */}
       <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
-        {reward.score < reward.total && (
-          <Link
-            to={`/lesson/${levelId}/${slug}/quiz`}
-            replace
-            className="btn border border-lingon/40 text-lingon hover:bg-lingon/10"
-          >
-            <RotateCcw size={16} aria-hidden="true" />
-            {t('result.retry')}
-          </Link>
-        )}
+        {(!passed || reward.score < reward.total) && retryLink}
         <Link to={`/lesson/${levelId}/${slug}`} className="btn-secondary">
           {t('result.backToLesson')}
         </Link>
-        {nextLesson && (
-          <Link to={lessonPath(nextLesson)} className="btn-primary">
-            {t('result.nextLesson')}
-          </Link>
-        )}
+        {nextLink}
         <Link to="/city" className="btn-secondary">
           {t('result.toCity')}
         </Link>

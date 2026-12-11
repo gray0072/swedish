@@ -1,4 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
+import { computeRewardBreakdown } from '@/quiz/engine';
 import { getAllLessons } from '@/content/registry';
 import { useAppStore } from '@/store/appStore';
 import { freshSave, migrateSave, todayStr } from '@/store/persist';
@@ -6,7 +7,26 @@ import { mergeSaves } from '@/store/cloudSync';
 import { onStreakEvents } from '@/store/streakEvents';
 import { dateAddDays, type StreakEvent } from '@/store/streak';
 
-const passed = { score: 5, total: 5, passed: true, xp: 100, coins: 50, perfect: true };
+const passed = {
+  score: 5,
+  total: 5,
+  passed: true,
+  xp: 100,
+  coins: 50,
+  perfect: true,
+  passScore: 4,
+  alreadyPassedBefore: false,
+  capped: false,
+  breakdown: computeRewardBreakdown(5, {
+    baseXp: 80,
+    passScore: 4,
+    totalQuestions: 5,
+    alreadyPassedBefore: false,
+    streakDays: 0,
+    perkXpMultiplier: 1,
+    perkCoinMultiplier: 1,
+  }),
+};
 
 function resetStore() {
   useAppStore.getState().resetSave(false);

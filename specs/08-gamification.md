@@ -25,8 +25,11 @@
 ## 8.2 Eras
 
 The city advances through ten eras: **six historical, then four speculative**. An era unlocks
-when the learner reaches its XP threshold **and** has built the required number of buildings in
-the previous era.
+when the learner reaches its XP threshold — **XP only**: there is no second condition in the code
+(an earlier draft also asked for a number of buildings in the previous era; it was never
+implemented and has no number, so it is not part of the rules). A locked era says how far away it
+is — "3,900 XP to go (4,100 / 8,000)", a progress bar and "about N lessons" — and lists its
+buildings read-only with a "Locked" badge.
 
 | # | Era id | Name | Unlock XP | ≈ lessons | Theme |
 |---|---|---|---|---|---|
@@ -156,12 +159,21 @@ without reaching into the city store directly.
 
 The connection must be **explicit and visible**:
 
-- The result screen shows: `+180 XP · +90 kr` and, if a purchase is now affordable,
-  "You can now build the Longhouse →".
+- The result screen shows: `+180 XP · +90 kr` — the coins include those the run's achievements
+  paid, so finishing the run grows the wallet by exactly what is on screen (an achievement an answer earned
+  mid-run was already paid and toasted then) — a collapsible "How was this calculated?"
+  (§6.3) and, if a purchase is now affordable, "You can now build «Hut» →"; when several are, it
+  names the first three ("You can now build: «Hut», «Campfire», «Rock carving» and 1 more →") and
+  opens the city on the first. Every zero or reduced reward says why.
 - Every building's card names the perk as a full sentence in learning terms — "+12 cards in one
   review session", not a bare "+12" — with the perk's icon beside it. One module,
   `components/city/PerkDisplay.tsx`, owns that wording, so a building card and the bonus panel
   can never disagree about what a perk does.
+- **The home city card speaks about one era**: the learner's current era, or the earliest unfinished
+  one when the current is complete (`pickDisplayEra`). Its name, its "7/8 levels built" and its
+  "Ready to build" / "Next for your city" building all come from that era, never from another.
+  A disabled Build / Upgrade button says what is missing ("Need 32 more 🪙") in text, not only by
+  being greyed out.
 - **The home screen shows two blocks**: current resources (XP, kronor, streak, stored freezes,
   today's daily income) and the city's active bonuses, each with an icon and a sentence. The
   city page shows the same resources but not the bonus total — there every building card
@@ -219,8 +231,13 @@ more than three at once (an old save meeting the feature) collapse into one summ
 is opaque and sits at the top of the screen, so it never covers the bottom controls (Check, Next,
 the city hint, dialogue lines).
 
-**The end of a lesson** claims its own unlocks synchronously, before the result screen opens,
-and celebrates them there instead of as toasts (`AchievementReveal`): 1.3 s after the result
+**The end of a lesson or a review** claims its own unlocks synchronously, before the result screen
+opens, and celebrates them there instead of as toasts (`AchievementReveal`). The claim repeats
+until nothing new qualifies — the coins a tier pays can qualify another ("coins held") — and a
+medal that climbed twice comes back once, so every unlock of the run is in one list and none turns
+up later as a toast. Toasts also wait from the moment the screen opens, not only while the
+ceremony is on. The list says the total up front ("3 new achievements · +30 coins"), and the
+ceremony's counter ("Achievement 1 of 3") sits above the medal: 1.3 s after the result
 appears, a full-screen ceremony per unlock — the medal spins in over turning rays in its tier
 colour, sparks fly off, the new tier pips fill, the coins and the next level's goal follow —
 with Continue (or Enter) moving to the next one. The result card then keeps a row "Earned in

@@ -3,7 +3,8 @@ import { RotateCcw } from 'lucide-react';
 import { useT } from '@/i18n';
 import { useDocumentTitle } from '@/lib/useDocumentTitle';
 import { SECONDARY_NAV } from '@/components/layout/secondaryNav';
-import { useDueReviewCount } from '@/store/progress';
+import { useDueReviewCount, useNextReview } from '@/store/progress';
+import NextReviewText from '@/components/ui/NextReviewText';
 import WalletBar from '@/components/ui/WalletBar';
 import PerkPanel from '@/components/city/PerkDisplay';
 import NextLessonCard from '@/components/lesson/NextLessonCard';
@@ -12,6 +13,7 @@ import CityGoalCard from '@/components/city/CityGoalCard';
 export default function HomePage() {
   const t = useT();
   const dueCount = useDueReviewCount();
+  const nextReview = useNextReview();
   useDocumentTitle(null);
 
   return (
@@ -43,7 +45,10 @@ export default function HomePage() {
               </span>
             </>
           ) : (
-            <p className="mt-1 text-sm text-granite dark:text-birch/70">{t('home.dueReviews.empty')}</p>
+            <p className="mt-1 text-sm text-granite dark:text-birch/70">
+              {/* A new learner has nothing to be "caught up" on: say what starts the deck. */}
+              {nextReview.kind === 'none' ? t('home.dueReviews.empty') : <NextReviewText review={nextReview} />}
+            </p>
           )}
         </Link>
       </div>

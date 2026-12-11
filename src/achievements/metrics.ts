@@ -8,6 +8,7 @@ import {
   getTracks,
 } from '@/content/registry';
 import { buildingCostAt } from '@/city/economy';
+import { LEARNED_BOX, MASTERED_BOX } from '@/srs/scheduler';
 import type { SaveFile } from '@/store/persist';
 
 /**
@@ -47,8 +48,8 @@ export function computeMetrics(save: SaveFile): MetricValues {
   const counter = (key: keyof typeof a.counters) => a.counters[key] ?? 0;
 
   return {
-    wordsLearned: items.filter((i) => i.box >= 2).length,
-    wordsMastered: items.filter((i) => i.box >= 5).length,
+    wordsLearned: items.filter((i) => i.box >= LEARNED_BOX).length,
+    wordsMastered: items.filter((i) => i.box >= MASTERED_BOX).length,
     mistakesFixed: items.filter((i) => i.wrong > 0 && i.box >= 3).length,
     correctAnswers: items.reduce((sum, i) => sum + i.correct, 0),
     lessonsPassed: passed.length,

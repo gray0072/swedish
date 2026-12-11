@@ -75,6 +75,20 @@ Every constant in the formulas above (`0.3`, `1.25`, `0.02`, `0.5`, the daily ca
 from `REWARDS` in `src/city/economy.ts` — the same module that owns building prices and era
 thresholds, because they are two halves of one curve (§8.3).
 
+**The result screen shows its working.** `computeRewardBreakdown` (`src/quiz/engine.ts`) returns the
+parts — base XP, score share, repeat ×0.3, perfect ×1.25, city XP perks, streak bonus, coins per XP,
+city coin perks — and `RewardResult` carries them, together with the pass mark of this run
+(`passScore`, scaled down when listening was skipped), `alreadyPassedBefore` and `capped`. A
+collapsible "How was this calculated?" lists one line per factor (a factor that did nothing is
+dimmed, not hidden) and ends in a total that includes the coins the run's achievements paid, so
+finishing the run grows the wallet by exactly the figure on screen (an achievement an answer earned
+mid-run was claimed and toasted at that moment, so it is not part of this total). A score ends in .5 when a retry or a near-miss
+counted for half; the screen says so. A reward of zero or less is always explained: failed (the
+pass mark is stated, "Need 7/10 to pass"), repeat pass (×0.3), or the daily limit of paid passes.
+A failed run of an already-passed lesson is a "Practice run" with the learner's best score, never
+"not passed". The primary button is "Try again" after a run that fell short and "Next lesson"
+after a pass.
+
 **Anti-grinding:** repeats of an already-passed lesson give 30% XP, and a per-lesson daily cap
 of 2 rewarded runs applies. Unrewarded runs still update SRS history — practice is always
 allowed, just not farmable.
@@ -85,6 +99,14 @@ Every question item the learner has seen enters a global review deck, scheduled 
 Leitner-box scheduler (boxes 0–5 → intervals 0, 1, 3, 7, 16, 35 days).
 
 - Correct → move up one box. Wrong → back to box 0.
+- **"Learned" means box 2 or higher** (`LEARNED_BOX` in `src/srs/scheduler.ts`): a word answered
+  correctly twice in a row. One right answer (box 1) is "seen", not yet "learned"; Stats shows both
+  and says so in a caption. "Mastered" is box 5.
 - `/review` runs a mixed session of everything due today, across all lessons.
 - Daily review completion grants a fixed coin bonus and protects the streak.
-- The Home page shows "N items due today" as the primary call to action.
+- The Home page shows "N items due today" as the primary call to action. With nothing due the
+  Home card and the Review page say the same thing: "All caught up. Next review in 5 h" (or
+  "tomorrow", "in 3 days" — `nextReviewOf` / `describeDueIn` in `src/srs/stats.ts`). Only when
+  nothing is tracked at all (no quiz finished, nothing read) do they say to finish a lesson first.
+  Finishing a review lists the achievements it unlocked, like a lesson does, and the total shown
+  includes their coins.

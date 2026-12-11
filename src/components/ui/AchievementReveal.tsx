@@ -97,6 +97,12 @@ export default function AchievementReveal({
     >
       {/* key: every unlock replays the whole entrance from scratch. */}
       <div key={index} className="flex w-full max-w-sm flex-col items-center text-center">
+        {/* The count is up front, above the medal, so "how many more" is known before Next. */}
+        {unlocks.length > 1 && (
+          <p className="mb-2 rounded-full bg-granite/10 px-3 py-0.5 text-xs font-semibold tabular-nums text-granite dark:bg-white/10 dark:text-birch/70">
+            {t('reveal.counter', { index: index + 1, total: unlocks.length })}
+          </p>
+        )}
         <p
           className={'animate-rise-in text-sm font-bold uppercase tracking-[0.2em] ' + colour}
           style={{ animationDelay: '100ms' }}
@@ -187,11 +193,6 @@ export default function AchievementReveal({
         >
           {index + 1 < unlocks.length ? t('reveal.next.button') : t('reveal.continue')}
         </button>
-        {unlocks.length > 1 && (
-          <p className="mt-2 text-xs tabular-nums text-granite dark:text-birch/50">
-            {t('reveal.counter', { index: index + 1, total: unlocks.length })}
-          </p>
-        )}
       </div>
     </div>
   );

@@ -1,6 +1,5 @@
 import { useMemo } from 'react';
 import { useAppStore } from './appStore';
-import { getBuildings, getEras } from '@/content/registry';
 import { getActivePerks, type PerkTotals } from '@/city/perks';
 import type { BuildingState } from './persist';
 
@@ -24,25 +23,6 @@ export function useCityBuildingLevels(): Record<string, number> {
 export function usePerks(): PerkTotals {
   const levels = useCityBuildingLevels();
   return useMemo(() => getActivePerks(levels), [levels]);
-}
-
-/** Current era is simply the highest-order era whose XP threshold has been reached. */
-export function useCurrentEra() {
-  const xp = useAppStore((s) => s.wallet.xp);
-  const eras = getEras();
-  let current = eras[0];
-  for (const era of eras) {
-    if (xp >= era.unlockXp) current = era;
-  }
-  return current;
-}
-
-export function useOwnedBuildingCount(): number {
-  return useAppStore((s) => Object.values(s.city.buildings).filter((b) => b.level > 0).length);
-}
-
-export function totalBuildingsCount(): number {
-  return getBuildings().length;
 }
 
 /** True once the building that gates a piece of content has been built at least once. */

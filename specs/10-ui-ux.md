@@ -38,6 +38,20 @@
   Skolverket syllabus.
 - **Audio everywhere:** every Swedish word, example and question prompt has a speaker button.
   On first load, warn once if no `sv-SE` voice is installed, with a link to OS instructions.
+- **The result screen explains itself.** A failed run gets a neutral icon, the pass mark ("Need 7/10
+  to pass"), "Try again" as the primary button and, for a lesson already passed, "Practice run —
+  your best is 8/10". Every zero or reduced reward says why (failed, repeat ×0.3, daily limit of paid
+  passes), a fractional score has a one-line note (a retry or near-miss counts as half), and a
+  collapsible "How was this calculated?" lists the reward factor by factor. All achievements of the
+  run sit in one list with their count and coins up front, and nothing is toasted over the screen.
+  The same list closes a review.
+- **Stats** shows words learned (answered correctly twice in a row, defined in a caption) beside
+  words seen, topics passed, accuracy, total XP, coins earned, current and best streak, and when the
+  next review is due. **Review** with nothing due says "All caught up. Next review in 5 h" (the
+  same words as Home); only an empty deck says to finish a lesson first.
+- **A disabled control says why.** A greyed-out Build / Upgrade states what is missing ("Need 32
+  more 🪙") in text, a locked era shows "3,900 XP to go (4,100 / 8,000)" with a progress bar, and a
+  locked era's building previews are dashed and badged "Locked" instead of dimmed.
 - **Positive feedback:** an aurora sweep on a perfect run, a coin-count animation, subtle sounds
   (mutable), encouraging copy in Swedish. Full motion, sound and voice spec in §11.6–11.8.
 - **Accessibility:** full keyboard navigation, visible focus rings, `aria-live` for feedback,

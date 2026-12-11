@@ -128,41 +128,120 @@ export interface RewardInputs {
   perkCoinMultiplier: number;
 }
 
+/**
+ * The parts one run's reward is made of (SPEC §6.3), so the result screen can show the sum
+ * instead of just the answer. `xp` and `coins` are what the formula says *before* the daily
+ * limit of paid runs: a run over the limit pays 0 (`RewardResult.capped`) but the screen can
+ * still say what it would have been worth.
+ */
+export interface RewardBreakdown {
+  /** The lesson's base XP (`lesson.xp.base`). */
+  baseXp: number;
+  /** score / total — half-credit answers count 0.5. */
+  scoreShare: number;
+  /** 0.3 for a lesson passed before, otherwise 1. */
+  repeatMultiplier: number;
+  /** 1.25 for a flawless run, otherwise 1. */
+  perfectMultiplier: number;
+  /** The city's xpMultiplier perk total (1 = no bonus). */
+  perkXpMultiplier: number;
+  /** 1 + 2% per streak day, capped. */
+  streakMultiplier: number;
+  /** The streak length the bonus was computed from. */
+  streakDays: number;
+  /** Coins per XP before perks. */
+  coinsPerXp: number;
+  /** The city's coinMultiplier perk total (1 = no bonus). */
+  perkCoinMultiplier: number;
+  /** The formula's XP: 0 when the run did not pass. */
+  xp: number;
+  /** The formula's coins: 0 when the run did not pass. */
+  coins: number;
+}
+
 export interface RewardResult {
   score: number;
   total: number;
   passed: boolean;
+  /** XP actually paid — 0 when the run failed or went over the daily limit of paid runs. */
   xp: number;
+  /** Coins actually paid — see `xp`. */
   coins: number;
   perfect: boolean;
+  /** The score a pass needed in this run (the lesson's, scaled down when listening was skipped). */
+  passScore: number;
+  /** The lesson had been passed before this run. */
+  alreadyPassedBefore: boolean;
+  /** A passing run that paid nothing because the day's paid runs of this lesson were used up. */
+  capped: boolean;
+  breakdown: RewardBreakdown;
 }
 
-/** Scoring & reward formulas per SPEC.md §6.3. */
-export function computeRewards(session: QuizSession, inputs: RewardInputs): RewardResult {
-  const total = inputs.totalQuestions;
+/** The score of a finished run: a right answer is 1, a retried or near-miss one 0.5. */
+export function scoreOf(results: SessionQuestionResult[]): number {
   let score = 0;
-  for (const r of session.results) {
+  for (const r of results) {
     if (!r.correct) continue;
     score += r.almost || r.retried ? 0.5 : 1;
   }
-  const passed = score >= inputs.passScore;
-  const perfect = score === total;
+  return score;
+}
 
-  const firstPassMultiplier = inputs.alreadyPassedBefore ? REWARDS.repeatXpMultiplier : 1.0;
-  const perfectBonus = perfect ? REWARDS.perfectBonus : 1.0;
+/**
+ * The reward formula, in parts: `xp = base × score/total × repeat × perfect × perks × streak`
+ * (rounded; 0 when the run did not pass), `coins = xp × coinsPerXp × coin perks` (rounded).
+ */
+export function computeRewardBreakdown(score: number, inputs: RewardInputs): RewardBreakdown {
+  const total = inputs.totalQuestions;
+  const passed = score >= inputs.passScore;
+  const scoreShare = total > 0 ? score / total : 0;
+  const repeatMultiplier = inputs.alreadyPassedBefore ? REWARDS.repeatXpMultiplier : 1.0;
+  const perfectMultiplier = score === total ? REWARDS.perfectBonus : 1.0;
   const streakMultiplier =
     1 + Math.min(inputs.streakDays, REWARDS.streakBonusCapDays) * REWARDS.streakBonusPerDay;
 
   const rawXp = passed
     ? inputs.baseXp *
-      (score / total) *
-      firstPassMultiplier *
-      perfectBonus *
+      scoreShare *
+      repeatMultiplier *
+      perfectMultiplier *
       inputs.perkXpMultiplier *
       streakMultiplier
     : 0;
   const xp = Math.round(rawXp);
   const coins = Math.round(xp * REWARDS.coinsPerXp * inputs.perkCoinMultiplier);
 
-  return { score, total, passed, xp, coins, perfect };
+  return {
+    baseXp: inputs.baseXp,
+    scoreShare,
+    repeatMultiplier,
+    perfectMultiplier,
+    perkXpMultiplier: inputs.perkXpMultiplier,
+    streakMultiplier,
+    streakDays: inputs.streakDays,
+    coinsPerXp: REWARDS.coinsPerXp,
+    perkCoinMultiplier: inputs.perkCoinMultiplier,
+    xp,
+    coins,
+  };
+}
+
+/** Scoring & reward formulas per SPEC.md §6.3. */
+export function computeRewards(session: QuizSession, inputs: RewardInputs): RewardResult {
+  const total = inputs.totalQuestions;
+  const score = scoreOf(session.results);
+  const passed = score >= inputs.passScore;
+  const breakdown = computeRewardBreakdown(score, inputs);
+  return {
+    score,
+    total,
+    passed,
+    xp: breakdown.xp,
+    coins: breakdown.coins,
+    perfect: score === total,
+    passScore: inputs.passScore,
+    alreadyPassedBefore: inputs.alreadyPassedBefore,
+    capped: false,
+    breakdown,
+  };
 }

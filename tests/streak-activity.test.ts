@@ -2,6 +2,7 @@ import { beforeEach, describe, expect, it } from 'vitest';
 import { useAppStore } from '@/store/appStore';
 import { todayStr } from '@/store/persist';
 import { visibleStreak } from '@/store/streak';
+import { computeRewardBreakdown } from '@/quiz/engine';
 
 const noStreak = { current: 0, longest: 0, lastActiveDate: null, freezesAvailable: 0 };
 
@@ -22,7 +23,26 @@ describe('a day counts only when something was finished', () => {
   });
 
   it('a finished lesson quiz starts the day, once', () => {
-    const reward = { score: 3, total: 5, passed: false, xp: 0, coins: 0, perfect: false };
+    const reward = {
+      score: 3,
+      total: 5,
+      passed: false,
+      xp: 0,
+      coins: 0,
+      perfect: false,
+      passScore: 4,
+      alreadyPassedBefore: false,
+      capped: false,
+      breakdown: computeRewardBreakdown(3, {
+        baseXp: 80,
+        passScore: 4,
+        totalQuestions: 5,
+        alreadyPassedBefore: false,
+        streakDays: 0,
+        perkXpMultiplier: 1,
+        perkCoinMultiplier: 1,
+      }),
+    };
     useAppStore.getState().recordAttempt('sfi-a/none', reward, ['q']);
     useAppStore.getState().recordAttempt('sfi-a/none', reward, ['q']);
     const s = useAppStore.getState();

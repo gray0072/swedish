@@ -8,7 +8,11 @@ import { getBuilding, getBuildings, getBuildingsForEra, getEras, getHistoryCards
 import { resolveLocalized } from '@/content/schema';
 import { useWallet } from '@/store/wallet';
 import { useCityBuildingLevels } from '@/store/city';
-import { isEraComplete, pickInitialEra } from '@/city/progress';
+import { eraUnlockProgress, isEraComplete, pickInitialEra } from '@/city/progress';
+import { lessonsToEarnXp } from '@/city/economy';
+import { fillCount } from '@/achievements/describe';
+import { formatNumber } from '@/lib/format';
+import ProgressBar from '@/components/ui/ProgressBar';
 import BuildingCard from '@/components/city/BuildingCard';
 import HistoryCard from '@/components/city/HistoryCard';
 import CityMap from '@/components/city/CityMap';
@@ -74,6 +78,7 @@ export default function CityPage() {
     firstScroll.current = false;
   }, [selectedEra?.id]);
   const unlocked = wallet.xp >= (selectedEra?.unlockXp ?? 0);
+  const unlockProgress = eraUnlockProgress(wallet.xp, selectedEra?.unlockXp ?? 0);
   const buildings = selectedEra ? getBuildingsForEra(selectedEra.id) : [];
   const historyCards = selectedEra ? getHistoryCardsForEra(selectedEra.id) : [];
 
@@ -124,9 +129,22 @@ export default function CityPage() {
       </div>
 
       {selectedEra && !unlocked && (
-        <p className="card !bg-granite/5 text-sm text-granite dark:!bg-white/5 dark:text-birch/60">
-          {t('city.locked')}: {selectedEra.unlockXp} XP
-        </p>
+        <section className="card space-y-2 !bg-granite/5 dark:!bg-white/5" aria-label={t('city.locked')}>
+          <p className="font-semibold">
+            <span aria-hidden="true">🔒 </span>
+            {t('city.locked')}
+          </p>
+          <p className="text-sm text-granite dark:text-birch/70">
+            {t('city.locked.toGo', {
+              xp: formatNumber(unlockProgress.short),
+              have: formatNumber(wallet.xp),
+              need: formatNumber(selectedEra.unlockXp),
+            })}{' '}
+            · {fillCount(t('city.panel.lessons'), lessonsToEarnXp(unlockProgress.short), lang)}
+          </p>
+          <ProgressBar value={wallet.xp} max={selectedEra.unlockXp} />
+          <p className="text-xs text-granite dark:text-birch/60">{t('city.locked.how')}</p>
+        </section>
       )}
 
       {selectedEra?.id === 'viking' && (
@@ -149,7 +167,7 @@ export default function CityPage() {
             <h2 className="font-display text-lg font-semibold">{t('city.preview.title')}</h2>
             <p className="mt-1 text-xs text-granite dark:text-birch/50">{t('city.preview.hint')}</p>
           </div>
-          <div className="grid gap-3 opacity-80 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {buildings.map((b) => (
               <BuildingCard key={b.id} building={b} preview />
             ))}
