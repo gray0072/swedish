@@ -1,10 +1,10 @@
 import { useEffect, useRef, useState } from 'react';
 import { CheckCircle2, Cloud, CloudAlert, Loader2, LogOut, Volume2 } from 'lucide-react';
 import { useT } from '@/i18n';
-import { useAppStore } from '@/store/appStore';
+import { toSaveFile, useAppStore } from '@/store/appStore';
 import { useSettings } from '@/store/settings';
 import { useDocumentTitle } from '@/lib/useDocumentTitle';
-import { exportSaveToFile } from '@/store/persist';
+import { exportSaveToFile, readSaveBackup, summarizeSave, type SaveSummary } from '@/store/persist';
 import { useCloudSyncStatus } from '@/store/cloudSyncStatus';
 import { listSwedishVoices, previewVoice } from '@/lib/tts';
 import { alertDialog, confirmDialog } from '@/components/ui/Dialog';
@@ -55,6 +55,9 @@ export default function SettingsPage() {
   const voices = useSwedishVoiceList();
   const resetSave = useAppStore((s) => s.resetSave);
   const importSave = useAppStore((s) => s.importSave);
+  const restoreBackup = useAppStore((s) => s.restoreBackup);
+  // The save an import displaced, if any; re-read after every import or restore.
+  const [backup, setBackup] = useState(readSaveBackup);
   const fileInput = useRef<HTMLInputElement>(null);
 
   const fullState = useAppStore((s) => s);
@@ -68,24 +71,78 @@ export default function SettingsPage() {
     fileInput.current?.click();
   }
 
+  function describe(summary: SaveSummary): string {
+    return t('settings.import.confirm.summary', {
+      xp: summary.xp,
+      coins: summary.coins,
+      lessons: summary.lessonsPassed,
+    });
+  }
+
+  /**
+   * The "replace your progress?" question: the current save and the incoming one (a file or the
+   * backup) side by side with its date, and what happens to the cloud copy.
+   */
+  function askReplace(incoming: SaveSummary, source: 'file' | 'backup', everywhere: boolean): Promise<boolean> {
+    const lines = [
+      `${t('settings.import.confirm.current')}: ${describe(summarizeSave(toSaveFile(useAppStore.getState())))}`,
+      `${t(source === 'file' ? 'settings.import.confirm.file' : 'settings.import.confirm.backupSource')}: ${describe(incoming)}`,
+    ];
+    if (incoming.exportedAt) {
+      lines.push(
+        t(source === 'file' ? 'settings.import.confirm.exported' : 'settings.import.confirm.taken', {
+          date: incoming.exportedAt,
+        }),
+      );
+    }
+    lines.push(t(everywhere ? 'settings.import.confirm.everywhere' : 'settings.import.confirm.local'));
+    lines.push(t('settings.import.confirm.backup'));
+    return confirmDialog({
+      title: t('settings.import.confirm.title'),
+      message: lines.join('\n'),
+      confirmLabel: t('settings.import.confirm.action'),
+      tone: 'danger',
+    });
+  }
+
   function handleFileChange(e: React.ChangeEvent<HTMLInputElement>) {
     const file = e.target.files?.[0];
     if (!file) return;
     const reader = new FileReader();
-    reader.onload = () => {
+    reader.onload = async () => {
+      let json: unknown;
+      let summary: SaveSummary;
       try {
-        const json = JSON.parse(String(reader.result));
-        if (importSave(json)) {
-          void alertDialog({ title: t('settings.importSuccess'), tone: 'success' });
-          return;
-        }
+        json = JSON.parse(String(reader.result));
+        summary = summarizeSave(json);
       } catch {
-        // falls through to the error below
+        void alertDialog({ title: t('settings.importError.title'), message: t('settings.importError'), tone: 'error' });
+        return;
       }
-      void alertDialog({ title: t('settings.importError.title'), message: t('settings.importError'), tone: 'error' });
+      // Signed in, the import reaches the cloud and the other devices too, so the dialog says so.
+      const everywhere = cloudSync.user !== null;
+      if (!(await askReplace(summary, 'file', everywhere))) return;
+      if (importSave(json, everywhere)) {
+        setBackup(readSaveBackup());
+        void alertDialog({ title: t('settings.importSuccess'), tone: 'success' });
+      } else {
+        void alertDialog({ title: t('settings.importError.title'), message: t('settings.importError'), tone: 'error' });
+      }
     };
     reader.readAsText(file);
     e.target.value = '';
+  }
+
+  async function handleRestore() {
+    if (!backup) return;
+    const everywhere = cloudSync.user !== null;
+    const file: SaveSummary = { ...summarizeSave(backup.save), exportedAt: backup.savedAt.slice(0, 10) };
+    // The progress being replaced becomes the new backup, so a restore can itself be undone.
+    if (!(await askReplace(file, 'backup', everywhere))) return;
+    if (restoreBackup(everywhere)) {
+      setBackup(readSaveBackup());
+      void alertDialog({ title: t('settings.importSuccess'), tone: 'success' });
+    }
   }
 
   async function handleReset() {
@@ -217,6 +274,19 @@ export default function SettingsPage() {
         <button className="btn-secondary w-full" onClick={handleImportClick}>
           {t('settings.import')}
         </button>
+        {backup && (
+          <div className="space-y-1.5 border-t border-granite/10 pt-3 dark:border-white/10">
+            <button className="btn-secondary w-full" onClick={handleRestore}>
+              {t('settings.import.restore')}
+            </button>
+            <p className="text-center text-xs text-granite dark:text-birch/60">
+              {t('settings.import.restore.hint', {
+                date: backup.savedAt.slice(0, 10),
+                xp: backup.save.wallet.xp,
+              })}
+            </p>
+          </div>
+        )}
         <input
           ref={fileInput}
           type="file"

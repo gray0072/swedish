@@ -49,7 +49,19 @@ Rules:
   copy pushed back to the cloud keeps them, though: an app version that is not updated yet must
   not delete progress a newer version made on content it does not know.
 - **Export / Import** buttons in Settings download/upload this JSON. This is the backup story
-  for a backend-free app and must exist in v1.
+  for a backend-free app and must exist in v1. An exported file carries an `exportedAt` stamp
+  (not part of the save; the permissive schema lets older builds ignore it).
+- **Import never overwrites silently.** A file is parsed first (a bad one changes nothing), then
+  a confirm dialog shows the current save and the file's side by side — XP, coins, topics
+  passed, and the file's export date — and says what else is replaced. On confirmation the
+  current save is parked in `swedish-app-backup` (one slot, overwritten by the next import) and
+  Settings offers **Restore previous progress**, which swaps the backup back in (the save it
+  replaces becomes the new backup, so a restore can be undone too).
+- **Import and cloud sync.** The merge takes the larger side of most numbers, so an older
+  import would be merged back up by the cloud copy. Signed in, an import (and a restore)
+  therefore stamps `resetAt` exactly as "reset everywhere" does: the imported progress wins the
+  merge and replaces the cloud copy and the other devices, and the dialog says so. Signed out,
+  the device keeps its own `resetAt` and a later sign-in merges as usual.
 - A corrupted save must never crash the app: parse with Zod, fall back to a fresh save, and
   show a non-blocking toast.
 
@@ -80,10 +92,10 @@ the app exactly as described in §7.
   their own `localStorage` keys; this app's stays at Supabase's default `sb-<project-ref>-auth-token`.
 - Google sign-in via Supabase Auth, using the **PKCE** flow
   (`src/store/supabaseClient.ts`: `createClient(url, key, { auth: { flowType: 'pkce' } })`).
-  This is required, not a style choice: the app uses `HashRouter` (§9), and Supabase's default
+  This is required, not a style choice: the app uses a hash router (§9), and Supabase's default
   *implicit* flow returns the session as a URL hash fragment (`#access_token=...`), which
   collides with the router's own use of `#` for routes and never gets picked up. PKCE returns
-  `?code=...` as a query parameter instead, which `HashRouter` ignores.
+  `?code=...` as a query parameter instead, which the hash router ignores.
 
 **Code map:**
 
@@ -105,9 +117,10 @@ round trip), at once when the app is hidden with changes pending (a phone app is
 right after a quiz), when it returns to the foreground, when the network comes back, and 30 s
 after a failure. One sync runs at a time.
 
-The day starts (streak, daily income, the achievement day counters — `AppShell`) only after the
-first sync of the session, or after it fails or takes longer than 8 s. Started on the stale copy
-of a device that sat idle, the day would be lost to the merge.
+The daily income (`AppShell`) is paid only after the first sync of the session, or after it fails
+or takes longer than 8 s: paid on the stale copy of a device that sat idle, it would be paid
+twice across devices. The streak and the achievement day counters are not tied to opening the
+app at all: a day starts when a lesson quiz or a review is finished.
 
 **Reset.** "Reset all progress" while signed in stamps `resetAt`; the merge discards whichever
 side has the older stamp, so the reset reaches the cloud and every other device instead of being
@@ -123,7 +136,7 @@ different one on a laptop before either syncs. Instead `mergeSaves()` merges fie
 | `items[id]` (SRS) | `box`/`dueAt`/`lastCorrect`/`lastSeenAt` from whichever side reviewed it more recently; `seen`/`correct`/`wrong` = max of both |
 | `city.buildings[id]` | Whichever side has the higher `level` wins outright — a building already bought further on one device is never downgraded |
 | `wallet` | `xp`, `coinsSpent` and coins earned (`coins + coinsSpent`) each take the `max` of both — they only grow; the balance is earned minus spent. Taking the `max` of the balance itself would undo every purchase, since each sync merges with the cloud copy from before it. Two independent gains made on both devices between syncs still aren't summed — only the larger is kept |
-| `streak` | Whole record, never field-by-field (it's a small date-driven state machine). The side with the older `lastActiveDate` is first played forward to the newer date, as if the app had been opened on it, then the higher `current` wins together with its `freezesAvailable`; `longest` = max of both. Simply taking the newer date would lose the streak: the app moves the local streak to today as soon as it opens, before the cloud save arrives, so an idle device would always look newest with a streak reset to 1 |
+| `streak` | Whole record, never field-by-field (it's a small date-driven state machine). The side with the older `lastActiveDate` is first played forward to the newer date, as if something had been finished on it, then the higher `current` wins together with its `freezesAvailable`; `longest` = max of both. Simply taking the newer date would lose the streak: a device that sat idle and then finished one lesson would always look newest with a streak reset to 1 |
 | `resetAt` | Not merged: the side with the older reset is discarded whole (see **Reset** above); settings and language stay local |
 | `historyRead` / `dialoguesRead` | Set union |
 | `dailyIncomeClaimedOn` | The later of the two dates, so a day already claimed on one device isn't paid out again |

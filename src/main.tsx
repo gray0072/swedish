@@ -1,8 +1,8 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
-import { HashRouter } from 'react-router-dom';
+import { createHashRouter, RouterProvider } from 'react-router-dom';
 import { registerSW } from 'virtual:pwa-register';
-import App from './App';
+import { routes } from './routes';
 import { markUpdateReady, watchForUpdates } from './lib/appUpdate';
 import './styles/index.css';
 
@@ -12,10 +12,12 @@ const updateSW = registerSW({
   onRegisteredSW: (_url, registration) => registration && watchForUpdates(registration),
 });
 
+// A data router (not <HashRouter>) because `useBlocker` — the guard that asks before a quiz is
+// left by Back or a link — only exists there. The URLs are the same `#/…` hashes as before.
+const router = createHashRouter(routes);
+
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <HashRouter>
-      <App />
-    </HashRouter>
+    <RouterProvider router={router} />
   </StrictMode>,
 );

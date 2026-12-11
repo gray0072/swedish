@@ -135,7 +135,7 @@ export function DialogHost() {
             {request.title}
           </h2>
           {request.message && (
-            <p id="app-dialog-message" className="text-sm text-granite dark:text-birch/70">
+            <p id="app-dialog-message" className="whitespace-pre-line text-sm text-granite dark:text-birch/70">
               {request.message}
             </p>
           )}

@@ -76,7 +76,11 @@ strings that actually occur in the dialogue.
 the dialogue read for fun quietly becomes review material. Each phrase is asked as a gap:
 its line with the phrase blanked out, the line's translation as the clue, and the missing
 Swedish chosen from the phrase and keyPhrases of other dialogues (`dialogueQuestions.ts`). Reading a dialogue for the first
-time pays a small one-time coin reward, again like a history card. That is the whole of its
+time pays a small one-time coin reward, again like a history card. A dialogue counts as read
+only when it was read, not when it was opened: the last line of the Read mode stays in view for
+about a second (an `IntersectionObserver`), or the learner presses **Mark as read** under the
+dialogue. Marking it read seeds the key phrases into the SRS deck, pays the coins and counts
+towards the achievement for dialogues; saves made before this rule keep what they had. That is the whole of its
 connection to the game — no XP, no pass, no streak.
 
 ## 4. Writing rules

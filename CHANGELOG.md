@@ -996,3 +996,43 @@ SFI kurs A → B → C → D  →  SVA grund delkurs 1 → 2 → 3 → 4  →  S
   button is legible in the dark theme.
 - Not done: the course names ("SFI kurs A (≈ pre-A1)") stay as they are — they are the official
   Swedish course names and the level schema has no subtitle field to carry a translation.
+
+## 2026-12-11 — Navigation and data-loss guards
+
+- **A quiz is not left by accident.** The router is now a data router (`createHashRouter`), and
+  while a quiz is on screen the browser's Back, the header links and the Quit button all ask
+  "Quit the quiz?" first (`useBlocker`); closing or reloading the tab asks through
+  `beforeunload`. The study-language switcher is hidden during a quiz. Finishing the run does not
+  ask.
+- **A reload resumes the run.** The run in progress (its questions with shuffled choices, the
+  answers, index, retries and hints left) is kept in `sessionStorage` under `swedish-quiz-run`
+  and restored after a reload, instead of silently drawing a new question set over answers that
+  were already written into the SRS deck. Cleared on finish and on quit; resuming never counts
+  an answer twice. Logic in `src/quiz/runStorage.ts`, covered by `tests/quiz-run-storage.test.ts`.
+- **Import asks, and keeps a way back.** Importing a progress file shows the current save and
+  the file's side by side (XP, coins, topics passed, the file's export date — exports now carry an
+  `exportedAt` stamp) before replacing anything, parks the current save under
+  `swedish-app-backup` (one slot) and adds **Restore previous progress** to Settings. Signed in,
+  an import stamps `resetAt` like "reset everywhere" so the cloud merge does not pull the older
+  numbers back over it, and the dialog says that the cloud copy and the other devices are
+  replaced. `tests/save-import.test.ts`.
+- **Lesson page.** "Back" leads to the course page the lesson belongs to, not to the topic
+  list, and "Take the test" is sticky at the foot of the screen so a 4 800 px lesson does not
+  have to be scrolled through to reach it.
+- **A dialogue is "read" when it is read.** Opening a reference dialogue no longer marks it read
+  (and no longer pays the coins, seeds the key phrases or counts for the dialogue achievement):
+  the last line of the Read mode has to stay in view for about a second, or the learner presses
+  "Mark as read". Existing saves keep what they had.
+- **Navigation.** Review (with a badge of due words, hidden at 0) and Stats join the header and
+  the mobile bar, six items in all; the reference stays linked from Home and Topics because a
+  seventh item does not fit 390 px next to Russian labels. The desktop row starts at 1024 px
+  (below it the bar is used), since six Russian labels overflow a 640–1000 px header.
+- **No streak until you study.** Opening the app no longer starts a streak day: a day counts when
+  a lesson quiz or a review is finished, so a fresh learner sees no streak chip and the
+  "In a row" and "Regular" achievements start at 0. The cloud merge is unchanged.
+  `tests/streak-activity.test.ts`.
+- Review pass on the above: a streak that lapsed with no freeze reads 0 on the chip and on Stats
+  until the next finished quiz restarts it (the stored streak moves only then), and a quiz's
+  streak bonus counts the day being finished; the sticky "Take the test" no longer blocks clicks
+  on the content behind it; a failed import leaves the existing backup alone; the review badge
+  is read out by screen readers.

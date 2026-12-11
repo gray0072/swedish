@@ -38,9 +38,7 @@ export default function TracksPage() {
 
   return (
     <div className="space-y-8">
-      {/* Review, stats and the reference used to be header tabs; the header could not hold
-          seven of them, so they live here — next to the reference link that was already here
-          (`secondaryNav.ts`). */}
+      {/* The reference is not a header tab (the bar holds six, `secondaryNav.ts`), so it is linked here. */}
       <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
         <h1 className="text-2xl font-semibold">{t('tracks.title')}</h1>
         <nav className="flex flex-wrap items-center gap-x-4">

@@ -3,6 +3,8 @@ import { useDocumentTitle } from '@/lib/useDocumentTitle';
 import { useLanguage } from '@/store/settings';
 import { useAllLessonProgress, useWordsLearned } from '@/store/progress';
 import { useStreak } from '@/store/wallet';
+import { visibleStreak } from '@/store/streak';
+import { todayStr } from '@/store/persist';
 import { useAchievementStatuses, type AchievementStatus } from '@/store/achievements';
 import { resolveLocalized, type AchievementCategory } from '@/content/schema';
 import { describeAchievement, formatCount } from '@/achievements/describe';
@@ -100,7 +102,7 @@ export default function StatsPage() {
   const stats = [
     { label: t('stats.wordsLearned'), value: wordsLearned },
     { label: t('stats.lessonsPassed'), value: lessonsPassed },
-    { label: t('stats.streak'), value: streak.current },
+    { label: t('stats.streak'), value: visibleStreak(streak, todayStr()) },
     { label: t('stats.longestStreak'), value: streak.longest },
   ];
 

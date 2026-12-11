@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { ArrowRight, Check, Flag, Lightbulb, RotateCcw, VolumeX } from 'lucide-react';
 import type { LessonContent } from '@/content/loader';
 import {
@@ -18,7 +18,10 @@ import { useLessonProgress, usePreviousRunQuestionIds, useSelectionContext } fro
 import { usePerks } from '@/store/city';
 import { claimPendingAchievements, type AchievementUnlock } from '@/store/achievements';
 import { useStreak } from '@/store/wallet';
+import { applyStreak } from '@/store/streak';
+import { todayStr } from '@/store/persist';
 import { buildHint, hasHint, type Hint } from '@/quiz/hints';
+import { buildSnapshot, loadQuizRun, saveQuizRun, sessionOf } from '@/quiz/runStorage';
 import { playCorrect } from '@/lib/sound';
 import { stopSpeaking } from '@/lib/tts';
 import ProgressBar from '@/components/ui/ProgressBar';
@@ -43,35 +46,43 @@ export default function QuizRunner({
   const recordAttempt = useAppStore((s) => s.recordAttempt);
   const recordItemAnswer = useAppStore((s) => s.recordItemAnswer);
 
+  // A run left by a reload resumes where it stopped (quiz/runStorage.ts); anything else starts
+  // a new one. Read once per mount, like the session: the first save below overwrites it.
+  const [resumed] = useState(() => loadQuizRun(lesson.meta.id));
   // Session is created once per mount — recreating on every render would reshuffle mid-quiz.
   const [session] = useState(() =>
-    createSession(lesson, (progress?.attempts ?? 0) + 1, selectionCtx),
+    resumed ? sessionOf(resumed) : createSession(lesson, (progress?.attempts ?? 0) + 1, selectionCtx),
   );
 
-  const [index, setIndex] = useState(0);
+  const [index, setIndex] = useState(resumed?.index ?? 0);
   const [phase, setPhase] = useState<Phase>('answering');
   const [draft, setDraft] = useState<Answer | null>(null);
   const [feedback, setFeedback] = useState<GradeResult | null>(null);
   // Retries are counted per RUN, not per question (SPEC §6.2). The rules always give one;
   // the city's retryToken perk adds more, so this is a budget rather than a boolean.
-  const [retriesLeft, setRetriesLeft] = useState(() => 1 + perks.retryTokens);
-  const [isRetryAttempt, setIsRetryAttempt] = useState(false);
+  const [retriesLeft, setRetriesLeft] = useState(() => resumed?.retriesLeft ?? 1 + perks.retryTokens);
+  const [isRetryAttempt, setIsRetryAttempt] = useState(resumed?.isRetryAttempt ?? false);
   const [awaitingRetryDecision, setAwaitingRetryDecision] = useState(false);
   const [resetTick, setResetTick] = useState(0);
   // Hint tokens are a per-run budget too, spent at most once per question.
-  const [hintsLeft, setHintsLeft] = useState(() => perks.hintTokens);
-  const [hint, setHint] = useState<Hint | null>(null);
+  const [hintsLeft, setHintsLeft] = useState(() => resumed?.hintsLeft ?? perks.hintTokens);
+  const [hint, setHint] = useState<Hint | null>(resumed?.hint ?? null);
   // "Can't listen now" holds until the end of this run; the session itself is reshaped.
-  const [listeningOff, setListeningOff] = useState(false);
+  const [listeningOff, setListeningOff] = useState(resumed?.listeningOff ?? false);
   const canSkipListening = useMemo(
     () => lesson.pool.some((q) => q.type !== 'listen'),
     [lesson],
   );
 
-  const question = session.questions[index];
+  // A resumed run whose last answer was already given sits one past the end until it finishes.
+  const question = session.questions[Math.min(index, session.questions.length - 1)];
   const isLast = index === session.questions.length - 1;
 
+  const finishedRef = useRef(false);
   const finish = useCallback(() => {
+    // Once only: a resumed run finishes from an effect, which StrictMode runs twice in dev.
+    if (finishedRef.current) return;
+    finishedRef.current = true;
     const reward = computeRewards(session, {
       baseXp: lesson.meta.xp.base,
       passScore: scaledPassScore(
@@ -81,7 +92,8 @@ export default function QuizRunner({
       ),
       totalQuestions: session.questions.length,
       alreadyPassedBefore: progress?.passed ?? false,
-      streakDays: streak.current,
+      // The streak moves when the attempt is recorded below; the bonus counts today's day in it.
+      streakDays: applyStreak(streak, todayStr(), perks.streakFreeze).current,
       perkXpMultiplier: perks.xpMultiplier,
       perkCoinMultiplier: perks.coinMultiplier,
     });
@@ -94,6 +106,31 @@ export default function QuizRunner({
     // run earned — the app-wide watcher would otherwise grab them as toasts first.
     onFinish(finalReward, claimPendingAchievements());
   }, [session, lesson, progress, streak, perks, recordAttempt, onFinish]);
+
+  // Keeps the resume point current. Runs after every step that changes it (the answer is
+  // checked, the next question opens, a hint or retry is spent), never on unmount: leaving the
+  // quiz on purpose clears the run in QuizPage, and a reload must find it intact.
+  useEffect(() => {
+    if (finishedRef.current) return;
+    saveQuizRun(
+      buildSnapshot(session, {
+        index,
+        phase,
+        awaitingRetryDecision,
+        isRetryAttempt,
+        retriesLeft,
+        hintsLeft,
+        listeningOff,
+        hint,
+      }),
+    );
+  }, [session, index, phase, awaitingRetryDecision, isRetryAttempt, retriesLeft, hintsLeft, listeningOff, hint]);
+
+  // Every question of a resumed run was already answered — only the finish is left.
+  useEffect(() => {
+    if (index >= session.questions.length) finish();
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- once, on mount
+  }, []);
 
   const resetQuestionState = useCallback(() => {
     setPhase('answering');

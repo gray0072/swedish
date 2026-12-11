@@ -1,11 +1,12 @@
-import { useCallback } from 'react';
-import { useNavigate, useParams } from 'react-router-dom';
+import { useCallback, useEffect, useRef } from 'react';
+import { useBlocker, useNavigate, useParams } from 'react-router-dom';
 import { getLesson } from '@/content/registry';
 import { useT } from '@/i18n';
 import { useLanguage } from '@/store/settings';
 import { resolveLocalized } from '@/content/schema';
 import { useDocumentTitle } from '@/lib/useDocumentTitle';
 import type { RewardResult } from '@/quiz/engine';
+import { clearQuizRun } from '@/quiz/runStorage';
 import type { AchievementUnlock } from '@/store/achievements';
 import QuizRunner from '@/components/quiz/QuizRunner';
 import { confirmDialog } from '@/components/ui/Dialog';
@@ -20,8 +21,60 @@ export default function QuizPage() {
   const lesson = getLesson(lessonId);
   useDocumentTitle(lesson ? `${t('quiz.title')}: ${resolveLocalized(lesson.meta.title, lang)}` : undefined);
 
+  // While the quiz is on screen every way out asks first: the Quit button, the header links and
+  // the browser's Back all go through the router and meet the blocker below; closing or
+  // reloading the tab meets `beforeunload` (a reload then resumes the run — runStorage.ts).
+  // The run finishing is the one exit that must not ask.
+  const guardRef = useRef(true);
+  const askingRef = useRef(false);
+
+  const blocker = useBlocker(
+    ({ currentLocation, nextLocation }) =>
+      guardRef.current && Boolean(lesson) && currentLocation.pathname !== nextLocation.pathname,
+  );
+
+  // The page component is reused when one quiz's address is swapped for another's.
+  useEffect(() => {
+    guardRef.current = true;
+  }, [lessonId]);
+
+  useEffect(() => {
+    if (blocker.state !== 'blocked' || askingRef.current) return;
+    askingRef.current = true;
+    void confirmDialog({
+      title: t('quiz.confirmQuit.title'),
+      message: t('quiz.confirmQuit'),
+      confirmLabel: t('quiz.quit'),
+      cancelLabel: t('quiz.confirmQuit.stay'),
+      tone: 'danger',
+    }).then((quit) => {
+      askingRef.current = false;
+      if (quit) {
+        guardRef.current = false;
+        clearQuizRun();
+        blocker.proceed();
+      } else {
+        blocker.reset();
+      }
+    });
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- a new `blocker` object each render; only its state matters
+  }, [blocker.state]);
+
+  useEffect(() => {
+    const onBeforeUnload = (e: BeforeUnloadEvent) => {
+      if (!guardRef.current || !lesson) return;
+      e.preventDefault();
+      // Older browsers show the prompt only when a return value is set.
+      e.returnValue = '';
+    };
+    window.addEventListener('beforeunload', onBeforeUnload);
+    return () => window.removeEventListener('beforeunload', onBeforeUnload);
+  }, [lesson]);
+
   const handleFinish = useCallback(
     (reward: RewardResult, unlocks: AchievementUnlock[]) => {
+      guardRef.current = false;
+      clearQuizRun();
       navigate(`/lesson/${levelId}/${slug}/result`, { state: { reward, unlocks }, replace: true });
     },
     [navigate, levelId, slug],
@@ -31,23 +84,14 @@ export default function QuizPage() {
     return <NotFoundPage message="notFound.lesson" linkTo="/tracks" linkLabel="home.browseTracks" />;
   }
 
-  const handleQuit = async () => {
-    const quit = await confirmDialog({
-      title: t('quiz.confirmQuit.title'),
-      message: t('quiz.confirmQuit'),
-      confirmLabel: t('quiz.quit'),
-      cancelLabel: t('quiz.confirmQuit.stay'),
-      tone: 'danger',
-    });
-    if (quit) {
-      navigate(`/lesson/${levelId}/${slug}`);
-    }
-  };
-
   return (
     <div className="space-y-4">
       <div className="flex justify-end">
-        <button onClick={handleQuit} className="btn-ghost min-h-11 px-4 text-xs sm:min-h-0">
+        {/* The blocker asks "leave the quiz?" — one confirmation for every way out. */}
+        <button
+          onClick={() => navigate(`/lesson/${levelId}/${slug}`)}
+          className="btn-ghost min-h-11 px-4 text-xs sm:min-h-0"
+        >
           {t('quiz.quit')}
         </button>
       </div>

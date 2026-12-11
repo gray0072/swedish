@@ -15,7 +15,7 @@ export default defineConfig({
 - Site URL: `https://<user>.github.io/swedish/`. `index.html` sets `<title>Swedish</title>` and
   `manifest.webmanifest` uses `"name": "Swedish"`, `"short_name": "Swedish"`,
   `"start_url": "/swedish/"`, `"scope": "/swedish/"`.
-- Use `HashRouter` — no 404.html rewrite hack needed.
+- Use a hash router (`createHashRouter`) — no 404.html rewrite hack needed.
 - `public/.nojekyll` must exist so asset folders starting with `_` are served.
 - Workflow `.github/workflows/deploy.yml`: on push to `main` → `actions/checkout`,
   `actions/setup-node@v4` (node 20, npm cache), `npm ci`, `npm run validate && npm run build`,

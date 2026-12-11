@@ -72,7 +72,6 @@ swedish/
 │     └─ buildings.json          # здания, бонусы, зависимости, позиции на карте
 ├─ src/
 │  ├─ main.tsx
-│  ├─ App.tsx
 │  ├─ routes.tsx
 │  ├─ content/                   # слой загрузки и индексации контента
 │  │  ├─ schema.ts               # Zod-схемы + выведенные TS-типы

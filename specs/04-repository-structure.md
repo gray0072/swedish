@@ -72,7 +72,6 @@ swedish/
 │     └─ buildings.json          # buildings, perks, prerequisites, map positions
 ├─ src/
 │  ├─ main.tsx
-│  ├─ App.tsx
 │  ├─ routes.tsx
 │  ├─ content/                   # content loading & indexing layer
 │  │  ├─ schema.ts               # Zod schemas + inferred TS types

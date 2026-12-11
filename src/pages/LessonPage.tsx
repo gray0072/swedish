@@ -3,7 +3,7 @@ import { ScrollText } from 'lucide-react';
 import { Link, useParams } from 'react-router-dom';
 import { useT } from '@/i18n';
 import { useLanguage } from '@/store/settings';
-import { getLesson } from '@/content/registry';
+import { getLesson, getTracks } from '@/content/registry';
 import { resolveLocalized } from '@/content/schema';
 import { getArticleSlugForLessonSlug } from '@/content/referenceLinks';
 import { useLessonProgress } from '@/store/progress';
@@ -33,12 +33,17 @@ export default function LessonPage() {
     return <NotFoundPage message="notFound.lesson" linkTo="/tracks" linkLabel="home.browseTracks" />;
   }
 
+  // Back goes to the course the lesson was opened from (the address carries it); the track
+  // comes from the course. A course that no track lists falls back to the topic list.
+  const trackId = getTracks().find((track) => track.levels.some((l) => l.id === levelId))?.id;
+  const backTo = trackId ? `/tracks/${trackId}/${levelId}` : '/tracks';
+
   const articleSlug =
     lesson.meta.kind === 'grammar' ? getArticleSlugForLessonSlug(lesson.meta.slug) : undefined;
 
   return (
     <div className="space-y-6">
-      <Link to="/tracks" className="tap-link text-sm text-granite hover:underline dark:text-birch/60">
+      <Link to={backTo} className="tap-link text-sm text-granite hover:underline dark:text-birch/60">
         ← {t('common.back')}
       </Link>
 
@@ -87,9 +92,14 @@ export default function LessonPage() {
         </section>
       )}
 
-      <Link to={`/lesson/${levelId}/${slug}/quiz`} className="btn-primary w-full sm:w-auto">
-        {progress?.passed ? t('lesson.retakeQuiz') : t('lesson.startQuiz')}
-      </Link>
+      {/* Sticky: a long lesson is thousands of pixels on a phone, and the test has to stay one
+          tap away. It floats at the foot of the screen while the lesson scrolls past and comes
+          to rest in place at the end. */}
+      <div className="pointer-events-none sticky bottom-3 z-10">
+        <Link to={`/lesson/${levelId}/${slug}/quiz`} className="btn-primary pointer-events-auto w-full shadow-lg sm:w-auto">
+          {progress?.passed ? t('lesson.retakeQuiz') : t('lesson.startQuiz')}
+        </Link>
+      </div>
     </div>
   );
 }

@@ -50,8 +50,8 @@ export default function HomePage() {
 
       <CityGoalCard />
 
-      {/* The way in to everything the header no longer carries (`secondaryNav.ts`), repeated
-          here so it is reachable from the first screen and not only from Topics. */}
+      {/* The way in to what the header does not carry — the reference (`secondaryNav.ts`) —
+          repeated here so it is reachable from the first screen and not only from Topics. */}
       <div className="flex flex-wrap justify-center gap-x-4 text-center text-sm font-semibold text-falu dark:text-gold">
         <Link to="/tracks" className="tap-link hover:underline">
           {t('home.browseTracks')} →

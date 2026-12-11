@@ -8,7 +8,7 @@
 | Language | **TypeScript** (strict) | Content schemas + gamification state benefit enormously from types |
 | Build tool | **Vite** | Instant HMR, trivial static output, first-class GitHub Pages support |
 | UI | **React 18** | Largest ecosystem, easy for contributors |
-| Routing | **React Router** with `HashRouter` | Hash routing works on GitHub Pages with zero server config |
+| Routing | **React Router** with `createHashRouter` (a data router) | Hash routing works on GitHub Pages with zero server config; a data router gives `useBlocker`, which guards a quiz in progress |
 | State | **Zustand** + `persist` middleware | Tiny, no boilerplate, localStorage persistence built in |
 | Styling | **Tailwind CSS** | Fast iteration, consistent spacing/colour scale, dark mode out of the box |
 | Content loading | `import.meta.glob` (eager) | Auto-discovers lesson files; no manual index to maintain |

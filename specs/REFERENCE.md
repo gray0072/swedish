@@ -237,8 +237,9 @@ This section roughly triples the material in the app. The whole design problem i
 ### 6.1 One navigation entry
 
 The desktop-only `Grammar` item becomes **`Reference`**, and nothing else is added. The mobile
-bottom bar keeps its five primary destinations untouched: the reference section is somewhere
-you go on purpose, not part of the daily loop.
+bottom bar keeps its primary destinations (home, topics, review, city, stats, settings): the
+reference section is somewhere you go on purpose, not part of the daily loop, so it is linked
+from Home and Topics instead of getting a seventh slot.
 
 ### 6.2 A hub of three tabs, each a real route
 

@@ -39,7 +39,20 @@ State machine: `idle → question → feedback → (question | summary)`.
   questions are dropped and the pass threshold shrinks in proportion. It lasts until the run ends.
 - Progress bar with per-question dots; keyboard-first (`1`–`4`, `Enter`, `Esc`).
 - The learner can quit anytime; partial progress is saved but no XP is awarded below the
-  pass threshold.
+  pass threshold. Every way out of a run in progress asks first, with the same "Quit the quiz?"
+  dialog: the Quit button, the header links, the browser's Back (a `useBlocker` in `QuizPage`),
+  and closing or reloading the tab (`beforeunload`). Finishing the run is the one exit that
+  does not ask. The study-language switcher is hidden while a quiz is on screen.
+- **A reload resumes the run.** The run in progress — its questions with their shuffled
+  choices, the answers given, the index, the retries and hints left, "can't listen now" and the
+  hint shown — is kept in `sessionStorage` (`swedish-quiz-run`, one slot, `quiz/runStorage.ts`)
+  after every step and comes back after a reload, so the question set does not change under
+  answers that were already written to the SRS deck. The questions are stored rather than
+  re-drawn from the seed because the draw weighs them by SRS stats, which each answer changes.
+  The resume point is always a question boundary: an answered question is never asked (or
+  counted) again; a wrong first try whose retry was offered comes back as that retry. A run whose
+  last answer was already given finishes on load. The slot is cleared when the run finishes or
+  is quit, and a run older than a day is ignored.
 
 ## 6.3 Scoring
 

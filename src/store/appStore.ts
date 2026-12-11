@@ -3,6 +3,8 @@ import { persist, type PersistStorage, type StorageValue } from 'zustand/middlew
 import {
   freshSave,
   migrateSave,
+  readSaveBackup,
+  writeSaveBackup,
   SAVE_KEY,
   SAVE_VERSION,
   todayStr,
@@ -41,6 +43,11 @@ function perksOf(state: SaveFile) {
 
 interface AppState extends SaveFile {
   setLanguage: (lang: StudyLanguage) => void;
+  /**
+   * Counts today as an active day (streak and day counters). Called only when a lesson quiz or a
+   * review is finished — `recordAttempt` does it itself, the review screen calls this — never
+   * on opening the app, so a learner who has done nothing has no streak.
+   */
   touchDailyActivity: () => void;
   /** Pays the city's dailyIncome perk if it hasn't been paid today. Returns coins paid. */
   claimDailyIncome: () => number;
@@ -68,7 +75,15 @@ interface AppState extends SaveFile {
    * cloud progress back in.
    */
   resetSave: (everywhere: boolean) => void;
-  importSave: (raw: unknown) => boolean;
+  /**
+   * Replaces the save with an imported one, after parking the current save as the backup
+   * (`restoreBackup` brings it back). `everywhere` (signed in) stamps `resetAt` like a reset, so
+   * the cloud merge takes the imported progress as the truth instead of merging the cloud's
+   * newer numbers back over it. Returns false for a file that is not a save, changing nothing.
+   */
+  importSave: (raw: unknown, everywhere?: boolean) => boolean;
+  /** Swaps the backup in for the current save (which becomes the new backup). False if none. */
+  restoreBackup: (everywhere?: boolean) => boolean;
   /**
    * Merges a cloud save (null: there is none yet) into the current local state (see
    * cloudSync.ts) and returns the save to push. The store gets the merge with unknown ids
@@ -112,6 +127,22 @@ export function toSaveFile(state: AppState): SaveFile {
     settings,
     resetAt,
   };
+}
+
+/** Swaps in `incoming` for the whole save, keeping the save it displaces as the backup. */
+function replaceSave(
+  set: (partial: Partial<AppState>) => void,
+  get: () => AppState,
+  incoming: SaveFile,
+  everywhere: boolean,
+): boolean {
+  const current = toSaveFile(get());
+  // toSaveFile drops what is not part of the save (an import file's `exportedAt`, say).
+  // Built before the backup is written: if it throws, the existing backup stays as it was.
+  const next = toSaveFile(pruneUnknownIds(incoming) as AppState);
+  writeSaveBackup(current);
+  set({ ...next, resetAt: everywhere ? new Date().toISOString() : current.resetAt });
+  return true;
 }
 
 // zustand's `persist` JSON-serializes state on every write and parses on load; we route both
@@ -358,14 +389,19 @@ export const useAppStore = create<AppState>()(
       resetSave: (everywhere) =>
         set((s) => ({ ...freshSave(), resetAt: everywhere ? new Date().toISOString() : s.resetAt })),
 
-      importSave: (raw) => {
+      importSave: (raw, everywhere = false) => {
         try {
-          const migrated = pruneUnknownIds(migrateSave(raw));
-          set(migrated);
-          return true;
+          // Parse first, so a bad file leaves neither the save nor the backup touched.
+          const incoming = migrateSave(raw);
+          return replaceSave(set, get, incoming, everywhere);
         } catch {
           return false;
         }
+      },
+
+      restoreBackup: (everywhere = false) => {
+        const backup = readSaveBackup();
+        return backup ? replaceSave(set, get, backup.save, everywhere) : false;
       },
 
       mergeWithCloud: (remote) => {

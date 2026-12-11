@@ -3,6 +3,7 @@ import { CalendarCheck, Flame, Snowflake, Star } from 'lucide-react';
 import { useT } from '@/i18n';
 import { useAppStore } from '@/store/appStore';
 import { useStreak, useWallet } from '@/store/wallet';
+import { visibleStreak } from '@/store/streak';
 import { usePerks } from '@/store/city';
 import { formatNumber } from '@/lib/format';
 import { todayStr } from '@/store/persist';
@@ -26,6 +27,7 @@ export default function WalletBar({ heading = false }: { heading?: boolean }) {
   const t = useT();
   const wallet = useWallet();
   const streak = useStreak();
+  const streakDays = visibleStreak(streak, todayStr());
   const perks = usePerks();
   const claimedOn = useAppStore((s) => s.dailyIncomeClaimedOn);
 
@@ -54,11 +56,11 @@ export default function WalletBar({ heading = false }: { heading?: boolean }) {
           <dt className="text-sm text-granite dark:text-birch/60">{t('wallet.coins', { count: wallet.coins })}</dt>
         </div>
 
-        {streak.current > 0 && (
+        {streakDays > 0 && (
           <Link to="/stats" className="flex items-center gap-1.5 hover:underline">
             <Flame size={15} className="text-falu dark:text-gold" aria-hidden="true" />
-            <dd className="text-sm font-semibold">{streak.current}</dd>{' '}
-            <dt className="text-sm text-granite dark:text-birch/60">{t('wallet.streak', { count: streak.current })}</dt>
+            <dd className="text-sm font-semibold">{streakDays}</dd>{' '}
+            <dt className="text-sm text-granite dark:text-birch/60">{t('wallet.streak', { count: streakDays })}</dt>
           </Link>
         )}
 

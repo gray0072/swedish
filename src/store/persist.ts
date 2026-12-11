@@ -246,7 +246,10 @@ export function writeSave(save: SaveFile) {
 }
 
 export function exportSaveToFile(save: SaveFile) {
-  const blob = new Blob([JSON.stringify(save, null, 2)], { type: 'application/json' });
+  // `exportedAt` is not part of the save: it only tells the learner, at import time, which
+  // file this is (see summarizeSave). The schema is permissive, so older builds ignore it.
+  const file = { ...save, exportedAt: new Date().toISOString() };
+  const blob = new Blob([JSON.stringify(file, null, 2)], { type: 'application/json' });
   const url = URL.createObjectURL(blob);
   const a = document.createElement('a');
   const stamp = new Date().toISOString().slice(0, 10);
@@ -254,6 +257,62 @@ export function exportSaveToFile(save: SaveFile) {
   a.download = `swedish-progress-${stamp}.json`;
   a.click();
   URL.revokeObjectURL(url);
+}
+
+/** What the import dialog shows about a save — current or from a file — so they can be compared. */
+export interface SaveSummary {
+  xp: number;
+  coins: number;
+  lessonsPassed: number;
+  /** When the file was exported (yyyy-mm-dd), if it says so. */
+  exportedAt: string | null;
+}
+
+/** Throws on a file that is not a save, like `migrateSave`. */
+export function summarizeSave(raw: unknown): SaveSummary {
+  const save = migrateSave(raw);
+  const exportedAt = (raw as { exportedAt?: unknown }).exportedAt;
+  return {
+    xp: save.wallet.xp,
+    coins: save.wallet.coins,
+    lessonsPassed: Object.values(save.lessons).filter((l) => (l as { passed?: boolean }).passed).length,
+    exportedAt: typeof exportedAt === 'string' && exportedAt.length >= 10 ? exportedAt.slice(0, 10) : null,
+  };
+}
+
+// ---------------------------------------------------------------------------
+// The safety net under import: before an imported (or restored) save replaces the current one,
+// the current one is parked here — one slot, overwritten by the next replacement — and
+// Settings offers it back. A separate key, so the live save and its zustand wrapper never see it.
+// ---------------------------------------------------------------------------
+
+export const SAVE_BACKUP_KEY = 'swedish-app-backup';
+
+export interface SaveBackup {
+  /** When the backup was taken (ISO). */
+  savedAt: string;
+  save: SaveFile;
+}
+
+export function writeSaveBackup(save: SaveFile, now: Date = new Date()): void {
+  try {
+    const backup: SaveBackup = { savedAt: now.toISOString(), save };
+    localStorage.setItem(SAVE_BACKUP_KEY, JSON.stringify(backup));
+  } catch {
+    // Storage full: the import still goes ahead, just without the way back.
+  }
+}
+
+export function readSaveBackup(): SaveBackup | null {
+  try {
+    const raw = localStorage.getItem(SAVE_BACKUP_KEY);
+    if (!raw) return null;
+    const parsed = JSON.parse(raw) as { savedAt?: unknown; save?: unknown };
+    if (typeof parsed.savedAt !== 'string') return null;
+    return { savedAt: parsed.savedAt, save: migrateSave(parsed.save) };
+  } catch {
+    return null;
+  }
 }
 
 export function todayStr(d: Date = new Date()): string {

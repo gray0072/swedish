@@ -9,6 +9,11 @@
 - **Coins (kronor)** — spent on buildings. Earned from quizzes, reviews, streaks, achievements.
 - **Streak** — consecutive active days. Grants an XP multiplier. A **streak freeze** (earned
   weekly, stored, max 2) auto-consumes on a missed day instead of resetting the streak.
+  A day counts as active only when a lesson quiz or a review is **finished** — opening the app
+  does not, so a learner who has done nothing has no streak, no "days active" and no progress on
+  the streak achievements, and the streak chip stays hidden at 0. A streak that lapsed with no freeze to carry it reads 0 on
+  the chip and Stats before the next finished quiz restarts it, and the quiz's streak bonus counts
+  the day being finished.
 
 ## 8.2 Eras
 

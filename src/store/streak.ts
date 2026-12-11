@@ -48,12 +48,22 @@ export function applyStreak(streak: Streak, today: string, extraFreezes: number)
 }
 
 /**
+ * The streak as the learner should see it today. The stored one only moves when a lesson quiz or
+ * a review is finished, so a streak that lapsed days ago still reads its old length until then;
+ * it shows as 0 unless a freeze would still carry it (see `applyStreak`).
+ */
+export function visibleStreak(streak: Streak, today: string): number {
+  if (streak.lastActiveDate === null) return 0;
+  if (streak.lastActiveDate === today || streak.lastActiveDate === dateAddDays(today, -1)) return streak.current;
+  return streak.freezesAvailable > 0 ? streak.current : 0;
+}
+
+/**
  * Merges the streaks of two devices. Taking the record with the later `lastActiveDate` alone is
- * wrong: the app moves the local streak to today as soon as it opens, before the cloud save has
- * arrived, so a device that sat idle for a few days shows up with "today, 1 day, no freezes" and
- * would overwrite the real streak from the other device. Instead the older record is played
- * forward to the newer date (exactly as if this device had opened the app on it) and the longer
- * of the two streaks wins, together with its freezes.
+ * wrong: a device that sat idle for a few days and then finished one lesson shows up with
+ * "today, 1 day, no freezes" and would overwrite the real streak from the other device. Instead
+ * the older record is played forward to the newer date (exactly as if this device had finished
+ * something on it) and the longer of the two streaks wins, together with its freezes.
  */
 export function mergeStreaks(local: Streak, remote: Streak, extraFreezes: number): Streak {
   const longest = Math.max(local.longest, remote.longest);

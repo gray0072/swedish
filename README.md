@@ -143,7 +143,7 @@ npm run dev        # http://localhost:5173/swedish/
 </p>
 
 - **React 18 + TypeScript (strict)**, built with **Vite 6**; content is loaded with `import.meta.glob`.
-- **React Router** with `HashRouter`, so GitHub Pages needs no server configuration.
+- **React Router** with a hash router (`createHashRouter`), so GitHub Pages needs no server configuration.
 - **Zustand** for app state, persisted to `localStorage`.
 - **Zod** content schemas, checked at build time and in CI.
 - **Tailwind CSS** with a small Swedish palette: falu red, birch, gold, pine and aurora. There

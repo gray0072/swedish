@@ -15,7 +15,7 @@ export default defineConfig({
 - Адрес сайта: `https://<user>.github.io/swedish/`. В `index.html` стоит `<title>Swedish</title>`,
   в `manifest.webmanifest` — `"name": "Swedish"`, `"short_name": "Swedish"`,
   `"start_url": "/swedish/"`, `"scope": "/swedish/"`.
-- Используем `HashRouter` — костыль с 404.html не нужен.
+- Используем хеш-роутер (`createHashRouter`) — костыль с 404.html не нужен.
 - Файл `public/.nojekyll` обязателен, иначе Pages не отдаст папки, начинающиеся с `_`.
 - Workflow `.github/workflows/deploy.yml`: на push в `main` → `actions/checkout`,
   `actions/setup-node@v4` (node 20, кеш npm), `npm ci`, `npm run validate && npm run build`,

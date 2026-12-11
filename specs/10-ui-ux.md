@@ -7,6 +7,10 @@
   other control a thumb has to hit: text links, "Back", the logo, the language switch, a settings
   row (the whole row is the label) and a listen button, whose circle stays small but gets an
   invisible 44 px hit area. The shared `.tap-link` class gives a link that size.
+- **Navigation.** The header row (from 1024 px) and the mobile bar below it carry the same six
+  items: Home, Topics, Review, Stockholm, Stats, Settings. Review shows a badge with the number
+  of words due, hidden at 0. The reference is not a seventh item — it does not fit a 390 px bar
+  next to Russian labels — and is linked from Home and Topics.
 - **Dark mode** via Tailwind `class` strategy, defaulting to system preference.
 - **Language toggle in the header.** A single `RU / EN` switch sits in the top bar on every page.
   It controls **both** the interface language and the translation shown next to Swedish — there is

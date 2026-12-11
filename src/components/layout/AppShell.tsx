@@ -1,11 +1,12 @@
 import { Suspense, useEffect } from 'react';
 import { NavLink, Outlet, useLocation } from 'react-router-dom';
-import { BookOpen, Home, Landmark, Settings as SettingsIcon } from 'lucide-react';
+import { BarChart3, BookOpen, Home, Landmark, RotateCcw, Settings as SettingsIcon, type LucideIcon } from 'lucide-react';
 import { useT } from '@/i18n';
 import { useAppStore } from '@/store/appStore';
 import { useCloudSync } from '@/store/useCloudSync';
 import { useCloudSyncStatusStore } from '@/store/cloudSyncStatus';
 import { useApplyUpdateWhenIdle } from '@/lib/appUpdate';
+import { useDueReviewCount } from '@/store/progress';
 import { useLanguage, useSettings } from '@/store/settings';
 import DalaHorse from '@/components/ui/DalaHorse';
 import AchievementToasts from '@/components/ui/AchievementToasts';
@@ -64,38 +65,65 @@ function GithubMark({ className }: { className?: string }) {
 const REPO_URL = 'https://github.com/gray0072/swedish';
 
 /**
- * The core loop, and nothing else: seven items overflowed the header row, and the three that
- * are not part of the loop — review, stats, reference — now live on the Topics page and at the
- * foot of the Home page instead (`secondaryNav.ts`). The same four items serve the desktop row
- * and the mobile bottom bar.
+ * The header and the mobile bar carry six items: the core loop (home → topics → city), the two
+ * places a learner returns to every day — review, with its due count — and stats, then
+ * settings. A seventh, the reference, does not fit a 390px bar next to Russian labels
+ * ("Повторение", "Статистика"), so it stays linked from Home and Topics (`secondaryNav.ts`).
+ * One list serves the desktop row and the mobile bar.
  */
-const navItems = [
-  { to: '/', icon: Home, key: 'nav.home' as const, end: true },
-  { to: '/tracks', icon: BookOpen, key: 'nav.tracks' as const, end: false },
-  { to: '/city', icon: Landmark, key: 'nav.city' as const, end: false },
-  { to: '/settings', icon: SettingsIcon, key: 'nav.settings' as const, end: false },
+interface NavItem {
+  to: string;
+  icon: LucideIcon;
+  key: 'nav.home' | 'nav.tracks' | 'nav.review' | 'nav.city' | 'nav.stats' | 'nav.settings';
+  end: boolean;
+  /** Shows the number of words due for review as a badge. */
+  badge?: boolean;
+}
+
+const navItems: NavItem[] = [
+  { to: '/', icon: Home, key: 'nav.home', end: true },
+  { to: '/tracks', icon: BookOpen, key: 'nav.tracks', end: false },
+  { to: '/review', icon: RotateCcw, key: 'nav.review', end: false, badge: true },
+  { to: '/city', icon: Landmark, key: 'nav.city', end: false },
+  { to: '/stats', icon: BarChart3, key: 'nav.stats', end: false },
+  { to: '/settings', icon: SettingsIcon, key: 'nav.settings', end: false },
 ];
+
+/** A quiz run is on screen — nothing in the header should lead away from it silently. */
+const QUIZ_ROUTE = /^\/lesson\/[^/]+\/[^/]+\/quiz$/;
+
+/** The due-words count on the Review tab; nothing at 0. */
+function DueBadge({ count }: { count: number }) {
+  const t = useT();
+  if (count <= 0) return null;
+  return (
+    <span className="absolute -right-2.5 -top-1.5 min-w-4 rounded-full bg-falu px-1 text-center text-[10px] font-bold leading-4 text-birch lg:static lg:ml-0.5">
+      <span aria-hidden="true">{count > 99 ? '99+' : count}</span>
+      <span className="sr-only">{`${count} ${t('home.dueReviews.count', { count })}`}</span>
+    </span>
+  );
+}
 
 export default function AppShell() {
   useThemeEffect();
   useDocumentLanguage();
   const t = useT();
   const { pathname } = useLocation();
-  const touchDailyActivity = useAppStore((s) => s.touchDailyActivity);
   const claimDailyIncome = useAppStore((s) => s.claimDailyIncome);
   // Runs the actual sync effect once at the app root, independent of route changes.
   // SettingsPage shows status/controls via useCloudSyncStatus(), not this hook.
   useCloudSync();
   useApplyUpdateWhenIdle(pathname);
+  const dueCount = useDueReviewCount();
 
   const initialSyncDone = useCloudSyncStatusStore((s) => s.initialSyncDone);
 
-  // Waits for the first cloud sync: starting the day on a stale local copy (an idle device)
-  // would pay the daily income twice across devices and lose the day's achievement counters to
-  // the merge. Without an account, or once the sync fails or times out, it runs at once.
+  // Waits for the first cloud sync: paying on a stale local copy (an idle device) would pay the
+  // daily income twice across devices. Without an account, or once the sync fails or times out,
+  // it runs at once. Opening the app does NOT start a streak day — only a finished lesson quiz
+  // or review does (appStore.recordAttempt / ReviewPage), so a fresh learner sees no streak.
   useEffect(() => {
     if (!initialSyncDone) return;
-    touchDailyActivity();
     // Pays the dailyIncome perk on the first visit of the day (SPEC §8.4). Idempotent, so
     // it is safe to run on every mount — the store stamps the date and pays only once.
     claimDailyIncome();
@@ -111,8 +139,8 @@ export default function AppShell() {
             <Flag code="se" className="h-4" />
             {t('app.title' as never)}
           </NavLink>
-          <nav className="hidden gap-1 sm:flex">
-            {navItems.map(({ to, icon: Icon, key, end }) => (
+          <nav className="hidden gap-1 lg:flex">
+            {navItems.map(({ to, icon: Icon, key, end, badge }) => (
               <NavLink
                 key={to}
                 to={to}
@@ -126,11 +154,13 @@ export default function AppShell() {
               >
                 <Icon size={16} aria-hidden="true" />
                 {t(key)}
+                {badge && <DueBadge count={dueCount} />}
               </NavLink>
             ))}
           </nav>
           <div className="flex items-center gap-2">
-            <LanguageMenu />
+            {/* The study language is not switched mid-quiz: it would change the questions' wording under the learner. */}
+            {!QUIZ_ROUTE.test(pathname) && <LanguageMenu />}
             <a
               href={REPO_URL}
               target="_blank"
@@ -143,18 +173,21 @@ export default function AppShell() {
             </a>
           </div>
         </div>
-        <nav className="flex justify-between border-t border-granite/10 sm:hidden">
-          {navItems.map(({ to, icon: Icon, key, end }) => (
+        <nav className="flex justify-between border-t border-granite/10 lg:hidden">
+          {navItems.map(({ to, icon: Icon, key, end, badge }) => (
             <NavLink
               key={to}
               to={to}
               end={end}
               className={({ isActive }) =>
-                'flex min-h-12 flex-1 flex-col items-center justify-center gap-0.5 py-2 text-[11px] font-medium ' +
+                'flex min-h-12 min-w-0 flex-1 flex-col items-center justify-center gap-0.5 px-px py-2 text-[10px] font-medium min-[380px]:text-[10.5px] ' +
                 (isActive ? 'text-falu dark:text-gold' : 'text-granite dark:text-birch/60')
               }
             >
-              <Icon size={18} aria-hidden="true" />
+              <span className="relative">
+                <Icon size={18} aria-hidden="true" />
+                {badge && <DueBadge count={dueCount} />}
+              </span>
               {t(key)}
             </NavLink>
           ))}

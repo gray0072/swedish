@@ -1,13 +1,11 @@
-import { BarChart3, RotateCcw, ScrollText, type LucideIcon } from 'lucide-react';
+import { ScrollText, type LucideIcon } from 'lucide-react';
 import type { I18nKey } from '@/i18n';
 
 /**
- * Destinations that are not part of the core loop (home → topics → city) and therefore do not
- * earn a slot in the header: the header has to stay on one line down to a phone, and seven
- * items did not. They live as links on the pages a learner is already on — the Topics page
- * header and the foot of the Home page — which is where the reference link already lived.
- *
- * Their routes are unchanged; only the way in moved.
+ * Destinations that do not earn a slot in the header: it has to stay on one line down to a
+ * 390px phone, and six items (home, topics, review, city, stats, settings) already fill it —
+ * a seventh does not fit next to Russian labels. The reference lives as a link on the pages a
+ * learner is already on: the Topics page header and the foot of the Home page.
  */
 export interface SecondaryNavItem {
   to: string;
@@ -16,7 +14,5 @@ export interface SecondaryNavItem {
 }
 
 export const SECONDARY_NAV: SecondaryNavItem[] = [
-  { to: '/review', icon: RotateCcw, key: 'nav.review' },
-  { to: '/stats', icon: BarChart3, key: 'nav.stats' },
   { to: '/reference', icon: ScrollText, key: 'nav.reference' },
 ];
