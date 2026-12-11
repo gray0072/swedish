@@ -1,8 +1,8 @@
 {
   "id": "train-cancelled",
-  "title": { "sv": "Tåget är inställt", "en": "The train is cancelled", "ru": "Поезд отменён" },
+  "title": { "sv": "Tåget är inställt", "en": "The train is canceled", "ru": "Поезд отменён" },
   "setting": {
-    "en": "Johan's train to Uppsala has been cancelled, and he asks staff member Eva what to do.",
+    "en": "Johan's train to Uppsala has been canceled, and he asks staff member Eva what to do.",
     "ru": "Поезд Юхана до Уппсалы отменён, и он спрашивает сотрудницу Еву, что делать."
   },
   "level": "sfi-b",
@@ -12,7 +12,7 @@
     { "id": "B", "name": "Eva" }
   ],
   "lines": [
-    { "role": "A", "sv": "Ursäkta, vet du varför tåget till Uppsala är inställt?", "en": "Excuse me, do you know why the train to Uppsala is cancelled?", "ru": "Извините, вы не знаете, почему поезд до Уппсалы отменён?" },
+    { "role": "A", "sv": "Ursäkta, vet du varför tåget till Uppsala är inställt?", "en": "Excuse me, do you know why the train to Uppsala is canceled?", "ru": "Извините, вы не знаете, почему поезд до Уппсалы отменён?" },
     { "role": "B", "sv": "Det är visst ett tekniskt fel på spåret. Vi vet inte riktigt när det löser sig.", "en": "There's apparently a technical fault on the track. We don't really know when it'll be fixed.", "ru": "Судя по всему, техническая неисправность на путях. Мы точно не знаем, когда это исправят." },
     { "role": "A", "sv": "Jaha, det var ju inte bra. Finns det någon ersättningsbuss?", "en": "Oh, that's not great. Is there a replacement bus?", "ru": "Ясно, это не очень хорошо. Есть ли автобус-замена?" },
     { "role": "B", "sv": "Ja, den går från hållplatsen utanför entrén om tio minuter.", "en": "Yes, it leaves from the stop outside the entrance in ten minutes.", "ru": "Да, он отправляется от остановки снаружи у входа через десять минут." },

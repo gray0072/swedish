@@ -1,4 +1,4 @@
-In "economy-labour-trends" we described trends: rising, falling, stable.
+In "economy-labor-trends" we described trends: rising, falling, stable.
 Now: how to analyse statistics — not just WHAT is happening, but WHY it
 might be happening.
 

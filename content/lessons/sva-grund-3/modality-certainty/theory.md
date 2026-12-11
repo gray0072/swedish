@@ -17,7 +17,7 @@ pure speculation.
 ```example
 Hon måste vara hemma nu, lampan är tänd. — She must be home now, the light is on.
 Hon borde vara hemma nu, klockan är sex. — She should be home now, it's six o'clock.
-Hon lär vara hemma nu, sa grannen. — She's said to be home now, the neighbour said.
+Hon lär vara hemma nu, sa grannen. — She's said to be home now, the neighbor said.
 Hon torde vara hemma nu. — She's presumably home now (formal style).
 Hon är kanske hemma nu. — Maybe she's home now.
 ```

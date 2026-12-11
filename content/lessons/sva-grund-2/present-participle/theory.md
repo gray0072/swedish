@@ -33,10 +33,10 @@ For many common words the participle has "frozen" into an ordinary noun referrin
 | Form | Meaning |
 |---|---|
 | en studerande — flera studerande | a student — several students |
-| en resande — flera resande | a traveller — several travellers |
+| en resande — flera resande | a traveler — several travelers |
 | en troende — flera troende | a believer — several believers |
 | en ordförande — flera ordförande | a chairperson — several chairpersons |
 
-Note that **skrivande** can mean both "writing" (the participle used as an adjective) and "writing, the act of writing" (an abstract neuter noun, *ett skrivande*) — see "Nominalisation" for that pattern.
+Note that **skrivande** can mean both "writing" (the participle used as an adjective) and "writing, the act of writing" (an abstract neuter noun, *ett skrivande*) — see "Nominalization" for that pattern.
 
 So the rule is simple: **a stem ending in a consonant takes -ande; a stem already ending in a vowel takes -ende** — and the form stays the same regardless of gender, number, or role in the sentence.

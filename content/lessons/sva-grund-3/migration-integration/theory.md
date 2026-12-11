@@ -31,7 +31,7 @@ Samhällsorientering ger nyanlända grundläggande kunskap om Sverige. — Civic
 ```
 
 ```example
-Etablering på arbetsmarknaden tar ofta längre tid för nyanlända. — Establishment in the labour market often takes longer for newly arrived people.
+Etablering på arbetsmarknaden tar ofta längre tid för nyanlända. — Establishment in the labor market often takes longer for newly arrived people.
 ```
 
 ## Official terms

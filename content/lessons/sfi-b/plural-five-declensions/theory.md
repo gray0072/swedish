@@ -1,4 +1,4 @@
-In sfi-a you learned to just *recognise* a plural. Now let's systematise it: Swedish
+In sfi-a you learned to just *recognize* a plural. Now let's systematize it: Swedish
 nouns fall into **five plural patterns** (declensions). The ending doesn't depend
 only on gender — it must be learned together with each noun.
 

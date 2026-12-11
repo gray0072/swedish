@@ -9,7 +9,7 @@ Official, political, and academic texts are full of long compound words. The
 principle is the same as for two-part compounds, just with more elements:
 
 ```example
-arbetsmarknadspolitik — labour market policy (arbets + marknad + s + politik)
+arbetsmarknadspolitik — labor market policy (arbets + marknad + s + politik)
 ```
 
 ## How to parse a long word: right to left
@@ -23,9 +23,9 @@ towards the start:
 |---|---|---|
 | 1. Head word (rightmost) | politik — policy | meaning and gender of the whole word |
 | 2. Modifier to it | marknad(s) — market('s) | what kind of policy: market policy |
-| 3. Further modifier | arbets- — labour | what kind of market: labour market |
+| 3. Further modifier | arbets- — labor | what kind of market: labor market |
 
-Reading right to left, the result is: "policy" → "market policy" → "labour market
+Reading right to left, the result is: "policy" → "market policy" → "labor market
 policy".
 
 ## More examples

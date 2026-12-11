@@ -10,8 +10,8 @@ Du kan överklaga domen inom tre veckor. — You can appeal the verdict within t
 ```
 
 In a criminal case, the prosecution is represented by the **åklagare** (prosecutor), who
-brings an **åtal** (indictment) against the **misstänkt** (suspect). The defence is
-represented by a **försvarsadvokat** (defence lawyer), and **vittnen** (witnesses) play
+brings an **åtal** (indictment) against the **misstänkt** (suspect). The defense is
+represented by a **försvarsadvokat** (defense lawyer), and **vittnen** (witnesses) play
 an important role in the trial, describing what they saw or heard.
 
 ```example

@@ -5,10 +5,10 @@ Kommunen ansvarar för förskolan och äldreomsorgen. — The municipality is re
 Du söker bygglov hos kommunen. — You apply for a building permit at the municipality.
 ```
 
-**Regionen** (the region, formerly called landsting) runs healthcare — the **vårdcentral** (health centre) and the hospital — and usually the **kollektivtrafik** (public transport) too. **Staten** (the state) handles what is the same everywhere in the country: pensions, unemployment insurance, the police, Skatteverket and Migrationsverket.
+**Regionen** (the region, formerly called landsting) runs healthcare — the **vårdcentral** (health center) and the hospital — and usually the **kollektivtrafik** (public transport) too. **Staten** (the state) handles what is the same everywhere in the country: pensions, unemployment insurance, the police, Skatteverket and Migrationsverket.
 
 ```example
-Vårdcentralen tillhör regionen, men skolan tillhör kommunen. — The health centre belongs to the region, but the school belongs to the municipality.
+Vårdcentralen tillhör regionen, men skolan tillhör kommunen. — The health center belongs to the region, but the school belongs to the municipality.
 Staten betalar ut pensionen. — The state pays out the pension.
 ```
 

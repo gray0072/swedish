@@ -107,6 +107,7 @@ export function buildVerbRows(sources: WordBankSource[], allVerbs: VocabItem[] =
     const vocab = {
       ...best.vocab,
       sv: lemma,
+      translations: { ...best.vocab.translations, ...best.vocab.lemmaGloss },
       forms: Object.keys(merged).length ? ({ ...merged, infinitive: merged.infinitive ?? lemma } as VocabItem['forms']) : best.vocab.forms,
     };
     rows.push({ vocab, head: lemma, lessonId: group[0].lessonId, lessonTitle: group[0].lessonTitle });

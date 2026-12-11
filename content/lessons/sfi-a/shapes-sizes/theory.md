@@ -1,4 +1,4 @@
-The shapes are easy to recognise: **en cirkel** (circle), **en kvadrat** (square),
+The shapes are easy to recognize: **en cirkel** (circle), **en kvadrat** (square),
 **en triangel** (triangle), **en rektangel** (rectangle). You will also need
 **en linje** (line) and **en punkt** (dot).
 

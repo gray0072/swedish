@@ -1,7 +1,7 @@
 Every Swedish noun has its own way of forming the plural — and you can't guess it in
 advance. Sometimes a new piece appears at the end, sometimes the word doesn't change at
 all. The goal right now isn't to work out the right ending yourself — that belongs to a
-separate, much more detailed course later on. The goal is simply to **recognise** that
+separate, much more detailed course later on. The goal is simply to **recognize** that
 you're looking at more than one thing.
 
 | one thing | several things |

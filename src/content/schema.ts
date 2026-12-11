@@ -163,6 +163,9 @@ export const vocabItemSchema = z.object({
   // ("half past eight = 8:30 (literally …)"). Optional: without it a quiz shows the translation with
   // its explanatory notes cut away (src/content/gloss.ts). Never repeat the item's own Swedish here.
   quizGloss: z.object({ ru: z.string(), en: z.string() }).partial().optional(),
+  // The translation of the verb's infinitive for the word bank, when the entry is taught as an
+  // imperative ("Upprepa!" = "Repeat!") and its own translation would head the dictionary row.
+  lemmaGloss: z.object({ ru: z.string(), en: z.string() }).partial().optional(),
 });
 export type VocabItem = z.infer<typeof vocabItemSchema>;
 

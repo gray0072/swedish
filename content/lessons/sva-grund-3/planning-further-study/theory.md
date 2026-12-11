@@ -6,10 +6,10 @@ further study — at upper-secondary level (**gymnasienivå**) or on the
 
 ```example
 För att söka till gymnasiet behöver man ha grundläggande behörighet. — To apply to upper-secondary school, you need general eligibility.
-Vissa program kräver också särskild behörighet i vissa ämnen. — Some programmes also require specific eligibility in certain subjects.
+Vissa program kräver också särskild behörighet i vissa ämnen. — Some programs also require specific eligibility in certain subjects.
 ```
 
-**Betygskrav** (grade requirements) depend on the specific programme or course.
+**Betygskrav** (grade requirements) depend on the specific program or course.
 
 ## Applying and admission
 
@@ -21,10 +21,10 @@ En sökande som saknar vissa betyg kan behöva komplettera dem. — An applicant
 ## Who helps with planning
 
 A **studievägledare** (study counsellor) helps you put together a **studieplan**
-(study plan) and choose the right **utbildningsprogram** (study programme).
+(study plan) and choose the right **utbildningsprogram** (study program).
 
 ```example
-Studievägledaren hjälper dig att välja rätt utbildningsprogram. — The study counsellor helps you choose the right study programme.
+Studievägledaren hjälper dig att välja rätt utbildningsprogram. — The study counsellor helps you choose the right study program.
 ```
 
 ## After SVA grund
@@ -38,5 +38,5 @@ Efter SVA grund kan man fortsätta med Svenska som andraspråk 1 på gymnasieniv
 ```
 
 Planning further study means finding out the **krav** (requirements) and
-**meritvärde** (admission score) for the programme you want ahead of time, rather than
+**meritvärde** (admission score) for the program you want ahead of time, rather than
 waiting until the last day.

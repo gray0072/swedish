@@ -1,4 +1,4 @@
-Small particles like **ju**, **nog**, **väl** and **faktiskt** add almost no dictionary meaning but colour the whole sentence — Swedish uses them constantly in speech.
+Small particles like **ju**, **nog**, **väl** and **faktiskt** add almost no dictionary meaning but color the whole sentence — Swedish uses them constantly in speech.
 
 **Ju** points at something the listener already knows or should agree with — like saying "you know" or "after all".
 

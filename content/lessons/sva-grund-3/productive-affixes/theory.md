@@ -1,5 +1,5 @@
 The previous lesson showed several separate word-formation patterns. Now let's
-systematise one particular but very useful case — forming nouns that mean "a person
+systematize one particular but very useful case — forming nouns that mean "a person
 who does X" (agent nouns). Here you can clearly see two different patterns,
 depending on what the word is formed from.
 
@@ -42,7 +42,7 @@ revolution → en revolutionär — a revolution → a revolutionary
 
 `-are` is an open, productive pattern: it applies to virtually any verb. `-när`/`-är`,
 by contrast, is a closed group: there aren't many such words, and you usually can't
-coin a new one on your own by this pattern — these nouns have to be memorised
+coin a new one on your own by this pattern — these nouns have to be memorized
 ready-made, the way loanwords in general are. The distinction between "a productive
 pattern" and "a closed list" is the key to how word formation actually works in
 Swedish.

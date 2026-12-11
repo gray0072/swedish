@@ -5,7 +5,7 @@ Efter SFI kurs D kan man börja på SVA grund. — After SFI kurs D you can star
 SVA grund har fyra delkurser, en efter en. — SVA grund has four sub-courses, one after another.
 ```
 
-Finishing a course can give you **behörighet** (eligibility) for the next step, whether that's upper-secondary school or a specific programme. To find the right path, you can book time with a **studie- och yrkesvägledare** (study and careers counsellor).
+Finishing a course can give you **behörighet** (eligibility) for the next step, whether that's upper-secondary school or a specific program. To find the right path, you can book time with a **studie- och yrkesvägledare** (study and careers counsellor).
 
 ```example
 Den här kursen ger behörighet till gymnasiet. — This course gives you eligibility for upper-secondary school.

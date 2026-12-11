@@ -12,11 +12,11 @@
     {
       "id": "sammanfatta",
       "sv": "sammanfatta",
-      "translations": { "ru": "суммировать, кратко излагать", "en": "to summarise" },
+      "translations": { "ru": "суммировать, кратко излагать", "en": "to summarize" },
       "pos": "verb",
       "verbGroup": 1,
       "forms": { "infinitive": "sammanfatta", "present": "sammanfattar", "past": "sammanfattade", "supine": "sammanfattat" },
-      "example": { "sv": "Kan du sammanfatta artikeln i tre meningar?", "ru": "Можешь изложить статью в трёх предложениях?", "en": "Can you summarise the article in three sentences?" }
+      "example": { "sv": "Kan du sammanfatta artikeln i tre meningar?", "ru": "Можешь изложить статью в трёх предложениях?", "en": "Can you summarize the article in three sentences?" }
     },
     {
       "id": "sammanfattning",
@@ -75,7 +75,7 @@
     {
       "id": "framhalla",
       "sv": "framhålla",
-      "translations": { "ru": "подчёркивать, выделять", "en": "to emphasise, to point out" },
+      "translations": { "ru": "подчёркивать, выделять", "en": "to emphasize, to point out" },
       "pos": "verb",
       "verbGroup": 4,
       "forms": { "infinitive": "framhålla", "present": "framhåller", "past": "framhöll", "supine": "framhållit" },
@@ -84,7 +84,7 @@
     {
       "id": "betona-referat",
       "sv": "betona",
-      "translations": { "ru": "подчёркивать, акцентировать", "en": "to stress, to emphasise" },
+      "translations": { "ru": "подчёркивать, акцентировать", "en": "to stress, to emphasize" },
       "pos": "verb",
       "verbGroup": 1,
       "forms": { "infinitive": "betona", "present": "betonar", "past": "betonade", "supine": "betonat" },

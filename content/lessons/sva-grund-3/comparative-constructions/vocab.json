@@ -3,11 +3,11 @@
     {
       "id": "ova",
       "sv": "öva",
-      "translations": { "ru": "тренироваться, упражняться", "en": "to practise" },
+      "translations": { "ru": "тренироваться, упражняться", "en": "to practice" },
       "pos": "verb",
       "verbGroup": 1,
       "forms": { "infinitive": "öva", "present": "övar", "past": "övade", "supine": "övat" },
-      "example": { "sv": "Hon övar svenska varje dag.", "ru": "Она тренируется в шведском каждый день.", "en": "She practises Swedish every day." }
+      "example": { "sv": "Hon övar svenska varje dag.", "ru": "Она тренируется в шведском каждый день.", "en": "She practices Swedish every day." }
     },
     {
       "id": "trana",
@@ -78,7 +78,7 @@
       "translations": { "ru": "чем (в конструкции ju … desto)", "en": "the (in the ju … desto construction)" },
       "pos": "conjunction",
       "note": { "ru": "Вводит первую половину, без инверсии подлежащего и глагола.", "en": "Introduces the first half, no subject-verb inversion." },
-      "example": { "sv": "Ju mer du övar, desto bättre blir du.", "ru": "Чем больше ты тренируешься, тем лучше ты становишься.", "en": "The more you practise, the better you become." }
+      "example": { "sv": "Ju mer du övar, desto bättre blir du.", "ru": "Чем больше ты тренируешься, тем лучше ты становишься.", "en": "The more you practice, the better you become." }
     },
     {
       "id": "desto",
@@ -87,7 +87,7 @@
       "quizGloss": { "ru": "тем (чем больше … тем лучше)", "en": "the (as in the more … the better)" },
       "pos": "adv",
       "note": { "ru": "Вводит вторую половину как главное предложение с V2-инверсией.", "en": "Introduces the second half as a main clause with V2 inversion." },
-      "example": { "sv": "Ju mer du övar, desto bättre blir du.", "ru": "Чем больше ты тренируешься, тем лучше ты становишься.", "en": "The more you practise, the better you become." }
+      "example": { "sv": "Ju mer du övar, desto bättre blir du.", "ru": "Чем больше ты тренируешься, тем лучше ты становишься.", "en": "The more you practice, the better you become." }
     },
     {
       "id": "lika",

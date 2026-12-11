@@ -1,4 +1,4 @@
-Swedish healthcare is organised in steps. The first step is almost always **din
+Swedish healthcare is organized in steps. The first step is almost always **din
 vårdcentral** (your primary health center, tied to where you live), not the hospital
 directly. If you're not sure where to turn, or just need advice, you call or message
 **1177 Vårdguiden**: a state-run health information and advice service, available

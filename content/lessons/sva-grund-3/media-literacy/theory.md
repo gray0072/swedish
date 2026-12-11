@@ -29,5 +29,5 @@ Nyhetsvinklingen skiljde sig mellan olika tidningar. — The slant of the news s
 ```
 
 Professional media and independent organisations regularly carry out **faktagranskning**
-(fact-checking), partly to recognise **desinformation** (disinformation) — deliberately
+(fact-checking), partly to recognize **desinformation** (disinformation) — deliberately
 false information spread with a particular purpose.

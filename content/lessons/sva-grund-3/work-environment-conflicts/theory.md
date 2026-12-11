@@ -15,7 +15,7 @@ offensive treatment, which the employer is obliged to investigate.
 
 ```example
 En konflikt uppstod mellan två avdelningar. — A conflict arose between two departments.
-Kränkande särbehandling ska utredas av arbetsgivaren. — Victimisation at work must be investigated by the employer.
+Kränkande särbehandling ska utredas av arbetsgivaren. — Victimization at work must be investigated by the employer.
 ```
 
 **Medling** (mediation) is often used to resolve disputes — a neutral third party helps

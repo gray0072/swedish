@@ -27,7 +27,7 @@ Har du nåt att säga? — Do you have anything to say? (colloquial nåt = någo
 ## Modal particles
 
 Words like **ju** ("you know, after all"), **nog** ("probably, I'd guess"), and
-**väl** ("I suppose, right?") soften or colour a statement in speech, adding a shade
+**väl** ("I suppose, right?") soften or color a statement in speech, adding a shade
 of certainty, doubt, or obviousness. You'll barely see them in formal writing — there,
 a thought is stated directly, without such particles.
 

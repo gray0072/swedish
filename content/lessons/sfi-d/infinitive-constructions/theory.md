@@ -9,7 +9,7 @@ Han lärde sig svenska genom att läsa mycket. — He learned Swedish by reading
 All three are followed directly by the infinitive — no extra subject, since the subject is the same as in the main clause.
 
 ```example
-Hon lyckades genom att öva varje dag. — She succeeded by practising every day.
+Hon lyckades genom att öva varje dag. — She succeeded by practicing every day.
 Han gick förbi utan att märka det. — He walked past without noticing it.
 ```
 

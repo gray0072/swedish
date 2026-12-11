@@ -3,11 +3,11 @@
     {
       "id": "topikalisering",
       "sv": "topikalisering",
-      "translations": { "ru": "топикализация", "en": "topicalisation" },
+      "translations": { "ru": "топикализация", "en": "topicalization" },
       "pos": "noun",
       "gender": "en",
       "forms": { "indefSg": "en topikalisering", "defSg": "topikaliseringen", "indefPl": "topikaliseringar", "defPl": "topikaliseringarna" },
-      "example": { "sv": "Topikalisering innebär att man flyttar ett annat ord än subjektet till fundamentet.", "ru": "Топикализация означает, что на первое место в предложении ставят не подлежащее, а другое слово.", "en": "Topicalisation means moving a word other than the subject into the fundament (first position)." }
+      "example": { "sv": "Topikalisering innebär att man flyttar ett annat ord än subjektet till fundamentet.", "ru": "Топикализация означает, что на первое место в предложении ставят не подлежащее, а другое слово.", "en": "Topicalization means moving a word other than the subject into the fundament (first position)." }
     },
     {
       "id": "fundament",
@@ -30,11 +30,11 @@
     {
       "id": "betona",
       "sv": "betona",
-      "translations": { "ru": "подчёркивать, выделять", "en": "to emphasise, stress" },
+      "translations": { "ru": "подчёркивать, выделять", "en": "to emphasize, stress" },
       "pos": "verb",
       "verbGroup": 1,
       "forms": { "infinitive": "betona", "present": "betonar", "past": "betonade", "supine": "betonat" },
-      "example": { "sv": "Genom att flytta ordet till första plats kan man betona det extra mycket.", "ru": "Переместив слово на первое место, можно особенно сильно его подчеркнуть.", "en": "By moving the word to first position, you can emphasise it especially strongly." }
+      "example": { "sv": "Genom att flytta ordet till första plats kan man betona det extra mycket.", "ru": "Переместив слово на первое место, можно особенно сильно его подчеркнуть.", "en": "By moving the word to first position, you can emphasize it especially strongly." }
     },
     {
       "id": "kontrast",
@@ -52,7 +52,7 @@
       "pos": "noun",
       "gender": "ett",
       "forms": { "indefSg": "ett objekt", "defSg": "objektet", "indefPl": "objekt", "defPl": "objekten" },
-      "example": { "sv": "I den topikaliserade meningen står objektet först: \"Den filmen har jag sett.\"", "ru": "В топикализированном предложении дополнение стоит на первом месте: «Den filmen har jag sett».", "en": "In the topicalised sentence, the object comes first: \"That film I have seen.\"" }
+      "example": { "sv": "I den topikaliserade meningen står objektet först: \"Den filmen har jag sett.\"", "ru": "В топикализированном предложении дополнение стоит на первом месте: «Den filmen har jag sett».", "en": "In the topicalized sentence, the object comes first: \"That film I have seen.\"" }
     },
     {
       "id": "adverbial",
@@ -61,7 +61,7 @@
       "pos": "noun",
       "gender": "ett",
       "forms": { "indefSg": "ett adverbial", "defSg": "adverbialet", "indefPl": "adverbial", "defPl": "adverbialen" },
-      "example": { "sv": "Ett adverbial kan flyttas till fundamentet för att betona tid eller plats, till exempel \"Igår regnade det hela dagen.\"", "ru": "Обстоятельство можно переместить в фундамент, чтобы подчеркнуть время или место, например: «Igår regnade det hela dagen».", "en": "An adverbial can be moved into the fundament to emphasise time or place, for example \"Yesterday it rained all day.\"" }
+      "example": { "sv": "Ett adverbial kan flyttas till fundamentet för att betona tid eller plats, till exempel \"Igår regnade det hela dagen.\"", "ru": "Обстоятельство можно переместить в фундамент, чтобы подчеркнуть время или место, например: «Igår regnade det hela dagen».", "en": "An adverbial can be moved into the fundament to emphasize time or place, for example \"Yesterday it rained all day.\"" }
     },
     {
       "id": "se-verb",

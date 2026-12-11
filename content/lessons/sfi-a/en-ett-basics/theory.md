@@ -3,7 +3,7 @@ Every Swedish noun comes with a little companion word in front of it — **en** 
 **en bil**. Learn both parts together, as one pair, right from the start.
 
 There is no rule that tells you in advance which noun gets which word — it is simply
-memorised along with the word itself, like a person's eye colour. The good news: most
+memorized along with the word itself, like a person's eye color. The good news: most
 nouns are en-words, ett-words show up less often.
 
 | en-words | ett-words |

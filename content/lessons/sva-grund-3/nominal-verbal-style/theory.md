@@ -1,4 +1,4 @@
-The previous level gave you a tool — nominalisation (`genomförande`, `granskning`,
+The previous level gave you a tool — nominalization (`genomförande`, `granskning`,
 `utbetalning`). Now what matters more is not "how to form it" but "when it's actually
 appropriate to use."
 
@@ -39,7 +39,7 @@ heavily: the subject disappears and the action "freezes" into a noun.
 
 The modern Swedish **klarspråk** ("plain language") movement — guidance from the
 Language Council and government agencies — actively advises officials to replace
-nominalisations with verbs, writing `vi genomförde` instead of `genomförandet
+nominalizations with verbs, writing `vi genomförde` instead of `genomförandet
 skedde`, even in official documents: it makes the text easier for ordinary readers to
 follow. This is a deliberate stylistic choice, not a strict grammar rule: nominal
 style isn't "wrong", but it's increasingly seen as the weaker default.

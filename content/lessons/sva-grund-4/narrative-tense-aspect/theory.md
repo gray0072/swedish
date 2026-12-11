@@ -25,7 +25,7 @@ is purely stylistic and does not change the underlying fact.
 | Historical present | vividness, "as if before your eyes" | Det är 1863. Kungen reser till huvudstaden. |
 
 ```example
-Kungen reste till huvudstaden 1863 och möttes av jublande folkmassor. — The king travelled to the capital in 1863 and was met by cheering crowds. (neutral preterite)
+Kungen reste till huvudstaden 1863 och möttes av jublande folkmassor. — The king traveled to the capital in 1863 and was met by cheering crowds. (neutral preterite)
 Året är 1863. Kungen reser till huvudstaden och möts av jublande folkmassor. — It is 1863. The king travels to the capital and is met by cheering crowds. (more vivid, historical present)
 ```
 

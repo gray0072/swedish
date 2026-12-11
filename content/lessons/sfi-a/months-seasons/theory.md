@@ -1,4 +1,4 @@
-Swedish months are easy to recognise: they look almost the same as in English.
+Swedish months are easy to recognize: they look almost the same as in English.
 
 | winter | spring | summer | autumn |
 |---|---|---|---|

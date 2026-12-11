@@ -23,7 +23,7 @@ signing petitions.
 Alla medborgare har rätt att delta i beslut som rör kommunen. — All citizens have the right to take part in decisions affecting the municipality.
 ```
 
-Volunteering often starts small: helping a neighbour, organising a neighbourhood
+Volunteering often starts small: helping a neighbor, organising a neighborhood
 event, joining a local association (**en lokal förening**). A small personal
 contribution is also part of civic life, not just formal volunteering at a big
 organisation.

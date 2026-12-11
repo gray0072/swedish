@@ -10,7 +10,7 @@ Texten tar upp frågan om vattenbrist. — The text raises the question of water
 
 To convey the author's position, use the verbs **mena** ("to mean, to hold the view"),
 **hävda** ("to claim, to assert"), **påstå** ("to claim, to allege") and **framhålla**
-("to emphasise, to point out"). These are followed by an **att-sats** (a subordinate
+("to emphasize, to point out"). These are followed by an **att-sats** (a subordinate
 clause with "att"), where the familiar BIFF rule applies.
 
 ```example

@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { Check } from 'lucide-react';
 import { useT } from '@/i18n';
@@ -63,20 +63,6 @@ export default function CityPage() {
 
   const selectedEra = eras.find((e) => e.id === selectedEraId) ?? eras[0];
 
-  // The era strip scrolls sideways; keep the selected era in view — on arrival (the era the
-  // page opened on is often far to the right) and whenever the selection changes. Scrolls the
-  // strip itself rather than `scrollIntoView`, which would also move the page vertically.
-  const stripRef = useRef<HTMLDivElement>(null);
-  const selectedTabRef = useRef<HTMLButtonElement>(null);
-  const firstScroll = useRef(true);
-  useEffect(() => {
-    const strip = stripRef.current;
-    const tab = selectedTabRef.current;
-    if (!strip || !tab) return;
-    const left = tab.offsetLeft - strip.offsetLeft - (strip.clientWidth - tab.offsetWidth) / 2;
-    strip.scrollTo({ left: Math.max(0, left), behavior: firstScroll.current ? 'auto' : 'smooth' });
-    firstScroll.current = false;
-  }, [selectedEra?.id]);
   const unlocked = wallet.xp >= (selectedEra?.unlockXp ?? 0);
   const unlockProgress = eraUnlockProgress(wallet.xp, selectedEra?.unlockXp ?? 0);
   const buildings = selectedEra ? getBuildingsForEra(selectedEra.id) : [];
@@ -89,7 +75,10 @@ export default function CityPage() {
 
       <WalletBar />
 
-      <div ref={stripRef} className="flex gap-2 overflow-x-auto pb-1">
+      {/* The eras wrap onto rows rather than scroll sideways: SPEC §10 leaves the word table as the
+          only horizontally scrolling element, and on a phone a clipped strip looks like a page
+          that is wider than the screen. */}
+      <div className="flex flex-wrap gap-2">
         {eras.map((era) => {
           const isUnlocked = wallet.xp >= era.unlockXp;
           const complete =
@@ -98,11 +87,10 @@ export default function CityPage() {
           return (
             <button
               key={era.id}
-              ref={isSelected ? selectedTabRef : undefined}
               onClick={() => setSelectedEraId(era.id)}
               title={complete ? t('city.eraComplete') : undefined}
               className={
-                'inline-flex shrink-0 items-center gap-1 rounded-full border px-3 py-1.5 text-sm font-semibold transition-colors ' +
+                'inline-flex items-center gap-1 rounded-full border px-3 py-1.5 text-sm font-semibold transition-colors ' +
                 (isSelected
                   ? 'border-falu bg-falu text-birch'
                   : isUnlocked

@@ -1,4 +1,4 @@
-**Nominalisation** turns a verb or adjective into a noun. It's a key device of written
+**Nominalization** turns a verb or adjective into a noun. It's a key device of written
 style: instead of "man undersökte problemet" ("they investigated the problem"), you
 write "en undersökning av problemet" ("an investigation of the problem"). Swedish has
 several suffixes for this.
@@ -19,7 +19,7 @@ about an ongoing process or phenomenon in general:
 
 ```example
 använda → användande — to use → the using, usage (the fact of using something)
-agera → agerande — to act → behaviour, conduct
+agera → agerande — to act → behavior, conduct
 ```
 
 ## -het — from adjectives, an abstract quality
@@ -37,7 +37,7 @@ uppleva → en upplevelse — to experience → an experience
 ```
 
 There's no single rule for which suffix a given verb takes — it has to be learned word
-by word. But nominalisation is what lets you build compact, formal sentences — the
+by word. But nominalization is what lets you build compact, formal sentences — the
 core tool of written and official style at this level.
 
 ```example

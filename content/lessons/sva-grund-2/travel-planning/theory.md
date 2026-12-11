@@ -11,7 +11,7 @@ Researrangören erbjuder paketresor till Grekland. — The tour operator offers 
 ```
 
 The place you're going to is called **resmål** (destination). If a booking needs to be
-cancelled, that's an **avbokning** — usually free only up to a certain deadline. Before
+canceled, that's an **avbokning** — usually free only up to a certain deadline. Before
 a longer trip it's sensible to take out **en reseförsäkring** — travel insurance in
 case of illness or lost luggage.
 
@@ -30,7 +30,7 @@ Det är billigare att hyra bil i förväg. — It's cheaper to rent a car in adv
 ```
 
 On departure day, two words matter: **avresa** (departure) and **incheckning**
-(check-in), which usually opens a couple of hours before the flight. When travelling
+(check-in), which usually opens a couple of hours before the flight. When traveling
 **utomlands** (abroad) there may be a **gränskontroll** — border/passport control — at
 the border, so don't forget your **pass** (passport).
 

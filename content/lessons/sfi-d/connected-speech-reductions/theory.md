@@ -16,4 +16,4 @@ Ja å du kan gå tillsammans, å sen äter vi. — You and I can go together, an
 Är det nån hemma? – Va sa du? — Is anyone home? – What did you say?
 ```
 
-None of these reduced forms belong in formal writing — **skriftspråket** (the written language) keeps the full forms — but recognising them is essential for understanding real, everyday speech.
+None of these reduced forms belong in formal writing — **skriftspråket** (the written language) keeps the full forms — but recognizing them is essential for understanding real, everyday speech.

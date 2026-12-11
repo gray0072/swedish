@@ -1,4 +1,4 @@
-After **grundläggande vuxenutbildning** (basic adult education) — that is, after SFI and every SVA grund delkurs — the path opens to **gymnasienivå** (upper-secondary level). The key subject here is **Svenska som andraspråk 1**: it is one of the **gymnasiegemensamma ämnen** (subjects common to every programme) and is worth 100 points.
+After **grundläggande vuxenutbildning** (basic adult education) — that is, after SFI and every SVA grund delkurs — the path opens to **gymnasienivå** (upper-secondary level). The key subject here is **Svenska som andraspråk 1**: it is one of the **gymnasiegemensamma ämnen** (subjects common to every program) and is worth 100 points.
 
 Every course has a **kursplan** (syllabus) describing its aims and content, plus **kunskapskrav** (knowledge requirements) for each grade. These used to be called **betygskriterier**, and the word is still common in everyday speech.
 
@@ -14,7 +14,7 @@ Betygsskalan på gymnasienivå går från A till F. — The grading scale at upp
 Slutbetyget ger dig behörighet till högskolan. — The final grade gives you eligibility for university.
 ```
 
-Adults usually study at upper-secondary level through **komvux** (municipal adult education) rather than a regular **gymnasieskola**. There you can choose a **yrkesprogram** (vocational programme) or a **högskoleförberedande program** (higher-education preparatory programme). If you are unsure which courses you need, ask your **studievägledare** (study and career counsellor).
+Adults usually study at upper-secondary level through **komvux** (municipal adult education) rather than a regular **gymnasieskola**. There you can choose a **yrkesprogram** (vocational program) or a **högskoleförberedande program** (higher-education preparatory program). If you are unsure which courses you need, ask your **studievägledare** (study and career counsellor).
 
 ```example
 Fråga din studievägledare vilka kurser du behöver för behörighet. — Ask your study and career counsellor which courses you need for eligibility.

@@ -31,10 +31,10 @@
     {
       "id": "krankande-sarbehandling",
       "sv": "kränkande särbehandling",
-      "translations": { "ru": "притеснение, унижающее обращение на рабочем месте", "en": "victimisation, offensive treatment at work" },
+      "translations": { "ru": "притеснение, унижающее обращение на рабочем месте", "en": "victimization, offensive treatment at work" },
       "pos": "phrase",
       "note": { "ru": "Юридический термин: действия, направленные против одного работника и причиняющие вред его здоровью.", "en": "A legal term for actions directed at one employee that harm their health." },
-      "example": { "sv": "Kränkande särbehandling ska utredas av arbetsgivaren.", "ru": "Работодатель обязан расследовать случаи унижающего обращения.", "en": "Victimisation at work must be investigated by the employer." }
+      "example": { "sv": "Kränkande särbehandling ska utredas av arbetsgivaren.", "ru": "Работодатель обязан расследовать случаи унижающего обращения.", "en": "Victimization at work must be investigated by the employer." }
     },
     {
       "id": "mobbning",
@@ -133,7 +133,7 @@
       "pos": "noun",
       "gender": "en",
       "forms": { "indefSg": "en samarbetssvårighet", "defSg": "samarbetssvårigheten", "indefPl": "samarbetssvårigheter", "defPl": "samarbetssvårigheterna" },
-      "example": { "sv": "Teamet fick samarbetssvårigheter efter omorganisationen.", "ru": "После реорганизации у команды возникли сложности во взаимодействии.", "en": "The team developed cooperation difficulties after the reorganisation." }
+      "example": { "sv": "Teamet fick samarbetssvårigheter efter omorganisationen.", "ru": "После реорганизации у команды возникли сложности во взаимодействии.", "en": "The team developed cooperation difficulties after the reorganization." }
     },
     {
       "id": "phrase-oppen-dialog",

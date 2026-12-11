@@ -23,7 +23,7 @@
       "translations": { "ru": "событие", "en": "event" },
       "pos": "noun",
       "gender": "en",
-      "example": { "sv": "Artikeln handlar om en händelse i centrum.", "ru": "Статья про событие в центре.", "en": "The article is about an event in the city centre." }
+      "example": { "sv": "Artikeln handlar om en händelse i centrum.", "ru": "Статья про событие в центре.", "en": "The article is about an event in the city center." }
     },
     {
       "id": "enligt",
@@ -57,11 +57,11 @@
     {
       "id": "sammanfatta",
       "sv": "sammanfatta",
-      "translations": { "ru": "резюмировать, кратко изложить", "en": "to summarise" },
+      "translations": { "ru": "резюмировать, кратко изложить", "en": "to summarize" },
       "pos": "verb",
       "verbGroup": 1,
       "forms": { "infinitive": "sammanfatta", "present": "sammanfattar", "past": "sammanfattade", "supine": "sammanfattat" },
-      "example": { "sv": "Kan du sammanfatta artikeln?", "ru": "Можешь кратко изложить статью?", "en": "Can you summarise the article?" }
+      "example": { "sv": "Kan du sammanfatta artikeln?", "ru": "Можешь кратко изложить статью?", "en": "Can you summarize the article?" }
     },
     {
       "id": "myndighet-word",

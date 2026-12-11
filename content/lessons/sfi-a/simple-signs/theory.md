@@ -1,5 +1,5 @@
 Signs in Sweden are almost always written in CAPITAL LETTERS and without articles —
-one or two words. You do not need to pronounce them; you need to recognise them at
+one or two words. You do not need to pronounce them; you need to recognize them at
 a glance.
 
 ## Open or closed
@@ -56,6 +56,6 @@ RESERVERAT — reserved
 ```
 
 These twenty words are almost everything you need to move around a town, a shop or
-a health centre with confidence in your first week in Sweden. Learn them not one by
+a health center with confidence in your first week in Sweden. Learn them not one by
 one but in pairs of opposites: ÖPPET–STÄNGT, INGÅNG–UTGÅNG, DRA–TRYCK, DAMER–HERRAR.
 They stick far faster that way.

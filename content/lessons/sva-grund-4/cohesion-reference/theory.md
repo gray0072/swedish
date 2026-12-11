@@ -14,7 +14,7 @@ Han fick jobbet. Det gläder mig. — He got the job. That makes me glad.
 Here "det" doesn't mean "the job" (jobbet, an en-word, which would need "den") — it
 means the whole fact "he got the job" — hence the neuter form "det".
 
-## detta + a noun: a summarising label
+## detta + a noun: a summarizing label
 
 `Detta` (or `denna`/`dessa`) before a "label" noun (`beslut`, `utveckling`,
 `problem`) sums up the previous sentence in one word:
@@ -24,7 +24,7 @@ Hon flyttade till Stockholm. Detta beslut kom som en överraskning för alla. �
 ```
 
 "Detta beslut" isn't a new decision — it's a name for what was already said: the
-move itself is retroactively labelled a "decision".
+move itself is retroactively labeled a "decision".
 
 ## vilket: referring back to the whole preceding clause
 

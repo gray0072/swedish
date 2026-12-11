@@ -9,7 +9,7 @@ Svenska, danska och norska tillhör de nordiska språken. — Swedish, Danish, a
 ```
 
 ```example
-Danska och norska kallas Sveriges grannspråk. — Danish and Norwegian are called Sweden's "neighbour languages".
+Danska och norska kallas Sveriges grannspråk. — Danish and Norwegian are called Sweden's "neighbor languages".
 ```
 
 `Grannspråk` is a school term: a closely related neighbouring-country
@@ -41,7 +41,7 @@ Svenska "by" betyder en liten ort på landet, men danska "by" betyder stad. — 
 
 ## Good to know
 
-1. `Grannspråksförståelse` (understanding neighbour languages) is part of
+1. `Grannspråksförståelse` (understanding neighbor languages) is part of
    the school curriculum in the Scandinavian countries.
 2. Listening comprehension is harder than reading — don't be surprised if
    spoken Danish sounds like a completely different language.

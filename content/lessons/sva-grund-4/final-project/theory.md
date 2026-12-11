@@ -1,7 +1,7 @@
 This is the very last lesson of the whole SVA grund course. The **slutprojekt** —
 final project — is an independent piece of writing on a topic of your own choosing,
 which you then defend orally in front of the class. Writing (the text) and speaking
-(the defence) come together here — something you've practised separately across all
+(the defense) come together here — something you've practiced separately across all
 four delkurs.
 
 ## Presenting your work
@@ -11,7 +11,7 @@ I mitt arbete har jag undersökt hur unga vuxna i Sverige ser på distansarbete.
 ```
 
 **undersöka** — to investigate; **i mitt arbete** — in my project. This is how an
-oral defence often opens: short, but specific.
+oral defense often opens: short, but specific.
 
 ## Explaining your choice of topic
 

@@ -1,7 +1,7 @@
-A **jobbannons** (job ad) usually lists **krav** (requirements) that are firm — like a driving licence — and things that are only **meriterande** (an advantage) — like advanced Swedish — plus a short list of **arbetsuppgifter** (job duties).
+A **jobbannons** (job ad) usually lists **krav** (requirements) that are firm — like a driving license — and things that are only **meriterande** (an advantage) — like advanced Swedish — plus a short list of **arbetsuppgifter** (job duties).
 
 ```example
-Ett krav är B-körkort, svenska på hög nivå är meriterande. — A driving licence is a requirement, advanced Swedish is an advantage.
+Ett krav är B-körkort, svenska på hög nivå är meriterande. — A driving license is a requirement, advanced Swedish is an advantage.
 Arbetsuppgifterna är kundservice och enklare administration. — The duties are customer service and simple admin work.
 ```
 

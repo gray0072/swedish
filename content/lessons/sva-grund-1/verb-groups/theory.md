@@ -20,7 +20,7 @@ infinitive (fara, komma, skriva — just like studera, arbeta). Two reliable clu
    *skrev*, not *skrivade*.
 
 The vowel change itself can't be derived from a rule — strong verbs simply have to be
-memorised, starting with the most frequent ones.
+memorized, starting with the most frequent ones.
 
 ```example
 Jag skriver ett brev. — I'm writing a letter.

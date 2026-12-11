@@ -41,4 +41,4 @@ Många lägger stor vikt vid att kunna arbeta hemifrån. — Many people attach 
 Unlike the vivid idioms of delkurs 3, this phraseology is a working tool of
 argumentative text: fixed, less image-rich phrases (`dra nytta av`, `sätta fingret
 på`, `ett steg i rätt riktning`, `ta hänsyn till`, `lägga vikt vid`) worth
-memorising and using as whole units.
+memorizing and using as whole units.

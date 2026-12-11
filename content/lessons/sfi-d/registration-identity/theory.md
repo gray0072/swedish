@@ -12,4 +12,4 @@ Gör en adressändring så fort du har flyttat. — File a change of address as 
 Anmäl flytt till Skatteverket inom en vecka. — Report your move to Skatteverket within a week.
 ```
 
-To **styrka sin identitet** (prove your identity) you show a **pass** (passport) or an **id-kort** (ID card) — useful even without a driving licence, for example when picking up a parcel. Other official facts about you include your **medborgarskap** (citizenship), your **uppehållstillstånd** (residence permit, if you are not an EU citizen) and your **civilstånd** (marital status).
+To **styrka sin identitet** (prove your identity) you show a **pass** (passport) or an **id-kort** (ID card) — useful even without a driving license, for example when picking up a parcel. Other official facts about you include your **medborgarskap** (citizenship), your **uppehållstillstånd** (residence permit, if you are not an EU citizen) and your **civilstånd** (marital status).

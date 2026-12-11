@@ -21,11 +21,11 @@ Ett parti måste ta sig över fyraprocentsspärren. — A party has to get past 
 After the election, **regeringsbildning** (government formation) begins: parties that
 have a majority, or that form an alliance, create a **koalition** (coalition) and a
 **regering** (government), while the remaining parties form the **opposition**, which
-monitors the government's work and criticises its decisions.
+monitors the government's work and criticizes its decisions.
 
 ```example
 Regeringen bildas efter valet. — The government is formed after the election.
-Oppositionen kritiserar regeringens förslag. — The opposition criticises the government's proposal.
+Oppositionen kritiserar regeringens förslag. — The opposition criticizes the government's proposal.
 ```
 
 Besides ordinary elections, Sweden occasionally holds a **folkomröstning**

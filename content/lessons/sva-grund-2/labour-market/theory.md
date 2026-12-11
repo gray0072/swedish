@@ -1,4 +1,4 @@
-The Swedish **arbetsmarknad** (labour market) is organised by sector — **bransch**:
+The Swedish **arbetsmarknad** (labor market) is organized by sector — **bransch**:
 IT-branschen, vårdbranschen, byggbranschen, and so on. Companies that need staff publish
 a **jobbannons** — a job ad listing the **lediga jobb** (vacancies) available and what
 they expect from a candidate.

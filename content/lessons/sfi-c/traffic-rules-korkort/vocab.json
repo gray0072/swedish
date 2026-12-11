@@ -3,11 +3,11 @@
     {
       "id": "korkort",
       "sv": "körkort",
-      "translations": { "ru": "водительские права", "en": "driving licence" },
+      "translations": { "ru": "водительские права", "en": "driving license" },
       "pos": "noun",
       "gender": "ett",
       "forms": { "indefSg": "ett körkort", "defSg": "körkortet", "indefPl": "körkort", "defPl": "körkorten" },
-      "example": { "sv": "Jag vill ta körkort nästa år.", "ru": "Я хочу получить водительские права в следующем году.", "en": "I want to get a driving licence next year." }
+      "example": { "sv": "Jag vill ta körkort nästa år.", "ru": "Я хочу получить водительские права в следующем году.", "en": "I want to get a driving license next year." }
     },
     {
       "id": "trafikregler",
@@ -76,7 +76,7 @@
       "pos": "noun",
       "gender": "ett",
       "forms": { "indefSg": "ett körkortstillstånd", "defSg": "körkortstillståndet", "indefPl": "körkortstillstånd", "defPl": "körkortstillstånden" },
-      "example": { "sv": "Man måste ha körkortstillstånd innan man övningskör.", "ru": "Нужно разрешение на обучение перед учебной ездой.", "en": "You need a learner's permit before practising to drive." }
+      "example": { "sv": "Man måste ha körkortstillstånd innan man övningskör.", "ru": "Нужно разрешение на обучение перед учебной ездой.", "en": "You need a learner's permit before practicing to drive." }
     },
     {
       "id": "korlarare",
@@ -144,11 +144,11 @@
     {
       "id": "ovningskora",
       "sv": "övningsköra",
-      "translations": { "ru": "учиться водить (тренировочная езда)", "en": "to practise driving" },
+      "translations": { "ru": "учиться водить (тренировочная езда)", "en": "to practice driving" },
       "pos": "verb",
       "verbGroup": 2,
       "forms": { "infinitive": "övningsköra", "present": "övningskör", "past": "övningskörde", "supine": "övningskört" },
-      "example": { "sv": "Vi övningskör på helgerna.", "ru": "Мы тренируемся водить по выходным.", "en": "We practise driving at weekends." }
+      "example": { "sv": "Vi övningskör på helgerna.", "ru": "Мы тренируемся водить по выходным.", "en": "We practice driving at weekends." }
     },
     {
       "id": "trafikolycka",

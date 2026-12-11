@@ -14,7 +14,7 @@ Huvudpersonen heter Elin och hon är arton år. — The main character is called
 ```
 
 Besides the huvudperson (main character), a text usually has bikaraktärer —
-secondary characters who affect the story without being at its centre.
+secondary characters who affect the story without being at its center.
 
 ## Konflikt and vändpunkt
 

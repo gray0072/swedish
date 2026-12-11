@@ -7,7 +7,7 @@ Ursäkta, var är toaletten? — Excuse me, where is the toilet?
 Hur kommer jag till torget? — How do I get to the square?
 ```
 
-The hard part is recognising the answer by ear. There are really only three:
+The hard part is recognizing the answer by ear. There are really only three:
 
 | answer | meaning |
 |---|---|

@@ -1,6 +1,6 @@
 In "climate-sustainability" we covered the basics: why the climate is
 changing and what one can do personally. Now: how to discuss climate
-POLICY — decisions at the level of society, not just personal behaviour.
+POLICY — decisions at the level of society, not just personal behavior.
 
 ## Climate policy
 
@@ -15,7 +15,7 @@ Koldioxidskatt är ett styrmedel som ska minska utsläppen. — A carbon tax is 
 ```
 
 `Styrmedel` is the general word for the tools a state uses to steer
-society's behaviour: taxes, subsidies, laws.
+society's behavior: taxes, subsidies, laws.
 
 ## Reducing emissions
 

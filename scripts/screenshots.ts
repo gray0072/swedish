@@ -108,7 +108,7 @@ async function settle(page: Page) {
 async function main() {
   mkdirSync(outDir, { recursive: true });
   const server = await startServer();
-  const browser = await chromium.launch({ channel: 'chrome' });
+  const browser = await chromium.launch({ channel: 'chrome', args: ['--mute-audio'] });
 
   try {
     const page = await browser.newPage({ viewport: VIEWPORT, deviceScaleFactor: 1 });
@@ -151,14 +151,35 @@ async function main() {
       console.log('wrote city.png');
 
       // The topics list, shown with no lesson progress — its own page so it can have its own
-      // height. (`quiz.png`, the third README shot, still has to be taken by hand: it needs a
-      // quiz run in a particular state rather than a route and a save.)
+      // height.
       const tracks = await browser.newPage({ viewport: { width: 1200, height: 820 }, deviceScaleFactor: 1 });
       await tracks.goto(`${BASE}/#/tracks`, { waitUntil: 'networkidle' });
       await tracks.waitForTimeout(400);
       await tracks.screenshot({ path: join(outDir, 'tracks.png') });
       await tracks.close();
       console.log('wrote tracks.png');
+
+      // The quiz shot: a fresh run of a real lesson, redone in a clean browser context until the
+      // first question is a written multiple-choice one (numbered options, no listening), which is the
+      // clearest thing to show. (A run is saved and resumed on reload, so a retry needs a context of its own.) Speech
+      // is stubbed so a listening question cannot make a sound while the script runs.
+      let shot = false;
+      for (let attempt = 0; attempt < 20 && !shot; attempt++) {
+        const quiz = await browser.newPage({ viewport: { width: 1200, height: 560 }, deviceScaleFactor: 1 });
+        await quiz.addInitScript(() => {
+          window.speechSynthesis.speak = () => {};
+        });
+        await quiz.goto(`${BASE}/#/lesson/sfi-a/greetings/quiz`, { waitUntil: 'networkidle' });
+        await quiz.waitForSelector('[role="progressbar"]');
+        const text = await quiz.locator('main').innerText();
+        if (/\n1\n.+\n2\n/s.test(text) && !text.includes('Listen')) {
+          await quiz.screenshot({ path: join(outDir, 'quiz.png') });
+          shot = true;
+        }
+        await quiz.close();
+      }
+      if (!shot) throw new Error('screenshots: no multiple-choice question in 20 quiz runs');
+      console.log('wrote quiz.png');
     }
   } finally {
     await browser.close();

@@ -48,11 +48,11 @@
     {
       "id": "plagiera",
       "sv": "plagiera",
-      "translations": { "ru": "заниматься плагиатом, красть чужой текст", "en": "to plagiarise" },
+      "translations": { "ru": "заниматься плагиатом, красть чужой текст", "en": "to plagiarize" },
       "pos": "verb",
       "verbGroup": 1,
       "forms": { "infinitive": "plagiera", "present": "plagierar", "past": "plagierade", "supine": "plagierat" },
-      "example": { "sv": "Du får inte plagiera andras texter.", "ru": "Нельзя заниматься плагиатом чужих текстов.", "en": "You must not plagiarise other people's texts." }
+      "example": { "sv": "Du får inte plagiera andras texter.", "ru": "Нельзя заниматься плагиатом чужих текстов.", "en": "You must not plagiarize other people's texts." }
     },
     {
       "id": "kalla-referat",
@@ -120,11 +120,11 @@
     {
       "id": "referatteknik",
       "sv": "referatteknik",
-      "translations": { "ru": "техника пересказа (реферирования)", "en": "referat technique, summarising technique" },
+      "translations": { "ru": "техника пересказа (реферирования)", "en": "referat technique, summarizing technique" },
       "pos": "noun",
       "gender": "en",
       "forms": { "indefSg": "en referatteknik", "defSg": "referattekniken", "indefPl": "referattekniker", "defPl": "referatteknikerna" },
-      "example": { "sv": "I kursen övar vi på referatteknik och källhänvisning.", "ru": "На курсе мы практикуем технику реферирования и оформление ссылок на источники.", "en": "In the course we practise referat technique and source referencing." }
+      "example": { "sv": "I kursen övar vi på referatteknik och källhänvisning.", "ru": "На курсе мы практикуем технику реферирования и оформление ссылок на источники.", "en": "In the course we practice referat technique and source referencing." }
     },
     {
       "id": "hot-noun",

@@ -4,9 +4,9 @@ prose.
 
 ## Heading hierarchy (rubriker)
 
-In a formal document, headings are organised in levels, from general to specific.
+In a formal document, headings are organized in levels, from general to specific.
 Swedish typographic convention: a heading has no full stop at the end, and only
-its first word is capitalised (unless it's a proper noun):
+its first word is capitalized (unless it's a proper noun):
 
 ```example
 1. Inledning — Introduction

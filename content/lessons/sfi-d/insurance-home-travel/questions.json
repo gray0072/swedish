@@ -28,7 +28,7 @@
         { "ru": "Anmäla en skada (заявить о страховом случае)", "en": "Anmäla en skada (report a claim)" },
         { "ru": "Deklarera hos Skatteverket (подать налоговую декларацию)", "en": "Deklarera hos Skatteverket (file a tax return)" },
         { "ru": "Ansöka om bostadsbidrag (подать заявление на жилищное пособие)", "en": "Ansöka om bostadsbidrag (apply for a housing allowance)" },
-        { "ru": "Boka tid hos vårdcentralen (записаться в поликлинику)", "en": "Boka tid hos vårdcentralen (book a health centre appointment)" }
+        { "ru": "Boka tid hos vårdcentralen (записаться в поликлинику)", "en": "Boka tid hos vårdcentralen (book a health center appointment)" }
       ],
       "answer": 0
     },
@@ -58,7 +58,7 @@
       "difficulty": 1,
       "prompt": { "ru": "Reseförsäkring действует только дома в Швеции.", "en": "Travel insurance only applies at home in Sweden." },
       "answer": false,
-      "explanation": { "ru": "Reseförsäkring действует за границей, во время поездок.", "en": "Travel insurance is valid abroad, while travelling." }
+      "explanation": { "ru": "Reseförsäkring действует за границей, во время поездок.", "en": "Travel insurance is valid abroad, while traveling." }
     },
     {
       "id": "tf-2",

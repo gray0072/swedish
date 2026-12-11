@@ -18,4 +18,4 @@ Hon sa att hon kommer. — She said she's coming. (everyday)
 Statsministern sade att läget var stabilt. — The Prime Minister said the situation was stable. (formal)
 ```
 
-The pattern across all three pairs: pick the shorter, everyday form (*dom* in speech only, *ska*, *sa*) for ordinary writing and talk, and recognise the older form for reading official or formal texts.
+The pattern across all three pairs: pick the shorter, everyday form (*dom* in speech only, *ska*, *sa*) for ordinary writing and talk, and recognize the older form for reading official or formal texts.

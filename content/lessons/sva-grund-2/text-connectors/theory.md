@@ -32,7 +32,7 @@ Hon missade bussen. Därför kom hon sent. — She missed the bus. That's why sh
 opinion has already been stated:
 
 ```example
-Lägenheten är billig. Å andra sidan ligger den långt från centrum. — The apartment is cheap. On the other hand, it's far from the centre.
+Lägenheten är billig. Å andra sidan ligger den långt från centrum. — The apartment is cheap. On the other hand, it's far from the center.
 ```
 
 Text structure builds on the same principle as splitting into paragraphs: **one idea,

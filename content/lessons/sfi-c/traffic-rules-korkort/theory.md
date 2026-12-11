@@ -1,20 +1,20 @@
-Getting a Swedish **körkort** (driving licence) follows a clear path, and it
+Getting a Swedish **körkort** (driving license) follows a clear path, and it
 comes with its own vocabulary.
 
 ```example
-Jag vill ta körkort nästa år. — I want to get a driving licence next year.
+Jag vill ta körkort nästa år. — I want to get a driving license next year.
 ```
 
 First comes a **körkortstillstånd** (learner's permit), which lets you start
-**övningsköra** (practising driving) — often with family, or with a
+**övningsköra** (practicing driving) — often with family, or with a
 professional **körlärare** at a **trafikskola** (driving school).
 
 ```example
-Man måste ha körkortstillstånd innan man övningskör. — You need a learner's permit before practising to drive.
+Man måste ha körkortstillstånd innan man övningskör. — You need a learner's permit before practicing to drive.
 Min körlärare är väldigt tålmodig. — My driving instructor is very patient.
 ```
 
-Two exams stand between you and the licence: the **teoriprov** (written
+Two exams stand between you and the license: the **teoriprov** (written
 theory test) and the **uppkörning** (practical driving test).
 
 ```example

@@ -20,4 +20,4 @@ Berätta om en konflikt du haft på jobbet och hur du löste den. — Tell me ab
 Hur hanterar du stress och press? — How do you handle stress and pressure?
 ```
 
-The main rule for every difficult question is to answer honestly and specifically, without unnecessarily criticising former colleagues or employers.
+The main rule for every difficult question is to answer honestly and specifically, without unnecessarily criticizing former colleagues or employers.

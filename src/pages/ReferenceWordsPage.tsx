@@ -8,6 +8,7 @@ import { resolveLocalized, type StudyLanguage } from '@/content/schema';
 import { getWordBank, type WordBankRow, type WordBankSectionKey } from '@/content/registry';
 import AudioButton from '@/components/lesson/AudioButton';
 import SwedishText from '@/components/lesson/SwedishText';
+import { listenSwedish, speakableSwedish } from '@/lib/tts';
 
 const SECTIONS: WordBankSectionKey[] = ['verbs', 'nouns', 'adjectives', 'other'];
 
@@ -79,6 +80,27 @@ function ScrollFade({ children }: { children: ReactNode }) {
         />
       )}
     </div>
+  );
+}
+
+/**
+ * A Swedish form in a paradigm cell: pressing it speaks it, the way the play button beside an
+ * example phrase does. An absent form is a dash and stays silent.
+ */
+function Spoken({ text, className = '' }: { text: string | undefined; className?: string }) {
+  const t = useT();
+  if (!text) return <Dash />;
+  const label = t('audio.listen', { text: speakableSwedish(text) });
+  return (
+    <button
+      type="button"
+      onClick={() => listenSwedish(text)}
+      aria-label={label}
+      title={label}
+      className={`-mx-1 rounded px-1 py-0.5 text-left hover:bg-granite/10 hover:text-falu dark:hover:bg-white/10 dark:hover:text-gold ${className}`}
+    >
+      <SwedishText text={text} />
+    </button>
   );
 }
 
@@ -202,10 +224,10 @@ function Row({
         <Cell sticky>
           <SvHead row={row} />
         </Cell>
-        <Cell lang="sv">{forms?.present ?? <Dash />}</Cell>
-        <Cell lang="sv">{forms?.past ?? <Dash />}</Cell>
-        <Cell lang="sv">{forms?.supine ?? <Dash />}</Cell>
-        <Cell lang="sv">{forms?.imperative ?? <Dash />}</Cell>
+        <Cell lang="sv"><Spoken text={forms?.present} /></Cell>
+        <Cell lang="sv"><Spoken text={forms?.past} /></Cell>
+        <Cell lang="sv"><Spoken text={forms?.supine} /></Cell>
+        <Cell lang="sv"><Spoken text={forms?.imperative} /></Cell>
         <Cell>{row.vocab.verbGroup ?? <Dash />}</Cell>
         <Cell>{translation}</Cell>
         <Cell>
@@ -222,9 +244,9 @@ function Row({
         <Cell sticky>
           <SvHead row={row} />
         </Cell>
-        <Cell lang="sv">{forms?.defSg ?? <Dash />}</Cell>
-        <Cell lang="sv">{forms?.indefPl ?? <Dash />}</Cell>
-        <Cell lang="sv">{forms?.defPl ?? <Dash />}</Cell>
+        <Cell lang="sv"><Spoken text={forms?.defSg} /></Cell>
+        <Cell lang="sv"><Spoken text={forms?.indefPl} /></Cell>
+        <Cell lang="sv"><Spoken text={forms?.defPl} /></Cell>
         <Cell>{translation}</Cell>
         <Cell>
           <LessonLink row={row} lang={lang} />
@@ -240,10 +262,10 @@ function Row({
         <Cell sticky>
           <SvHead row={row} />
         </Cell>
-        <Cell lang="sv">{forms?.neuter ?? <Dash />}</Cell>
-        <Cell lang="sv">{forms?.plural ?? <Dash />}</Cell>
-        <Cell lang="sv">{forms?.comparative ?? <Dash />}</Cell>
-        <Cell lang="sv">{forms?.superlative ?? <Dash />}</Cell>
+        <Cell lang="sv"><Spoken text={forms?.neuter} /></Cell>
+        <Cell lang="sv"><Spoken text={forms?.plural} /></Cell>
+        <Cell lang="sv"><Spoken text={forms?.comparative} /></Cell>
+        <Cell lang="sv"><Spoken text={forms?.superlative} /></Cell>
         <Cell>{translation}</Cell>
         <Cell>
           <LessonLink row={row} lang={lang} />
@@ -259,7 +281,7 @@ function Row({
       </Cell>
       <Cell>{t(`reference.words.posLabel.${row.vocab.pos}` as never)}</Cell>
       <Cell>{translation}</Cell>
-      <Cell lang="sv" className="max-w-xs truncate">{row.vocab.example?.sv ?? <Dash />}</Cell>
+      <Cell lang="sv" className="max-w-xs truncate"><Spoken text={row.vocab.example?.sv} className="block max-w-full truncate" /></Cell>
       <Cell>
         <LessonLink row={row} lang={lang} />
       </Cell>

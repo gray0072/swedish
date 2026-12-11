@@ -25,7 +25,7 @@ requires a valid reason — for example unpaid rent or serious **störningar**
 tenancy and **vräkning** (eviction), though that is always a last resort.
 
 ```example
-Grannarna anmälde upprepade störningar. — The neighbours reported repeated disturbances.
+Grannarna anmälde upprepade störningar. — The neighbors reported repeated disturbances.
 En vräkning är alltid en sista utväg. — An eviction is always a last resort.
 ```
 

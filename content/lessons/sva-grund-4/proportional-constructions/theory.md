@@ -8,7 +8,7 @@ the `ju`-half behaves like a subordinate clause (no inversion), while the
 `desto`-half behaves like a main clause with V2 (subject after the verb):
 
 ```example
-Ju mer du övar, desto bättre blir du. — The more you practise, the better you get.
+Ju mer du övar, desto bättre blir du. — The more you practice, the better you get.
 Ju äldre man blir, desto klokare blir man (ofta). — The older you get, the wiser you (often) become.
 ```
 

@@ -23,7 +23,7 @@ always starts with **Jag kommer från...**
 | Iran | iransk | persiska |
 
 The most common mistake here is capital letters. **The country name is
-capitalised, but the nationality and the language are lower case.** English does
+capitalized, but the nationality and the language are lower case.** English does
 the opposite, so your hand wants to write *Svenska*. Don't.
 
 ```example

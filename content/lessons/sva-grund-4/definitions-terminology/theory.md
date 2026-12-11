@@ -45,5 +45,5 @@ En **term** som definieras bör markeras första gången den används. — A ter
 `X är...`, `X innebär att...`, `Med X menas/avses...` and `X kan definieras
 som...` are the standard frames for introducing a concept in Swedish; marking
 the term on first mention helps the reader track it. This closes the SVA grund
-programme — 200 grammar points end here, with the tool for naming precisely what
+program — 200 grammar points end here, with the tool for naming precisely what
 you are talking about.

@@ -15,7 +15,7 @@ Frankrikes huvudstad är Paris. — France's capital is Paris.
 A chain can go two levels deep without trouble — you just add -s once, at the very end of the whole possessive phrase.
 
 ```example
-Grannens hunds koppel gick sönder. — The neighbour's dog's lead broke.
+Grannens hunds koppel gick sönder. — The neighbor's dog's lead broke.
 Min chefs kontor ligger på andra våningen. — My boss's office is on the second floor.
 ```
 

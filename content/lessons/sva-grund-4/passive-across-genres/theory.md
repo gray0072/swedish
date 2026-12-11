@@ -12,7 +12,7 @@ performs the action (the agent, introduced with `av`).
 
 ```example
 Rapporten skrevs av forskare vid Lunds universitet och presenterades på en presskonferens igår. — The report was written by researchers at Lund University and presented at a press conference yesterday.
-Data samlas in, analyseras och sammanställs i en tabell. — Data is collected, analysed and compiled in a table.
+Data samlas in, analyseras och sammanställs i en tabell. — Data is collected, analyzed and compiled in a table.
 Jag läste rapporten igår kväll och blev riktigt orolig. — I read the report yesterday evening and got really worried.
 ```
 

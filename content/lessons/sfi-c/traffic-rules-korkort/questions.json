@@ -9,7 +9,7 @@
       "id": "mc-1",
       "type": "mc",
       "difficulty": 1,
-      "prompt": { "ru": "Как по-шведски «водительские права»?", "en": "How do you say \"driving licence\" in Swedish?" },
+      "prompt": { "ru": "Как по-шведски «водительские права»?", "en": "How do you say \"driving license\" in Swedish?" },
       "choices": ["körkort", "trafikskola", "teoriprov", "uppkörning"],
       "answer": 0
     },

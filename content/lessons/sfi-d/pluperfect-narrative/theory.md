@@ -2,7 +2,7 @@ When telling a story with several past events, Swedish uses **pluskvamperfekt** 
 
 ```example
 När jag kom till stationen hade tåget redan gått. — When I got to the station, the train had already left.
-Jag hade glömt nyckeln hemma, så jag fick ringa på hos grannen. — I had forgotten my key at home, so I had to ring the neighbour's bell.
+Jag hade glömt nyckeln hemma, så jag fick ringa på hos grannen. — I had forgotten my key at home, so I had to ring the neighbor's bell.
 ```
 
 The word **redan** (already) very often signals the pluperfect, and clauses with **innan** (before) or **när** (when) often set up exactly this two-step timeline: something had already happened by the time something else occurred.

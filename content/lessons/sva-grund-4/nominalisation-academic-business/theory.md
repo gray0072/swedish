@@ -1,4 +1,4 @@
-In delkurs 3 you saw nominalisation as a device (`genomförande`, `granskning`).
+In delkurs 3 you saw nominalization as a device (`genomförande`, `granskning`).
 Here's how a **whole paragraph** shifts from verbal to nominalised in two specific
 registers: academic and business/official.
 
@@ -34,10 +34,10 @@ official letter.
 
 ## Why it's written this way
 
-In both science and officialdom, nominalisation puts the focus on the **process
+In both science and officialdom, nominalization puts the focus on the **process
 and the result**, not a specific person — it reads as objective and impersonal,
 which is exactly what the genre calls for. But a paragraph made of nothing but
-nominalisations reads heavily: almost every noun drags along a genitive phrase
+nominalizations reads heavily: almost every noun drags along a genitive phrase
 ("av studien", "av ärendet", "mellan variablerna"). Good academic and business
-writing usually mixes both styles: nominalisation for the section's key terms, a
+writing usually mixes both styles: nominalization for the section's key terms, a
 verb wherever the action needs to be clear.

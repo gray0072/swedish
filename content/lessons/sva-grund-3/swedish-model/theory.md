@@ -3,7 +3,7 @@ Power in Sweden is divided across three levels: **staten** (the state), **region
 part of public tasks and is largely financed through taxes — **skattemedel** (tax funds).
 
 ```example
-Staten ansvarar för försvar och rättsväsende. — The state is responsible for defence and the justice system.
+Staten ansvarar för försvar och rättsväsende. — The state is responsible for defense and the justice system.
 Kommunen ansvarar för skolor och förskolor. — The municipality is responsible for schools and preschools.
 ```
 
@@ -19,7 +19,7 @@ Regionfullmäktige fattar beslut om vården. — The regional council makes deci
 ```
 
 Municipalities enjoy broad **självstyre** (self-governance): it is the municipality that
-decides how to organise schools, preschools and elderly care. Decisions are made by the
+decides how to organize schools, preschools and elderly care. Decisions are made by the
 **kommunfullmäktige** — the municipal council elected by residents — and it is all funded
 through **kommunalskatt** (municipal tax), whose rate varies across the country.
 

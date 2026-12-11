@@ -5,7 +5,7 @@ Jag brinner för hållbar utveckling. — I am passionate about sustainable deve
 Min styrka är förmågan att lösa problem snabbt. — My strength is the ability to solve problems quickly.
 ```
 
-It is not enough to simply claim a strength — you need to back it up with a **konkret exempel** (concrete example), or the phrase sounds empty. A short **profil** is often added at the top of a CV: a few lines about yourself that **sammanfatta** (summarise) your experience and goals.
+It is not enough to simply claim a strength — you need to back it up with a **konkret exempel** (concrete example), or the phrase sounds empty. A short **profil** is often added at the top of a CV: a few lines about yourself that **sammanfatta** (summarize) your experience and goals.
 
 ```example
 Ge alltid ett konkret exempel som styrker ditt påstående. — Always give a concrete example that supports your claim.

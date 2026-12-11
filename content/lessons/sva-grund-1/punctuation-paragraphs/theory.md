@@ -9,7 +9,7 @@ Han är en svensk man. — He's a Swedish man.
 ```
 
 Notice: *svensk* as an adjective is lowercase, while *Sverige* as the country's name
-is capitalised. English capitalisation habits are not a reliable guide here — Swedish
+is capitalized. English capitalization habits are not a reliable guide here — Swedish
 has its own logic.
 
 The second common mistake is the comma before *att* and the relative *som*. Many

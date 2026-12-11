@@ -27,7 +27,7 @@ of parental leave — is discussed especially actively in Swedish society.
 
 ```example
 Arbetsgivare ska vidta aktiva åtgärder mot diskriminering. — Employers must take active measures against discrimination.
-Sverige arbetar aktivt för jämställdhet på arbetsmarknaden. — Sweden actively works toward gender equality in the labour market.
+Sverige arbetar aktivt för jämställdhet på arbetsmarknaden. — Sweden actively works toward gender equality in the labor market.
 ```
 
 If someone believes they were **diskriminerade** (discriminated against), they can turn

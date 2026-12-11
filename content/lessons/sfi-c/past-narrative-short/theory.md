@@ -18,7 +18,7 @@ I förra veckan träffade jag en gammal vän. — Last week I met an old friend.
 Vi pratade länge om jobbet. — We talked for a long time about work.
 ```
 
-For now, treat phrases like **jag åkte**, **jag träffade**, **jag handlade**, **jag lagade mat** and **jag tittade på tv** as ready-made blocks — you don't need to know every verb's full conjugation pattern yet, just recognise these as "I did X." Later in this level you'll learn the general rules for building the regular preterite from any verb; for now, this handful of phrases is enough to describe your yesterday or your last week in a few connected sentences.
+For now, treat phrases like **jag åkte**, **jag träffade**, **jag handlade**, **jag lagade mat** and **jag tittade på tv** as ready-made blocks — you don't need to know every verb's full conjugation pattern yet, just recognize these as "I did X." Later in this level you'll learn the general rules for building the regular preterite from any verb; for now, this handful of phrases is enough to describe your yesterday or your last week in a few connected sentences.
 
 ```example
 Igår tittade jag på tv hela kvällen. — Yesterday I watched TV all evening.

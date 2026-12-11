@@ -63,8 +63,8 @@
       "type": "mc",
       "difficulty": 2,
       "prompt": {
-        "ru": "Var lämnar du gamla möbler som inte får plats i vanliga kärl?",
-        "en": "Where do you take old furniture that doesn't fit in ordinary bins?"
+        "ru": "Var lämnar du tomma glasflaskor och gamla tidningar?",
+        "en": "Where do you take empty glass bottles and old newspapers?"
       },
       "choices": ["återvinningsstationen", "järnvägsstationen", "tandläkarmottagningen", "busshållplatsen"],
       "answer": 0

@@ -7,7 +7,7 @@ word order.
 Shows that one property rising goes hand in hand with another rising.
 
 ```example
-Ju mer du övar, desto bättre blir du. — The more you practise, the better you get.
+Ju mer du övar, desto bättre blir du. — The more you practice, the better you get.
 ```
 
 Breaking down the word order — the two halves behave differently:

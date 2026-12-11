@@ -47,11 +47,11 @@
       "id": "tf-2",
       "type": "true-false",
       "difficulty": 2,
-      "prompt": { "ru": "«Tåget är försenat» значит «поезд отменён».", "en": "\"Tåget är försenat\" means \"the train is cancelled\"." },
+      "prompt": { "ru": "«Tåget är försenat» значит «поезд отменён».", "en": "\"Tåget är försenat\" means \"the train is canceled\"." },
       "answer": false,
       "explanation": {
         "ru": "«Försenad» значит «задерживается/опаздывает», а не «отменён».",
-        "en": "\"Försenad\" means \"delayed\", not \"cancelled\"."
+        "en": "\"Försenad\" means \"delayed\", not \"canceled\"."
       }
     },
     {

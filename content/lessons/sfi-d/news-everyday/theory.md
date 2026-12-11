@@ -12,4 +12,4 @@ En myndighet varnar för halka i natt. — An authority is warning about icy roa
 Utrikesnyheterna kommer efter sporten. — The foreign news comes after the sport.
 ```
 
-A good way to check you've understood a short article is to try to **sammanfatta** (summarise) it in one or two sentences, answering simply: **vad handlar det om?** (what is it about?)
+A good way to check you've understood a short article is to try to **sammanfatta** (summarize) it in one or two sentences, answering simply: **vad handlar det om?** (what is it about?)

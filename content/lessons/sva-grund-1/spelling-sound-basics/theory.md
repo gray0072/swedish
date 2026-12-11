@@ -1,5 +1,5 @@
 You've met vowel length before, spread across earlier lessons. Now
-systematise it into one clear spelling rule that predicts almost every
+systematize it into one clear spelling rule that predicts almost every
 double consonant you'll see in Swedish.
 
 ## The core rule

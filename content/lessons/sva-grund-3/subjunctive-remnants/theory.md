@@ -1,6 +1,6 @@
 Modern Swedish has no living, productive subjunctive (unlike, say, German) — but two
-fossilised forms remain: `vore` and `må`. They don't form a system; they're just
-individual words worth being able to recognise.
+fossilized forms remain: `vore` and `må`. They don't form a system; they're just
+individual words worth being able to recognize.
 
 ## vore — the old subjunctive of vara
 
@@ -21,7 +21,7 @@ Det vore synd att missa festen. — It would be a shame to miss the party.
 
 ## må — only in fixed wishes
 
-`Må` does not form a productive paradigm — it survives in a handful of fossilised
+`Må` does not form a productive paradigm — it survives in a handful of fossilized
 wish-expressions and exclamations, and it cannot be swapped for another verb or used
 freely.
 
@@ -42,4 +42,4 @@ Måtte det bli sol imorgon! — I do hope it's sunny tomorrow!
 `Vore` is still alive in written/elevated style as a substitute for `skulle vara`, while
 `må`/`måtte` occur only in fixed wishes and exclamations. Neither should be conjugated
 or used freely — this isn't a grammatical category so much as a handful of individual
-words worth recognising in a text.
+words worth recognizing in a text.

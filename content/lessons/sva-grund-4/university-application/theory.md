@@ -1,7 +1,7 @@
-To be admitted to a Swedish university, you first need **grundläggande behörighet** (general eligibility) — usually a completed upper-secondary education, including a **gymnasieexamen** or its adult-education equivalent. Many programmes also require **särskild behörighet** — specific subjects studied at a particular level, for example mathematics or biology.
+To be admitted to a Swedish university, you first need **grundläggande behörighet** (general eligibility) — usually a completed upper-secondary education, including a **gymnasieexamen** or its adult-education equivalent. Many programs also require **särskild behörighet** — specific subjects studied at a particular level, for example mathematics or biology.
 
 ```example
-Grundläggande behörighet krävs för alla högskoleprogram. — General eligibility is required for every university programme.
+Grundläggande behörighet krävs för alla högskoleprogram. — General eligibility is required for every university program.
 Särskild behörighet innebär att du läst specifika kurser. — Specific eligibility requirements mean you have studied particular courses.
 ```
 

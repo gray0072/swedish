@@ -28,4 +28,4 @@ Filmen var lite tråkig i mitten, tycker jag. — I think the film was a bit bor
 
 You can borrow books for free at the **bibliotek** (library) or watch films at
 the **biograf** (cinema). Discussing what you've read or seen is a simple and
-pleasant way to practise Swedish with others.
+pleasant way to practice Swedish with others.

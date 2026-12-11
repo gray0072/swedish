@@ -5,7 +5,7 @@ Kan du slänga soporna? — Can you take out the rubbish?
 Vi sorterar soporna i olika kärl. — We sort the rubbish into different bins.
 ```
 
-Food scraps go in the bag for **komposterbart** (compostable waste), while everything else that can be recycled is split by material: **glas** (glass, often further split into coloured and clear), **metall** (metal, such as tin cans), **papper** (paper, like newspapers), and **plast** (plastic packaging). Before you sort a **förpackning** (packaging), it's good practice to **tömma** (empty) and **skölja** (rinse) it first.
+Food scraps go in the bag for **komposterbart** (compostable waste), while everything else that can be recycled is split by material: **glas** (glass, often further split into colored and clear), **metall** (metal, such as tin cans), **papper** (paper, like newspapers), and **plast** (plastic packaging). Before you sort a **förpackning** (packaging), it's good practice to **tömma** (empty) and **skölja** (rinse) it first.
 
 ```example
 Skölj burken innan du sorterar den. — Rinse the jar before sorting it.

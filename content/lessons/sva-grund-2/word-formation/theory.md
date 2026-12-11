@@ -1,4 +1,4 @@
-Nominalisation is only one word-formation tool. There are other productive patterns
+Nominalization is only one word-formation tool. There are other productive patterns
 too: they let you guess the meaning of an unfamiliar word, and build new ones
 yourself.
 

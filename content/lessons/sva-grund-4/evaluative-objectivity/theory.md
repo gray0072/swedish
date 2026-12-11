@@ -39,6 +39,6 @@ facts is expected.
 ## In short
 
 Evaluative vocabulary doesn't change the facts — it adds a hidden authorial stance
-to them through the choice of verb, adjective, or intensifier. Recognising this
+to them through the choice of verb, adjective, or intensifier. Recognizing this
 (and removing it when needed) is a key skill for neutral writing, and using it
 deliberately is a skill for persuasive writing.

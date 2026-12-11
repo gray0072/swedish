@@ -1,10 +1,10 @@
-You already know numbers for counting and prices. Now systematise them into
+You already know numbers for counting and prices. Now systematize them into
 **grundtal** (cardinals: one, two, three...) and **ordningstal** (ordinals:
 first, second, third...), and use both to read dates and clock times aloud.
 
 ## Cardinals to ordinals
 
-The first three ordinals are irregular and must be memorised; from four
+The first three ordinals are irregular and must be memorized; from four
 onward, the pattern is mostly regular: cardinal + **-e** (with small stem
 changes).
 

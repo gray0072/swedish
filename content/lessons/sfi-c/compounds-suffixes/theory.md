@@ -6,7 +6,7 @@ the *first* part.
 
 ```example
 brev + låda → brevlåda — letter + box → letterbox, mailbox
-körkort + tillstånd → körkortstillstånd — driving licence + permit → learner's permit
+körkort + tillstånd → körkortstillstånd — driving license + permit → learner's permit
 ```
 
 Once joined, a compound behaves as one word with one gender (usually taken
@@ -18,7 +18,7 @@ Brevet ligger i brevlådan. — The letter is in the mailbox.
 ```
 
 Three suffixes turn a verb or adjective into a new noun, and it's worth
-recognising all three.
+recognizing all three.
 
 **-are** makes an "agent" noun — the person who does the verb:
 

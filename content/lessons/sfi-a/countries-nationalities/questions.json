@@ -38,11 +38,11 @@
       "id": "tf-1",
       "type": "true-false",
       "difficulty": 2,
-      "prompt": { "ru": "В шведском страна пишется с большой буквы, а язык — с маленькой.", "en": "In Swedish the country is capitalised but the language is not." },
+      "prompt": { "ru": "В шведском страна пишется с большой буквы, а язык — с маленькой.", "en": "In Swedish the country is capitalized but the language is not." },
       "answer": true,
       "explanation": {
         "ru": "Sverige — с большой, svensk и svenska — с маленькой.",
-        "en": "Sverige is capitalised; svensk and svenska are not."
+        "en": "Sverige is capitalized; svensk and svenska are not."
       }
     },
     {

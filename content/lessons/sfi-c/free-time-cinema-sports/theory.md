@@ -1,4 +1,4 @@
-Beyond simple hobbies, Swedish free time is often organised. Going to the **bio** (cinema) or **teater** (theatre) usually means checking the **repertoar** (programme) first and then **boka biljetter** (booking tickets) online.
+Beyond simple hobbies, Swedish free time is often organized. Going to the **bio** (cinema) or **teater** (theater) usually means checking the **repertoar** (program) first and then **boka biljetter** (booking tickets) online.
 
 ```example
 Ska vi gå på bio ikväll? — Shall we go to the cinema tonight?
@@ -12,7 +12,7 @@ Vi går på bio varje fredag. — We go to the cinema every Friday.
 Föreställningen börjar klockan sju. — The performance starts at seven.
 ```
 
-Organised sport works through a **förening** (club, association) — for example, an **idrottsförening** (sports club). Children and adults **anmäla sig** (sign up) to join, become **medlemmar** (members), and pay a yearly **medlemsavgift** (membership fee). A child who **spelar fotboll i en förening** (plays football in a club) usually **tränar** (trains) with a **tränare** (coach) a few times a week and plays a **match** (match) at the weekend.
+Organized sport works through a **förening** (club, association) — for example, an **idrottsförening** (sports club). Children and adults **anmäla sig** (sign up) to join, become **medlemmar** (members), and pay a yearly **medlemsavgift** (membership fee). A child who **spelar fotboll i en förening** (plays football in a club) usually **tränar** (trains) with a **tränare** (coach) a few times a week and plays a **match** (match) at the weekend.
 
 ```example
 Min dotter spelar fotboll i en förening. — My daughter plays football in a club.

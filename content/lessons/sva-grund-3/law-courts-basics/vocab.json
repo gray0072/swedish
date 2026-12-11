@@ -57,11 +57,11 @@
     {
       "id": "forsvarsadvokat",
       "sv": "försvarsadvokat",
-      "translations": { "ru": "адвокат защиты", "en": "defence lawyer" },
+      "translations": { "ru": "адвокат защиты", "en": "defense lawyer" },
       "pos": "noun",
       "gender": "en",
       "forms": { "indefSg": "en försvarsadvokat", "defSg": "försvarsadvokaten", "indefPl": "försvarsadvokater", "defPl": "försvarsadvokaterna" },
-      "example": { "sv": "Försvarsadvokaten ifrågasatte bevisningen.", "ru": "Адвокат защиты поставил под сомнение доказательства.", "en": "The defence lawyer questioned the evidence." }
+      "example": { "sv": "Försvarsadvokaten ifrågasatte bevisningen.", "ru": "Адвокат защиты поставил под сомнение доказательства.", "en": "The defense lawyer questioned the evidence." }
     },
     {
       "id": "dom",
@@ -106,7 +106,7 @@
       "pos": "noun",
       "gender": "ett",
       "forms": { "indefSg": "ett tvistemål", "defSg": "tvistemålet", "indefPl": "tvistemål", "defPl": "tvistemålen" },
-      "example": { "sv": "Grannarna hamnade i ett tvistemål om tomtgränsen.", "ru": "Соседи оказались втянуты в гражданский спор о границе участка.", "en": "The neighbours ended up in a civil dispute over the property line." }
+      "example": { "sv": "Grannarna hamnade i ett tvistemål om tomtgränsen.", "ru": "Соседи оказались втянуты в гражданский спор о границе участка.", "en": "The neighbors ended up in a civil dispute over the property line." }
     },
     {
       "id": "rattegang",

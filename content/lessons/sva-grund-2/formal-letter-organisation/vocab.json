@@ -12,11 +12,11 @@
     {
       "id": "organisation-letter",
       "sv": "organisation",
-      "translations": { "ru": "организация", "en": "organisation" },
+      "translations": { "ru": "организация", "en": "organization" },
       "pos": "noun",
       "gender": "en",
       "forms": { "indefSg": "en organisation", "defSg": "organisationen", "indefPl": "organisationer", "defPl": "organisationerna" },
-      "example": { "sv": "Brevet är riktat till en organisation.", "ru": "Письмо адресовано организации.", "en": "The letter is addressed to an organisation." }
+      "example": { "sv": "Brevet är riktat till en organisation.", "ru": "Письмо адресовано организации.", "en": "The letter is addressed to an organization." }
     },
     {
       "id": "angaende",

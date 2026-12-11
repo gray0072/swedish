@@ -1,4 +1,4 @@
-In kurs B you memorised a handful of preterite (past-tense) forms as ready-made
+In kurs B you memorized a handful of preterite (past-tense) forms as ready-made
 words. Now it is time to see the system behind them. Swedish verbs fall into
 four groups, and each group forms the preterite in its own predictable way.
 

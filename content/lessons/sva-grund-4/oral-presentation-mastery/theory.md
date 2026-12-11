@@ -10,7 +10,7 @@ To keep the audience's attention, it helps to maintain **ögonkontakt** (eye con
 Har ni någon gång undrat varför så många väljer att flytta till en storstad? — Have you ever wondered why so many people choose to move to a big city?
 ```
 
-A good **tempo** (pace) of speech is neither too fast nor too slow. To **göra en paus** (make a pause) before an important point helps to emphasise it and gives listeners time to take it in.
+A good **tempo** (pace) of speech is neither too fast nor too slow. To **göra en paus** (make a pause) before an important point helps to emphasize it and gives listeners time to take it in.
 
 If an unexpected or difficult question comes up during a presentation, there is no need to panic. You can honestly acknowledge that it is a hard question and still attempt an answer: **Det är en bra fråga som jag inte har ett enkelt svar på, men...** — "That's a good question I don't have a simple answer to, but..."
 

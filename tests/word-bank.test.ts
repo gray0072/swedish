@@ -61,6 +61,15 @@ describe('buildVerbRows', () => {
     }
   });
 
+  it('heads a row with the infinitive translation when the entry is taught as an imperative', () => {
+    const upprepa = verb('upprepa', 'Upprepa!', { infinitive: 'upprepa', present: 'upprepar', past: 'upprepade', supine: 'upprepat' }, {
+      translations: { ru: 'Повтори(те)!', en: 'Repeat!' },
+      lemmaGloss: { ru: 'повторять', en: 'repeat' },
+    });
+    const [row] = buildVerbRows([source(upprepa)]);
+    expect(row.vocab.translations).toEqual({ ru: 'повторять', en: 'repeat' });
+  });
+
   it('builds the finite index from present, past, supine and imperative', () => {
     const index = buildFiniteIndex([las]);
     expect([...index.get('läs')!]).toEqual(['läsa']);
@@ -75,6 +84,11 @@ describe('the word bank', () => {
     expect(verbs.length).toBeGreaterThan(100);
     for (const row of verbs) {
       expect(row.head, row.head).toBe(normalizeLemma(row.head));
+    }
+    // A dictionary row translates the verb, not the classroom command it was taught as.
+    for (const row of verbs) {
+      expect(row.vocab.translations.en, row.head).not.toMatch(/!/);
+      expect(row.vocab.translations.ru, row.head).not.toMatch(/!/);
     }
     const heads = verbs.map((r) => r.head);
     expect(new Set(heads).size).toBe(heads.length);

@@ -34,7 +34,7 @@ the gender of the noun/subject.
 A quick look ahead: in the plural, adjectives take yet another ending, **-a**,
 for both genders — de stora bilarna ("the big cars"), husen är stora ("the
 houses are big"). Plural agreement is covered in more detail later; for now,
-just recognise that **-a** as "more than one".
+just recognize that **-a** as "more than one".
 
 ```example
 En dyr bil. Ett dyrt hus. Bilarna är dyra. — An expensive car. An expensive house. The cars are expensive.

@@ -7,7 +7,7 @@
       "pos": "verb",
       "verbGroup": 2,
       "forms": { "infinitive": "undersöka", "present": "undersöker", "past": "undersökte", "supine": "undersökt" },
-      "example": { "sv": "Forskarna undersöker hur nominalisering påverkar skriftspråket.", "ru": "Учёные исследуют, как номинализация влияет на письменный язык.", "en": "The researchers are investigating how nominalisation affects written language." }
+      "example": { "sv": "Forskarna undersöker hur nominalisering påverkar skriftspråket.", "ru": "Учёные исследуют, как номинализация влияет на письменный язык.", "en": "The researchers are investigating how nominalization affects written language." }
     },
     {
       "id": "undersokning",
@@ -26,12 +26,12 @@
       "gender": "ett",
       "forms": { "indefSg": "ett användande", "defSg": "användandet", "indefPl": "användanden", "defPl": "användandena" },
       "note": { "ru": "Абстрактное существительное от «använda», совпадает по форме с презенс-причастием.", "en": "An abstract noun from \"använda\", identical in shape to the present participle." },
-      "example": { "sv": "Användandet av passiva konstruktioner minskar när man nominaliserar.", "ru": "Использование пассивных конструкций уменьшается при номинализации.", "en": "The use of passive constructions decreases when you nominalise." }
+      "example": { "sv": "Användandet av passiva konstruktioner minskar när man nominaliserar.", "ru": "Использование пассивных конструкций уменьшается при номинализации.", "en": "The use of passive constructions decreases when you nominalize." }
     },
     {
       "id": "agerande",
       "sv": "agerande",
-      "translations": { "ru": "поведение, образ действий", "en": "behaviour, conduct" },
+      "translations": { "ru": "поведение, образ действий", "en": "behavior, conduct" },
       "pos": "noun",
       "gender": "ett",
       "forms": { "indefSg": "ett agerande", "defSg": "agerandet", "indefPl": "ageranden", "defPl": "agerandena" },
@@ -62,7 +62,7 @@
       "pos": "noun",
       "gender": "en",
       "forms": { "indefSg": "en berättelse", "defSg": "berättelsen", "indefPl": "berättelser", "defPl": "berättelserna" },
-      "example": { "sv": "Hennes berättelse byggde på många nominaliseringar.", "ru": "Её рассказ был построен на множестве номинализаций.", "en": "Her narrative was built on many nominalisations." }
+      "example": { "sv": "Hennes berättelse byggde på många nominaliseringar.", "ru": "Её рассказ был построен на множестве номинализаций.", "en": "Her narrative was built on many nominalizations." }
     },
     {
       "id": "upplevelse",

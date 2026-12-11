@@ -11,7 +11,7 @@ Min styrka är samarbetsförmåga. — My strength is the ability to work well w
 
 Another common question concerns leaving your **nuvarande** (current) job: why you want to
 **säga upp sig** (resign) right now. The best answer stays neutral and focused — talking
-about growth rather than criticising a former employer.
+about growth rather than criticizing a former employer.
 
 ```example
 Varför vill du sluta ditt nuvarande jobb? — Why do you want to leave your current job?

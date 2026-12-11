@@ -19,11 +19,11 @@
     {
       "id": "teater",
       "sv": "teater",
-      "translations": { "ru": "театр", "en": "theatre" },
+      "translations": { "ru": "театр", "en": "theater" },
       "pos": "noun",
       "gender": "en",
       "forms": { "indefSg": "en teater", "defSg": "teatern", "indefPl": "teatrar", "defPl": "teatrarna" },
-      "example": { "sv": "Vi såg en pjäs på teatern.", "ru": "Мы посмотрели спектакль в театре.", "en": "We saw a play at the theatre." }
+      "example": { "sv": "Vi såg en pjäs på teatern.", "ru": "Мы посмотрели спектакль в театре.", "en": "We saw a play at the theater." }
     },
     {
       "id": "forening",
@@ -60,11 +60,11 @@
     {
       "id": "repertoar",
       "sv": "repertoar",
-      "translations": { "ru": "репертуар, афиша", "en": "repertoire, programme" },
+      "translations": { "ru": "репертуар, афиша", "en": "repertoire, program" },
       "pos": "noun",
       "gender": "en",
       "forms": { "indefSg": "en repertoar", "defSg": "repertoaren", "indefPl": "repertoarer", "defPl": "repertoarerna" },
-      "example": { "sv": "Kolla teaterns repertoar på hemsidan.", "ru": "Посмотри репертуар театра на сайте.", "en": "Check the theatre's programme on the website." }
+      "example": { "sv": "Kolla teaterns repertoar på hemsidan.", "ru": "Посмотри репертуар театра на сайте.", "en": "Check the theater's program on the website." }
     },
     {
       "id": "medlem",
@@ -87,7 +87,7 @@
     {
       "id": "trana",
       "sv": "träna",
-      "translations": { "ru": "тренироваться", "en": "to train, to practise" },
+      "translations": { "ru": "тренироваться", "en": "to train, to practice" },
       "pos": "verb",
       "verbGroup": 1,
       "forms": { "infinitive": "träna", "present": "tränar", "past": "tränade", "supine": "tränat" },

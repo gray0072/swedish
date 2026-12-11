@@ -227,7 +227,7 @@ deployed URL (e.g. `https://<user>.github.io/swedish/`) and add both that and
 
 <br>
 
-Every shot except the quiz one is generated from the running app by `npm run screenshots`
+Every shot is generated from the running app by `npm run screenshots`
 ([scripts/screenshots.ts](scripts/screenshots.ts)). It boots the dev server, seeds a
 throwaway finished save and drives your installed Chrome. Add `-- pages` or `-- eras` to redo
 only that half. Re-run it whenever the scene or the chrome around it changes, and never edit

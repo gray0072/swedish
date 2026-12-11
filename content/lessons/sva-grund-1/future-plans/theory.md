@@ -36,8 +36,8 @@ Vi kommer att gifta oss nästa sommar. — We're going to get married next summe
 ```
 
 Useful nouns: **framtid** (future), **mål** (goal), **dröm** (dream), **karriär**
-(career), **familj** (family). The verb **förverkliga** ("to fulfil, to realize") pairs
-well with **dröm**: *förverkliga sin dröm* ("to fulfil one's dream").
+(career), **familj** (family). The verb **förverkliga** ("to fulfill, to realize") pairs
+well with **dröm**: *förverkliga sin dröm* ("to fulfill one's dream").
 
 Tip: chain these phrases together with **ska** or **kommer att** consistently within one
 account — that makes the plan sound like a coherent whole rather than a pile of

@@ -5,7 +5,7 @@
       "sv": "grundläggande behörighet",
       "translations": { "ru": "базовое право на поступление (в вуз)", "en": "general eligibility (for university)" },
       "pos": "phrase",
-      "example": { "sv": "Grundläggande behörighet krävs för alla högskoleprogram.", "ru": "Базовое право на поступление требуется для всех вузовских программ.", "en": "General eligibility is required for every university programme." }
+      "example": { "sv": "Grundläggande behörighet krävs för alla högskoleprogram.", "ru": "Базовое право на поступление требуется для всех вузовских программ.", "en": "General eligibility is required for every university program." }
     },
     {
       "id": "sarskild-behorighet",
@@ -91,7 +91,7 @@
       "pos": "noun",
       "gender": "ett",
       "forms": { "indefSg": "ett urval", "defSg": "urvalet", "indefPl": "urval", "defPl": "urvalen" },
-      "example": { "sv": "Urvalet till populära program görs ofta enbart på betyg.", "ru": "Отбор на популярные программы часто ведётся только по оценкам.", "en": "Selection for popular programmes is often based on grades alone." }
+      "example": { "sv": "Urvalet till populära program görs ofta enbart på betyg.", "ru": "Отбор на популярные программы часто ведётся только по оценкам.", "en": "Selection for popular programs is often based on grades alone." }
     },
     {
       "id": "meritvarde",
@@ -154,7 +154,7 @@
       "pos": "verb",
       "verbGroup": 1,
       "forms": { "infinitive": "komplettera", "present": "kompletterar", "past": "kompletterade", "supine": "kompletterat" },
-      "example": { "sv": "Jag behöver komplettera matematik innan jag kan söka programmet.", "ru": "Мне нужно досдать математику, прежде чем подавать заявку на программу.", "en": "I need to make up mathematics before I can apply to the programme." }
+      "example": { "sv": "Jag behöver komplettera matematik innan jag kan söka programmet.", "ru": "Мне нужно досдать математику, прежде чем подавать заявку на программу.", "en": "I need to make up mathematics before I can apply to the program." }
     },
     {
       "id": "behorighetskrav",
@@ -163,7 +163,7 @@
       "pos": "noun",
       "gender": "ett",
       "forms": { "indefSg": "ett behörighetskrav", "defSg": "behörighetskravet", "indefPl": "behörighetskrav", "defPl": "behörighetskraven" },
-      "example": { "sv": "Kolla behörighetskraven för programmet innan du söker.", "ru": "Проверь требования для допуска на программу, прежде чем подавать заявку.", "en": "Check the programme's eligibility requirements before you apply." }
+      "example": { "sv": "Kolla behörighetskraven för programmet innan du söker.", "ru": "Проверь требования для допуска на программу, прежде чем подавать заявку.", "en": "Check the program's eligibility requirements before you apply." }
     },
     {
       "id": "termin",

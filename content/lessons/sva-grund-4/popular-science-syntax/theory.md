@@ -1,4 +1,4 @@
-The previous lesson showed nominalisation in academic and business text. Here's a
+The previous lesson showed nominalization in academic and business text. Here's a
 contrast at the edge of those styles: **popular-science text** (like the magazine
 *Forskning & Framsteg*) explains the same thing more simply than pure
 **myndighetstext** (official/agency text).
@@ -16,12 +16,12 @@ Havsnivåhöjningen medför en ökad översvämningsrisk i kustnära områden, v
 |---|---|---|
 | Audience | broad, no specialist knowledge | specialists and applicants |
 | Sentences | shorter, with concrete examples | long, abstract |
-| Nominalisation | moderate, mixed with verbs | maximal |
+| Nominalization | moderate, mixed with verbs | maximal |
 | Agent | often named ("forskare"/"vi") | almost always hidden |
 
 Popular science names an actor ("forskare" — researchers) and a verb of action
 ("har sett" — have found), and states the consequence with a simple "vilket
-gör att" ("which means"). The official version makes the nominalisation itself the
+gör att" ("which means"). The official version makes the nominalization itself the
 subject ("havsnivåhöjningen"), and turns the action ("to take into account") into an
 impersonal passive ("ska beaktas").
 
@@ -36,5 +36,5 @@ Exponering för luftföroreningar i anslutning till större vägar utgör en ris
 
 Popular science and official text can state the same fact, but popular science
 keeps the concrete details (who found what, a simple consequence) for a general
-reader, while official text pushes nominalisation and impersonality to the limit —
+reader, while official text pushes nominalization and impersonality to the limit —
 that's its norm, not a flaw.

@@ -45,5 +45,5 @@ Kommittén för en diskussion om budgeten. — The committee is holding a discus
 
 The extended layer of formal Swedish is not individual verbs but whole "verb +
 noun" collocations (`ta ställning till`, `dra slutsatsen att`, `lägga fram ett
-förslag`) that must be memorised whole, as ready-made building blocks of academic
+förslag`) that must be memorized whole, as ready-made building blocks of academic
 and business text.

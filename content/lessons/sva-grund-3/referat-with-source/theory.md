@@ -6,7 +6,7 @@ against plagiarism and makes the referat more credible.
 ## A full source reference
 
 ```example
-I en artikel publicerad i Dagens Nyheter den 3 mars skriver Anna Lund att digitaliseringen förändrar arbetsmarknaden. — In an article published in Dagens Nyheter on March 3, Anna Lund writes that digitalization is changing the labour market.
+I en artikel publicerad i Dagens Nyheter den 3 mars skriver Anna Lund att digitaliseringen förändrar arbetsmarknaden. — In an article published in Dagens Nyheter on March 3, Anna Lund writes that digitalization is changing the labor market.
 ```
 
 ## Shorter formulas for repeated references

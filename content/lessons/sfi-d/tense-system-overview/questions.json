@@ -18,7 +18,7 @@
       "type": "mc",
       "difficulty": 2,
       "prompt": { "ru": "Какое время показывает, что что-то случилось ДО другого события в прошлом?", "en": "Which tense shows something happened BEFORE another past event?" },
-      "choices": ["Pluskvamperfekt", "Preteritum", "Perfekt", "Futurum exaktum"],
+      "choices": ["Pluskvamperfekt", "Preteritum", "Perfekt", "Futurum"],
       "answer": 0
     },
     {

@@ -207,8 +207,11 @@ entry merged in. A headword is normalised first (lower case, no `!` `?` `.`, no 
 imperative or finite form (`Läs!`, `bor`, `är`) is traced to its infinitive through the `forms` of
 the course's verbs, and an entry that cannot be traced (a bare passive such as `stängs`, a modal
 without an infinitive) is **left out** rather than shown under a wrong heading. The infinitive
-column therefore never holds an imperative or a capitalised word. `tests/word-bank.test.ts`. Every row carries the speaker button, like every other Swedish string in
-the app.
+column therefore never holds an imperative or a capitalised word. A row's translation is never a
+command either: an entry taught as an imperative carries `lemmaGloss` (SPEC §5.4) with the infinitive's
+translation. `tests/word-bank.test.ts`. Every row carries the speaker button, like every other Swedish
+string in the app, and every Swedish form in the paradigm columns (and the example) is itself a button
+that speaks it when pressed.
 
 ### 5.3 Schema work — done, with one deliberate change from the original plan
 

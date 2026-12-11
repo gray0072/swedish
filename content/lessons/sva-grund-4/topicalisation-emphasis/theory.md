@@ -3,21 +3,21 @@ usually already-known information. Here is the same mechanism used as a
 **deliberate stylistic device**: fronting something other than the subject on
 purpose, to give it emphasis (highlight it, contrast it).
 
-## Neutral order vs topicalisation
+## Neutral order vs topicalization
 
-Compare a neutral sentence with a topicalised one — the facts are the same, but
+Compare a neutral sentence with a topicalized one — the facts are the same, but
 the emphasis differs:
 
 ```example
 Jag har redan läst den här boken. — I've already read this book. (neutral: the theme is "I")
-Den här boken har jag redan läst. — THIS book I've already read. (the theme is "this book", emphasised)
+Den här boken har jag redan läst. — THIS book I've already read. (the theme is "this book", emphasized)
 ```
 
 In the second version the object `den här boken` is fronted into the fundament —
 not because grammar requires it, but to highlight precisely this book: say, in
 answer to "have you read this one, though?" or in contrast to other books.
 
-## What can be topicalised
+## What can be topicalized
 
 Almost any sentence element can go into the fundament — an object, an adverbial, a
 part of the predicate — with obligatory subject-verb inversion (V2):
@@ -35,7 +35,7 @@ I Stockholm har jag aldrig bott. — In Stockholm I have never lived.
 
 ## When it fits
 
-Topicalisation is not an error or just a "variety" option — it signals contrast or
+Topicalization is not an error or just a "variety" option — it signals contrast or
 strong emphasis. It suits lively speech, opinion writing, and argumentation
 ("this is exactly the point I want to stress"), but is overkill in neutral
 narration, where the plain subject-first order is clearer.
@@ -46,7 +46,7 @@ Det här problemet måste vi lösa nu, inte imorgon. — THIS problem is the one
 
 ## In short
 
-Topicalisation fronts a non-subject into the fundament with obligatory V2
+Topicalization fronts a non-subject into the fundament with obligatory V2
 inversion. It's a stylistic choice for emphasis and contrast, not a grammatical
 necessity — use it when you specifically want to highlight that one element of the
 sentence.

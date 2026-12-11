@@ -14,7 +14,7 @@ Jag HAR sett FILMEN. — I've seen the FILM. (fokusord: filmen)
 Jag har INTE sett filmen. — I have NOT seen the film. (fokusord: inte)
 ```
 
-Moving the stress changes what's being emphasised, even with the same words.
+Moving the stress changes what's being emphasized, even with the same words.
 
 ## Reduction: small words shrink
 
@@ -28,7 +28,7 @@ De sa att de skulle komma. → Dom sa att dom skulle komma. — They said they'd
 ```
 
 None of this shows up in writing — you write **har**, **och**, **de** — but
-recognising the reduced spoken forms is essential for understanding Swedes
+recognizing the reduced spoken forms is essential for understanding Swedes
 speaking at a normal pace, not the careful, word-by-word pace of early
 lessons.
 

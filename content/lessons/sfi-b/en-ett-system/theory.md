@@ -1,4 +1,4 @@
-Back in sfi-a you learned "en" and "ett" as a fact about each noun — just memorised
+Back in sfi-a you learned "en" and "ett" as a fact about each noun — just memorized
 labels. Now let's look at them as a system: they also decide how the noun forms its
 **definite** singular ("the car", not just "a car").
 

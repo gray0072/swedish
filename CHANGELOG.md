@@ -1265,8 +1265,33 @@ options of handwritten multiple-choice questions were plain Russian strings. Non
   "bye", `bilaga` as "app", `remiss` as "direction"), ambiguous pair sides (`alltså`/`därför`), calques of
   Russian grammar words, "preterite" and "-s-passive" made uniform, and American spelling and vocabulary
   throughout the quiz files (labor, neighbor, organization, elevator, apartment, vacation, cell phone, period).
-  The `vocab.json` and `lesson.json` files of the courses still carry some British spellings.
 - **Tests.** `tests/question-language.test.ts`: both shapes parse and grade alike, the renderer shows the
   right column and the hint in English or Russian, a pre-change snapshot with old pairs loads and renders, and
   the validator catches Cyrillic in `sv` and a missing `en`. Smoke-tested in Chrome on `sfi-a/greetings`,
   `sfi-a/alphabet`, `sfi-b/present-tense` and `sva-grund-3/advanced-punctuation` in both interface languages.
+
+## 2026-12-11 — Finishing the previous session: dictionary audio, city on a phone, content loose ends
+
+- **Word forms speak.** In the word bank, every Swedish form (present, past, supine, imperative, the noun and
+  adjective forms, the example) is a button that speaks it when pressed — as the play button beside an example
+  phrase does. An absent form stays a silent dash.
+- **City page on a phone.** The era strip no longer scrolls sideways: the eras wrap onto rows, so the word table
+  is again the only horizontally scrolling element (SPEC §10) and the page no longer looks wider than the screen.
+  The scroll-to-selected-era effect it needed is gone with it.
+- **Dictionary translations.** A verb taught as an imperative (`Upprepa!`, `Lyssna!`) no longer heads its row with
+  "Repeat!" / "Listen!": the new optional vocabulary field `lemmaGloss` carries the infinitive's translation for the
+  word bank (`tests/word-bank.test.ts` fails on a verb row translated with `!`).
+- **American spelling in the rest of the English text.** The `en` fields of every `vocab.json`, `lesson.json`,
+  dialogue, history and tag file, and the English `theory.md` files, now use the same spelling as the quizzes
+  (labor, neighbor, program, center, license, practice, summarize, organization; 227 strings and 94 theory files).
+  Swedish words that look British (`organisation`) and the lesson slugs were left alone.
+- **Weak options.** "Futurum exaktum" (`sfi-d`) became "Futurum", "dessutom" in `sfi-c/opinion-one-sentence` became
+  "men", and the `sfi-c/waste-sorting` question about old furniture — whose answer, `återvinningsstationen`, was
+  inaccurate (bulky waste goes to the `återvinningscentral`) — now asks where empty glass bottles and newspapers go.
+- **Screenshots.** `npm run screenshots` now takes `quiz.png` too (a written multiple-choice question of a fresh
+  `sfi-a/greetings` run), so none of the README shots is made by hand; the script starts Chrome muted and silences
+  speech on the quiz page.
+- **Still not checked:** sound itself (the new speech paths were exercised with `speechSynthesis` stubbed), the
+  offline mode and the service worker, Google sign-in and cloud sync in a live browser (unit tests only). The
+  course names "SFI kurs A–D" stay untranslated: they are the official Swedish names and the schema has no
+  subtitle field.

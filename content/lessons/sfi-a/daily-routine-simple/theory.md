@@ -33,7 +33,7 @@ På kvällen lagar jag mat och äter middag. — In the evening I cook and eat d
 ```
 
 All of this is the present tense — "every day". For the past, it is enough for
-now just to recognise the two most frequent forms when you hear them:
+now just to recognize the two most frequent forms when you hear them:
 
 ```example
 Igår gick jag till skolan. — Yesterday I went to school.

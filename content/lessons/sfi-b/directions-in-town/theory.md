@@ -1,7 +1,7 @@
 Directions in a Swedish town reuse a small, familiar set of words. You still ask with **Ursäkta, var är ...?**, but now the answer often names something bigger than a single corner.
 
 ```example
-Ursäkta, hur kommer jag till centrum? — Excuse me, how do I get to the town centre?
+Ursäkta, hur kommer jag till centrum? — Excuse me, how do I get to the town center?
 Är det långt till stationen? — Is it far to the station?
 ```
 

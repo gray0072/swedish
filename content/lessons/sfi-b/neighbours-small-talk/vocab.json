@@ -3,11 +3,11 @@
     {
       "id": "granne",
       "sv": "granne",
-      "translations": { "ru": "сосед", "en": "neighbour" },
+      "translations": { "ru": "сосед", "en": "neighbor" },
       "pos": "noun",
       "gender": "en",
       "forms": { "indefSg": "en granne", "defSg": "grannen", "indefPl": "grannar", "defPl": "grannarna" },
-      "example": { "sv": "Vår nya granne verkar trevlig.", "ru": "Наш новый сосед кажется приятным.", "en": "Our new neighbour seems nice." }
+      "example": { "sv": "Vår nya granne verkar trevlig.", "ru": "Наш новый сосед кажется приятным.", "en": "Our new neighbor seems nice." }
     },
     {
       "id": "trapphus",
@@ -70,7 +70,7 @@
       "pos": "verb",
       "verbGroup": 1,
       "forms": { "infinitive": "hälsa", "present": "hälsar", "past": "hälsade", "supine": "hälsat" },
-      "example": { "sv": "Jag hälsar alltid på grannarna i hissen.", "ru": "Я всегда здороваюсь с соседями в лифте.", "en": "I always greet the neighbours in the elevator." }
+      "example": { "sv": "Jag hälsar alltid på grannarna i hissen.", "ru": "Я всегда здороваюсь с соседями в лифте.", "en": "I always greet the neighbors in the elevator." }
     },
     {
       "id": "prata",
@@ -88,7 +88,7 @@
       "pos": "verb",
       "verbGroup": 1,
       "forms": { "infinitive": "småprata", "present": "småpratar", "past": "småpratade", "supine": "småpratat" },
-      "example": { "sv": "Det är trevligt att småprata med grannarna.", "ru": "Приятно немного поболтать с соседями.", "en": "It's nice to make small talk with the neighbours." }
+      "example": { "sv": "Det är trevligt att småprata med grannarna.", "ru": "Приятно немного поболтать с соседями.", "en": "It's nice to make small talk with the neighbors." }
     },
     {
       "id": "lana",
@@ -140,7 +140,7 @@
       "translations": { "ru": "шумный, громкий", "en": "loud, noisy" },
       "pos": "adj",
       "forms": { "positive": "högljudd", "neuter": "högljutt", "plural": "högljudda", "comparative": "högljuddare", "superlative": "högljuddast" },
-      "example": { "sv": "Grannen ovanför är lite högljudd på kvällarna.", "ru": "Сосед сверху немного шумный по вечерам.", "en": "The neighbour upstairs is a bit loud in the evenings." }
+      "example": { "sv": "Grannen ovanför är lite högljudd på kvällarna.", "ru": "Сосед сверху немного шумный по вечерам.", "en": "The neighbor upstairs is a bit loud in the evenings." }
     },
     {
       "id": "trevlig",

@@ -38,7 +38,7 @@ Han påstår att han inte känner till saken. — He claims he doesn't know abou
 Here "inte" sits before "känner till", not after it, the way it would in a huvudsats
 ("Han känner inte till saken").
 
-This set of verbs is especially useful when summarising someone else's text or opinion:
+This set of verbs is especially useful when summarizing someone else's text or opinion:
 swap in *påstår* instead of *säger* and you signal to the reader that you doubt the
 claim's accuracy; use *hävdar* instead, and you underline the source's confidence. The
 verb you choose conveys your own stance toward the words you're reporting — a useful

@@ -21,7 +21,7 @@ is no single strict rule, but there are clear tendencies.
 The linking -s- appears more often when the first part is a multi-syllable noun
 (especially ending in -ing, -het, -else, -nad), and also when the first part is itself
 already a compound. Monosyllabic words and adjectives in first position usually take no
-linking element. Still, the exact behaviour is easier to learn word by word than to
+linking element. Still, the exact behavior is easier to learn word by word than to
 derive from a rule.
 
 ## Watch out for splitting a compound

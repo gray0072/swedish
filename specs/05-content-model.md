@@ -193,6 +193,11 @@ the item's own Swedish (its `sv`, a word of it, or any of its `forms`) inside br
 translation is unchanged in the vocabulary table. For letters, a `quizGloss` is the sound hint
 ("sounds like 'o' in 'more'"), which keeps the alphabet's options short.
 
+Optional vocabulary field **`lemmaGloss`** — `"lemmaGloss": { "en": "repeat", "ru": "повторять" }` — the
+translation of a verb's infinitive for the **word bank**, for an entry that is taught as an imperative
+(`Upprepa!` = "Repeat!"): without it the dictionary row would be headed `upprepa` and translated "Repeat!".
+The word bank merges it over `translations`; nothing else reads it.
+
 ## 5.5 Questions — `questions.json`
 
 The pool is **handwritten items + auto-generated items**. A 25-word vocab list expands into

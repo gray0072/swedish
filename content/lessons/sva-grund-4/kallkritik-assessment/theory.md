@@ -1,4 +1,4 @@
-When analysing a source, the Swedish school tradition uses four classic **källkritik** (source-criticism) criteria. The first is **äkthet** (authenticity): is the source really what it claims to be, and has it not been forged?
+When analyzing a source, the Swedish school tradition uses four classic **källkritik** (source-criticism) criteria. The first is **äkthet** (authenticity): is the source really what it claims to be, and has it not been forged?
 
 ```example
 Man måste alltid kontrollera källans äkthet innan man litar på den. — You must always check a source's authenticity before trusting it.

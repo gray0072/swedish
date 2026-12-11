@@ -46,6 +46,6 @@ little more formal.
 Han sa att han var trött. — He said that he was tired.
 ```
 
-For now, treat all six forms simply as vocabulary to recognise and use — the
+For now, treat all six forms simply as vocabulary to recognize and use — the
 rules for *why* they look this way will make more sense once you learn the
 regular preterite patterns.

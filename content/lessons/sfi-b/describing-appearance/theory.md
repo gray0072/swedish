@@ -20,7 +20,7 @@ adjective takes its plural form instead: **blå ögon** (blue eyes), **bruna ög
 (brown eyes). The word for eye color is **ögonfärg**, and the word for hair color is
 **hårfärg** — both are common questions: "Vilken hårfärg/ögonfärg har du?"
 
-Facial hair has its own words: **skägg** (beard) and **mustasch** (moustache) are
+Facial hair has its own words: **skägg** (beard) and **mustasch** (mustache) are
 ordinary nouns you "have" — **han har skägg**. **Glasögon** (glasses) is special: it
 exists only in the plural, with no singular form at all. You never say "ett glasögon" —
 instead, "a pair of glasses" is **ett par glasögon**.
@@ -29,7 +29,7 @@ Finally, there's the expression on someone's face: the verb **le** ("to smile") 
 irregular (le, ler, log, lett), and its noun form is **leende** (a smile).
 
 ```example
-Erik har grått hår och ett grått skägg. — Erik has grey hair and a grey beard.
+Erik har grått hår och ett grått skägg. — Erik has gray hair and a gray beard.
 Anna är ung och smal, och hon ler ofta. — Anna is young and slim, and she often smiles.
 ```
 

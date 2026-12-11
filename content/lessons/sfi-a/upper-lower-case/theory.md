@@ -24,7 +24,7 @@ Skriv textat, tack. — Please write in block letters.
 Skriv ditt namn här, tack. — Write your name here, please.
 ```
 
-Practise writing your own name several times, first slowly, letter by letter,
+Practice writing your own name several times, first slowly, letter by letter,
 then as one flowing word — both the capital first letter and the lower-case
 rest of it.
 

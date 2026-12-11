@@ -23,7 +23,7 @@
       "id": "mc-2",
       "type": "mc",
       "difficulty": 2,
-      "prompt": { "ru": "Кто управляет vårdcentral (поликлиникой)?", "en": "Who runs a vårdcentral (health centre)?" },
+      "prompt": { "ru": "Кто управляет vårdcentral (поликлиникой)?", "en": "Who runs a vårdcentral (health center)?" },
       "choices": ["Regionen", "Kommunen", "Staten", "Socialtjänsten"],
       "answer": 0
     },

@@ -7,7 +7,7 @@
       "pos": "adj",
       "forms": { "positive": "belägen", "neuter": "beläget", "plural": "belägna", "comparative": "mer belägen", "superlative": "mest belägen" },
       "note": { "ru": "ett-форма: beläget, мн.ч.: belägna", "en": "ett-form: beläget, plural: belägna" },
-      "example": { "sv": "Lägenheten är belägen nära centrum.", "ru": "Квартира расположена рядом с центром.", "en": "The flat is located close to the centre." }
+      "example": { "sv": "Lägenheten är belägen nära centrum.", "ru": "Квартира расположена рядом с центром.", "en": "The flat is located close to the center." }
     },
     {
       "id": "central",
@@ -70,12 +70,12 @@
       "pos": "noun",
       "gender": "en",
       "forms": { "indefSg": "en kommunikation", "defSg": "kommunikationen", "indefPl": "kommunikationer", "defPl": "kommunikationerna" },
-      "example": { "sv": "Det är bra kommunikationer till centrum.", "ru": "Сюда хорошее транспортное сообщение с центром.", "en": "There are good transport connections to the centre." }
+      "example": { "sv": "Det är bra kommunikationer till centrum.", "ru": "Сюда хорошее транспортное сообщение с центром.", "en": "There are good transport connections to the center." }
     },
     {
       "id": "omrade",
       "sv": "område",
-      "translations": { "ru": "район, зона", "en": "area, neighbourhood" },
+      "translations": { "ru": "район, зона", "en": "area, neighborhood" },
       "pos": "noun",
       "gender": "ett",
       "forms": { "indefSg": "ett område", "defSg": "området", "indefPl": "områden", "defPl": "områdena" },
@@ -93,11 +93,11 @@
     {
       "id": "granne",
       "sv": "granne",
-      "translations": { "ru": "сосед", "en": "neighbour" },
+      "translations": { "ru": "сосед", "en": "neighbor" },
       "pos": "noun",
       "gender": "en",
       "forms": { "indefSg": "en granne", "defSg": "grannen", "indefPl": "grannar", "defPl": "grannarna" },
-      "example": { "sv": "Mina grannar är trevliga.", "ru": "Мои соседи приятные.", "en": "My neighbours are nice." }
+      "example": { "sv": "Mina grannar är trevliga.", "ru": "Мои соседи приятные.", "en": "My neighbors are nice." }
     },
     {
       "id": "utsikt",
