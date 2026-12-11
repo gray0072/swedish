@@ -5,6 +5,8 @@ import { useT } from '@/i18n';
 import { useLanguage } from '@/store/settings';
 import { resolveLocalized } from '@/content/schema';
 import { useDocumentTitle } from '@/lib/useDocumentTitle';
+import { useAppStore } from '@/store/appStore';
+import { Volume2, VolumeX } from 'lucide-react';
 import type { RewardResult } from '@/quiz/engine';
 import { clearQuizRun } from '@/quiz/runStorage';
 import type { AchievementUnlock } from '@/store/achievements';
@@ -18,6 +20,8 @@ export default function QuizPage() {
   const navigate = useNavigate();
   const t = useT();
   const lang = useLanguage();
+  const sound = useAppStore((s) => s.settings.sound);
+  const setSound = useAppStore((s) => s.setSound);
   const lesson = getLesson(lessonId);
   useDocumentTitle(lesson ? `${t('quiz.title')}: ${resolveLocalized(lesson.meta.title, lang)}` : undefined);
 
@@ -86,7 +90,17 @@ export default function QuizPage() {
 
   return (
     <div className="space-y-4">
-      <div className="flex justify-end">
+      <div className="flex items-center justify-end gap-2">
+        {/* The same setting as Settings → Sound: answer feedback, the result jingle and the city. */}
+        <button
+          type="button"
+          onClick={() => setSound(!sound)}
+          aria-label={sound ? t('quiz.sound.on') : t('quiz.sound.off')}
+          title={sound ? t('quiz.sound.on') : t('quiz.sound.off')}
+          className="btn-ghost flex min-h-11 min-w-11 items-center justify-center px-3"
+        >
+          {sound ? <Volume2 size={18} aria-hidden="true" /> : <VolumeX size={18} aria-hidden="true" />}
+        </button>
         {/* The blocker asks "leave the quiz?" — one confirmation for every way out. */}
         <button
           onClick={() => navigate(`/lesson/${levelId}/${slug}`)}

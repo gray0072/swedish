@@ -22,6 +22,7 @@ import {
 } from '../src/content/schema';
 import { expandGenerators } from '../src/content/generators';
 import { exampleBlockProblems } from '../src/content/exampleLine';
+import { longestOptionGiveaways } from '../src/content/mcBias';
 import { hasTagLabel } from '../src/content/tags';
 import { PLACEHOLDER, acceptedSpellings, withoutNotes } from '../src/content/swedishText';
 import { grade } from '../src/quiz/grading';
@@ -45,6 +46,8 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, '..', 'content');
 const errors: string[] = [];
 const warnings: string[] = [];
+// Handwritten multiple-choice questions whose right option is the longest by far (warning only).
+const longestGiveaways: Record<string, string[]> = {};
 
 function readJson(path: string): unknown {
   return JSON.parse(readFileSync(path, 'utf-8'));
@@ -158,6 +161,8 @@ if (existsSync(lessonsRoot)) {
           `${meta.id}: pool has only ${pool.length} questions, needs >= ${meta.quiz.questionsPerRun}`,
         );
       }
+      const giveaways = longestOptionGiveaways(authored as import('../src/content/schema').Question[]);
+      if (giveaways.length) longestGiveaways[meta.id] = giveaways;
       const seenIds = new Set<string>();
       for (const q of pool) {
         if (seenIds.has(q.id)) errors.push(`${meta.id}: duplicate question id "${q.id}"`);
@@ -526,6 +531,20 @@ if (existsSync(dialoguesRoot)) {
           errors.push(`dialogues/${id}.json: no entry in index.json`);
         }
       }
+    }
+  }
+}
+
+// A warning, never an error: how many handwritten multiple-choice questions have a right option
+// that is the longest by more than 40%. `VALIDATE_VERBOSE=1` lists them.
+{
+  const total = Object.values(longestGiveaways).reduce((n, ids) => n + ids.length, 0);
+  if (total > 0) {
+    warnings.push(
+      `${total} handwritten multiple-choice question(s) in ${Object.keys(longestGiveaways).length} lesson(s) have a correct option more than 40% longer than every other (set VALIDATE_VERBOSE=1 to list them)`,
+    );
+    if (process.env.VALIDATE_VERBOSE) {
+      for (const [lesson, ids] of Object.entries(longestGiveaways)) warnings.push(`  ${lesson}: ${ids.join(', ')}`);
     }
   }
 }

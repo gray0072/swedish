@@ -1,7 +1,7 @@
 import type { Question } from '@/content/schema';
 import type { LessonContent } from '@/content/loader';
 import { hashSeed, mulberry32, shuffle, weightedSample } from './prng';
-import { selectQuestions, weightFor, type SelectionContext } from './selection';
+import { capLemmaRepeats, selectQuestions, spaceOut, weightFor, type SelectionContext } from './selection';
 import type { GradeResult } from './grading';
 import { REWARDS } from '@/city/economy';
 
@@ -78,8 +78,18 @@ export function skipListening(
   const used = new Set(session.questions.map((q) => q.id));
   const rng = mulberry32(hashSeed(`${session.seed}:no-listen:${fromIndex}`));
   const spare = pool.filter((q) => q.type !== 'listen' && !used.has(q.id));
-  const replacements = weightedSample(spare, (q) => weightFor(q, selectionCtx), listenCount, rng)
-    .map((q) => prepareQuestion(q, rng));
+  const weightOf = (q: Question) => weightFor(q, selectionCtx);
+  const sampled = weightedSample(spare, weightOf, listenCount, rng);
+  // Same word limit as the draw itself: the kept questions and the head already count.
+  const keptTail = tail.filter((q) => q.type !== 'listen');
+  const sampledIds = new Set(sampled.map((q) => q.id));
+  const replacements = capLemmaRepeats(
+    sampled,
+    spare.filter((q) => !sampledIds.has(q.id)),
+    weightOf,
+    rng,
+    [...head, ...keptTail],
+  ).map((q) => prepareQuestion(q, rng));
 
   const next: Question[] = [];
   for (const q of tail) {
@@ -89,7 +99,8 @@ export function skipListening(
       if (replacement) next.push(replacement);
     }
   }
-  session.questions = [...head, ...next];
+  const spaced = spaceOut(next, head[head.length - 1] ?? null);
+  session.questions = [...head, ...spaced];
 }
 
 /** The pass threshold for a run shortened by skipped listening, kept in proportion. */

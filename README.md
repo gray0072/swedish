@@ -99,7 +99,7 @@ guesses, and the app says so ([SPEC.md §12.8](specs/12-history.md)).
 |---|---|
 | 📚 **Lessons by level** | 400 five-minute lessons across SFI A–D and SVA grund 1–4; a longer topic is split into numbered parts |
 | 🔊 **Audio everywhere** | Speech synthesis on every Swedish word, form, example and dialogue line, with a voice and speed picker; a Swedish word in a test is spoken as you pick it |
-| 🧩 **Quiz engine** | Multiple choice, listening, typed answers, gap fills, word order, matching and true/false, weighted-sampled from each lesson's pool, with typo tolerance on typed answers |
+| 🧩 **Quiz engine** | Multiple choice, listening, typed answers, gap fills, word order, matching and true/false, weighted-sampled from each lesson's pool, with typo tolerance on typed answers (never for a different word), an on-screen å ä ö row, and runs that do not repeat a word |
 | 🔁 **Spaced repetition** | One Leitner-box review deck across every lesson you have studied |
 | 📖 **Reference** | Grammar summaries, a searchable dictionary of every word taught, and 31 everyday dialogues you can listen to or act out one role at a time |
 | 🏙️ **The city** | Ten eras and 38 buildings drawn as an isometric scene with citizens, boats, weather and lights at night; each building gives a perk |

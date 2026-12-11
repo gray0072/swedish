@@ -1106,3 +1106,49 @@ SFI kurs A → B → C → D  →  SVA grund delkurs 1 → 2 → 3 → 4  →  S
   the era's second unlock condition is gone from `TODO.md` with the SPEC change. A result state
   saved by an older build (no `breakdown`) returns to the lesson instead of crashing, and the
   chained-unlock test now sets up a coin tier that only the first round's coins can reach.
+
+## 2026-12-11 — Quiz grading and typing, matching, option sets and spacing
+
+- **"Almost" is for typos, not other words.** The one-edit tolerance no longer forgives han/hon,
+  den/det, mig/dig, där/här, tre/tro, bar/bär or `äpplen` for `äpplena`: a one-word answer needs
+  5+ letters (a missing å ä ö from 3), the target is never a closed-class word, and a typed word that
+  is itself a word of the course (`registerLexicon`, filled by the loader, plus a list of common
+  short words) is a different word, not a misspelling. Swapped neighbouring letters count as one
+  slip. Longer answers are judged on the one word that differs. A missing å ä ö is forgiven in
+  every word (`smorgas`, `Jag ar fran Ryssland`, `tva`) unless the typed form is itself a word
+  (`har`, `var`); a space added or dropped (`till baka`, `i morgon`) is a slip; a closed-class target
+  takes a typo into a non-word from 5 letters (`eftersm`). `tests/grading.test.ts` (the old
+  `hej`/`hejj` case now uses a longer word: short words are strict by design).
+- **The feedback names the fix.** "Almost" shows "Correct spelling: kväll" and, for a missing
+  diacritic, "Don't forget å, ä, ö." (`AlmostNote`, also in Review). Typing questions get an
+  on-screen å ä ö row with a shift key for capitals that inserts at the caret and keeps the input
+  focused. The example under the input is 14 px at body-text contrast.
+- **Typographic punctuation.** Curly quotes, « », — – dashes, "…" and every other Unicode
+  punctuation are dropped like ASCII ones in typed answers; order tokens are compared with the same
+  folding, case-insensitively.
+- **Match can be corrected.** Tapping a paired word or translation undoes the pair; paired buttons
+  carry a number; the result is still computed on Check (`quiz/matchState.ts`).
+- **Digits pick options.** `1`–`N` select an option in multiple-choice and listening questions
+  (ignored while typing); Enter still checks and continues.
+- **Header.** The second-chance badge reads "Second chance" with an explanatory tooltip and
+  screen-reader text and becomes "Second chance used" when spent. A sound toggle sits beside Quit
+  (44 px) and flips the Settings sound switch.
+- **Explanations.** The question's `explanation` shows after the first wrong answer as well as on
+  the final reveal, with "You can try again for half credit."
+- **Order pool.** The sentence-initial token is shown in lower case when it is the only capitalised
+  token in the pool, so the capital no longer gives away the first word.
+- **Runs stay varied.** A post-pass after the weighted draw allows at most two questions about one
+  word (`Question.lemma`, set by every generator; listening and multiple-choice questions fall back
+  to their audio / Swedish answer), never two in a row about one word or with the same wrong options,
+  keeping the run length and SRS weights; "Can't listen now" replacements obey it too.
+  `tests/selection.test.ts`.
+- **Better option sets.** Generated multiple choice takes distractors of the same part of speech
+  (then the same class, borrowing from other lessons of the level before mixing a noun with a verb),
+  of similar length on the shown text, with seeded jitter so neighbours rotate. Synonyms are never
+  offered together: items sharing a base gloss (brackets, "to" and plural "s" ignored; differing
+  bracketed notes keep forms apart), or listed in the new optional vocab `synonyms` field
+  (SPEC §5.4). Mixed-class option sets in generated listening / native-to-Swedish questions fell
+  from 1,819 to 199 of 8,714. Loading content takes roughly 0.1 s longer.
+- **Long right answers are reported.** `npm run validate` warns (never fails) about handwritten
+  `mc` questions whose right option is more than 40% longer than every other: 265 of 1,081, in 171
+  lessons; `VALIDATE_VERBOSE=1` lists them. Content is not edited yet.

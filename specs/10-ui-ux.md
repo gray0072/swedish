@@ -27,6 +27,10 @@
   words, examples, dialogue lines, typed answers — is wrapped in `lang="sv"` (`SwedishText`),
   so a screen reader switches voice. A quiz prompt written in the interface language around a
   Swedish word is not marked; one that is only Swedish (a gap sentence) is.
+- **Typing aids.** A quiz question that asks for typed text shows an on-screen å ä ö row (with a
+  shift key for capitals) under the input, 44 px keys that insert at the caret without taking focus
+  from the input. Hints and examples under the input are 14 px at body-text contrast. The quiz
+  header carries a sound toggle beside Quit and a labelled "Second chance" badge (SPEC §6.2).
 - **Page titles.** Every routed page sets `document.title` to "Page · Swedish"
   (`useDocumentTitle`), and the home page to "Swedish".
 - **Not found.** An unknown lesson, course, summary or dialogue id renders a not-found state in

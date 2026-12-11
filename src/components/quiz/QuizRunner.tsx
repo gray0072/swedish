@@ -26,6 +26,7 @@ import { playCorrect, playIncorrect } from '@/lib/sound';
 import { stopSpeaking } from '@/lib/tts';
 import ProgressBar from '@/components/ui/ProgressBar';
 import QuestionRenderer from './QuestionRenderer';
+import AlmostNote from './AlmostNote';
 
 type Phase = 'answering' | 'feedback';
 
@@ -228,16 +229,23 @@ export default function QuizRunner({
           {t('quiz.question')} {index + 1}/{session.questions.length}
         </span>
         <ProgressBar value={index + (phase === 'feedback' ? 1 : 0)} max={session.questions.length} />
-        {retriesLeft > 0 && (
-          <span
-            className="flex shrink-0 items-center gap-1 text-xs font-semibold text-granite dark:text-birch/60"
-            title={t('quiz.retriesLeft', { count: retriesLeft })}
-          >
-            <RotateCcw size={13} aria-hidden="true" />
-            {retriesLeft}
-            <span className="sr-only">{t('quiz.retriesLeft', { count: retriesLeft })}</span>
+        <span
+          className={
+            'flex shrink-0 items-center gap-1 text-xs font-semibold ' +
+            (retriesLeft > 0 ? 'text-granite dark:text-birch/80' : 'font-normal text-granite/70 dark:text-birch/50')
+          }
+          title={retriesLeft > 0 ? t('quiz.secondChance.tip', { count: retriesLeft }) : t('quiz.secondChance.spentTip')}
+        >
+          <RotateCcw size={13} aria-hidden="true" />
+          <span aria-hidden="true">
+            {retriesLeft > 0
+              ? `${t('quiz.secondChance')}${retriesLeft > 1 ? ` ×${retriesLeft}` : ''}`
+              : t('quiz.secondChance.spent')}
           </span>
-        )}
+          <span className="sr-only">
+            {retriesLeft > 0 ? t('quiz.secondChance.tip', { count: retriesLeft }) : t('quiz.secondChance.spentTip')}
+          </span>
+        </span>
       </div>
 
       <div className="card" aria-live="polite">
@@ -281,14 +289,20 @@ export default function QuizRunner({
                   : t('quiz.correct')
                 : t('quiz.incorrect')}
             </p>
+            <AlmostNote result={feedback} />
+            {wasJustOfferedRetry && (
+              <p className="mt-1 text-granite dark:text-birch/80">{t('quiz.retryOffer')}</p>
+            )}
             {!feedback.correct && !wasJustOfferedRetry && (
-              <p className="mt-1 text-granite dark:text-birch/70">
+              <p className="mt-1 text-granite dark:text-birch/80">
                 {t('quiz.correctAnswerWas')}:{' '}
                 <span lang={answerIsSwedish(question) ? 'sv' : undefined}>{answerPreview(question, lang, t)}</span>
               </p>
             )}
+            {/* Shown after the first wrong answer too, so the retry is an informed one, and always on the reveal. */}
             {question.explanation && (
-              <p className="mt-1 text-granite dark:text-birch/70">
+              <p className="mt-1 text-granite dark:text-birch/80">
+                <span className="font-semibold">{t('quiz.explanation')}:</span>{' '}
                 {resolveLocalized(question.explanation, lang)}
               </p>
             )}

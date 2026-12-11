@@ -18,6 +18,7 @@ import { REWARDS } from '@/city/economy';
 import { playCorrect, playFanfare, playIncorrect } from '@/lib/sound';
 import type { Question } from '@/content/schema';
 import QuestionRenderer from '@/components/quiz/QuestionRenderer';
+import AlmostNote from '@/components/quiz/AlmostNote';
 import ProgressBar from '@/components/ui/ProgressBar';
 import DalaHorse from '@/components/ui/DalaHorse';
 
@@ -158,6 +159,7 @@ export default function ReviewPage() {
             }
           >
             {feedback.correct ? (feedback.almost ? t('quiz.almost') : t('quiz.correct')) : t('quiz.incorrect')}
+            <AlmostNote result={feedback} />
           </div>
         )}
       </div>

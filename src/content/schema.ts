@@ -153,6 +153,10 @@ export const vocabItemSchema = z.object({
     .object({ sv: z.string(), ru: z.string().optional(), en: z.string().optional() })
     .optional(),
   note: localizedStringSchema.optional(),
+  // Other words of the same lesson that mean the same thing (ids or `sv` spellings). They are
+  // never offered together as options of one question ("förlåt" next to "ursäkta"). Optional:
+  // the generators already catch items whose translations match.
+  synonyms: z.array(z.string()).optional(),
 });
 export type VocabItem = z.infer<typeof vocabItemSchema>;
 
@@ -175,6 +179,9 @@ const baseQuestion = {
   tags: z.array(z.string()).default([]),
   explanation: localizedStringSchema.optional(),
   generated: z.boolean().default(false),
+  // The Swedish word the question is about. Generated questions set it; a run never asks about
+  // the same word back to back or more than twice (SPEC §6.1). Optional for handwritten ones.
+  lemma: z.string().optional(),
 };
 
 // A choice is either a plain string (Swedish content — the same in every study language)

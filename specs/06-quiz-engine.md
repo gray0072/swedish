@@ -25,19 +25,50 @@ createSession(lessonId, opts) →
 - The RNG is a deterministic `mulberry32` — no `Math.random()` in engine code, so tests are
   reproducible.
 - Question type mix is balanced: never more than 40% of a run from a single generated type.
+- **One word does not take over a run.** After the weighted draw a post-pass (`spaceOut` and
+  `capLemmaRepeats` in `quiz/selection.ts`) keeps a run varied without changing its length or the
+  SRS weighting: at most two questions about the same word (`Question.lemma` — set by every
+  generator; a handwritten listening question counts as its `audioText`, a handwritten
+  multiple-choice question as its Swedish right answer), never two about the same word in a row
+  ("ear → öra" then "öra → ear"), and never two in a row with the same set of wrong options. A
+  third question about a word is swapped for another drawn with the same weights; neighbours that
+  clash are reordered. When the pool leaves no alternative the run keeps what it has. "Can't listen
+  now" replacements obey the same limit.
 
 ## 6.2 Running a session
 
 State machine: `idle → question → feedback → (question | summary)`.
 
 - Immediate feedback after each answer: correct/incorrect, correct answer, explanation, audio.
+  The question's `explanation` (when the content has one) is shown right after the *first* wrong
+  answer too, so the retry is an informed one, and always on the final reveal. A first wrong answer
+  also says "You can try again for half credit."
 - A **"one free retry"** rule: the first wrong answer in a run may be retried once for half
   credit. This is positive reinforcement, not punishment.
 - **"Can't listen now"**: a listening question offers this button. It swaps the current and
   every remaining listening question in the run for unused non-listening questions from the
   pool, so the run keeps its length; if the pool runs out of them, the leftover listening
   questions are dropped and the pass threshold shrinks in proportion. It lasts until the run ends.
-- Progress bar with per-question dots; keyboard-first (`1`–`4`, `Enter`, `Esc`).
+- Progress bar with per-question dots; keyboard-first: `1`–`N` picks the option with that number
+  in multiple-choice and listening questions (the digits shown on the buttons; ignored while typing
+  in an input, while a dialog is open, once the answer is checked, and for an option a hint crossed out), `Enter`
+  checks / continues.
+- **The second-chance badge says what it is.** The header chip reads "Second chance" (with "×2"
+  when a perk grants more), has a tooltip and screen-reader text explaining the rule and the count
+  left, and when the last one is spent it turns into a muted "Second chance used" instead of
+  vanishing.
+- **Sound.** A speaker button beside Quit in the quiz header flips the same setting as
+  Settings → Sound (44 px target; its label says what a tap does).
+- **Typing questions** (type-answer, gap) show a row of **å ä ö** buttons under the input, with a
+  shift key for Å Ä Ö that releases after one letter. They insert at the caret and cancel
+  `mousedown`, so the input keeps focus and the phone keyboard stays open. The example under the
+  input is 14 px at body-text contrast.
+- **Match** pairs can be corrected: tapping a paired word or its translation undoes that pair
+  (paired buttons carry a number so the pairs can be told apart). Only a complete set of pairs is an
+  answer; it is graded on Check, as before.
+- **Order** (build the sentence): the pool shows the sentence-initial token in lower case when it
+  is the only capitalised token in the pool (a capital would give away which word goes first; a
+  pool with a name keeps its capitals). Grading is case-insensitive.
 - The learner can quit anytime; partial progress is saved but no XP is awarded below the
   pass threshold. Every way out of a run in progress asks first, with the same "Quit the quiz?"
   dialog: the Quit button, the header links, the browser's Back (a `useBlocker` in `QuizPage`),
@@ -110,3 +141,51 @@ Leitner-box scheduler (boxes 0–5 → intervals 0, 1, 3, 7, 16, 35 days).
   nothing is tracked at all (no quiz finished, nothing read) do they say to finish a lesson first.
   Finishing a review lists the achievements it unlocked, like a lesson does, and the total shown
   includes their coins.
+
+## 6.5 Grading typed answers
+
+`grade` (`quiz/grading.ts`) compares what was typed with every accepted spelling:
+
+- **Normalisation.** Trim, case-fold, NFC-compose, and drop every punctuation or symbol character
+  — ASCII and typographic alike (`” “ ’ « » — – …`, non-breaking spaces) — so `“Jag heter Anna”`
+  and `Jag heter Anna.` are the same answer. å ä ö are letters and stay. Order tokens are compared
+  the same way (typographic punctuation folded, case-insensitive), by text and not by index.
+- **"Almost" (half credit)** is for slips of the finger, not for another word. It needs exactly one
+  edit (a missing, extra or swapped letter) — or one of the two special cases below — and:
+  - a one-word answer of at least 5 letters — shorter words have too many neighbours;
+  - for a longer answer, the one word that differs is judged (`Jag heter Anne` is almost);
+  - a closed-class target word (pronouns, articles, prepositions, conjunctions, numerals,
+    auxiliaries — `CLOSED_CLASS` in `quiz/lexicon.ts`) takes a slip only from 5 letters and only
+    into a non-word (`eftersm` for `eftersom`): han/hon, den/det, mig/dig, där/här, tre/tro are wrong;
+  - the typed word is never a word the course knows: every `sv` and inflected form of the loaded
+    vocabulary plus a list of common short words (`registerLexicon`, called by the loader). So
+    bar/bär, här/har and `äpplen` for `äpplena` are wrong, not half right.
+  - **Missing å ä ö** (typed on a keyboard without them) — however many in the answer — is
+    forgiven: `smörgås` ← `smorgas`, `Jag ar fran Ryssland`. A one-word answer must be 3+ letters
+    and the typed word must not be a known word (`tva` for `två` is almost, `var` for `vår` is not);
+    in a longer answer the rest of the sentence settles which word was meant, so only a
+    closed-class typed word is refused.
+  - **A space added or dropped** (`till baka`, `i morgon`) is almost for an answer of 5+ letters.
+- **Feedback.** An "almost" answer shows `Correct spelling: kväll`, and `Don't forget å, ä, ö.`
+  when a missing diacritic was the only slip (`GradeResult.spelling`, `missingDiacritics`).
+
+## 6.6 Option sets (generated multiple choice)
+
+`pickDistractors` (`content/generators.ts`) builds the wrong options of a generated question:
+
+- the same part of speech first (the lesson's words, then the other lessons of the same level),
+  then the same broad class (noun / verb / modifier / function / numeral / phrase), and only when
+  that is not enough a word of another kind — a noun is not offered next to a verb or a conjunction
+  while an alternative exists;
+- similar length to the right option, measured on what is shown (the translation for
+  sv → native), with a small seeded jitter so the same neighbours are not offered every time (the
+  pool stays deterministic per lesson);
+- never a homograph, and never a synonym of the answer or of another option: two vocabulary items
+  are synonyms when they share a base gloss in a language (brackets dropped, "to" and a plural "s"
+  ignored; two translations that each carry a *different* bracketed note are told apart, so
+  "small (en-word)" and "small (ett-word)" are not synonyms), or when the author lists one in the
+  other's `synonyms` field (§5.4).
+
+For handwritten multiple choice, shuffling cannot hide "the longest option is correct".
+`npm run validate` reports, as a non-failing warning, how many handwritten `mc` questions have a
+right option more than 40% longer than every other (`VALIDATE_VERBOSE=1` lists them).

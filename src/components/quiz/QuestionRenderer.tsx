@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import type { Choice, LocalizedString, Question, StudyLanguage } from '@/content/schema';
 import { resolveLocalized, resolveChoice } from '@/content/schema';
 import SwedishText from '@/components/lesson/SwedishText';
@@ -7,6 +7,9 @@ import { useT } from '@/i18n';
 import { shuffleDisplay } from '@/lib/shuffle';
 import { listenSwedish, speakSwedish } from '@/lib/tts';
 import type { Answer } from '@/quiz/grading';
+import { displayTokens } from '@/quiz/orderTokens';
+import { addPair, removePair } from '@/quiz/matchState';
+import SpecialChars from './SpecialChars';
 import { Volume2 } from 'lucide-react';
 
 interface Props {
@@ -67,7 +70,6 @@ function McChoices({
   disabled,
   lang,
   eliminated = [],
-  speak = false,
   answer,
   verdict,
 }: {
@@ -79,8 +81,6 @@ function McChoices({
   disabled: boolean;
   lang: ReturnType<typeof useLanguage>;
   eliminated?: number[];
-  /** Pronounce a Swedish choice when it is picked. Off for `listen`, where it would give the answer away. */
-  speak?: boolean;
 }) {
   return (
     <div className="grid gap-2 sm:grid-cols-2">
@@ -92,11 +92,7 @@ function McChoices({
           key={i}
           type="button"
           disabled={disabled || isOut}
-          onClick={() => {
-            const sv = speak ? swedishChoiceText(choice) : null;
-            if (sv) speakSwedish(sv);
-            onSelect(i);
-          }}
+          onClick={() => onSelect(i)}
           className={
             'flex items-center gap-2 rounded-xl border px-4 py-3 text-left text-sm font-medium transition-colors ' +
             (checked
@@ -138,6 +134,9 @@ export default function QuestionRenderer({
   const [tf, setTf] = useState<boolean | null>(null);
   const [matchPairs, setMatchPairs] = useState<Array<[number, number]>>([]);
   const [activeLeft, setActiveLeft] = useState<number | null>(null);
+  const inputRef = useRef<HTMLInputElement>(null);
+  // Where the caret goes after a letter button inserted text (set before the state change).
+  const caretRef = useRef<number | null>(null);
 
   useEffect(() => {
     setMcChoice(null);
@@ -159,6 +158,71 @@ export default function QuestionRenderer({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [question.id]);
 
+  useLayoutEffect(() => {
+    const el = inputRef.current;
+    if (caretRef.current === null || !el) return;
+    el.setSelectionRange(caretRef.current, caretRef.current);
+    caretRef.current = null;
+  }, [text]);
+
+  const pickChoice = (i: number) => {
+    if (question.type !== 'mc' && question.type !== 'listen') return;
+    // A Swedish choice is pronounced when picked — except in `listen`, where it would give the answer away.
+    const sv = question.type === 'mc' ? swedishChoiceText(question.choices[i]) : null;
+    if (sv) speakSwedish(sv);
+    setMcChoice(i);
+    onChange({ kind: question.type, choiceIndex: i });
+  };
+
+  // Keyboard: 1..N picks the option with that number — the digits shown on the buttons.
+  // Ignored while typing somewhere, and once the answer is checked.
+  const choiceCount = question.type === 'mc' || question.type === 'listen' ? question.choices.length : 0;
+  useEffect(() => {
+    if (disabled || choiceCount === 0) return;
+    function onKey(e: KeyboardEvent) {
+      if (e.ctrlKey || e.metaKey || e.altKey || e.repeat || e.isComposing || e.defaultPrevented) return;
+      if ((e.target as HTMLElement | null)?.closest?.('input, textarea, select, [contenteditable="true"]')) return;
+      // A dialog (leave the quiz?, an achievement) owns the keyboard while it is open.
+      if (document.querySelector('[aria-modal="true"]')) return;
+      const n = /^[1-9]$/.test(e.key) ? Number(e.key) : 0;
+      if (n < 1 || n > choiceCount || eliminated?.includes(n - 1)) return;
+      e.preventDefault();
+      pickChoice(n - 1);
+    }
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- pickChoice only reads the question and setters
+  }, [disabled, choiceCount, eliminated, question]);
+
+  const orderPool = useMemo(
+    () => (question.type === 'order' ? displayTokens(question.tokens, question.answer) : []),
+    [question],
+  );
+
+  /** Text typed or inserted: keeps the draft answer in step. */
+  const updateText = (value: string) => {
+    setText(value);
+    if (question.type !== 'type-answer' && question.type !== 'gap') return;
+    onChange(value.trim() ? { kind: question.type, text: value } : null);
+  };
+
+  /** A letter button: inserts at the caret (or replaces the selection), keeping the input focused. */
+  const insertChar = (char: string) => {
+    const el = inputRef.current;
+    const start = el?.selectionStart ?? text.length;
+    const end = el?.selectionEnd ?? start;
+    const next = text.slice(0, start) + char + text.slice(end);
+    const caret = start + char.length;
+    if (next === text) {
+      // Nothing changes (the selected letter is replaced by itself), so no render follows to move the caret.
+      el?.setSelectionRange(caret, caret);
+    } else {
+      caretRef.current = caret;
+      updateText(next);
+    }
+    el?.focus({ preventScroll: true });
+  };
+
   if (question.type === 'mc') {
     return (
       <div>
@@ -171,11 +235,7 @@ export default function QuestionRenderer({
           eliminated={eliminated}
           answer={question.answer}
           verdict={verdict}
-          speak
-          onSelect={(i) => {
-            setMcChoice(i);
-            onChange({ kind: 'mc', choiceIndex: i });
-          }}
+          onSelect={pickChoice}
         />
       </div>
     );
@@ -203,10 +263,7 @@ export default function QuestionRenderer({
           eliminated={eliminated}
           answer={question.answer}
           verdict={verdict}
-          onSelect={(i) => {
-            setMcChoice(i);
-            onChange({ kind: 'listen', choiceIndex: i });
-          }}
+          onSelect={pickChoice}
         />
       </div>
     );
@@ -217,17 +274,11 @@ export default function QuestionRenderer({
       <div>
         <p className="mb-4 text-lg font-medium"><PromptText prompt={question.prompt} lang={lang} /></p>
         <input
+          ref={inputRef}
           type="text"
           value={text}
           disabled={disabled}
-          onChange={(e) => {
-            setText(e.target.value);
-            onChange(
-              e.target.value.trim()
-                ? { kind: question.type, text: e.target.value }
-                : null,
-            );
-          }}
+          onChange={(e) => updateText(e.target.value)}
           placeholder={t('quiz.typeAnswer.placeholder')}
           autoCapitalize="off"
           autoCorrect="off"
@@ -237,8 +288,9 @@ export default function QuestionRenderer({
             (verdictClasses(verdict, true, false) ?? 'border-granite/25 focus:border-blue-flag dark:border-white/20')
           }
         />
+        <SpecialChars onInsert={insertChar} disabled={disabled} />
         {'hint' in question && question.hint && (
-          <p className="mt-2 text-xs text-granite dark:text-birch/60">
+          <p className="mt-3 text-sm leading-snug text-granite dark:text-birch/85">
             {resolveLocalized(question.hint, lang)}
           </p>
         )}
@@ -301,7 +353,7 @@ export default function QuestionRenderer({
               }}
               className="sv-word animate-pop-in rounded-lg bg-blue-flag/10 px-3 py-1.5 text-sm dark:bg-blue-flag/25"
             >
-              <span lang="sv">{question.tokens[tokenIdx]}</span>
+              <span lang="sv">{orderPool[tokenIdx]}</span>
             </button>
           ))}
         </div>
@@ -328,7 +380,7 @@ export default function QuestionRenderer({
                 (picked ? ' invisible' : '')
               }
             >
-              <span lang="sv">{token}</span>
+              <span lang="sv">{orderPool[tokenIdx]}</span>
             </button>
             );
           })}
@@ -340,29 +392,52 @@ export default function QuestionRenderer({
   if (question.type === 'match') {
     const matchedLeft = new Set(matchPairs.map(([l]) => l));
     const matchedRight = new Set(matchPairs.map(([, r]) => r));
+    // The number a paired button carries: the order the learner paired them in, shown on both sides.
+    const pairNumber = (side: 0 | 1, i: number) => matchPairs.findIndex((pair) => pair[side] === i) + 1;
+    const commit = (next: Array<[number, number]>) => {
+      setMatchPairs(next);
+      setActiveLeft(null);
+      // Only a full set of pairs is an answer; undoing one makes it incomplete again.
+      onChange(next.length === question.pairs.length ? { kind: 'match', pairs: next } : null);
+    };
+    const badge = (n: number) => (
+      <span className="mr-2 inline-flex h-5 w-5 items-center justify-center rounded-full bg-pine/20 text-[11px] font-bold">
+        {n}
+      </span>
+    );
     return (
       <div>
-        <p className="mb-4 text-lg font-medium">{t('quiz.match.instruction')}</p>
+        <p className="mb-1 text-lg font-medium">{t('quiz.match.instruction')}</p>
+        <p className="mb-4 min-h-5 text-sm text-granite dark:text-birch/80">
+          {matchPairs.length > 0 && !disabled ? t('quiz.match.undo') : ''}
+        </p>
         <div className="grid grid-cols-2 gap-6">
           <div className="space-y-2">
             {question.pairs.map(([sv], i) => (
               <button
                 key={i}
                 type="button"
-                disabled={disabled || matchedLeft.has(i)}
+                disabled={disabled}
+                title={matchedLeft.has(i) ? t('quiz.match.undo') : undefined}
                 onClick={() => {
+                  // Tapping a paired word takes the pair apart again.
+                  if (matchedLeft.has(i)) {
+                    commit(removePair(matchPairs, 'left', i));
+                    return;
+                  }
                   speakSwedish(sv);
-                  setActiveLeft(i);
+                  setActiveLeft(activeLeft === i ? null : i);
                 }}
                 className={
-                  'sv-word block w-full rounded-lg border px-3 py-2 text-left text-sm transition-colors ' +
+                  'sv-word block min-h-11 w-full rounded-lg border px-3 py-2 text-left text-sm transition-colors ' +
                   (matchedLeft.has(i)
-                    ? 'animate-pop-in border-pine/40 bg-pine/10 opacity-60'
+                    ? 'animate-pop-in border-pine/40 bg-pine/10'
                     : activeLeft === i
                       ? 'border-blue-flag bg-blue-flag/10'
                       : 'border-granite/20 hover:border-blue-flag/40 dark:border-white/15')
                 }
               >
+                {matchedLeft.has(i) && badge(pairNumber(0, i))}
                 <SwedishText text={sv} />
               </button>
             ))}
@@ -372,23 +447,24 @@ export default function QuestionRenderer({
               <button
                 key={originalIdx}
                 type="button"
-                disabled={disabled || matchedRight.has(originalIdx) || activeLeft === null}
+                disabled={disabled || (!matchedRight.has(originalIdx) && activeLeft === null)}
+                title={matchedRight.has(originalIdx) ? t('quiz.match.undo') : undefined}
                 onClick={() => {
+                  if (matchedRight.has(originalIdx)) {
+                    commit(removePair(matchPairs, 'right', originalIdx));
+                    return;
+                  }
                   if (activeLeft === null) return;
-                  const next: Array<[number, number]> = [...matchPairs, [activeLeft, originalIdx]];
-                  setMatchPairs(next);
-                  setActiveLeft(null);
-                  onChange(
-                    next.length === question.pairs.length ? { kind: 'match', pairs: next } : null,
-                  );
+                  commit(addPair(matchPairs, activeLeft, originalIdx));
                 }}
                 className={
-                  'block w-full rounded-lg border px-3 py-2 text-left text-sm transition-colors ' +
+                  'block min-h-11 w-full rounded-lg border px-3 py-2 text-left text-sm transition-colors ' +
                   (matchedRight.has(originalIdx)
-                    ? 'animate-pop-in border-pine/40 bg-pine/10 opacity-60'
+                    ? 'animate-pop-in border-pine/40 bg-pine/10'
                     : 'border-granite/20 hover:border-blue-flag/40 dark:border-white/15')
                 }
               >
+                {matchedRight.has(originalIdx) && badge(pairNumber(1, originalIdx))}
                 {question.pairs[originalIdx][1]}
               </button>
             ))}

@@ -174,6 +174,11 @@ theory (the default) or both languages.
 }
 ```
 
+Optional vocabulary field **`synonyms`** — `"synonyms": ["ursäkta"]` — lists other items of the
+lesson (by `id` or by `sv`) that mean the same thing. They are never offered together as options of
+one generated question (§5.7), and the link works from either side. Authors never need it for plain
+duplicates: items whose translation shares a base gloss are detected automatically.
+
 ## 5.5 Questions — `questions.json`
 
 The pool is **handwritten items + auto-generated items**. A 25-word vocab list expands into
@@ -249,9 +254,9 @@ save file see, so two lessons can never share a question id.
 
 | Type | Interaction | Notes |
 |---|---|---|
-| `mc` | Single choice, 4 options | Keyboard `1`–`4` |
+| `mc` | Single choice, 4 options | Keyboard `1`–`N` picks an option |
 | `multi` | Multiple correct choices | Partial credit allowed |
-| `type-answer` | Free text input | Normalised: trim, case-insensitive, `å ä ö` required, punctuation ignored; near-miss (Levenshtein ≤ 1) shows "almost — check the spelling" and counts as correct with reduced XP |
+| `type-answer` | Free text input | Normalised: trim, case-insensitive, `å ä ö` required, punctuation of every kind (typographic quotes and dashes included) ignored; a one-edit slip in a word of 5+ letters (or a missing å ä ö) that is not another real word shows "Almost — check the spelling", the correct spelling, and counts as correct with reduced XP (§6.5). An on-screen å ä ö row sits under the input |
 | `gap` | Fill the blank in a sentence | Supports multiple blanks |
 | `order` | Drag/click word chips into order | Critical for Swedish V2 word order |
 | `match` | Match pairs (3–5) | Counts as one question |
@@ -276,3 +281,15 @@ For generated multiple-choice items, wrong options are picked from the **same le
 then the same level, preferring the same part of speech and similar word length. This produces
 plausible distractors instead of absurd ones. Never allow a distractor whose translation equals
 the correct answer's translation.
+
+The rule as implemented (`pickDistractors`, §6.6): the same part of speech, then the same broad
+class (noun, verb, modifier, function word, numeral, phrase), and a word of another kind only as a
+last resort; similar length measured on the text shown; no homograph and no synonym of the answer
+or of another option (a shared base gloss in a language, or the vocab `synonyms` field above);
+seeded jitter so the same neighbours do not repeat. Generated questions carry a `lemma` (the
+Swedish word they are about), and a handwritten question may set one: a run asks at most two
+questions about a lemma and never two in a row (§6.1).
+
+Handwritten `mc` questions are held to one more rule that shuffling cannot enforce: the right option
+should not be the longest by a wide margin. `npm run validate` warns, without failing, about every
+`mc` whose right option is more than 40% longer than the longest wrong one.
