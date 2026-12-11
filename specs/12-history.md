@@ -22,7 +22,7 @@ on the map stays the same throughout; the city itself arrives in era 3.
 - The first settlers follow the retreating ice, roughly 12 000 BC.
 - Bronze Age rock carvings (*hällristningar*) at Tanum — UNESCO World Heritage.
 - *Ales stenar* in Skåne — a stone ship of 59 boulders, roughly 600 AD.
-- Buildings: hut, campfire, rock carving, stone ship, hunting ground.
+- Buildings: hut, campfire, rock carving, stone ship.
 
 **Era 2 — Vikingatiden, c. 750–1050**
 - **Birka** on Björkö in Lake Mälaren, c. 750–975 — one of Scandinavia's earliest towns;
@@ -34,8 +34,7 @@ on the map stays the same throughout; the city itself arrives in era 3.
 - The script is **Younger Futhark**, 16 runes.
 - *"Viking" was something you did* — a raiding and trading voyage — not a people. The people
   were Norse, Svear and Götar. The era card says this explicitly.
-- Buildings: longhouse, harbour with a *långskepp*, rune stone, Birka trading square, smithy,
-  *ting* assembly place.
+- Buildings: longhouse, harbour, rune stone, Birka's trading square, smithy.
 
 **Era 3 — Medeltiden, from 1252**
 - Stockholm first appears in the written record in **1252**, in letters connected to Birger Jarl.
@@ -43,14 +42,14 @@ on the map stays the same throughout; the city itself arrives in era 3.
 - **Riddarholmskyrkan**, a Greyfriars monastery church from the 1270s–80s — royal burial church.
 - *Mårten Trotzigs gränd* — 90 cm at its narrowest, the slimmest alley in Gamla Stan.
 - *Stockholms blodbad* — the Stockholm Bloodbath, November 1520.
-- Buildings: city wall, Storkyrkan, Stortorget market, harbour crane, guildhall, Riddarholmen.
+- Buildings: city wall, Storkyrkan, Stortorget market, Riddarholmen.
 
 **Era 4 — Stormaktstiden, 1611–1721**
 - **Vasa** capsized on her maiden voyage on **10 August 1628**, barely 1 300 m from the shipyard.
   Salvaged in **1961**; Vasamuseet opened in **1990** and is the most visited museum in Scandinavia.
 - The Tre Kronor castle burned in **1697**; the present **Kungliga slottet** was completed in 1754.
 - **Riddarhuset**, the House of Nobility, 1660s.
-- Buildings: shipyard, the Vasa herself, Riddarhuset, royal palace, observatory, tar harbour.
+- Buildings: shipyard, the Vasa herself, the Royal Palace.
 
 **Era 5 — Industrialismen, 1800s**
 - **Stockholm Central Station**, 1871.
@@ -58,7 +57,7 @@ on the map stays the same throughout; the city itself arrives in era 3.
 - The **Nobel Prize** is first awarded in 1901.
 - **Stadshuset**, 1923, by Ragnar Östberg — the Nobel banquet is held in *Blå hallen*,
   the Blue Hall, which is famously not blue.
-- Buildings: central station, gasworks, Skansen, Stadshuset, tram line, Nobel hall.
+- Buildings: Central Station, Skansen, Stadshuset (City Hall).
 
 **Era 6 — Moderna Stockholm**
 - The **tunnelbana** opened in 1950; around 90 of its 100 stations are decorated, which is why
@@ -66,12 +65,12 @@ on the map stays the same throughout; the city itself arrives in era 3.
 - **Globen**, 1989, renamed **Avicii Arena** in 2021.
 - **ABBA** won Eurovision in 1974 with *Waterloo*; ABBA The Museum opened in 2013.
 - **Slussen** rebuilt; the Gold Bridge was lifted into place in 2020.
-- Buildings: an art metro station, Avicii Arena, Vasa Museum, ABBA Museum, Slussen, Fotografiska.
+- Buildings: an art metro station, Avicii Arena, ABBA The Museum.
 
 ## 12.4 History cards — `content/history/`
 
 A new lightweight content type: **not a lesson** — no quiz, no XP gate, no pass score.
-120–200 words, a date, an illustration, and 5–8 Swedish key words.
+A date, a short text in `ru` and `en`, and 5–8 Swedish key words with translations.
 
 ```jsonc
 {
@@ -81,9 +80,8 @@ A new lightweight content type: **not a lesson** — no quiz, no XP gate, no pas
   "title": { "sv": "Birka", "ru": "Бирка", "en": "Birka" },
   "date": { "from": 750, "to": 975 },
   "body": { "ru": "…", "en": "…" },
-  "vocab": ["handel", "skepp", "silver", "resa", "hamn"],
-  "image": "/img/history/birka.svg",
-  "sources": ["UNESCO World Heritage List, Birka and Hovgården", "Riksantikvarieämbetet"]
+  "vocab": [{ "sv": "handel", "ru": "торговля", "en": "trade" }, { "sv": "skepp", "ru": "корабль", "en": "ship" }],
+  "sources": ["UNESCO World Heritage List — Birka and Hovgården", "Riksantikvarieämbetet (Swedish National Heritage Board)"]
 }
 ```
 

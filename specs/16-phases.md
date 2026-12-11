@@ -3,6 +3,13 @@
 > Part of the product spec — the table of contents is [SPEC.md](../SPEC.md).
 > A Russian version lives in [16-phases_ru.md](16-phases_ru.md) and must be kept in sync.
 
+**Status.** Every phase below has been built; the app is live and all 400 lessons of
+[CURRICULUM.md](CURRICULUM.md) are written. Where reality departs from the plan:
+the `multi` question type of Phase 6 was never implemented; the "text-based lessons" of Phase 9
+shipped as ordinary vocabulary / phrases lessons; the themed lesson packs of Phase 8b are not
+authored (§12.5). The open items are tracked in [TODO.md](../TODO.md). Beyond the plan, the app
+gained the optional Supabase cloud sync (§7.1).
+
 **Phase 1 — Skeleton (day 1)**
 Vite + React + TS + Tailwind + router + AppShell. The §11 palette and typography go into
 `tailwind.config.ts` **now**, not later — retrofitting a visual identity onto finished screens

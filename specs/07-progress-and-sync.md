@@ -3,39 +3,45 @@
 > Part of the product spec — the table of contents is [SPEC.md](../SPEC.md).
 > A Russian version lives in [07-progress-and-sync_ru.md](07-progress-and-sync_ru.md) and must be kept in sync.
 
-Everything is stored in localStorage under one versioned key: `swedish-app:v1`.
+Everything is stored in localStorage under one key, `swedish-app` (the save carries its own `version`).
 
 ```ts
 interface SaveFile {
   version: 1;
   createdAt: string;
-  profile: { name?: string; language: 'ru' | 'en' };   // UI + translations, one setting
-  wallet: { xp: number; coins: number; coinsSpent: number; level: number }; // coinsSpent: every coin ever spent
+  language: 'ru' | 'en';   // UI + translations, one setting
+  wallet: { xp: number; coins: number; coinsSpent: number }; // coinsSpent: every coin ever spent
   resetAt: string | null;   // last reset made while signed in (§7.1 merge)
-  streak: { current: number; longest: number; lastActiveDate: string; freezesAvailable: number };
+  streak: { current: number; longest: number; lastActiveDate: string | null; freezesAvailable: number };
   lessons: Record<LessonId, {
     attempts: number;
     bestScore: number;
     passed: boolean;
     lastAttemptAt: string;
     rewardedRunsToday: number;
+    rewardedRunsDate: string;          // yyyy-mm-dd; resets rewardedRunsToday when it changes
+    lastRunQuestionIds: string[];      // excluded from the next run's pool
   }>;
   items: Record<ItemId, {
     box: 0|1|2|3|4|5;
     dueAt: string;
     seen: number; correct: number; wrong: number;
+    lastCorrect: boolean | null;
     lastSeenAt: string;
   }>;
-  city: {
-    era: EraId;
-    buildings: Record<BuildingId, { level: number; builtAt: string }>;
-  };
+  city: { buildings: Record<BuildingId, { level: number; builtAt: string }> };
+  historyRead: string[]; dialoguesRead: string[];
+  dailyIncomeClaimedOn: string | null; dailyIncomePaid: number;   // §8.4
   achievements: {
     unlocked: Record<AchievementId, { tier: number; at: string }>; // highest tier ever reached
     counters: Partial<Record<AchievementCounter, number>>;         // events nothing else records
     holidays: string[]; combo: number; day: { date: string; lessons: number; ids?: string[] };
   };
-  settings: { theme: 'system'|'light'|'dark'; tts: { voice?: string; rate: number }; sound: boolean };
+  settings: {
+    theme: 'system'|'light'|'dark'; sound: boolean;
+    ttsRate: number; ttsVoice: string | null;
+    cityMotion?: 'full'|'calm'|'off';
+  };
 }
 ```
 

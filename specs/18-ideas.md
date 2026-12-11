@@ -28,7 +28,8 @@ These extend "many ways to learn with positive reinforcement". Ordered by value/
 13. **Seasonal events** — Lucia (13 Dec), Midsommar, Kanelbullens dag (4 Oct): limited-time
     lessons and city decorations. Cheap content, big retention.
 14. **Local leaderboard vs. your past self** — "this week vs. last week". Avoids needing a server.
-15. **Optional cloud sync (v2)** — GitHub Gist or Supabase, opt-in only, keeping v1 backend-free.
+15. **Optional cloud sync** — **built** (§7.1): opt-in Google sign-in and a Supabase table, merged
+    field by field; the app stays fully usable without it.
 
 ## Remaining open questions
 
@@ -36,4 +37,3 @@ All launch questions are answered in section 0. What is still open concerns v2 o
 
 - Custom domain via `CNAME` instead of the `/swedish/` sub-path — would change Vite `base`.
 - Whether a Swedish interface locale is worth adding once the app is feature-complete.
-- Whether opt-in cloud sync (idea 15) is worth the loss of the "zero backend" property.

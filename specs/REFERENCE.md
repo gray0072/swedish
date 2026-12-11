@@ -162,9 +162,9 @@ lessons the article systematises, so the cross-links of §6.4 can be wired as it
 ## 5. Word bank — generated, never authored
 
 "A big list of verbs in all forms, a big list of nouns in all forms" needs no new content:
-**the content already exists**, spread across 400 `vocab.json` files, and validation already
-forces every noun to carry a gender and all four forms and every verb a group and all four
-principal forms (SPEC §15). The word bank is a **view over the existing vocabulary**, not a
+**the content already exists**, spread across 400 `vocab.json` files, and the authoring rules
+ask every noun to carry a gender and all four forms and every verb a group and all four
+principal forms (SPEC §15; the schema does not enforce it, §5.3). The word bank is a **view over the existing vocabulary**, not a
 second list to maintain — which is the only reason a list this size can stay correct.
 
 ### 5.1 What is there today
@@ -255,7 +255,7 @@ from Home and Topics instead of getting a seventh slot.
 | `/reference/summaries` | The 20 articles, grouped as in §4.3 |
 | `/reference/summaries/:slug` | One article |
 | `/reference/words` | The word bank — built, grouped by part of speech and frequency band (§5.4) |
-| `/reference/dialogues` | The 30 scenes, grouped by situation — placeholder until DIALOGUES.md is written |
+| `/reference/dialogues` | The 30 scenes, grouped by situation |
 | `/reference/dialogues/:slug` | One dialogue |
 
 Tabs are routes, not component state, so the back button and a shared link both behave. The
@@ -288,8 +288,8 @@ break, and a redirect nobody needs is a shim that outlives its reason.
   annotations — resolved across every level that repeats the point (`getLessonsBySlug`), since
   grammar recurs by design (CURRICULUM.md).
 - **Done.** A word-bank row links to the lesson that teaches the word.
-- **Not done.** A dialogue linking to the article for the grammar it leans on — depends on
-  DIALOGUES.md, which is unwritten.
+- **Not done.** A dialogue linking to the article for the grammar it leans on (DIALOGUES.md §6) —
+  the scenes are written, the links are not.
 
 ### 6.5 What is deliberately *not* added
 
@@ -325,9 +325,9 @@ bolting a library onto it would cost exactly the thing this section is trying to
    forced bad data onto exactly those words.
 5. **Groups `nouns` and `words`** — articles 11–20. **Done.**
 6. **Dialogues** — [DIALOGUES.md](DIALOGUES.md), independent of all of the above and writable
-   in parallel by anyone who would rather write scenes than tables. **Not started**, by
-   request — out of scope for this pass. `/reference/dialogues` exists today as a route with
-   a "not written yet" placeholder.
+   in parallel by anyone who would rather write scenes than tables. **Done** — 30 scenes, the
+   list and page routes, Read / Listen / Role-play modes, the SRS bridge for `keyPhrases`; the
+   links from a dialogue out to the articles are the one open piece (§6.4).
 7. **Bilingual translations.** **Done** — all 20 `<slug>_ru.md` files exist next to their
    English originals, translated by two parallel agents.
 

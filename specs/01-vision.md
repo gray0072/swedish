@@ -3,7 +3,7 @@
 > Part of the product spec — the table of contents is [SPEC.md](../SPEC.md).
 > A Russian version lives in [01-vision_ru.md](01-vision_ru.md) and must be kept in sync.
 
-A **static, offline-friendly web app for learning Swedish**, hosted on GitHub Pages, with **no backend**.
+A **static, offline-friendly web app for learning Swedish**, hosted on GitHub Pages, with **no backend of its own** (the one optional exception is the cloud sync of §7.1).
 
 The core loop:
 

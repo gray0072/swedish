@@ -28,3 +28,8 @@ Notes:
 - A lesson's "Back" goes to its course page, `/tracks/:trackId/:levelId`, not to `/tracks`.
   The lesson page's "Take the test" button is sticky at the foot of the screen, so the quiz is
   one tap away from anywhere in a long lesson.
+- `/reference` redirects to `/reference/summaries`; an unknown address under it shows the not-found
+  state inside the reference section, linking back to the summaries.
+- The result page gets its reward through router state, not from the address: opening
+  `/lesson/:levelId/:slug/result` directly, reloading it, or arriving with a state saved by an older
+  build (one with no reward breakdown) sends the learner back to the lesson page.

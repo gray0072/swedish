@@ -183,7 +183,7 @@ expanded. No new navigation entry, no card on the home screen.
 
 A dialogue page is a transcript and nothing else: the title, one line of `setting`, the roles,
 the lines, the mode toggles of §3 above, then `keyPhrases`, `culture` if any, and the links
-out to the summaries whose grammar the scene leans on.
+out to the summaries whose grammar the scene leans on (planned; not built yet).
 
 ## 7. Order of work
 

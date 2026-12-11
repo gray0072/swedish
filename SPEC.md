@@ -28,6 +28,8 @@
   - 6.2 Running a session
   - 6.3 Scoring
   - 6.4 Spaced repetition
+  - 6.5 Grading typed answers
+  - 6.6 Option sets (generated multiple choice)
 - [7. Progress, persistence and the save file](specs/07-progress-and-sync.md)
   - 7.1 Optional cloud sync — Supabase
 - [8. Gamification — Building Stockholm](specs/08-gamification.md)

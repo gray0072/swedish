@@ -3,39 +3,45 @@
 > Часть технического задания — оглавление в [SPEC_ru.md](../SPEC_ru.md).
 > Английская версия — [07-progress-and-sync.md](07-progress-and-sync.md), обе должны оставаться синхронными.
 
-Всё хранится в localStorage под одним версионированным ключом: `swedish-app:v1`.
+Всё хранится в localStorage под одним ключом `swedish-app` (версия — поле `version` внутри сейва).
 
 ```ts
 interface SaveFile {
   version: 1;
   createdAt: string;
-  profile: { name?: string; language: 'ru' | 'en' };   // интерфейс + переводы, одна настройка
-  wallet: { xp: number; coins: number; coinsSpent: number; level: number }; // coinsSpent: все когда-либо потраченные монеты
+  language: 'ru' | 'en';   // интерфейс + переводы, одна настройка
+  wallet: { xp: number; coins: number; coinsSpent: number }; // coinsSpent: все когда-либо потраченные монеты
   resetAt: string | null;   // последний сброс, сделанный при входе в аккаунт (мерж, §7.1)
-  streak: { current: number; longest: number; lastActiveDate: string; freezesAvailable: number };
+  streak: { current: number; longest: number; lastActiveDate: string | null; freezesAvailable: number };
   lessons: Record<LessonId, {
     attempts: number;
     bestScore: number;
     passed: boolean;
     lastAttemptAt: string;
     rewardedRunsToday: number;
+    rewardedRunsDate: string;          // гггг-мм-дд; при смене даты rewardedRunsToday обнуляется
+    lastRunQuestionIds: string[];      // исключаются из пула следующего прогона
   }>;
   items: Record<ItemId, {
     box: 0|1|2|3|4|5;
     dueAt: string;
     seen: number; correct: number; wrong: number;
+    lastCorrect: boolean | null;
     lastSeenAt: string;
   }>;
-  city: {
-    era: EraId;
-    buildings: Record<BuildingId, { level: number; builtAt: string }>;
-  };
+  city: { buildings: Record<BuildingId, { level: number; builtAt: string }> };
+  historyRead: string[]; dialoguesRead: string[];
+  dailyIncomeClaimedOn: string | null; dailyIncomePaid: number;   // §8.4
   achievements: {
     unlocked: Record<AchievementId, { tier: number; at: string }>; // высший когда-либо достигнутый уровень
     counters: Partial<Record<AchievementCounter, number>>;         // события, которые больше нигде не записаны
     holidays: string[]; combo: number; day: { date: string; lessons: number; ids?: string[] };
   };
-  settings: { theme: 'system'|'light'|'dark'; tts: { voice?: string; rate: number }; sound: boolean };
+  settings: {
+    theme: 'system'|'light'|'dark'; sound: boolean;
+    ttsRate: number; ttsVoice: string | null;
+    cityMotion?: 'full'|'calm'|'off';
+  };
 }
 ```
 

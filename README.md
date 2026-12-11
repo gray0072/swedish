@@ -9,7 +9,7 @@
   &nbsp;·&nbsp;
   <a href="SPEC.md">Spec</a>
   &nbsp;·&nbsp;
-  <a href="CURRICULUM.md">Curriculum</a>
+  <a href="specs/CURRICULUM.md">Curriculum</a>
   &nbsp;·&nbsp;
   <a href="CHANGELOG.md">Changelog</a>
   &nbsp;·&nbsp;
@@ -37,7 +37,7 @@ works offline. Sign in with Google only if you want sync across devices.
     <td align="center"><b>400</b><br><sub>lessons</sub></td>
     <td align="center"><b>8</b><br><sub>levels, SFI A → SVA grund 4</sub></td>
     <td align="center"><b>≈5 400</b><br><sub>words with audio</sub></td>
-    <td align="center"><b>31</b><br><sub>everyday dialogues</sub></td>
+    <td align="center"><b>30</b><br><sub>everyday dialogues</sub></td>
     <td align="center"><b>20</b><br><sub>grammar summaries</sub></td>
     <td align="center"><b>10</b><br><sub>city eras, 38 buildings</sub></td>
   </tr>
@@ -99,15 +99,15 @@ guesses, and the app says so ([SPEC.md §12.8](specs/12-history.md)).
 |---|---|
 | 📚 **Lessons by level** | 400 five-minute lessons across SFI A–D and SVA grund 1–4; a longer topic is split into numbered parts |
 | 🔊 **Audio everywhere** | Speech synthesis on every Swedish word, form, example and dialogue line, with a voice and speed picker; a Swedish word in a test is spoken as you pick it |
-| 🧩 **Quiz engine** | Multiple choice, listening, typed answers, gap fills, word order, matching and true/false, weighted-sampled from each lesson's pool, with typo tolerance on typed answers (never for a different word), an on-screen å ä ö row, and runs that do not repeat a word |
+| 🧩 **Quiz engine** | Multiple choice, listening, typed answers, gap fills, word order, matching and true/false, weighted-sampled from each lesson's pool, with typo tolerance on typed answers (never for a different word), an on-screen å ä ö row, match pairs and gap hints in the interface language, and runs that do not repeat a word; a quiz you leave by accident asks first and resumes after a reload |
 | 🔁 **Spaced repetition** | One Leitner-box review deck across every lesson you have studied |
-| 📖 **Reference** | Grammar summaries, a searchable dictionary of every word taught, and 31 everyday dialogues you can listen to or act out one role at a time |
+| 📖 **Reference** | Grammar summaries, a searchable dictionary of every word taught, and 30 everyday dialogues you can listen to or act out one role at a time |
 | 🏙️ **The city** | Ten eras and 38 buildings drawn as an isometric scene with citizens, boats, weather and lights at night; each building gives a perk |
 | 📜 **History cards** | Short, sourced notes (Birka, the rune stones, the first written mention in 1252, the Vasa, the metro) unlocked by the buildings they belong to |
-| 🔥 **Streaks and achievements** | Daily streak with freezes, 36 achievements with up to six tiers each, and a stats page with medals and progress |
+| 🔥 **Streaks and achievements** | A day counts when a quiz or a review is finished; a streak freeze covers one missed day, 36 achievements with up to six tiers each, and a stats page with medals and progress |
 | 🌗 **Comfortable to use** | Light and dark themes, keyboard navigation, `prefers-reduced-motion` respected, sounds you can mute |
 | 🇬🇧 🇷🇺 **Two interface languages** | One switch changes the interface and every translation shown |
-| 💾 **Local-first** | Everything lives in `localStorage`; export and import a JSON save file |
+| 💾 **Local-first** | Everything lives in `localStorage`; export and import a JSON save file (an import shows both saves side by side first and keeps the previous one to restore) |
 | ☁️ **Cloud sync (optional)** | Sign in with Google to sync across devices, merged field by field so nothing is lost |
 
 ## Getting started
@@ -122,8 +122,9 @@ npm run dev        # http://localhost:5173/swedish/
 | Command | What it does |
 |---|---|
 | `npm run dev` | Dev server with hot reload |
-| `npm test` | Vitest unit tests — quiz engine, grading, selection weighting, SRS, city |
-| `npm run validate` | Validates every content file against its Zod schema |
+| `npm test` | Vitest unit tests — quiz engine, grading, selection weighting, SRS, streaks, city, content rules |
+| `npm run typecheck` | TypeScript check without building |
+| `npm run validate` | Validates every content file against its Zod schema and the authoring rules (quiz gloss leaks, synonym options, interface-language fields) |
 | `npm run build` | Type-check and production build into `dist/` |
 | `npm run preview` | Serve the production build locally |
 | `npm run new:lesson` | Scaffold a new lesson folder |
@@ -253,9 +254,9 @@ content/                  all learning content — lessons, vocab, questions, ci
   city/                     eras.json, buildings.json
   history/                  short sourced history cards
 src/
-  content/                  Zod schemas, the content loader/registry, vocab → quiz generators
-  quiz/                     session creation, weighted selection, grading, hints, reward math
-  srs/                      Leitner-box review scheduler
+  content/                  Zod schemas, the content loader/registry, lesson pools, vocab → quiz generators and their checks
+  quiz/                     session creation, weighted selection, grading, hints, reward math, the saved run
+  srs/                      Leitner-box review scheduler, review stats
   city/                     economy, perks, era progress
   store/                    Zustand store (wallet, progress, city, settings), save/export/import,
                             optional Supabase cloud sync

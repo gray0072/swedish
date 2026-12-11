@@ -11,13 +11,14 @@ list stays current and short). The per-lesson topic list lives separately, in
   (SFI kurs A-D, SVA grund delkurs 1-4) holds its full 50 lessons — thematic first, the
   level's grammar after them, one lesson per point. SFI kurs D was the last level
   finished (its 47 remaining lessons, thematic and grammar alike).
-- [x] **The reference section is built end to end, except dialogues.**
+- [x] **The reference section is built end to end, dialogues included.**
   `content/reference/` (renamed from `content/grammar/`), `index.json`, a loader that pairs
   each article with an optional `_ru` translation, and `/reference` with its three tabs
-  (Summaries / Word bank / Dialogues) replacing the old `/grammar` nav item. All 20 articles
+  (Summaries / Word bank / Dialogues) replacing the old `/grammar` nav item; the 30 dialogues
+  (`content/dialogues/`) are written, with Read / Listen / Role-play modes. All 20 articles
   from the REFERENCE.md plan are written, live, and now translated (20 `_ru.md` files). The
   word bank (`/reference/words`) is a real generated view — deduplicated, banded into groups
-  of ~75 by curriculum order, with search — not a placeholder. Cross-links between grammar
+  of ~50 by curriculum order, with search — not a placeholder. Cross-links between grammar
   lessons and their articles (REFERENCE.md §6.4) are wired both ways.
 - [x] **The vocab-schema and content-backfill gap is mostly closed.** `adjFormsSchema` exists
   in `src/content/schema.ts` (deliberately optional, not required — some real Swedish words
@@ -37,17 +38,17 @@ list stays current and short). The per-lesson topic list lives separately, in
   questions about the topic or a generator (definite form, pluperfect, participles) and the matching
   `forms` data; `sfi-d/relative-clauses` and the other function-word lessons need more handwritten
   questions, not generators.
-- [ ] Dialogues are not started, by request (out of scope for this pass) —
-  `/reference/dialogues` is still a placeholder. Full plan in [DIALOGUES.md](specs/DIALOGUES.md).
+- [ ] A dialogue page does not link out to the summaries of the grammar the scene leans on
+  (planned in [DIALOGUES.md](specs/DIALOGUES.md) §6, [REFERENCE.md](specs/REFERENCE.md) §6.4).
 - [ ] The "real text-lesson format" (a reading-passage field, comprehension question
-  types, `LessonPage` UI — see `SPEC.md` §5) was never designed. Every SVA grund topic
+  types, `LessonPage` UI — see [SPEC.md](SPEC.md) §5 and §16 Phase 9) was never designed. Every SVA grund topic
   that would ideally use it (reading a short story and retelling it, a referat with a
   cited source, analysing a literary text, källkritik) shipped instead as an ordinary
   vocab/phrases lesson teaching the skill's vocabulary rather than embedding an actual
   text. This is a deliberate, repeated simplification across all 100 SVA grund topics,
   not a per-level gap anymore — worth revisiting as a real feature if the vocab/phrases
   version turns out to be too shallow in practice.
-- [ ] None of the 246 lessons is grouped into a series (`part`/`series` from SPEC §5.2) —
+- [ ] None of the 400 lessons is grouped into a series (`part`/`series` from SPEC §5.2) —
   everything still fits the 5-minute limit on a single topic. If a broader topic shows
   up, split it into parts rather than trimming it.
 
@@ -70,33 +71,26 @@ list stays current and short). The per-lesson topic list lives separately, in
 - [ ] Seasonal skins driven by the calendar (Lucia on 13 December, midsommar,
   Kanelbullens dag on 4 October, Sweden's National Day on 6 June — styled per SPEC §12.7)
 - [ ] Local leaderboard, "this week versus last week"
-- [ ] Optional cloud sync (see SPEC §16, idea 15 — deliberately out of scope for v1, it
-  breaks the "no backend" principle)
 
 ## Known SPEC ↔ code mismatches
 
-- [ ] **The `multi` question type** is described in SPEC.md/SPEC_ru.md (§5.6 type table
-  and §14 phase 6) but is not implemented: `questionSchema` in `src/content/schema.ts`
+- [ ] **The `multi` question type** is described in the spec (§5.6 type table in
+  `specs/05-content-model.md` and Phase 6 in `specs/16-phases.md`) but is not implemented: `questionSchema` in `src/content/schema.ts`
   only has `mc`, `type-answer`, `gap`, `order`, `match`, `listen`, `true-false`. Either
   implement it (multiple choice with partial credit) or strike it from the SPEC — right
   now the document promises something the code does not have.
 
 ## Polish / tech debt
 
-- [ ] Proper 192×192 and 512×512 PNG icons for `manifest.webmanifest` — `favicon.svg` is
-  reused today, which makes PWA installation fail some strict checks (on iOS, for example).
-- [ ] Building illustrations — today they are flat, reused SVG icons per category
-  (`src/components/city/icons.tsx`, 15 of them for 22 buildings) rather than a unique
-  illustration per building as intended in SPEC §11.5. Good enough for the MVP, but
-  different buildings of the same era look alike.
-- [ ] The main JS chunk is still 254 KB (after per-page code splitting), and
-  `TheoryView` (the markdown renderer) is another 159 KB — both could be split further
+- [ ] The main JS chunk is about 1.1 MB in the current build, and
+  `TheoryView` (the markdown renderer) is another 160 KB — both could be split further
   if it becomes noticeable on slow networks. (The `registry` chunk that used to be
   2.3 MB and broke the PWA precache step is now split one-per-course via
   `vite.config.ts`'s `manualChunks` — see the CHANGELOG entry for 2026-09-06.)
-- [ ] No unit tests for `src/components/**` (React Testing Library is installed but
-  unused) — all current UI checking happens through manual Playwright e2e runs during a
-  conversation, and none of it is saved anywhere as a reproducible test.
+- [ ] Almost no unit tests for `src/components/**` (React Testing Library is used only in
+  `tests/question-language.test.ts` and the cloud-sync tests) — most UI checking happens through
+  manual Playwright runs during a conversation, and none of it is saved anywhere as a reproducible
+  test.
 - [ ] `scripts/validate-content.ts` does not check the consistency of word forms
   (`nounForms`/`verbForms`) — a conjugation can be wrong and nobody will notice except an
   attentive reader. There is no dedicated verification of Swedish grammar correctness and

@@ -17,7 +17,8 @@
 
 ## Non-goals (for v1)
 
-- No server, no user accounts, no database, no multiplayer.
+- No server, no user accounts, no database, no multiplayer — except the optional Google sign-in and
+  Supabase table that sync a save across devices (§7.1); the app works fully without them.
 - No paid TTS or audio asset hosting — use the browser's Web Speech API.
 - No native mobile apps (a PWA is enough).
 - No AI-generated content at runtime.
